@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.8.4 – 2026-12-02
+
+- Ger korten *L’accord du sommelier*, *Förvaring* och *Allergener* (utan deklarerade allergener) samma vänsterindrag som *Serveringstips* och övriga listkort.
+- Centrerar faktaradens cirkulära ikoner vertikalt med lika mycket luft ovanför och under varje ikon på mobil.
+
 ## 1.8.3 – 2026-11-26
 
 - Rättar YAML-parsningen av `tags` och `allergens` i `recipe.md` så att citattecken runt listvärden tas bort och taggar får korrekt stor begynnelsebokstav och sortering.

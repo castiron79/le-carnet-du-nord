@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.8.4 – 2026-12-02
+
+- Ger sektionerna *L’accord du sommelier*, *Förvaring* och *Allergener* (utan deklarerade allergener) samma `18px` vänsterindrag som *Serveringstips* och allergenlistan i [`recipe-enhancements.css`](app/recipe-enhancements.css).
+- Centrerar faktaradens cirkulära ikoner vertikalt och ger lika mycket luft ovanför och under varje ikon på mobil i [`recipe-enhancements.css`](app/recipe-enhancements.css).
+
 ## 1.8.3 – 2026-11-26
 
 - Rättar YAML-parsningen i [`server.py`](home-assistant-addon/rootfs/app/server.py) så att omgivande citattecken (`"` och `'`) tas bort från listelement i `tags` och `allergens`, vilket förhindrar att taggar visas som `"bakning"` istället för `Bakning` när recept skapas med citerade YAML-listor.

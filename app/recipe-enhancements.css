@@ -55,6 +55,7 @@ main > footer { margin-top: auto; }
   column-gap: 12px;
   row-gap: 1px;
   align-items: center;
+  align-content: center;
 }
 
 .facts .factIcon {
@@ -532,6 +533,8 @@ main > footer { margin-top: auto; }
     min-height: 290px;
   }
 
+  .facts { padding: 0 3vw; }
+  .facts > div { padding: 14px 14px; align-content: center; }
   .facts .portionFact { min-height: 58px; }
 
   .latestHead {
@@ -855,7 +858,7 @@ html[data-theme="dark"] .archiveThumb {
 html[data-theme="dark"] .ingredients li:hover { color: var(--gold); }
 .facts .factIcon svg { width: 24px; height: 24px; display: block; }
 html[data-theme="dark"] .facts .factIcon { color: var(--ink); border-color: var(--gold); }
-.sommelier p, .storage p, .allergenNone { margin: 0; font-size: 14px; line-height: 1.45; }
+.sommelier p, .storage p, .allergenNone { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.45; }
 .sommelier p { font-style: italic; }
 .allergenList { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .allergenList li { margin: 0; padding: 4px 9px; border: 1px solid var(--line); border-radius: 4px; font: 600 11px Arial, sans-serif; text-transform: uppercase; letter-spacing: .06em; background: rgba(255,255,255,.45); }

@@ -71,6 +71,9 @@ test("receptets faktarad och bildtoning följer den stabila layouten", async () 
   assert.match(css, /\.portionControls > button[\s\S]*width: 25px;[\s\S]*height: 25px;/);
   assert.match(css, /\.facts \.factIcon[\s\S]*width: 51px;[\s\S]*height: 51px;/);
   assert.match(css, /\.portionControls[\s\S]*justify-content: center;[\s\S]*width: 10ch;/);
+  assert.match(css, /\.facts > div[\s\S]*align-content: center;/);
+  assert.match(css, /@media \(max-width: 720px\)[\s\S]*\.facts \{ padding: 0 3vw; \}[\s\S]*\.facts > div \{ padding: 14px 14px; align-content: center; \}/);
+  assert.match(css, /\.sommelier p, \.storage p, \.allergenNone \{[^}]*padding-left: 18px;/);
   assert.match(css, /\.recipeTitle[\s\S]*linear-gradient\(90deg[\s\S]*rgba\(248,244,235,0\) 100%/);
   assert.match(css, /\.recipeTitle[\s\S]*grid-column: 1 \/ -1;[\s\S]*width: 82%;/);
   assert.match(css, /\.heroDish[\s\S]*inset: 0 0 0 28%;/);
