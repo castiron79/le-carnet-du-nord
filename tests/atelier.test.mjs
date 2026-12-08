@@ -13,9 +13,9 @@ test("atelier-data.json är giltig, synkroniserad och innehåller proteiner, kol
   assert.equal(stat, pub, "static/public/atelier-data.json måste matcha public/atelier-data.json");
 
   const data = JSON.parse(pub);
-  assert.ok(Array.isArray(data.proteins) && data.proteins.length >= 12);
-  assert.ok(Array.isArray(data.carbs) && data.carbs.length >= 10);
-  assert.ok(Array.isArray(data.vegetables) && data.vegetables.length >= 8);
+  assert.ok(Array.isArray(data.proteins) && data.proteins.length >= 20);
+  assert.ok(Array.isArray(data.carbs) && data.carbs.length >= 16);
+  assert.ok(Array.isArray(data.vegetables) && data.vegetables.length >= 14);
 
   for (const key of ["proteins", "carbs", "vegetables"]) {
     const ids = new Set();
@@ -32,10 +32,13 @@ test("atelier-data.json är giltig, synkroniserad och innehåller proteiner, kol
   }
 });
 
-test("appen kopplar L’Atelier med hash-navigering och såser från Les Sauces", async () => {
+test("appen kopplar L’Atelier med hash-navigering, skalade såser, Gantt-tidslinje och ugnsvarning", async () => {
   const [page, atelier] = await Promise.all([read("app/page.tsx"), read("app/AtelierView.tsx")]);
   assert.match(page, /#atelier/);
   assert.match(page, /L’Atelier/);
   assert.match(atelier, /atelier-data\.json/);
   assert.match(atelier, /loadHandbookData/);
+  assert.match(atelier, /scaleIngredientText/);
+  assert.match(atelier, /atGantt/);
+  assert.match(atelier, /ovenConflict/);
 });

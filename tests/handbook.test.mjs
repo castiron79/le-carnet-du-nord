@@ -14,7 +14,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
 
   const data = JSON.parse(publicJson);
   assert.ok(Array.isArray(data.savoir) && data.savoir.length >= 55, "Le Savoir-Faire ska ha minst 55 tekniker och guider");
-  assert.ok(Array.isArray(data.sauces) && data.sauces.length >= 85, "Les Sauces ska ha minst 85 såser och guider");
+  assert.ok(Array.isArray(data.sauces) && data.sauces.length >= 90, "Les Sauces ska ha minst 90 såser och guider");
 
   const idsBySection = { savoir: new Set(), sauces: new Set() };
   for (const section of ["savoir", "sauces"]) {
@@ -30,6 +30,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
         assert.ok(entry.recipe && entry.recipe.yield && entry.recipe.time, `Saknar recept i ${entry.id}`);
         assert.ok(Array.isArray(entry.recipe.ingredients) && entry.recipe.ingredients.length >= 2, `För få ingredienser i ${entry.id}`);
         assert.ok(Array.isArray(entry.recipe.steps) && entry.recipe.steps.length >= 2, `För få steg i ${entry.id}`);
+        assert.ok(entry.storage?.fridge && entry.storage?.freeze && entry.storage?.reheat, `Saknar storage i ${entry.id}`);
       }
       if (entry.illustrations) {
         assert.ok(Array.isArray(entry.illustrations) && entry.illustrations.length > 0);
@@ -48,6 +49,9 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
       }
     }
   }
+
+  const poach = data.savoir.find((e) => e.id === "pochera-sjuda-koka");
+  assert.ok(poach && !poach.points.join(" ").toLowerCase().includes("ättika"), "Generell pochering får inte ange äggspecifik ättika som universell regel");
 
   assert.ok(Array.isArray(data.links) && data.links.length >= 30, "Korslänkar ska finnas i handbook-data.json");
   for (const [kw, sec, id, label] of data.links) {
@@ -72,21 +76,29 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     "hummersas-sauce-americaine",
     "kebabsas-rod-och-vit",
     "radda-skuren-sas",
+    "kryddsmor-cafe-de-paris",
+    "aggsas",
+    "raita-myntayoghurt",
+    "guacamole-pico-de-gallo",
+    "balsamicoglaze",
   ]) {
     assert.ok(sauceIds.has(required), `Saknar begärd sås/guide: ${required}`);
   }
 });
 
-test("appen och HA-paketet har navigering och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {
+test("appen och HA-paketet har navigering, drawer och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {
   const [page, handbook] = await Promise.all([
     read("app/page.tsx"),
     read("app/HandbookView.tsx"),
   ]);
   assert.match(page, /#savoir-faire/);
   assert.match(page, /#sauces/);
+  assert.match(page, /HandbookDrawer/);
   assert.match(page, /Le Savoir-Faire/);
   assert.match(page, /Les Sauces/);
   assert.match(handbook, /À la maison/);
   assert.match(handbook, /Au restaurant/);
   assert.match(handbook, /handbook-data\.json/);
+  assert.match(handbook, /OvenMeasureTool/);
+  assert.match(handbook, /CoreTempTool/);
 });

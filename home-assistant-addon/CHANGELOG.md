@@ -1,5 +1,14 @@
 # Ändringslogg
 
+## 1.13.0 – 2026-12-08
+
+- **Generaliserade tekniktexter i *Le Savoir-Faire***: 26 generella teknikguider omskrivna så att de beskriver generella principer istället för enskilda råvaror (t.ex. pochering utan äggspecifik ättiksregel).
+- **Handboks-drawer ovanpå receptet**: klick på *Ur handboken* öppnar nu en sidopanel ovanpå det aktiva receptet så att avbockade ingredienser och portionsval bevaras, med träffsäkrare korslänkar utan falska träffar.
+- **Global `+ Snabbtimer` på Green**: starta snabbtimers (`3 / 5 / 10 / 15 min` eller egen tid/etikett) överallt i appen samt direkt från *L’Atelier* och *Les Sauces*.
+- **Uppgraderad *L’Atelier***: utökad till **50 byggblock** (20 proteiner, 16 kolhydrater, 14 grönsaker), portionsskalade såser, **visuell Gantt-tidslinje** med köttvila, **ugnskonfliktvarning**, *"Laga nu"*-läge som döljer väljarna och renodlad middagssåslista.
+- **Uppgraderad *Les Sauces* & handboken**: **90 såser** (+*Kryddsmör*, *Äggsås*, *Raita*, *Guacamole*, *Balsamicoglaze*) med portionsskalning och förvaringsråd (*Kyl/Frys/Återuppvärmning*), SQLite-synk för pinnade favoriter, interaktiv **mått- & ugnsomvandlare** samt filtrerbar **innertemperaturtabell**.
+- **Sök, Wake Lock & UI-polish**: ingredienssökning med flera ord på startsidan, global *Håll skärmen vaken*, åtgärdade kontrastbuggar i mörkt tema och mobilvänlig sektionsrad utan avklippning.
+
 ## 1.12.0 – 2026-12-08
 
 - Ny sektion **L’Atelier** (*Bygg din egen rätt*): välj fritt bland **15 proteiner**, **12 kolhydrater**, **10 grönsaker** och **alla 85 såser från *Les Sauces*** (med smart matchning) och få en komplett, portionsskalad middagsvy med automatisk startordning, avbockningsbara ingredienser och samlade tillagningssteg.

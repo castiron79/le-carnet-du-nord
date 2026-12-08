@@ -380,7 +380,19 @@ def recipe_folders(root):
     return sorted({p.parent for p in root.rglob("recipe.md") if ".git" not in p.parts}, key=lambda p: p.name)
 
 
+QUICK_TIMER = re.compile(r"^quick:([a-z0-9][a-z0-9-]{0,60}):([0-9]{2,5})$")
+
+
 def timer_definition(key):
+    quick = QUICK_TIMER.fullmatch(key) if isinstance(key, str) else None
+    if quick:
+        seconds = int(quick[2])
+        if 10 <= seconds <= 43200:
+            slug = quick[1]
+            label = slug.replace("-", " ").capitalize()
+            return {"recipe_id": "quick", "timer_id": slug, "initial": seconds,
+                    "title": "Snabbtimer", "label": label, "step": 0}
+        return None
     for recipe in load_recipes():
         for step in recipe['steps']:
             for timer in step.get('timers', []):
@@ -572,6 +584,7 @@ def connect():
     db.execute("CREATE TABLE IF NOT EXISTS cooked (recipe_id TEXT PRIMARY KEY, count INTEGER NOT NULL DEFAULT 0, last_cooked_at TEXT NOT NULL)")
     db.execute("CREATE TABLE IF NOT EXISTS notes (id INTEGER PRIMARY KEY AUTOINCREMENT, recipe_id TEXT NOT NULL, kind TEXT NOT NULL CHECK(kind IN ('comment','change')), text TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'open', created_at TEXT NOT NULL)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_notes_recipe_id ON notes(recipe_id, created_at)")
+    db.execute("CREATE TABLE IF NOT EXISTS handbook_pins (entry_id TEXT PRIMARY KEY, updated_at TEXT NOT NULL)")
     db.commit()
     return db
 
@@ -651,6 +664,10 @@ class Handler(SimpleHTTPRequestHandler):
                 "favorites": {row["recipe_id"]: row["updated_at"] for row in favorite_rows},
                 "cooked": {row["recipe_id"]: {"count": row["count"], "lastCookedAt": row["last_cooked_at"]} for row in cooked_rows},
             })
+        if path == "/api/handbook-pins":
+            with connect() as db:
+                rows = db.execute("SELECT entry_id FROM handbook_pins").fetchall()
+            return self.send_json({"pins": {row["entry_id"]: True for row in rows}})
         if path.startswith("/recipe-assets/"):
             parts = path.removeprefix("/recipe-assets/").split("/")
             if len(parts) != 2 or not RECIPE_ID.fullmatch(parts[0]):
@@ -717,6 +734,19 @@ class Handler(SimpleHTTPRequestHandler):
             if self.path == "/api/spotify":
                 result, code = command(data.get("action"))
                 return self.send_json(result, code)
+            if self.path == "/api/handbook-pins":
+                entry_id = str(data.get("entry_id", ""))
+                pinned = data.get("pinned")
+                if not RECIPE_ID.fullmatch(entry_id) or not isinstance(pinned, bool):
+                    raise ValueError("Ogiltig handboksmarkering")
+                now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+                with connect() as db:
+                    if pinned:
+                        db.execute("INSERT INTO handbook_pins(entry_id,updated_at) VALUES(?,?) ON CONFLICT(entry_id) DO UPDATE SET updated_at=excluded.updated_at", (entry_id, now))
+                    else:
+                        db.execute("DELETE FROM handbook_pins WHERE entry_id=?", (entry_id,))
+                    db.commit()
+                return self.send_json({"ok": True}, 201)
             recipe_id = str(data.get("recipe_id", ""))
             if not RECIPE_ID.fullmatch(recipe_id):
                 raise ValueError("Ogiltigt recept-id")

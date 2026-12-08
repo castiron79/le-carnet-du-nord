@@ -1,5 +1,14 @@
 # Ändringslogg
 
+## 1.13.0 – 2026-12-08
+
+- **Generaliserade tekniktexter i *Le Savoir-Faire***: granskar och skriver om 26 generella teknikguider i [`handbook-data.json`](public/handbook-data.json) (bl.a. *Pochera, sjuda & koka* utan äggspecifik ättiksregel, *Bryna & confit*, *Maillard & vila*, *Reverse sear*, *Sous-vide*, *Långkok*, *Rimning*, *Pickling & fermentering*, *Fritera*) så att generella tekniker beskriver generella principer istället för enskilda råvaror.
+- **Handboks-drawer ovanpå receptet** ([`HandbookView.tsx`](app/HandbookView.tsx), [`page.tsx`](app/page.tsx)): klick på *Ur handboken* öppnar guiden i en sidopanel ovanpå det aktiva receptet utan att du lämnar receptet eller tappar avbockade ingredienser/portionsval. Korslänkarna matchar nu ordgränser och filtrerar bort falska träffar på bakverk.
+- **Global `+ Snabbtimer` på Green** ([`TimerOverview.tsx`](app/TimerOverview.tsx), [`server.py`](home-assistant-addon/rootfs/app/server.py)): starta valfri snabbtimer (`3 / 5 / 10 / 15 min` eller egen tid och etikett) direkt via Greens `TimerEngine` överallt i appen, plus 1-klicks timerknappar i *L’Atelier* och *Les Sauces*.
+- **Uppgraderad *L’Atelier*** ([`AtelierView.tsx`](app/AtelierView.tsx), [`atelier-data.json`](public/atelier-data.json)): utökad till **50 byggblock** (20 proteiner, 16 kolhydrater, 14 grönsaker), automatisk **portionsskalning även på såserna**, **visuell Gantt-tidslinje** med vilofönster (`restMinutes`) och *Servera direkt*-markering, **varning vid ugnstemperaturkonflikt** (`ovenTemp`), *"Laga denna komposition"*-läge som fäller ihop väljarna, filtrering bort av efterrättssåser/fonder samt åtgärdad aktiv-tid-beräkning (bl.a. Ponzu).
+- **Uppgraderad *Les Sauces* & *Le Savoir-Faire***: utökad till **90 såser** (+*Kryddsmör / Café de Paris*, *Äggsås*, *Raita*, *Guacamole & Pico de gallo*, *Balsamicoglaze*), förvaringsinfo (`Kyl`, `Frys`, `Återuppvärmning`) och portionsskalning (`1–12 port`) på alla såser, fixad `meta.tool` för stavmixer-såser, SQLite-synk för pinnade favoriter (`/api/handbook-pins`) samt **2 interaktiva verktyg** (*Mått- & ugnsomvandlare* + filtrerbar *Innertemperaturtabell*).
+- **Global sök, Wake Lock & UI-polish**: tokeniserad OCH-sökning inkl. ingredienser på startsidan och i handboken, global *Håll skärmen vaken*-knapp i sektionsraden, åtgärdade kontrastbuggar och mörka skrollister (`color-scheme: dark`) i mörkt tema samt förbättrad mobilrad för `.sectionBar` utan avklippning.
+
 ## 1.12.0 – 2026-12-08
 
 - Lägger till den nya sektionen **L’Atelier** (*Bygg din egen rätt*, `#atelier`) i [`AtelierView.tsx`](app/AtelierView.tsx) och [`atelier-data.json`](public/atelier-data.json): kombinera **15 proteiner**, **12 kolhydrater**, **10 grönsaker** och **alla 85 såsrecept från *Les Sauces*** (med smart "Passar"-matchning och såssök).

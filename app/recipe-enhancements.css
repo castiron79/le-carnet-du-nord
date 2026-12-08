@@ -781,12 +781,13 @@ main > footer { margin-top: auto; }
 
 /* Mörkt tema */
 html[data-theme="dark"] {
+  color-scheme: dark;
   --forest: #1c543c;
   --forest2: #0b1712;
   --gold: #d5ab50;
   --paper: #141816;
   --ink: #efe9dc;
-  --muted: #9da39a;
+  --muted: #a6aca3;
   --line: #3a443c;
 }
 html[data-theme="dark"] .masthead,
@@ -826,14 +827,23 @@ html[data-theme="dark"] .illustrationPanel figure {
   border-color: var(--line);
   color: var(--ink);
 }
+html[data-theme="dark"] .stepTimer button:hover { background: #26312b; }
+html[data-theme="dark"] .isDone .stepTimer { background: #3b2f16; border-color: var(--gold); color: #faf6eb; }
+html[data-theme="dark"] .timerNote,
+html[data-theme="dark"] .visualTimerHint { color: var(--muted); }
 html[data-theme="dark"] .illustrationPanel figcaption { color: var(--muted); }
 html[data-theme="dark"] .archiveSort button,
+html[data-theme="dark"] .archiveToggle button,
 html[data-theme="dark"] .archiveViewToggle button,
 html[data-theme="dark"] .clearFilters,
-html[data-theme="dark"] .syncArea button {
+html[data-theme="dark"] .syncArea button,
+html[data-theme="dark"] .actions .copyUpdate {
   border-color: var(--line);
   color: var(--ink);
 }
+html[data-theme="dark"] .favoriteButton:hover,
+html[data-theme="dark"] .favoriteButton:focus-visible { background: #262e29; }
+html[data-theme="dark"] .ingredientButton:hover { color: var(--gold); }
 html[data-theme="dark"] .archiveList,
 html[data-theme="dark"] .archiveRow {
   border-color: var(--line);
@@ -904,18 +914,18 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
   .recipeUtilityBar { padding: 14px 18px 0; }
 }
 
-.sectionBar{display:flex;gap:8px;padding:10px clamp(22px,5vw,72px);background:#f2ece0;border-bottom:1px solid #d8cfbd;overflow-x:auto;scrollbar-width:none}
-.sectionBar::-webkit-scrollbar{display:none}
+.sectionBar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px clamp(22px,5vw,72px);background:#f2ece0;border-bottom:1px solid #d8cfbd}
 .sectionBar button,.hbPills button,.hbBadge,.hbCardLink,.hbVerdict{font:700 10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .sectionBar button,.hbPills button{cursor:pointer;white-space:nowrap}
-.sectionBar button{flex:0 0 auto;border:1px solid var(--line);background:#f8f5ee;padding:8px 14px}
+.sectionBar button{flex:0 0 auto;min-height:38px;border:1px solid var(--line);background:#f8f5ee;padding:8px 14px}
 .sectionBar button:hover{border-color:var(--forest);color:var(--forest)}
 .sectionBar button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}
+.sectionBar .sectionWake{margin-left:auto;border-color:var(--gold);color:var(--gold)}
 .hbSub{margin:12px 0 0;max-width:560px;font-size:15px;line-height:1.5;color:#e9e2d3}
 .hbPills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.hbPills button{border:1px solid #d7b15c66;color:#f4f0e7;padding:6px 10px;font-size:9px}
+.hbPills button{border:1px solid #d7b15c66;color:#f4f0e7;padding:7px 10px;min-height:34px;font-size:9px}
 .hbPills button.active{background:#d7b15c;border-color:#d7b15c;color:#123d2b}
-.hbGrid,.hbFacts,.hbCompare,.hbGallery,.hbNotes{display:grid;gap:16px}
+.hbGrid,.hbFacts,.hbCompare,.hbGallery,.hbNotes,.hbStorage{display:grid;gap:16px}
 .hbGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .hbCard{display:flex;flex-direction:column;text-align:left;cursor:pointer;border-radius:0;transition:transform .16s,box-shadow .16s}
 .hbCard:hover{transform:translateY(-2px);box-shadow:0 10px 24px #1b33221a;border-color:var(--gold)}
@@ -935,15 +945,21 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbLead{font-size:clamp(16px,2vw,21px);color:var(--gold)}
 .hbIntro,.hbPoints li,.hbCompare p:last-child{font-size:15px;line-height:1.55}
 .hbIntro{margin:12px 0 0}
-.hbFacts,.hbPoints,.hbGallery{padding:18px 0;border-bottom:1px solid var(--line)}
-.hbFacts{grid-template-columns:repeat(3,1fr)}
-.hbFacts>div{padding:0 12px;border-right:1px solid var(--line);display:grid;gap:4px}
-.hbFacts>div:last-child{border-right:0}
+.hbFacts,.hbPoints,.hbGallery,.hbStorage,.hbTool{padding:18px 0;border-bottom:1px solid var(--line)}
+.hbFacts,.hbStorage{grid-template-columns:repeat(3,1fr)}
+.hbFacts>div,.hbStorage>div{padding:0 12px;border-right:1px solid var(--line);display:grid;gap:4px}
+.hbFacts>div:last-child,.hbStorage>div:last-child{border-right:0}
+.hbStorage b{font-weight:400;font-size:13.5px;line-height:1.4}
 .hbRecipe{padding:22px 0;border-bottom:1px solid var(--line)}
 .hbRecipeHead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:16px}
 .hbRecipeHead h3{margin:4px 0 0;text-transform:none;font-size:24px;color:var(--forest);font-weight:400}
-.hbRecipeMeta{display:flex;flex-wrap:wrap;gap:8px;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.hbRecipeMeta span{padding:5px 9px;border:1px solid var(--line);background:#f2ece0}
+.hbRecipeMeta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hbRecipeMeta span{padding:6px 9px;border:1px solid var(--line);background:#f2ece0}
+.hbScale{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#f2ece0;padding:2px 6px}
+.hbScale button{width:26px;height:26px;border:0;background:transparent;cursor:pointer;font-size:16px;color:var(--forest)}
+.hbScale button:disabled{opacity:.35;cursor:default}
+.hbScale b{color:var(--forest);font-size:11px;min-width:44px;text-align:center}
+.hbTimerBtn{padding:6px 10px;min-height:32px;border:1px solid var(--forest);background:var(--forest);color:#faf6eb;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .hbMethodTag{background:var(--forest)!important;border-color:var(--forest)!important;color:#e6c677!important}
 .hbRecipeCols{display:grid;grid-template-columns:1fr 1.45fr;gap:22px}
 .hbRecipeIng h4,.hbRecipeSteps h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
@@ -970,23 +986,59 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbRescue{border-left-color:var(--forest)}
 .hbNotes p{margin:5px 0 0;font-size:14px;line-height:1.5}
 .hbBar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-.hbStar{border:0;background:none;cursor:pointer;font-size:20px;line-height:1;color:var(--muted);padding:2px 4px}
+.hbStar{border:0;background:none;cursor:pointer;font-size:22px;line-height:1;color:var(--muted);padding:4px 6px;min-width:36px;min-height:36px}
 .hbStar.on{color:var(--gold)}
 .hbPin.on{background:var(--forest);color:#faf6eb}
 .hbLinks>div{display:flex;flex-wrap:wrap;gap:6px}
-.hbLinks button{border:1px solid var(--line);padding:6px 10px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.hbLinks button{border:1px solid var(--line);padding:7px 11px;min-height:36px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
 .hbLinks button:hover{background:var(--forest);color:#faf6eb;border-color:var(--forest)}
+.hbTool{display:grid;gap:12px}
+.hbToolGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hbToolGrid>div{padding:12px;border:1px solid var(--line);background:#f4efe3;display:grid;gap:8px}
+.hbToolGrid label{display:grid;gap:6px;font:600 12px Arial,sans-serif}
+.hbToolRow{display:flex;align-items:center;gap:6px}
+.hbToolRow select,.hbToolRow input{padding:6px 8px;border:1px solid var(--line);background:#fff;font-size:13px}
+.hbToolRow input{width:70px}
+.hbToolOut{display:flex;flex-wrap:wrap;gap:14px;font:13px Arial,sans-serif;color:var(--muted)}
+.hbToolOut b{color:var(--forest)}
+.hbToolChips{display:flex;flex-wrap:wrap;gap:6px}
+.hbToolChips button{padding:6px 10px;min-height:34px;border:1px solid var(--line);background:#f8f5ee;cursor:pointer;font:700 10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.hbToolChips button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}
+.hbTempTable{display:grid;border:1px solid var(--line)}
+.hbTempHead,.hbTempRow{display:grid;grid-template-columns:1.6fr .9fr .9fr;gap:8px;padding:8px 12px;font:13px Arial,sans-serif}
+.hbTempHead{background:#eee8db;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.hbTempRow{border-top:1px solid var(--line)}
+.hbTempRow b{font-weight:600}
+.hbDrawerBackdrop{position:fixed;inset:0;z-index:60;background:rgba(11,23,18,.58);display:flex;justify-content:flex-end}
+.hbDrawer{width:min(760px,96vw);height:100%;background:var(--paper);border-left:1px solid var(--line);display:flex;flex-direction:column;box-shadow:-12px 0 36px rgba(0,0,0,.28)}
+.hbDrawerBar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line);background:#f2ece0}
+.hbDrawerBar button{border:1px solid var(--line);background:#f8f5ee;color:var(--forest);padding:8px 12px;min-height:38px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.hbDrawerBar button:hover{background:var(--forest);color:#faf6eb;border-color:var(--forest)}
+.hbDrawerBody{overflow-y:auto;padding:20px 24px 36px}
+.timerOverview.isCompact{padding:8px 12px;width:auto}
+.quickTimerBtn{border:1px solid var(--gold)!important;color:var(--forest)!important}
+.quickTimerPanel{margin-top:8px;display:grid;gap:8px}
+.quickPresets{display:flex;flex-wrap:wrap;gap:6px}
+.quickPresets button,.quickForm button{padding:7px 11px;min-height:36px;border:1px solid var(--line);background:#f8f5ee;color:var(--forest);cursor:pointer;font:700 11px Arial,sans-serif}
+.quickPresets button:hover:not(:disabled),.quickForm button:hover:not(:disabled){background:var(--forest);color:#faf6eb;border-color:var(--forest)}
+.quickForm{display:flex;flex-wrap:wrap;gap:6px}
+.quickForm input{padding:7px 9px;border:1px solid var(--line);background:#fff;font-size:13px}
+.quickForm input[type="number"]{width:68px}
+.quickForm input[type="text"]{flex:1 1 130px;min-width:110px}
 .atServingsBox{display:grid;gap:10px}
 .atServingsRow{display:flex;align-items:center;gap:14px}
-.atServingsRow button{width:34px;height:34px;border:1px solid #d7b15c88;color:#fff;cursor:pointer;font-size:18px}
+.atServingsRow button{width:38px;height:38px;border:1px solid #d7b15c88;color:#fff;cursor:pointer;font-size:18px}
 .atServingsRow button:hover:not(:disabled){background:#d7b15c;color:#123d2b}
 .atServingsRow button:disabled{opacity:.4;cursor:default}
 .atServingsRow b{font-size:18px;color:#faf6eb}
 .atHint{margin:0;font:11px/1.4 Arial,sans-serif;color:#d6d0c0}
-.atWrap{display:grid;gap:24px}
+.atWrap{display:grid;gap:20px}
+.atModeBar{display:flex;justify-content:flex-end}
+.atModeBtn{padding:10px 16px;min-height:40px;border:1px solid var(--forest);background:transparent;color:var(--forest);cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.atModeBtn.active,.atModeBtn:hover{background:var(--forest);color:#faf6eb}
 .atPickers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
 .atCol{padding:16px;border-radius:0;display:grid;gap:10px}
-.atSauceSearch{width:100%;padding:7px 9px;border:1px solid var(--line);background:#fff;font-size:13px}
+.atSauceSearch{width:100%;padding:8px 9px;border:1px solid var(--line);background:#fff;font-size:13px}
 .atList{display:grid;gap:6px;max-height:340px;overflow-y:auto;padding-right:2px}
 .atList button{text-align:left;padding:9px 10px;border:1px solid #d4c5a5;background:#f9f6ef;cursor:pointer;display:grid;gap:2px}
 .atList button:hover{border-color:var(--forest)}
@@ -996,29 +1048,36 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .atList button.active small{color:#d7b15c}
 .atMatch{font:700 8px Arial,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.08em;padding:2px 5px;background:var(--forest);color:#e6c677}
 .atList button.active .atMatch{background:#d7b15c;color:#123d2b}
+.atOvenWarn{margin-top:16px;padding:12px 15px;border:1px solid var(--gold);border-left:4px solid var(--gold);background:#f6ebd2;color:#3d2b0d;font:13px/1.45 Arial,sans-serif}
 .atTimeline{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:10px}
-.atTimeGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.atTimeStep{padding:12px;background:#eee8db;border-left:4px solid var(--gold);display:grid;gap:3px}
-.atTimeStep.first{border-left-color:var(--forest)}
-.atTimeStep b{font-size:15px;color:var(--forest)}
-.atTimeStep small{font:11px Arial,sans-serif;color:var(--muted)}
+.atGantt{display:grid;gap:10px}
+.atGanttRow{display:grid;gap:4px}
+.atGanttMeta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px}
+.atGanttMeta b{font-size:14px;color:var(--forest)}
+.atGanttMeta small{font:11px Arial,sans-serif;color:var(--muted)}
+.atGanttTrack{position:relative;height:12px;background:#e6dfd0;border-radius:3px;overflow:hidden}
+.atGanttBar{position:absolute;top:0;bottom:0;background:var(--forest);min-width:6px}
+.atGanttRest{position:absolute;top:0;bottom:0;background:var(--gold);min-width:4px}
 .atBody{padding-top:20px}
 .atIngGroup{margin-bottom:14px}
 .atIngGroup .kicker{margin-bottom:4px}
 .atStepGroups{display:grid;gap:14px}
 .atStepCard{padding:16px;border:1px solid var(--line);background:#f4efe3}
-.atStepCardHead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
+.atStepCardHead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
 .atStepCardHead h3{margin:0;text-transform:none;font-size:19px;font-weight:400;color:var(--forest)}
+.atStepCardMeta{display:flex;align-items:center;gap:8px}
 .atStepCardHead span{font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
 .atOpenSauce{margin-top:12px;border:0;background:none;padding:0;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
 .atOpenSauce:hover{text-decoration:underline}
-[data-theme="dark"] .sectionBar{background:#141a17;border-color:var(--line)}
-[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.atList button,.atTimeStep,.atStepCard,.atSauceSearch){background:#1b211e;border-color:var(--line);color:var(--ink)}
-[data-theme="dark"] :is(.sectionBar button.active,.atList button.active){background:var(--forest);border-color:var(--forest);color:#faf6eb}
-[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbRecipeHead h3,.hbLinks button,.atTimeStep b,.atStepCardHead h3,.atOpenSauce){color:var(--ink)}
+[data-theme="dark"] .sectionBar,[data-theme="dark"] .hbDrawerBar{background:#141a17;border-color:var(--line)}
+[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.hbScale,.hbToolGrid>div,.hbToolRow select,.hbToolRow input,.hbToolChips button,.hbTempHead,.hbDrawerBar button,.quickPresets button,.quickForm button,.quickForm input,.atList button,.atStepCard,.atSauceSearch){background:#1b211e;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] :is(.sectionBar button.active,.atList button.active,.hbToolChips button.active,.atModeBtn.active){background:var(--forest);border-color:var(--forest);color:#faf6eb}
+[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbRecipeHead h3,.hbLinks button,.hbScale button,.hbScale b,.hbToolOut b,.atGanttMeta b,.atStepCardHead h3,.atOpenSauce,.atModeBtn,.quickTimerBtn){color:var(--ink)}
 [data-theme="dark"] .hbRecipeIng li{border-color:var(--line)}
-@media (max-width:1100px){.hbGrid,.atPickers,.atTimeGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:720px){.sectionBar{padding:8px 14px}.hbGrid,.hbCompare,.hbFacts,.hbGallery,.hbRecipeCols,.atPickers,.atTimeGrid{grid-template-columns:1fr}.atList{max-height:220px}.hbFacts>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child{border-bottom:0}}
+[data-theme="dark"] .atOvenWarn{background:#2d2514;color:#f4e6c1;border-color:var(--gold)}
+[data-theme="dark"] .atGanttTrack{background:#242c27}
+@media (max-width:1100px){.hbGrid,.atPickers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}
 
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }
