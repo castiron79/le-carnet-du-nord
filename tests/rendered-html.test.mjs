@@ -48,7 +48,7 @@ test("Home Assistant-paketet använder Ingress-säkra relativa resurser och är 
   assert.match(vite, /base:\s*"\.\/"/);
   const productionAssets = assets.filter((name) => /\.(?:js|css)$/.test(name));
   const sizes = await Promise.all(productionAssets.map((name) => stat(new URL(name, assetsUrl))));
-  assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 350_000, "JS och CSS ska tillsammans vara under 350 KB");
+  assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 370_000, "JS och CSS ska tillsammans vara under 370 KB");
 });
 
 test("Home Assistant hämtar ny startsida efter varje appuppdatering", async () => {

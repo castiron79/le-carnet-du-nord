@@ -16,6 +16,7 @@ export type AtelierPart = {
   serveImmediately?: boolean;
   tool: string;
   pairHints?: string[];
+  savoirIds?: string[];
   ingredients: [number, string, string][];
   steps: string[];
 };
@@ -32,7 +33,7 @@ const EXCLUDED_SAUCE_IDS = new Set(["radda-skuren-sas", "fond-och-buljong", "bul
 let atelierCache: AtelierData | null = null;
 let atelierInflight: Promise<AtelierData> | null = null;
 
-function loadAtelier(): Promise<AtelierData> {
+export function loadAtelier(): Promise<AtelierData> {
   if (atelierCache) return Promise.resolve(atelierCache);
   if (!atelierInflight) {
     atelierInflight = fetch("atelier-data.json")
@@ -57,22 +58,34 @@ function formatPartTitle(name: string, role: string): string {
 }
 
 export default function AtelierView({
+  initialSelection,
+  onSelectionChange,
   onOpenHandbook,
 }: {
+  initialSelection?: { p?: string; c?: string; v?: string; s?: string; port?: number };
+  onSelectionChange?: (p: string, c: string, v: string, s: string, port: number) => void;
   onOpenHandbook: (section: HandbookSection, id: string) => void;
 }) {
   const [data, setData] = useState<AtelierData | null>(atelierCache);
   const [sauces, setSauces] = useState<HandbookEntry[]>([]);
+  const [savoirTitles, setSavoirTitles] = useState<Record<string, string>>({});
   const [error, setError] = useState(false);
-  const [servings, setServings] = useState(4);
-  const [proteinId, setProteinId] = useState("stekt-torskrygg");
-  const [carbId, setCarbId] = useState("potatispure");
-  const [vegId, setVegId] = useState("smorslungad-sparris");
-  const [sauceId, setSauceId] = useState("beurre-blanc");
+  const [servings, setServings] = useState(initialSelection?.port || 4);
+  const [proteinId, setProteinId] = useState(initialSelection?.p || "stekt-torskrygg");
+  const [carbId, setCarbId] = useState(initialSelection?.c ?? "potatispure");
+  const [vegId, setVegId] = useState(initialSelection?.v ?? "smorslungad-sparris");
+  const [sauceId, setSauceId] = useState(initialSelection?.s ?? "beurre-blanc");
   const [sauceQuery, setSauceQuery] = useState("");
   const [cookMode, setCookMode] = useState(false);
+  const [kitchenMode, setKitchenMode] = useState(false);
+  const [kitchenTab, setKitchenTab] = useState<"ing" | "steps">("steps");
+  const [doneSteps, setDoneSteps] = useState<Record<string, boolean>>({});
   const [checked, setChecked] = useState<Record<string, boolean>>({});
   const timerStore = useTimers();
+
+  useEffect(() => {
+    onSelectionChange?.(proteinId, carbId, vegId, sauceId, servings);
+  }, [proteinId, carbId, vegId, sauceId, servings, onSelectionChange]);
 
   useEffect(() => {
     let active = true;
@@ -85,12 +98,31 @@ export default function AtelierView({
               (s) => s.recipe && !EXCLUDED_SAUCE_IDS.has(s.id) && !EXCLUDED_SAUCE_CATS.has(s.category)
             )
           );
+          setSavoirTitles(Object.fromEntries((h.savoir || []).map((e) => [e.id, e.title])));
           setError(false);
         }
       })
       .catch(() => { if (active) setError(true); });
     return () => { active = false; };
   }, []);
+
+  function randomizeMeal() {
+    if (!data || !sauces.length) return;
+    const p = data.proteins[Math.floor(Math.random() * data.proteins.length)];
+    const okCarbs = data.carbs.filter((c) => !p.ovenTemp || !c.ovenTemp || p.ovenTemp === c.ovenTemp);
+    const c = (okCarbs.length ? okCarbs : data.carbs)[Math.floor(Math.random() * (okCarbs.length || data.carbs.length))];
+    const okVegs = data.vegetables.filter((v) => (!p.ovenTemp || !v.ovenTemp || p.ovenTemp === v.ovenTemp) && (!c.ovenTemp || !v.ovenTemp || c.ovenTemp === v.ovenTemp));
+    const v = (okVegs.length ? okVegs : data.vegetables)[Math.floor(Math.random() * (okVegs.length || data.vegetables.length))];
+    const hints = p.pairHints || [];
+    const paired = sauces.filter((s) => hints.some((h) => `${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv").includes(h)));
+    const s = (paired.length ? paired : sauces)[Math.floor(Math.random() * (paired.length || sauces.length))];
+    setProteinId(p.id);
+    setCarbId(c.id);
+    setVegId(v.id);
+    setSauceId(s.id);
+    setChecked({});
+    setDoneSteps({});
+  }
 
   const protein = useMemo(() => data?.proteins.find((p) => p.id === proteinId) || data?.proteins[0] || null, [data, proteinId]);
   const carb = useMemo(() => data?.carbs.find((c) => c.id === carbId) || null, [data, carbId]);
@@ -124,6 +156,7 @@ export default function AtelierView({
       method?: string;
       yieldNote?: string;
       sauceEntryId?: string;
+      savoirIds?: string[];
       ingredients: string[];
       steps: string[];
     };
@@ -139,6 +172,7 @@ export default function AtelierView({
         ovenTemp: protein.ovenTemp,
         tool: protein.tool,
         temp: protein.temp,
+        savoirIds: protein.savoirIds,
         ingredients: protein.ingredients.map(([q, u, l]) => `${fmtQty(q, servings)} ${u} ${l}`),
         steps: protein.steps,
       });
@@ -153,6 +187,7 @@ export default function AtelierView({
         serveImmediately: carb.serveImmediately,
         ovenTemp: carb.ovenTemp,
         tool: carb.tool,
+        savoirIds: carb.savoirIds,
         ingredients: carb.ingredients.map(([q, u, l]) => `${fmtQty(q, servings)} ${u} ${l}`),
         steps: carb.steps,
       });
@@ -167,6 +202,7 @@ export default function AtelierView({
         serveImmediately: veg.serveImmediately,
         ovenTemp: veg.ovenTemp,
         tool: veg.tool,
+        savoirIds: veg.savoirIds,
         ingredients: veg.ingredients.map(([q, u, l]) => `${fmtQty(q, servings)} ${u} ${l}`),
         steps: veg.steps,
       });
@@ -221,22 +257,24 @@ export default function AtelierView({
   }
 
   return <>
-    <section className="homeHero">
-      <div className="heroIntro">
-        <p className="kicker">BYGG DIN EGEN RÄTT · KOMPONERA MIDDAGEN</p>
-        <h1>L’<i>Atelier</i></h1>
-        <p className="hbSub">Välj protein, kolhydrat, grönsak och sås från Les Sauces – så får du en komplett receptvy med portionsskalning och smart startordning.</p>
-      </div>
-      <div className="searchPanel atServingsBox">
-        <span className="kicker">ANTAL PORTIONER</span>
-        <div className="atServingsRow">
-          <button type="button" onClick={() => setServings((n) => Math.max(1, n - 1))} disabled={servings <= 1} aria-label="Minska portioner">−</button>
-          <b>{servings} {servings === 1 ? "portion" : "portioner"}</b>
-          <button type="button" onClick={() => setServings((n) => Math.min(12, n + 1))} disabled={servings >= 12} aria-label="Öka portioner">+</button>
+    {!kitchenMode && (
+      <section className="homeHero">
+        <div className="heroIntro">
+          <p className="kicker">BYGG DIN EGEN RÄTT · KOMPONERA MIDDAGEN</p>
+          <h1>L’<i>Atelier</i></h1>
+          <p className="hbSub">Välj protein, kolhydrat, grönsak och sås från Les Sauces – så får du en komplett receptvy med portionsskalning och smart startordning.</p>
         </div>
-        <p className="atHint">Alla delar — inklusive såsen — skalas automatiskt till valt antal portioner.</p>
-      </div>
-    </section>
+        <div className="searchPanel atServingsBox">
+          <span className="kicker">ANTAL PORTIONER</span>
+          <div className="atServingsRow">
+            <button type="button" onClick={() => setServings((n) => Math.max(1, n - 1))} disabled={servings <= 1} aria-label="Minska portioner">−</button>
+            <b>{servings} {servings === 1 ? "portion" : "portioner"}</b>
+            <button type="button" onClick={() => setServings((n) => Math.min(12, n + 1))} disabled={servings >= 12} aria-label="Öka portioner">+</button>
+          </div>
+          <p className="atHint">Alla delar — inklusive såsen — skalas automatiskt till valt antal portioner.</p>
+        </div>
+      </section>
+    )}
 
     <section className="latest">
       {error || !data ? (
@@ -244,18 +282,28 @@ export default function AtelierView({
       ) : (
         <div className="atWrap">
           <div className="atModeBar">
-            <button type="button" className={`atModeBtn${cookMode ? " active" : ""}`} onClick={() => setCookMode((v) => !v)}>
-              {cookMode ? "✎ Ändra dina val" : "🍳 Laga denna komposition (dölj väljarna)"}
+            {!kitchenMode && (
+              <button type="button" className="atModeBtn" onClick={randomizeMeal}>
+                🎲 Slumpa smart middag
+              </button>
+            )}
+            {!kitchenMode && (
+              <button type="button" className={`atModeBtn${cookMode ? " active" : ""}`} onClick={() => setCookMode((v) => !v)}>
+                {cookMode ? "✎ Ändra dina val" : "Dölj väljarna"}
+              </button>
+            )}
+            <button type="button" className={`atModeBtn${kitchenMode ? " active" : ""}`} aria-pressed={kitchenMode} onClick={() => setKitchenMode((v) => !v)}>
+              {kitchenMode ? "✕ Avsluta köksläge" : "🍳 Köksläge"}
             </button>
           </div>
 
-          {!cookMode && (
+          {!cookMode && !kitchenMode && (
             <div className="atPickers">
               <div className="paper atCol">
                 <p className="kicker">1. PROTEIN ({data.proteins.length})</p>
                 <div className="atList">
                   {data.proteins.map((item) => (
-                    <button key={item.id} type="button" className={proteinId === item.id ? "active" : ""} onClick={() => { setProteinId(item.id); setChecked({}); }}>
+                    <button key={item.id} type="button" className={proteinId === item.id ? "active" : ""} onClick={() => { setProteinId(item.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{item.name}</b><small>{item.sub}</small>
                     </button>
                   ))}
@@ -265,11 +313,11 @@ export default function AtelierView({
               <div className="paper atCol">
                 <p className="kicker">2. KOLHYDRAT ({data.carbs.length})</p>
                 <div className="atList">
-                  <button type="button" className={!carbId ? "active" : ""} onClick={() => { setCarbId(""); setChecked({}); }}>
+                  <button type="button" className={!carbId ? "active" : ""} onClick={() => { setCarbId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen kolhydrat</b><small>Hoppa över</small>
                   </button>
                   {data.carbs.map((item) => (
-                    <button key={item.id} type="button" className={carbId === item.id ? "active" : ""} onClick={() => { setCarbId(item.id); setChecked({}); }}>
+                    <button key={item.id} type="button" className={carbId === item.id ? "active" : ""} onClick={() => { setCarbId(item.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{item.name}</b><small>{item.sub}</small>
                     </button>
                   ))}
@@ -279,11 +327,11 @@ export default function AtelierView({
               <div className="paper atCol">
                 <p className="kicker">3. GRÖNSAK ({data.vegetables.length})</p>
                 <div className="atList">
-                  <button type="button" className={!vegId ? "active" : ""} onClick={() => { setVegId(""); setChecked({}); }}>
+                  <button type="button" className={!vegId ? "active" : ""} onClick={() => { setVegId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen grönsak</b><small>Hoppa över</small>
                   </button>
                   {data.vegetables.map((item) => (
-                    <button key={item.id} type="button" className={vegId === item.id ? "active" : ""} onClick={() => { setVegId(item.id); setChecked({}); }}>
+                    <button key={item.id} type="button" className={vegId === item.id ? "active" : ""} onClick={() => { setVegId(item.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{item.name}</b><small>{item.sub}</small>
                     </button>
                   ))}
@@ -294,11 +342,11 @@ export default function AtelierView({
                 <p className="kicker">4. SÅS ({sauces.length} MIDDAGSSÅSER)</p>
                 <input className="atSauceSearch" value={sauceQuery} onChange={(e) => setSauceQuery(e.target.value)} placeholder="Sök sås (t.ex. béarnaise, brunsås)…" />
                 <div className="atList">
-                  <button type="button" className={!sauceId ? "active" : ""} onClick={() => { setSauceId(""); setChecked({}); }}>
+                  <button type="button" className={!sauceId ? "active" : ""} onClick={() => { setSauceId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen sås</b><small>Hoppa över</small>
                   </button>
                   {sauceMatches.map(({ entry, match }) => (
-                    <button key={entry.id} type="button" className={sauceId === entry.id ? "active" : ""} onClick={() => { setSauceId(entry.id); setChecked({}); }}>
+                    <button key={entry.id} type="button" className={sauceId === entry.id ? "active" : ""} onClick={() => { setSauceId(entry.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{entry.title} {match && <em className="atMatch">Passar</em>}</b>
                       <small>{entry.recipe?.time}{entry.recipe?.method ? ` · ✦ ${entry.recipe.method}` : ""}</small>
                     </button>
@@ -308,7 +356,7 @@ export default function AtelierView({
             </div>
           )}
 
-          <article className="paper hbPaper atMeal">
+          <article className={`paper hbPaper atMeal${kitchenMode ? " isKitchen" : ""}`}>
             <header className="hbHead">
               <p className="kicker">KVÄLLENS KOMPOSITION · {servings} {servings === 1 ? "PORTION" : "PORTIONER"} · CA {totalMinutes} MIN</p>
               <h2>{mealTitle}</h2>
@@ -322,38 +370,47 @@ export default function AtelierView({
               </div>
             )}
 
-            <section className="atTimeline">
-              <p className="kicker">VISUELL TIDSLINJE (SÅ ALLT BLIR KLART SAMTIDIGT)</p>
-              <div className="atGantt">
-                {timeline.map((b) => {
-                  const span = b.minutes + (b.restMinutes || 0);
-                  const offset = totalMinutes - span;
-                  const leftPct = totalMinutes > 0 ? (offset / totalMinutes) * 100 : 0;
-                  const cookPct = totalMinutes > 0 ? (b.minutes / totalMinutes) * 100 : 100;
-                  const restPct = totalMinutes > 0 && b.restMinutes ? (b.restMinutes / totalMinutes) * 100 : 0;
-                  return (
-                    <div key={b.id} className="atGanttRow">
-                      <div className="atGanttMeta">
-                        <b>{b.name}</b>
-                        <small>
-                          {offset === 0 ? "Starta direkt" : `Start +${offset} min`} · {b.minutes} min
-                          {b.restMinutes ? ` + ${b.restMinutes} min vila` : ""}
-                          {b.serveImmediately ? " · Servera direkt" : ""}
-                          {b.ovenTemp ? ` · Ugn ${b.ovenTemp} °C` : ""}
-                        </small>
+            {!kitchenMode && (
+              <section className="atTimeline">
+                <p className="kicker">VISUELL TIDSLINJE (SÅ ALLT BLIR KLART SAMTIDIGT)</p>
+                <div className="atGantt">
+                  {timeline.map((b) => {
+                    const span = b.minutes + (b.restMinutes || 0);
+                    const offset = totalMinutes - span;
+                    const leftPct = totalMinutes > 0 ? (offset / totalMinutes) * 100 : 0;
+                    const cookPct = totalMinutes > 0 ? (b.minutes / totalMinutes) * 100 : 100;
+                    const restPct = totalMinutes > 0 && b.restMinutes ? (b.restMinutes / totalMinutes) * 100 : 0;
+                    return (
+                      <div key={b.id} className="atGanttRow">
+                        <div className="atGanttMeta">
+                          <b>{b.name}</b>
+                          <small>
+                            {offset === 0 ? "Starta direkt" : `Start +${offset} min`} · {b.minutes} min
+                            {b.restMinutes ? ` + ${b.restMinutes} min vila` : ""}
+                            {b.serveImmediately ? " · Servera direkt" : ""}
+                            {b.ovenTemp ? ` · Ugn ${b.ovenTemp} °C` : ""}
+                          </small>
+                        </div>
+                        <div className="atGanttTrack" aria-hidden="true">
+                          <div className="atGanttBar" style={{ left: `${leftPct}%`, width: `${cookPct}%` }} />
+                          {restPct > 0 && <div className="atGanttRest" style={{ left: `${leftPct + cookPct}%`, width: `${restPct}%` }} title={`Vila ${b.restMinutes} min`} />}
+                        </div>
                       </div>
-                      <div className="atGanttTrack" aria-hidden="true">
-                        <div className="atGanttBar" style={{ left: `${leftPct}%`, width: `${cookPct}%` }} />
-                        {restPct > 0 && <div className="atGanttRest" style={{ left: `${leftPct + cookPct}%`, width: `${restPct}%` }} title={`Vila ${b.restMinutes} min`} />}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </section>
+                    );
+                  })}
+                </div>
+              </section>
+            )}
 
-            <div className="hbRecipeCols atBody">
-              <div className="hbRecipeIng">
+            {kitchenMode && (
+              <div className="kitchenMobileTabs" role="tablist" aria-label="Köksläge flikar">
+                <button type="button" role="tab" aria-selected={kitchenTab === "ing"} className={kitchenTab === "ing" ? "active" : ""} onClick={() => setKitchenTab("ing")}>Ingredienser</button>
+                <button type="button" role="tab" aria-selected={kitchenTab === "steps"} className={kitchenTab === "steps" ? "active" : ""} onClick={() => setKitchenTab("steps")}>Gör så här</button>
+              </div>
+            )}
+
+            <div className={`hbRecipeCols atBody${kitchenMode ? ` kitchenSplit tab-${kitchenTab}` : ""}`}>
+              <div className="hbRecipeIng kitchenStickyIng">
                 <h4>Samlad ingredienslista</h4>
                 {activeBlocks.map((b) => (
                   <div key={b.id} className="atIngGroup">
@@ -375,7 +432,7 @@ export default function AtelierView({
                 ))}
               </div>
 
-              <div className="hbRecipeSteps">
+              <div className="hbRecipeSteps kitchenSteps">
                 <h4>Gör så här (i startordning)</h4>
                 <div className="atStepGroups">
                   {timeline.map((b) => (
@@ -392,15 +449,31 @@ export default function AtelierView({
                         </div>
                       </div>
                       <ol>
-                        {b.steps.map((s, idx) => (
-                          <li key={idx}><i>{idx + 1}</i><span>{s}</span></li>
-                        ))}
+                        {b.steps.map((s, idx) => {
+                          const sk = `${b.id}-s-${idx}`;
+                          const stepDone = Boolean(doneSteps[sk]);
+                          return (
+                            <li key={idx} className={stepDone ? "stepDone" : ""}>
+                              <button type="button" className="stepCheckBtn" aria-pressed={stepDone} title={stepDone ? "Markera som ogjort" : "Markera steg klart"} onClick={() => setDoneSteps((d) => ({ ...d, [sk]: !d[sk] }))}>
+                                <i>{stepDone ? "✓" : idx + 1}</i>
+                              </button>
+                              <span>{s}</span>
+                            </li>
+                          );
+                        })}
                       </ol>
-                      {b.sauceEntryId && (
-                        <button type="button" className="atOpenSauce" onClick={() => onOpenHandbook("sauces", b.sauceEntryId!)}>
-                          Öppna hela guiden (À la maison / Au restaurant &amp; räddning) →
-                        </button>
-                      )}
+                      <div className="atCardLinks">
+                        {b.sauceEntryId && (
+                          <button type="button" className="atOpenSauce" onClick={() => onOpenHandbook("sauces", b.sauceEntryId!)}>
+                            Öppna hela såsguiden →
+                          </button>
+                        )}
+                        {b.savoirIds?.map((sid) => (
+                          <button key={sid} type="button" className="atOpenSauce" onClick={() => onOpenHandbook("savoir", sid)}>
+                            {savoirTitles[sid] || "Teknikguide"} →
+                          </button>
+                        ))}
+                      </div>
                     </section>
                   ))}
                 </div>

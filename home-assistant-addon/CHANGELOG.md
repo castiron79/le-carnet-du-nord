@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.14.0 – 2026-12-08
+
+- **Köksläge för surfplatta & mobil**: 1-klicks *🍳 Köksläge* i både recept och *L’Atelier* ger delad spalt med låst ingredienslista + större stegtext på liggande surfplatta, *Ingredienser | Steg*-flikar på stående mobil och avbockningsbara stegnummer.
+- **Förslagslåda på startsidan & URL-minne**: välj råvara, tid och smakprofil och få både matchande sparade recept och färdiga *L’Atelier*-förslag, plus *🎲 Slumpa smart middag* och URL-minne i *L’Atelier*.
+- **Fördjupad kunskap (60 guider i *Le Savoir-Faire*)**: ny interaktiv **Smakkompass**, *Skafferiets dolda smakförstärkare*, *Säsongskalender i Norden*, *Dryckesguide (La Cave)*, *När maten smakar ”nästan där”* samt tekniklänkar direkt inifrån *L’Atelier*.
+- **Redaktionellt lyft & 2 nya gravyr-illustrationer**: illustrationer för *Nappe-testet* och *Rouxens tre stadier*, renare sidhuvud och `Grundrecept`-märkning i arkivet.
+
 ## 1.13.1 – 2026-12-08
 
 - **Live-QA-fixar i layout & mörkt tema**: `+ Snabbtimer` flyter nu kompakt i nedre högra hörnet utan att täcka innehållet, tydlig kontrast i mörkt tema, kortare sök-placeholder och luftigare portionsrad på mobil samt vinröd aktiv `Favoriter`-knapp i arkivet.

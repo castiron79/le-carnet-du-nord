@@ -13,7 +13,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
   assert.equal(staticJson, publicJson, "static/public/handbook-data.json måste matcha public/handbook-data.json");
 
   const data = JSON.parse(publicJson);
-  assert.ok(Array.isArray(data.savoir) && data.savoir.length >= 55, "Le Savoir-Faire ska ha minst 55 tekniker och guider");
+  assert.ok(Array.isArray(data.savoir) && data.savoir.length >= 60, "Le Savoir-Faire ska ha minst 60 tekniker och guider");
   assert.ok(Array.isArray(data.sauces) && data.sauces.length >= 90, "Les Sauces ska ha minst 90 såser och guider");
 
   const idsBySection = { savoir: new Set(), sauces: new Set() };

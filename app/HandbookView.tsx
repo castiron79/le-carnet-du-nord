@@ -215,6 +215,39 @@ function CoreTempTool() {
   );
 }
 
+const FLAVOR_COMPASS: [string, string, string, string][] = [
+  ["Torsk", "Brynt smör, dill, kapris, pepparrot, gröna ärter, potatispuré", "Brynt smör + ljus miso + rostade hasselnötter, eller yuzu-kosho", "Syra (citron/beurre blanc) + sälta (rimning) + något krispigt"],
+  ["Lax", "Dill, citron, fänkål, gurka, färskpotatis, gräslök", "Ponzu + sesam + ingefära, eller fänkål + blodapelsin + timjan", "Frisk syra eller hetta som lättar upp det höga fettet"],
+  ["Ankbröst", "Apelsin, körsbär, timjan, rödvin, rotselleri, fikon", "Körsbär + grönpeppar + lagrad balsamvinäger, eller hoisin + stjärnanis", "Skarp fruktsyra & krispigt utstekt fett (rispa skinnet)"],
+  ["Entrecôte / Biff", "Vitlök, timjan, rosmarin, schalottenlök, dragon, svartpeppar", "Kaffe- eller anchochili-rub + märgsmör, eller chimichurri + brynt smör", "Rejäl Maillard-yta + 7 min vila + flingsalt precis vid skärning"],
+  ["Kyckling", "Citron, dragon, vitlök, smör, salvia, skogssvamp", "Citron + za’atar + tahini, eller brynt smör + torkad karljohan", "Krispigt skinn + syra i skyn + aromatiska örter"],
+  ["Lamm", "Rosmarin, vitlök, mynta, aubergine, citron, getost", "Harissa + granatäpple + yoghurt, eller svart vitlök + ansjovissmör", "Örtfräschör eller kryddvärme som balanserar lammets sötma"],
+  ["Fänkål", "Citron, apelsin, dill, fisk, vitlök, olivolja", "Pernod/pastis + saffran, eller tunt hyvlad rå fänkål + pecorino", "Tunn skivning + iskallt vatten för max krisp eller långsam karamellisering"],
+  ["Kantarell / Svamp", "Smör, schalottenlök, timjan, grädde, persilja, cognac", "Brynt smör + sherryvinäger + soja, eller tryffel + parmesan", "Stek torrt först så vätskan kokar bort, avsluta med en droppe vinäger"],
+  ["Blomkål", "Smör, muskot, ost (Gruyère), mandel, citron", "Brynt smör + tahini + granatäpple, eller curry + rostad kokos", "Hård rostning (225 °C) för nötig sötma + frisk syra efter ugnen"],
+  ["Tomat", "Basilika, vitlök, olivolja, oregano, mozzarella, schalottenlök", "Jordgubbe + svartpeppar + lagrad balsamvinäger, eller miso + dashi", "En gnutta socker/honung + flingsalt som väcker fruktsockret"],
+];
+
+function FlavorCompassTool() {
+  const [idx, setIdx] = useState(0);
+  const [name, classic, fine, balance] = FLAVOR_COMPASS[idx];
+  return (
+    <section className="hbTool" aria-label="Interaktiv smakkompass">
+      <p className="kicker">INTERAKTIV SMAKKOMPASS · VÄLJ RÅVARA</p>
+      <div className="hbToolChips">
+        {FLAVOR_COMPASS.map(([label], i) => (
+          <button key={label} type="button" className={idx === i ? "active" : ""} onClick={() => setIdx(i)}>{label}</button>
+        ))}
+      </div>
+      <div className="hbCompassCard">
+        <div><span className="kicker">Klassisk parning ({name})</span><p>{classic}</p></div>
+        <div><span className="kicker">Finkrog &amp; överraskning</span><p>{fine}</p></div>
+        <div><span className="kicker">Balansnyckeln</span><p>{balance}</p></div>
+      </div>
+    </section>
+  );
+}
+
 function HandbookEntryBody({
   entry,
   checked,
@@ -252,6 +285,7 @@ function HandbookEntryBody({
 
       {entry.id === "matt-ugn-omvandlingar" && <OvenMeasureTool />}
       {entry.id === "innertemperaturer" && <CoreTempTool />}
+      {entry.id === "smakkompassen-lharmonie" && <FlavorCompassTool />}
 
       {entry.recipe && (
         <section className="hbRecipe" aria-label="Recept">

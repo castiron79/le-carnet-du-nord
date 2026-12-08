@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.14.0 – 2026-12-08
+
+- **Etapp 1 – *Köksläge* för liggande surfplatta & stående mobil** ([`page.tsx`](app/page.tsx), [`AtelierView.tsx`](app/AtelierView.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css)): 1-klicks *🍳 Köksläge* i både receptvyn och *L’Atelier* ger delad arbetsvy på liggande surfplatta/desktop (fast, skrollbar ingredienslista till vänster + större stegtext till höger), en tumvänlig **`Ingredienser` | `Steg`**-växlare på stående mobil samt klickbara stegnummer som bockas av (`✓`) under matlagningen.
+- **Etapp 2 – *Förslagslådan* på startsidan & URL-minne i *L’Atelier*** ([`SuggestionBox.tsx`](app/SuggestionBox.tsx), [`AtelierView.tsx`](app/AtelierView.tsx)): snabb väljare efter råvara, tid och smakprofil som kombinerar matchande sparade recept med 3 skräddarsydda, konfliktfria *L’Atelier*-kompositioner. Dessutom *🎲 Slumpa smart middag* och automatiskt URL-minne (`#atelier?p=...`) så kompositionen överlever omladdning.
+- **Etapp 3 – Fördjupad kulinarisk kunskap (*60 poster i Le Savoir-Faire*)** ([`handbook-data.json`](public/handbook-data.json), [`HandbookView.tsx`](app/HandbookView.tsx)): lägger till **Smakkompassen (*L’Harmonie*)** med interaktivt parningsverktyg, *Skafferiets dolda smakförstärkare*, *Säsongskalender i Norden*, *Dryckesguide efter sås & tillagning (La Cave)* och *När maten smakar ”nästan där”*. Dessutom teknik-länkar direkt inifrån *L’Atelier* som öppnas i sidopanelen (`HandbookDrawer`).
+- **Etapp 4 – Redaktionellt lyft & 2 nya gravyr-illustrationer** ([`handbook-illustrations/`](public/handbook-illustrations), [`page.tsx`](app/page.tsx)): lägger till gravyr-illustrationer för *Nappe-testet på skedrygg* (`nappe-test.webp`) och *Rouxens tre stadier* (`roux-stages.webp`), en renare redaktionell sidhuvudrad samt `Grundrecept`-märkning i arkivet.
+
 ## 1.13.1 – 2026-12-08
 
 - **Åtgärdar layout & mörkt tema efter live-QA i webbläsare** ([`TimerOverview.tsx`](app/TimerOverview.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`page.tsx`](app/page.tsx)):
