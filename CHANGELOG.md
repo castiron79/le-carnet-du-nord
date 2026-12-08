@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.12.0 – 2026-12-08
+
+- Lägger till den nya sektionen **L’Atelier** (*Bygg din egen rätt*, `#atelier`) i [`AtelierView.tsx`](app/AtelierView.tsx) och [`atelier-data.json`](public/atelier-data.json): kombinera **15 proteiner**, **12 kolhydrater**, **10 grönsaker** och **alla 85 såsrecept från *Les Sauces*** (med smart "Passar"-matchning och såssök).
+- Genererar automatiskt en samlad, portionsskalad (`1–12 port`) middagsvy med **smart startordning** så att alla delar blir klara samtidigt, avbockningsbara ingredienser och samlade steg-för-steg-kort med direktlänk till såsens fullständiga guide.
+
 ## 1.11.0 – 2026-12-08
 
 - Förbättrar navigeringen och skrollbeteendet i **Le Savoir-Faire** och **Les Sauces** ([`HandbookView.tsx`](app/HandbookView.tsx), [`page.tsx`](app/page.tsx)): tar bort den ryckiga skrollen till toppen vid klick på kort och filter, döljer hero-bannern i detaljvyn så kortet hamnar rakt i blickfånget och återställer exakt tidigare skrollposition vid *Tillbaka*.

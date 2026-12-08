@@ -9,6 +9,7 @@ import StepTimer from './StepTimer';
 import type {StepTimerDefinition} from './step-timers.mjs';
 import { buildPrintableHtml, buildRecipePdfBytes, loadRecipeImageJpeg, type PrintableRecipe } from "./recipe-pdf.mjs";
 import HandbookView, { RecipeHandbookLinks, type HandbookSection } from "./HandbookView";
+import AtelierView from "./AtelierView";
 
 type Recipe = {
   id: string; title: string; subtitle: string; swedishTitle: string; description: string;
@@ -125,7 +126,7 @@ export default function Home() {
   const [recipes,setRecipes]=useState<Recipe[]>(seedRecipes);
   const recipesRef=useRef<Recipe[]>(seedRecipes);
   const [query,setQuery]=useState(""); const [protein,setProtein]=useState("Alla"); const [carb,setCarb]=useState("Alla"); const [selected,setSelected]=useState<Recipe|null>(null); const [showAll,setShowAll]=useState(false);
-  const [activeSection,setActiveSection]=useState<"recipes"|HandbookSection>("recipes");
+  const [activeSection,setActiveSection]=useState<"recipes"|"atelier"|HandbookSection>("recipes");
   const [handbookEntryId,setHandbookEntryId]=useState<string|null>(null);
   const [sortBy,setSortBy]=useState<SortMode>("name"); const [sortAsc,setSortAsc]=useState(true);
   const [archiveName,setArchiveName]=useState(""); const [archiveProtein,setArchiveProtein]=useState("Alla"); const [archiveCarb,setArchiveCarb]=useState("Alla"); const [archiveTag,setArchiveTag]=useState("Alla"); const [archiveOccasion,setArchiveOccasion]=useState("Alla"); const [archiveMaxTime,setArchiveMaxTime]=useState<"Alla"|"30"|"60">("Alla"); const [favoritesOnly,setFavoritesOnly]=useState(false);
@@ -151,6 +152,14 @@ export default function Home() {
   function applyHash(list:Recipe[]){
     if(typeof window==="undefined")return;
     const hash=window.location.hash;
+    if(hash==="#atelier"){
+      setSelected(null);
+      setKeepAwake(false);
+      setPrintMenuOpen(false);
+      setActiveSection("atelier");
+      setHandbookEntryId(null);
+      return;
+    }
     if(hash==="#savoir-faire"||hash.startsWith("#savoir-faire=")){
       setSelected(null);
       setKeepAwake(false);
@@ -263,6 +272,7 @@ export default function Home() {
   function selectRecipe(recipe:Recipe|null,syncHistory=true){setActiveSection("recipes");setHandbookEntryId(null);setSelected(recipe);setDisplayServings(recipe?.servings||1);setCopyState("idle");setPrintMenuOpen(false);setPrintNotice("");setCommentOpen(false);setDraft("");setCheckedIngredients({});if(!recipe)setKeepAwake(false);if(syncHistory)pushHash(recipe?`#recept=${encodeURIComponent(recipe.id)}`:(showAll?"#alla":""));}
   function goHome(){selectRecipe(null);setShowAll(false);setActiveSection("recipes");setHandbookEntryId(null);setQuery("");setProtein("Alla");setCarb("Alla");if(typeof window!=="undefined"&&window.location.hash)window.history.replaceState(null,"",window.location.pathname+window.location.search);window.scrollTo({top:0,behavior:"smooth"});}
   function openHandbook(section:HandbookSection,entryId:string|null=null){setSelected(null);setKeepAwake(false);setPrintMenuOpen(false);setActiveSection(section);setHandbookEntryId(entryId);const base=section==="savoir"?"#savoir-faire":"#sauces";pushHash(entryId?`${base}=${encodeURIComponent(entryId)}`:base);}
+  function openAtelier(){setSelected(null);setKeepAwake(false);setPrintMenuOpen(false);setActiveSection("atelier");setHandbookEntryId(null);pushHash("#atelier");}
   function toggleIngredient(key:string){setCheckedIngredients(current=>({...current,[key]:!current[key]}));}
   function markCookedToday(id:string){const current=cooked[id]||{count:0,lastCookedAt:null};const optimistic={count:current.count+1,lastCookedAt:new Date().toISOString()};const next={...cooked,[id]:optimistic};setCooked(next);try{localStorage.setItem("carnet-cooked",JSON.stringify(next));}catch{void 0;}fetch("api/cooked",{method:"POST",headers:{"Content-Type":"application/json","X-Carnet-Request":"1"},body:JSON.stringify({recipe_id:id})}).then(r=>r.ok?r.json():Promise.reject()).then(data=>{if(typeof data.count==="number"){setCooked(prev=>{const updated={...prev,[id]:{count:data.count,lastCookedAt:data.lastCookedAt||optimistic.lastCookedAt}};try{localStorage.setItem("carnet-cooked",JSON.stringify(updated));}catch{void 0;}return updated;});}}).catch(()=>{});}
   function rate(id:string,value:number){const next={...ratings,[id]:value};setRatings(next);localStorage.setItem("carnet-ratings",JSON.stringify(next));fetch("api/ratings",{method:"POST",headers:{"Content-Type":"application/json","X-Carnet-Request":"1"},body:JSON.stringify({recipe_id:id,rating:value})}).catch(()=>{});}
@@ -277,8 +287,8 @@ export default function Home() {
   const wakeAvailable=typeof navigator!=="undefined"&&"wakeLock"in navigator;
   return <main>
     <header className="masthead"><button className="wordmark" onClick={goHome}><span className="crown">♛</span><b>LE CARNET DU NORD</b><small>RECETTES DE LA MAISON</small></button><div className="syncArea"><span className={`syncState ${sync.state}`} title={sync.message}>● {sync.state==="current"?"RECEPTEN ÄR AKTUELLA":sync.state==="error"?"SYNKFEL":"PRIVAT ARKIV"}</span><button type="button" className="themeToggle" onClick={toggleTheme} aria-pressed={theme==="dark"}>{theme==="dark"?"☀ Ljust tema":"☾ Mörkt tema"}</button><button onClick={syncNow} disabled={syncing} aria-label="Hämta nya recept från GitHub">{syncing?"Hämtar…":"Uppdatera recept"}</button></div></header>
-    <nav className="sectionBar" aria-label="Huvudsektioner"><button type="button" className={activeSection==="recipes"?"active":""} aria-current={activeSection==="recipes"?"page":undefined} onClick={goHome}>Recept</button><button type="button" className={activeSection==="savoir"?"active":""} aria-current={activeSection==="savoir"?"page":undefined} onClick={()=>openHandbook("savoir")}>Le Savoir-Faire</button><button type="button" className={activeSection==="sauces"?"active":""} aria-current={activeSection==="sauces"?"page":undefined} onClick={()=>openHandbook("sauces")}>Les Sauces</button></nav>
-    {activeSection!=="recipes" ? <HandbookView key={activeSection} section={activeSection} entryId={handbookEntryId} onSelectEntry={id=>openHandbook(activeSection,id)} /> : !selected ? <>
+    <nav className="sectionBar" aria-label="Huvudsektioner"><button type="button" className={activeSection==="recipes"?"active":""} aria-current={activeSection==="recipes"?"page":undefined} onClick={goHome}>Recept</button><button type="button" className={activeSection==="atelier"?"active":""} aria-current={activeSection==="atelier"?"page":undefined} onClick={openAtelier}>L’Atelier</button><button type="button" className={activeSection==="savoir"?"active":""} aria-current={activeSection==="savoir"?"page":undefined} onClick={()=>openHandbook("savoir")}>Le Savoir-Faire</button><button type="button" className={activeSection==="sauces"?"active":""} aria-current={activeSection==="sauces"?"page":undefined} onClick={()=>openHandbook("sauces")}>Les Sauces</button></nav>
+    {activeSection==="atelier" ? <AtelierView onOpenHandbook={openHandbook} /> : activeSection!=="recipes" ? <HandbookView key={activeSection} section={activeSection} entryId={handbookEntryId} onSelectEntry={id=>openHandbook(activeSection,id)} /> : !selected ? <>
       {!showAll && <section className="homeHero clickableHero"><button type="button" className="heroHomeButton" onClick={goHome} aria-label="Återställ sökning och visa de senaste recepten" title="Återställ sökning och visa de senaste recepten"/><div className="heroIntro"><p className="kicker">NORDISKA RÅVAROR · FRANSK SJÄL</p><h1>Vad vill du<br/><i>laga idag?</i></h1></div><div className="searchPanel"><label><span>SÖK I REPERTOAREN</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Namn, protein eller kolhydrat"/></label><div className="selects"><label>PROTEIN<select value={protein} onChange={e=>setProtein(e.target.value)}>{proteins.map(x=><option key={x}>{x}</option>)}</select></label><span>+</span><label>KOLHYDRAT<select value={carb} onChange={e=>setCarb(e.target.value)}>{carbs.map(x=><option key={x}>{x}</option>)}</select></label></div></div></section>}
       <section className={`latest ${showAll?"archiveMode":""}`}>
         <div className="latestHead">

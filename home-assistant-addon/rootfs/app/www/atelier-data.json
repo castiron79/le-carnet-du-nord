@@ -1,0 +1,705 @@
+{
+  "proteins": [
+    {
+      "id": "stekt-torskrygg",
+      "name": "Stekt torskrygg",
+      "sub": "10 min · 48–50 °C",
+      "minutes": 10,
+      "temp": "48–50 °C",
+      "tool": "Stor stekpanna (28 cm)",
+      "pairHints": ["torsk", "fisk", "vit fisk", "skaldjur"],
+      "ingredients": [
+        [600, "g", "torskrygg i 4 jämna bitar"],
+        [1, "msk", "neutral rapsolja"],
+        [25, "g", "smör till ösning"],
+        [1, "tsk", "flingsalt"],
+        [0.25, "tsk", "nymalen vitpeppar"]
+      ],
+      "steps": [
+        "Torka torskryggen helt torr med hushållspapper och salta lätt runt om 10 minuter före stekning (ger fastare fisk som inte faller isär).",
+        "Hetta upp rapsoljan i en stor stekpanna på medelhög värme och lägg i fisken med eventuell skinnsida nedåt. Stek 3–4 minuter utan att flytta den.",
+        "Vänd försiktigt med stekspade, lägg i smöret och ös fisken med det skummande smöret i 2–3 minuter tills innertemperaturen når 48–50 °C och lamellerna precis börjar skiva sig."
+      ]
+    },
+    {
+      "id": "ugnsbakad-lax",
+      "name": "Ugnsbakad lax",
+      "sub": "14 min · 48 °C · 150 °C ugn",
+      "minutes": 14,
+      "temp": "46–50 °C",
+      "tool": "Ugnsform + ugn 150 °C",
+      "pairHints": ["lax", "fisk"],
+      "ingredients": [
+        [600, "g", "laxfilé (hel bit eller 4 portionsbitar)"],
+        [1, "msk", "olivolja"],
+        [1, "tsk", "flingsalt"],
+        [0.5, "st", "citron (finrivet skal)"],
+        [0.25, "tsk", "nymalen svartpeppar"]
+      ],
+      "steps": [
+        "Sätt ugnen på 150 °C (låg ugnsvärme ger saftig lax utan vita äggviteprickar).",
+        "Lägg laxen i en lätt oljad ugnsform, pensla med olivolja och krydda med flingsalt, citronzest och svartpeppar.",
+        "Baka mitt i ugnen 12–15 minuter tills innertemperaturen i tjockaste delen når 48 °C (glasig kärna) eller 52 °C (helt genomstekt men saftig)."
+      ]
+    },
+    {
+      "id": "halstrad-roding",
+      "name": "Halstrad fjällröding",
+      "sub": "8 min · krispigt skinn",
+      "minutes": 8,
+      "temp": "46–48 °C",
+      "tool": "Stekpanna + stekspade",
+      "pairHints": ["röding", "lax", "fisk"],
+      "ingredients": [
+        [600, "g", "rödingfilé med skinn"],
+        [1, "msk", "rapsolja"],
+        [25, "g", "smör"],
+        [1, "tsk", "salt"],
+        [1, "st", "citronklyfta till avslutning"]
+      ],
+      "steps": [
+        "Torka skinnsidan extremt torr och gör 2–3 ytliga snitt i skinnet så filén inte krullar sig. Salta båda sidor precis före stekning.",
+        "Hetta upp oljan i en stekpanna på medelhög till hög värme. Lägg i fisken med skinnsidan nedåt och tryck lätt med stekspaden i 15 sekunder.",
+        "Stek på skinnsidan i 4–5 minuter tills skinnet är knaprigt och fisken är 80 % tillagad. Lägg i smöret, vänd bara 30–45 sekunder på köttsidan och servera med skinnet uppåt."
+      ]
+    },
+    {
+      "id": "stekt-entrecote",
+      "name": "Stekt entrecôte",
+      "sub": "15 min inkl. vila · 55 °C",
+      "minutes": 15,
+      "temp": "54–56 °C",
+      "tool": "Gjutjärnspanna + träbräda",
+      "pairHints": ["entrecôte", "biff", "ryggbiff", "oxfilé", "kött"],
+      "ingredients": [
+        [700, "g", "entrecôte (2–4 skivor, ca 2,5–3 cm tjocka)"],
+        [1, "msk", "neutral rapsolja"],
+        [30, "g", "smör"],
+        [2, "st", "krossade vitlöksklyftor"],
+        [2, "kvistar", "färsk timjan"],
+        [1.5, "tsk", "salt & nymalen svartpeppar"]
+      ],
+      "steps": [
+        "Ta fram köttet 20–30 minuter före stekning, torka det helt torrt med hushållspapper och salta generöst.",
+        "Hetta upp gjutjärnspannan tills oljan precis börjar ryka. Bryn skivorna 2 minuter per sida till mörk, krispig stekskorpa.",
+        "Sänk till medelvärme, lägg i smör, vitlök och timjan och ös köttet 1–2 minuter tills kärntemperaturen når 53–54 °C.",
+        "Lyft upp på träbräda och låt vila 6–8 minuter utan tät folie innan du skär upp och pepprar."
+      ]
+    },
+    {
+      "id": "oxfile-tournedos",
+      "name": "Oxfilé (Tournedos)",
+      "sub": "16 min inkl. vila · 54 °C",
+      "minutes": 16,
+      "temp": "52–55 °C",
+      "tool": "Gjutjärnspanna + termometer",
+      "pairHints": ["oxfilé", "entrecôte", "biff", "kött"],
+      "ingredients": [
+        [600, "g", "oxfilé i 4 tjocka skivor (ca 4 cm)"],
+        [1, "msk", "rapsolja"],
+        [30, "g", "smör"],
+        [2, "st", "krossade vitlöksklyftor & 2 kvistar timjan"],
+        [1.5, "tsk", "flingsalt & nymalen svartpeppar"]
+      ],
+      "steps": [
+        "Torka skivorna torra, bind eventuellt lätt runt midjan med steksnöre för jämn form och salta.",
+        "Bryn hastigt i het panna med olja 1,5–2 minuter per sida tills de har fin stekyta.",
+        "Sänk värmen, tillsätt smör, vitlök och timjan och ös i 2–3 minuter (eller sätt i 125 °C ugn) tills innertemperaturen når 52 °C (blodig) eller 54 °C (rosa).",
+        "Låt vila 6–8 minuter på varm tallrik och avsluta med nymalen svartpeppar."
+      ]
+    },
+    {
+      "id": "flaskfile-i-panna",
+      "name": "Saftig fläskfilé",
+      "sub": "22 min inkl. vila · 63 °C",
+      "minutes": 22,
+      "temp": "62–65 °C",
+      "tool": "Stekpanna + ugnsform 150 °C",
+      "pairHints": ["fläskfilé", "fläsk", "kött"],
+      "ingredients": [
+        [600, "g", "fläskfilé, putsad från hinnor"],
+        [1, "msk", "rapsolja"],
+        [20, "g", "smör"],
+        [1.5, "tsk", "salt & svartpeppar"],
+        [1, "tsk", "färsk eller torkad timjan"]
+      ],
+      "steps": [
+        "Sätt ugnen på 150 °C. Torka den putsade fläskfilén och krydda med salt, peppar och timjan.",
+        "Bryn filén runt om i olja och smör på hög värme i 3–4 minuter tills den är vackert gyllenbrun.",
+        "Lägg över i ugnsform och stek klart i ugn 10–14 minuter tills innertemperaturen når 62–63 °C (inte 70 °C – då blir den torr!).",
+        "Låt vila 5–7 minuter innan du skär i sneda skivor."
+      ]
+    },
+    {
+      "id": "stekt-ankbrost",
+      "name": "Stekt ankbröst",
+      "sub": "20 min inkl. vila · 55 °C",
+      "minutes": 20,
+      "temp": "54–56 °C",
+      "tool": "Kall stekpanna + termometer",
+      "pairHints": ["anka", "vilt", "kött"],
+      "ingredients": [
+        [650, "g", "ankbröst (2 stora bröst med fettkappa)"],
+        [1.5, "tsk", "flingsalt"],
+        [0.5, "tsk", "nymalen svartpeppar"]
+      ],
+      "steps": [
+        "Skär ett tätt rutmönster i fettkappan (inte ner i köttet) och salta ordentligt.",
+        "Lägg ankbrösten med skinnsidan nedåt i en KALL, torr stekpanna och sätt plattan på medelvärme. Låt fettet smälta ut långsamt i 8–10 minuter tills skinnet är gyllenbrunt och sprött (häll av överflödigt ankfett längs vägen).",
+        "Vänd och stek köttsidan 2–3 minuter tills innertemperaturen når 54–55 °C.",
+        "Vila 6–8 minuter med skinnsidan uppåt så skinnet förblir krispigt, och skiva sedan tunt."
+      ]
+    },
+    {
+      "id": "krispig-kycklinglarfile",
+      "name": "Krispig kycklinglårfilé",
+      "sub": "18 min · 78 °C",
+      "minutes": 18,
+      "temp": "75–80 °C",
+      "tool": "Stekpanna (28 cm)",
+      "pairHints": ["kyckling", "fågel"],
+      "ingredients": [
+        [650, "g", "kycklinglårfilé"],
+        [1, "msk", "rapsolja"],
+        [15, "g", "smör"],
+        [1.25, "tsk", "salt"],
+        [0.5, "tsk", "svartpeppar & ½ tsk paprikapulver"]
+      ],
+      "steps": [
+        "Torka kycklinglårfiléerna med hushållspapper och krydda med salt, peppar och paprikapulver.",
+        "Hetta upp olja och smör på medelhög värme och lägg i filéerna med luft emellan.",
+        "Stek 5–6 minuter per sida utan att röra för mycket tills ytan är djupt gyllene och innertemperaturen når minst 75–78 °C. Vila 3 minuter."
+      ]
+    },
+    {
+      "id": "saftigt-kycklingbrost",
+      "name": "Saftigt kycklingbröst",
+      "sub": "20 min · 69 °C",
+      "minutes": 20,
+      "temp": "68–70 °C",
+      "tool": "Stekpanna + ugnsform 150 °C",
+      "pairHints": ["kyckling", "fågel"],
+      "ingredients": [
+        [600, "g", "kycklingbröstfilé (4 st)"],
+        [1, "msk", "rapsolja"],
+        [20, "g", "smör"],
+        [1.25, "tsk", "salt & svartpeppar"],
+        [1, "st", "krossad vitlöksklyfta & timjan"]
+      ],
+      "steps": [
+        "Sätt ugnen på 150 °C. Torka filéerna torra och krydda med salt och peppar.",
+        "Bryn på hög värme i olja 2 minuter per sida tills de har fin gyllene färg, ös snabbt med smör, vitlök och timjan.",
+        "Sätt in i ugnen 8–12 minuter tills tjockaste delen når exakt 68–69 °C (stig till 70 °C under 5 minuters vila – aldrig torrt!)."
+      ]
+    },
+    {
+      "id": "lammytterfile",
+      "name": "Stekt lammytterfilé",
+      "sub": "15 min inkl. vila · 56 °C",
+      "minutes": 15,
+      "temp": "54–58 °C",
+      "tool": "Gjutjärnspanna + träbräda",
+      "pairHints": ["lamm", "kött", "grillat"],
+      "ingredients": [
+        [600, "g", "lammytterfilé (eller lammracks)"],
+        [1, "msk", "olivolja"],
+        [25, "g", "smör"],
+        [2, "st", "krossade vitlöksklyftor & 2 kvistar rosmarin"],
+        [1.25, "tsk", "flingsalt & svartpeppar"]
+      ],
+      "steps": [
+        "Torka lammet torrt och krydda med salt och peppar.",
+        "Bryn runt om i het panna med olivolja 2–3 minuter totalt.",
+        "Sänk värmen, lägg i smör, vitlök och rosmarin och ös 2–3 minuter tills innertemperaturen når 55–56 °C. Vila 5–6 minuter före skivning."
+      ]
+    },
+    {
+      "id": "halstrad-pilgrimsmussla",
+      "name": "Halstrad pilgrimsmussla",
+      "sub": "6 min · gyllene skorpa",
+      "minutes": 6,
+      "temp": "45–48 °C",
+      "tool": "Rykande het stekpanna",
+      "pairHints": ["pilgrimsmussla", "skaldjur", "fisk"],
+      "ingredients": [
+        [12, "st", "stora pilgrimsmusslor (tinade & väl avrunna)"],
+        [1, "msk", "neutral rapsolja"],
+        [20, "g", "smör"],
+        [0.75, "tsk", "flingsalt"]
+      ],
+      "steps": [
+        "Lägg musslorna mellan hushållspapper i 10 minuter så de är snustorra (annars kokar de). Salta ena sidan sekunden före stekning.",
+        "Hetta upp oljan i en stekpanna tills den precis ryker. Lägg i musslorna med gott om luft emellan och stek 60–90 sekunder utan att röra dem.",
+        "Vänd, lägg i smöret, ös snabbt 30–45 sekunder och lyft upp direkt på varm tallrik."
+      ]
+    },
+    {
+      "id": "viltbiff-ren-hjort",
+      "name": "Viltfilé (Ren eller hjort)",
+      "sub": "15 min inkl. vila · 54 °C",
+      "minutes": 15,
+      "temp": "52–55 °C",
+      "tool": "Gjutjärnspanna + termometer",
+      "pairHints": ["vilt", "ren", "älg", "oxfilé"],
+      "ingredients": [
+        [600, "g", "renytterfilé eller hjortytterfilé"],
+        [1, "msk", "rapsolja"],
+        [30, "g", "smör"],
+        [4, "st", "lätt krossade enbär & 2 kvistar timjan"],
+        [1.25, "tsk", "salt & nymalen svartpeppar"]
+      ],
+      "steps": [
+        "Torka viltköttet torrt och salta. Hetta upp pannan riktigt varm med olja.",
+        "Bryn runt om i 2–3 minuter till mörk stekyta (vilt är magert – överstek inte!).",
+        "Sänk värmen, lägg i smör, krossade enbär och timjan och ös i 2–3 minuter till 52–54 °C. Vila 6–8 minuter före tranchering."
+      ]
+    },
+    {
+      "id": "stekt-halloumi",
+      "name": "Gyllene stekt halloumi",
+      "sub": "8 min · krispig yta",
+      "minutes": 8,
+      "temp": "Medelhög värme",
+      "tool": "Stekpanna (28 cm)",
+      "pairHints": ["grillat", "grönsaker", "fetaost", "falafel"],
+      "ingredients": [
+        [400, "g", "halloumi (2 pkt), skivad i 1 cm skivor"],
+        [1, "msk", "olivolja eller rapsolja"],
+        [0.5, "st", "citron (saft efter stekning)"],
+        [0.25, "tsk", "nymalen svartpeppar eller chiliflakes"]
+      ],
+      "steps": [
+        "Klappa halloumiskivorna helt torra med hushållspapper (salt behövs inte).",
+        "Hetta upp oljan på medelhög värme och stek skivorna 2–3 minuter per sida tills de är djupt gyllene och krispiga.",
+        "Pressa över några droppar citron och svartpeppar – servera direkt medan osten är mjuk inuti."
+      ]
+    },
+    {
+      "id": "krispig-tofu",
+      "name": "Krispig ugns- eller pannstekt tofu",
+      "sub": "18 min · frasig yta",
+      "minutes": 18,
+      "temp": "Hög värme",
+      "tool": "Stekpanna + hushållspapper",
+      "pairHints": ["wok", "kyckling", "grönsaker", "tofu"],
+      "ingredients": [
+        [400, "g", "fast naturell tofu"],
+        [1.5, "msk", "maizena"],
+        [2, "msk", "neutral rapsolja"],
+        [1, "msk", "japansk soja"],
+        [0.5, "tsk", "salt"]
+      ],
+      "steps": [
+        "Pressa ur vätskan ur tofun mellan kökshandduk och en tung bok i 10 minuter. Bryt eller skär i 2 cm bitar.",
+        "Vänd bitarna i maizena och salt så de får en tunn, torr hinna.",
+        "Stek i olja på medelhög till hög värme 8–10 minuter, vänd runt tills alla sidor är knaprigt gyllene. Ringla över soja sista 30 sekunderna."
+      ]
+    },
+    {
+      "id": "rostad-blomkalsstek",
+      "name": "Rostad blomkålsstek",
+      "sub": "25 min · 225 °C ugn",
+      "minutes": 25,
+      "temp": "225 °C ugn",
+      "tool": "Stor ugnsplåt",
+      "pairHints": ["blomkål", "grönsaker", "rotfrukter"],
+      "ingredients": [
+        [1, "st", "stort blomkålshuvud skuret i 4 tjocka skivor (ca 2,5 cm)"],
+        [3, "msk", "olivolja"],
+        [1, "tsk", "flingsalt & svartpeppar"],
+        [0.5, "tsk", "rökt paprikapulver eller spiskummin"]
+      ],
+      "steps": [
+        "Sätt ugnen på 225 °C. Lägg blomkålsskivorna på bakplåtspapper och pensla båda sidor rikligt med olivolja, salt, peppar och krydda.",
+        "Rosta 12 minuter, vänd försiktigt med bred stekspade och rosta 10–12 minuter till tills kanterna är nötigt karamelliserade och stammen mjuk."
+      ]
+    }
+  ],
+  "carbs": [
+    {
+      "id": "potatispure",
+      "name": "Silkeslen potatispuré",
+      "sub": "30 min · mjölig potatis",
+      "minutes": 30,
+      "tool": "Kastrull + potatispress",
+      "ingredients": [
+        [800, "g", "mjölig potatis, skalad i jämna bitar"],
+        [75, "g", "smör i tärningar"],
+        [1.5, "dl", "varm mjölk eller grädde"],
+        [1, "tsk", "salt & en nypa riven muskot"]
+      ],
+      "steps": [
+        "Lägg potatisen i kallt, lättsaltat vatten, koka upp och sjud 18–20 minuter tills den är helt mjuk.",
+        "Häll av vattnet och låt potatisen ånga av torr i den varma kastrullen i 2 minuter.",
+        "Pressa genom potatispress (aldrig stavmixer – då blir den klistrig!). Rör ner smöret först, sedan varm mjölk lite i taget, och smaka av med salt och muskot."
+      ]
+    },
+    {
+      "id": "jasminris",
+      "name": "Perfekt jasminris",
+      "sub": "22 min · lockmetoden",
+      "minutes": 22,
+      "tool": "Kastrull med tätt lock",
+      "ingredients": [
+        [3, "dl", "jasminris (eller basmati)"],
+        [4.5, "dl", "kallt vatten"],
+        [0.75, "tsk", "salt"]
+      ],
+      "steps": [
+        "Skölj riset i en sil under kallt vatten 2–3 gånger tills vattnet nästan är klart.",
+        "Koka upp ris, vatten och salt i kastrull. Sänk till allra lägsta värme, lägg på tätt lock och sjud exakt 12 minuter utan att lyfta locket.",
+        "Dra av plattan och låt stå med locket på i 10 minuter. Fluffa upp med gaffel."
+      ]
+    },
+    {
+      "id": "rostad-klyftpotatis",
+      "name": "Rostad klyftpotatis",
+      "sub": "35 min · 225 °C ugn",
+      "minutes": 35,
+      "tool": "Stor plåt + bakplåtspapper",
+      "ingredients": [
+        [900, "g", "fast potatis (eller delikatesspotatis) i klyftor"],
+        [2.5, "msk", "rapsolja eller olivolja"],
+        [1, "tsk", "flingsalt"],
+        [1, "tsk", "färsk rosmarin eller timjan"]
+      ],
+      "steps": [
+        "Sätt ugnen på 225 °C (varmluft 210 °C).",
+        "Vänd potatisen med olja, salt och örter på en stor plåt – sprid ut så bitarna har luft emellan.",
+        "Rosta 30–35 minuter, vänd en gång halvvägs, tills klyftorna är gyllenbruna och krispiga."
+      ]
+    },
+    {
+      "id": "pressad-potatis",
+      "name": "Pressad potatis",
+      "sub": "25 min · klassiker till fisk",
+      "minutes": 25,
+      "tool": "Kastrull + potatispress",
+      "ingredients": [
+        [800, "g", "mjölig potatis, skalad"],
+        [1, "tsk", "salt till kokvattnet"],
+        [20, "g", "smör (valfritt vid servering)"]
+      ],
+      "steps": [
+        "Koka potatisen mjuk i lättsaltat vatten, 18–20 minuter.",
+        "Häll av vattnet och låt potatisen ånga av torr i kastrullen i 2 minuter.",
+        "Pressa direkt ner i en varm serveringsskål (eller direkt på tallriken) precis före servering utan att röra om – då behåller den sin luftiga, snöiga textur."
+      ]
+    },
+    {
+      "id": "farskpotatis-dill",
+      "name": "Kokt färskpotatis med dill & smör",
+      "sub": "22 min · nordisk klassiker",
+      "minutes": 22,
+      "tool": "Kastrull med lock",
+      "ingredients": [
+        [800, "g", "färskpotatis eller små delikatesspotatisar"],
+        [1.5, "msk", "salt till kokvattnet"],
+        [3, "st", "dillstjälkar + 2 msk hackad dill"],
+        [25, "g", "smör & flingsalt"]
+      ],
+      "steps": [
+        "Lägg potatisen i KOKANDE, väl saltat vatten med dillstjälkar (färskpotatis läggs i kokande vatten så skalet behåller spänst).",
+        "Sjud 15–18 minuter tills stickan går igenom lätt. Häll av, ånga av 1 minut och slunga med smör, hackad dill och flingsalt."
+      ]
+    },
+    {
+      "id": "smorslungad-tagliatelle",
+      "name": "Smörslungad tagliatelle",
+      "sub": "14 min · al dente",
+      "minutes": 14,
+      "tool": "Stor pastakastrull",
+      "ingredients": [
+        [360, "g", "tagliatelle eller spagetti"],
+        [2, "msk", "salt till kokvattnet (3 l vatten)"],
+        [30, "g", "smör"],
+        [1, "dl", "sparat pastavatten & nymalen svartpeppar"]
+      ],
+      "steps": [
+        "Koka upp rikligt med vatten och salt. Koka pastan 1 minut kortare än förpackningens tid så den har tuggmotstånd.",
+        "Skopa upp 1 dl stärkelserikt pastavatten innan du häller av.",
+        "Vänd genast tillbaka pastan i kastrullen med smör och en skvätt pastavatten tills pastan är blank och inte klibbar."
+      ]
+    },
+    {
+      "id": "kramig-polenta",
+      "name": "Krämig parmesanpolenta",
+      "sub": "20 min · kastrull",
+      "minutes": 20,
+      "tool": "Tjockbottnad kastrull + visp",
+      "ingredients": [
+        [2, "dl", "polenta (majsgryn)"],
+        [8, "dl", "vatten eller ljus buljong (hälften mjölk för extra krämighet)"],
+        [40, "g", "smör"],
+        [1, "dl", "finriven parmesan"],
+        [0.75, "tsk", "salt & svartpeppar"]
+      ],
+      "steps": [
+        "Koka upp vätskan med salt. Vispa ner polentan i en tunn stråle så det inte klumpar sig.",
+        "Sänk till lägsta värme och sjud under omrörning 10–15 minuter (snabbpolenta 5 min) tills den är mjuk och krämig.",
+        "Ta av värmen och rör ner smör och parmesan. Späd med lite hett vatten om den tjocknar före servering."
+      ]
+    },
+    {
+      "id": "citron-ortcouscous",
+      "name": "Citron- & örtcouscous",
+      "sub": "10 min · supersnabb",
+      "minutes": 10,
+      "tool": "Kastrull eller skål med lock",
+      "ingredients": [
+        [3, "dl", "couscous"],
+        [3, "dl", "kokande vatten eller grönsaksbuljong"],
+        [2, "msk", "olivolja"],
+        [0.5, "st", "citron (skal & saft)"],
+        [0.5, "dl", "hackad persilja eller mynta"]
+      ],
+      "steps": [
+        "Lägg couscous, 1 msk olivolja och en nypa salt i en skål. Häll över kokande vatten/buljong och täck tätt med lock eller tallrik i 5 minuter.",
+        "Fluffa upp grynen med gaffel och vänd ner resten av olivoljan, citronzest, citronsaft och färska örter."
+      ]
+    },
+    {
+      "id": "risotto-bianco",
+      "name": "Risotto Bianco (Parmesanrisotto)",
+      "sub": "28 min · klassisk omrörning",
+      "minutes": 28,
+      "tool": "Vid kastrull + varm buljongkastrull",
+      "ingredients": [
+        [3, "dl", "arborio- eller carnaroliris"],
+        [1, "st", "finhackad schalottenlök"],
+        [1.5, "dl", "torrt vitt vin"],
+        [9, "dl", "varm kyckling- eller grönsaksbuljong"],
+        [40, "g", "kallt smör + 1,5 dl riven parmesan"]
+      ],
+      "steps": [
+        "Svetta löken mjuk i lite smör/olja i 2 minuter utan färg. Lägg i riset och rosta 1–2 minuter tills kornen blir lätt genomskinliga i kanterna.",
+        "Slå på vitt vin och låt koka in. Tillsätt sedan varm buljong 1–2 slevar i taget under omrörning i 18–20 minuter tills riset är mjukt med liten kärna.",
+        "Ta av värmen och rör kraftigt ner kallt smör och parmesan (mantecatura). Vila 2 minuter under lock och servera direkt."
+      ]
+    },
+    {
+      "id": "ugnspommes",
+      "name": "Extra krispiga ugnspommes",
+      "sub": "40 min · 225 °C ugn",
+      "minutes": 40,
+      "tool": "Stor plåt + hushållspapper",
+      "ingredients": [
+        [800, "g", "fast potatis i 1 cm stavar"],
+        [1, "msk", "maizena (krispknepet!)"],
+        [2.5, "msk", "rapsolja"],
+        [1, "tsk", "flingsalt"]
+      ],
+      "steps": [
+        "Sätt ugnen på 225 °C varmluft. Skölj potatisstavarna i kallt vatten och torka dem helt torra i en ren kökshandduk.",
+        "Vänd stavarna med maizena och sedan olja. Sprid ut på bakplåtspapper utan att de ligger på varandra.",
+        "Rosta 30–35 minuter, vänd efter halva tiden, tills de är gyllene och frasiga. Salta direkt vid uttagning."
+      ]
+    },
+    {
+      "id": "quinoa",
+      "name": "Luftig quinoa",
+      "sub": "20 min · proteinrik",
+      "minutes": 20,
+      "tool": "Kastrull med lock + fin sil",
+      "ingredients": [
+        [2.5, "dl", "quinoa (vit, röd eller blandad)"],
+        [5, "dl", "vatten eller lätt buljong"],
+        [0.75, "tsk", "salt"],
+        [1, "msk", "olivolja"]
+      ],
+      "steps": [
+        "Skölj quinoan ordentligt i varmt vatten i en finmaskig sil i 30 sekunder (tar bort beska saponiner).",
+        "Koka upp med vatten och salt, sänk värmen och sjud under lock 15 minuter tills de små svansarna släpper.",
+        "Dra av värmen, låt ånga 5 minuter utan lock, fluffa med gaffel och ringla över olivolja."
+      ]
+    },
+    {
+      "id": "vitloksrostat-surdegsbrod",
+      "name": "Vitlöksrostat surdegsbröd",
+      "sub": "8 min · perfekt att suga upp sås",
+      "minutes": 8,
+      "tool": "Stekpanna eller ugn 220 °C",
+      "ingredients": [
+        [4, "skivor", "tjockt surdegsbröd eller levain"],
+        [2, "msk", "olivolja (eller 30 g smör)"],
+        [1, "st", "halverad vitlöksklyfta"],
+        [0.5, "tsk", "flingsalt"]
+      ],
+      "steps": [
+        "Pensla brödet med olivolja och rosta i het stekpanna eller 220 °C ugn 3–4 minuter per sida tills ytan är gyllene och frasig.",
+        "Gnid den varma, krispiga ytan direkt med snittytan av den halverade vitlöksklyftan och strö över flingsalt."
+      ]
+    }
+  ],
+  "vegetables": [
+    {
+      "id": "smorslungad-sparris",
+      "name": "Smörslungad grön sparris",
+      "sub": "5 min · krispig & fräsch",
+      "minutes": 5,
+      "tool": "Stekpanna",
+      "ingredients": [
+        [250, "g", "grön sparris, nedre träiga änden avbruten"],
+        [15, "g", "smör"],
+        [0.5, "st", "citron (finrivet skal)"],
+        [0.5, "tsk", "flingsalt"]
+      ],
+      "steps": [
+        "Smält smöret på medelhög värme och stek sparrisen 3–4 minuter under skakning tills den är klargrön och har lätt spänst kvar.",
+        "Toppa med flingsalt och färskriven citronzest direkt före servering."
+      ]
+    },
+    {
+      "id": "haricots-verts-vitlok",
+      "name": "Haricots verts med vitlök",
+      "sub": "6 min · bistroklassiker",
+      "minutes": 6,
+      "tool": "Kastrull + stekpanna",
+      "ingredients": [
+        [250, "g", "haricots verts (färska eller frysta)"],
+        [15, "g", "smör"],
+        [1, "st", "tunt skivad vitlöksklyfta"],
+        [0.5, "tsk", "flingsalt & svartpeppar"]
+      ],
+      "steps": [
+        "Koka bönorna i lättsaltat vatten 3 minuter (frysta 2 min) och häll av väl.",
+        "Slunga hastigt i smör och vitlök i 1–2 minuter utan att vitlöken tar färg. Avsluta med flingsalt."
+      ]
+    },
+    {
+      "id": "glaserade-morotter",
+      "name": "Smörglaserade morötter",
+      "sub": "15 min · blanka & söta",
+      "minutes": 15,
+      "tool": "Vid stekpanna eller traktörpanna",
+      "ingredients": [
+        [400, "g", "morötter i jämna slantar eller halverade späda morötter"],
+        [1.5, "dl", "vatten"],
+        [25, "g", "smör"],
+        [1, "tsk", "socker eller honung"],
+        [0.5, "tsk", "salt & 1 msk hackad persilja"]
+      ],
+      "steps": [
+        "Lägg morötter, vatten, smör, socker och salt i en vid panna. Koka upp och sjud utan lock 10–12 minuter.",
+        "När vattnet nästan helt kokat in bildas en blank smörglaze – skaka pannan 1 minut tills morötterna glänser och toppa med persilja."
+      ]
+    },
+    {
+      "id": "ugnsrostad-broccoli",
+      "name": "Ugnsrostad broccoli med citron",
+      "sub": "18 min · 225 °C ugn",
+      "minutes": 18,
+      "tool": "Ugnsplåt",
+      "ingredients": [
+        [400, "g", "broccoli i buketter (skiva även den skalade stammen!)"],
+        [2, "msk", "olivolja"],
+        [0.75, "tsk", "flingsalt"],
+        [0.5, "st", "citron (saft & skal)"]
+      ],
+      "steps": [
+        "Sätt ugnen på 225 °C. Vänd broccolin med olivolja och salt på en plåt.",
+        "Rosta 14–16 minuter tills topparna är lätt knapriga och nötigt brynta. Pressa över citron och zest direkt efter ugnen."
+      ]
+    },
+    {
+      "id": "stekt-skogssvamp",
+      "name": "Smörstekt skogssvamp med timjan",
+      "sub": "10 min · umamikick",
+      "minutes": 10,
+      "tool": "Stor stekpanna",
+      "ingredients": [
+        [300, "g", "kantareller eller skogschampinjoner i bitar"],
+        [25, "g", "smör"],
+        [1, "st", "finhackad schalottenlök"],
+        [2, "kvistar", "färsk timjan"],
+        [0.5, "tsk", "salt & svartpeppar"]
+      ],
+      "steps": [
+        "Torrstek svampen i het panna 3–4 minuter med gott om luft emellan tills vätskan kokat bort.",
+        "Lägg i smör, schalottenlök och timjan och bryn gyllene i 4–5 minuter. Smaka av med salt och svartpeppar."
+      ]
+    },
+    {
+      "id": "ugnsrostad-blomkal",
+      "name": "Nötigt ugnsrostad blomkål",
+      "sub": "22 min · 225 °C ugn",
+      "minutes": 22,
+      "tool": "Ugnsplåt",
+      "ingredients": [
+        [450, "g", "blomkål i jämnstora buketter"],
+        [2, "msk", "olivolja (eller brynt smör)"],
+        [0.75, "tsk", "flingsalt & svartpeppar"]
+      ],
+      "steps": [
+        "Vänd buketterna med olja, salt och peppar på en plåt med luft emellan.",
+        "Rosta i 225 °C i 20–22 minuter tills kanterna är djupt gyllenbruna och nötiga."
+      ]
+    },
+    {
+      "id": "krispig-gronsallad",
+      "name": "Krispig fransk grönsallad",
+      "sub": "5 min · frisk kontrast",
+      "minutes": 5,
+      "tool": "Salladsslunga + skål",
+      "ingredients": [
+        [100, "g", "krispig bladsallad (t.ex. hjärtsallad, mache eller rucola)"],
+        [0.5, "st", "skivad gurka eller 6 rädisor"],
+        [2, "msk", "olivolja"],
+        [2, "tsk", "vitvinsvinäger + ½ tsk dijonsenap & nypa salt"]
+      ],
+      "steps": [
+        "Skölj och slunga salladen helt torr (vatten gör att dressingen rinner av).",
+        "Vispa ihop vinäger, dijon, salt och olivolja i botten på salladsskålen och vänd försiktigt ner salladen sekunden före servering."
+      ]
+    },
+    {
+      "id": "smorkokta-sockerartor",
+      "name": "Smörslungade sockerärtor",
+      "sub": "4 min · söt & krispig",
+      "minutes": 4,
+      "tool": "Stekpanna",
+      "ingredients": [
+        [200, "g", "sockerärtor (eller sugar snaps)"],
+        [15, "g", "smör"],
+        [0.5, "tsk", "flingsalt & rivet citronskal"]
+      ],
+      "steps": [
+        "Slunga sockerärtorna i skummande smör på medelhög värme i 2–3 minuter tills de är klargröna och fortfarande krispiga. Avsluta med flingsalt och citronzest."
+      ]
+    },
+    {
+      "id": "rostad-brysselkal",
+      "name": "Rostad brysselkål med citron",
+      "sub": "22 min · 225 °C ugn",
+      "minutes": 22,
+      "tool": "Ugnsplåt",
+      "ingredients": [
+        [400, "g", "brysselkål, ansad och halverad"],
+        [2, "msk", "olivolja"],
+        [0.75, "tsk", "flingsalt & svartpeppar"],
+        [1, "tsk", "citronsaft eller balsamicoglaze"]
+      ],
+      "steps": [
+        "Vänd halverad brysselkål i olivolja, salt och peppar. Lägg helst med snittytan nedåt på plåten.",
+        "Rosta i 225 °C i 18–22 minuter tills kanterna är krispiga och mörkt gyllene. Droppa över citron före servering."
+      ]
+    },
+    {
+      "id": "snabbpicklad-rodlok-gurka",
+      "name": "Snabbpicklad rödlök & pressgurka",
+      "sub": "15 min · syrlig motvikt",
+      "minutes": 15,
+      "tool": "Skål + vass kniv/mandolin",
+      "ingredients": [
+        [1, "st", "tunt skivad rödlök (eller ½ tunt skivad gurka)"],
+        [0.5, "dl", "ättiksprit (12 %)"],
+        [1, "dl", "strösocker"],
+        [1.5, "dl", "vatten & en nypa salt"]
+      ],
+      "steps": [
+        "Rör ihop ättika, socker, vatten och salt (1-2-3-lag) tills sockret löst sig helt.",
+        "Lägg i den tunt skivade rödlöken eller gurkan och låt dra minst 10–15 minuter före servering."
+      ]
+    }
+  ]
+}

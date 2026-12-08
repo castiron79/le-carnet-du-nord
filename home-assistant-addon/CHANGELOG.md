@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.12.0 – 2026-12-08
+
+- Ny sektion **L’Atelier** (*Bygg din egen rätt*): välj fritt bland **15 proteiner**, **12 kolhydrater**, **10 grönsaker** och **alla 85 såser från *Les Sauces*** (med smart matchning) och få en komplett, portionsskalad middagsvy med automatisk startordning, avbockningsbara ingredienser och samlade tillagningssteg.
+
 ## 1.11.0 – 2026-12-08
 
 - Tar bort hoppig skroll till toppen i **Le Savoir-Faire** och **Les Sauces** – valda guider och såser visas direkt utan hero-bannern i vägen och *Tillbaka* återställer exakt tidigare skrollposition.
