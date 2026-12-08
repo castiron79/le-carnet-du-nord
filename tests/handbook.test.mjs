@@ -26,6 +26,11 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
       assert.ok(Array.isArray(entry.points) && entry.points.length >= 2);
       assert.ok(entry.maison && entry.restaurant && entry.watchout);
       assert.ok(entry.meta?.temp && entry.meta?.tool && entry.meta?.pair);
+      if (section === "sauces") {
+        assert.ok(entry.recipe && entry.recipe.yield && entry.recipe.time, `Saknar recept i ${entry.id}`);
+        assert.ok(Array.isArray(entry.recipe.ingredients) && entry.recipe.ingredients.length >= 2, `För få ingredienser i ${entry.id}`);
+        assert.ok(Array.isArray(entry.recipe.steps) && entry.recipe.steps.length >= 2, `För få steg i ${entry.id}`);
+      }
       if (entry.illustrations) {
         assert.ok(Array.isArray(entry.illustrations) && entry.illustrations.length > 0);
         for (const pic of entry.illustrations) {

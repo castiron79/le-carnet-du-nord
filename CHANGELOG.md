@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.11.0 – 2026-12-08
+
+- Förbättrar navigeringen och skrollbeteendet i **Le Savoir-Faire** och **Les Sauces** ([`HandbookView.tsx`](app/HandbookView.tsx), [`page.tsx`](app/page.tsx)): tar bort den ryckiga skrollen till toppen vid klick på kort och filter, döljer hero-bannern i detaljvyn så kortet hamnar rakt i blickfånget och återställer exakt tidigare skrollposition vid *Tillbaka*.
+- Lägger till **kompletta, tillagningsbara recept** (exakta mängder, kastrull-/bägarstorlekar, tider, avbockningsbara ingredienser och numrerade steg) för **samtliga 85 såser** i **Les Sauces** ([`handbook-data.json`](public/handbook-data.json)), inklusive den enkla **stavmixer-metoden** för bl.a. *Sauce Béarnaise*, *Sauce Choron*, *Hollandaise*, *Sauce Mousseline*, *Majonnäs*, *Aioli*, *Toum* och *Caesardressing*.
+
 ## 1.10.0 – 2026-12-08
 
 - Utökar **Le Savoir-Faire** till **55 guider** med *Grilla & öppen eld*, *Fritera säkert hemma & dubbel-fritera pommes*, *Råberedning (Tartar, Carpaccio, Ceviche & Gravning)*, *Söta grunder (Maräng & tempererad choklad)* och *Kökshygien, snabb nedkylning & hållbarhet*.

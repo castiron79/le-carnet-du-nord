@@ -1,8 +1,16 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 export type HandbookSection = "savoir" | "sauces";
+
+export type SauceRecipe = {
+  yield: string;
+  time: string;
+  method?: string;
+  ingredients: string[];
+  steps: string[];
+};
 
 export type HandbookEntry = {
   id: string;
@@ -16,6 +24,7 @@ export type HandbookEntry = {
   restaurant: string;
   watchout: string;
   rescue?: string;
+  recipe?: SauceRecipe;
   illustrations?: { file: string; verdict?: "right" | "wrong"; alt: string; caption: string }[];
   meta: { temp: string; tool: string; pair: string };
 };
@@ -100,10 +109,13 @@ export default function HandbookView({
   const [error, setError] = useState(false);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Alla");
+  const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [pins, setPins] = useState<Record<string, boolean>>(() => {
     if (typeof window === "undefined") return {};
     try { return JSON.parse(localStorage.getItem("carnet-hb-pins") || "{}"); } catch { return {}; }
   });
+  const savedScrollRef = useRef<number>(0);
+  const detailRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -137,35 +149,56 @@ export default function HandbookView({
       .sort((a, b) => Number(Boolean(pins[b.id])) - Number(Boolean(pins[a.id])));
   }, [entries, category, query, pins]);
 
-  const pick = (id: string | null) => { onSelectEntry(id); window.scrollTo({ top: 0, behavior: "smooth" }); };
+  const openEntry = (id: string) => {
+    savedScrollRef.current = window.scrollY;
+    setChecked({});
+    onSelectEntry(id);
+    requestAnimationFrame(() => {
+      const el = detailRef.current;
+      if (el) {
+        const top = el.getBoundingClientRect().top + window.scrollY - 16;
+        if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
+      }
+    });
+  };
+
+  const closeEntry = () => {
+    const y = savedScrollRef.current;
+    onSelectEntry(null);
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: y, behavior: "auto" });
+    });
+  };
 
   return <>
-    <section className="homeHero">
-      <div className="heroIntro">
-        <p className="kicker">{heroKicker}</p>
-        <h1>{heroPrefix}<i>{heroAccent}</i></h1>
-        <p className="hbSub">{heroSub}</p>
-      </div>
-      <div className="searchPanel">
-        <label>
-          <span>SÖK I HANDBOKEN</span>
-          <input value={query} onChange={(e) => { setQuery(e.target.value); if (selected) onSelectEntry(null); }} placeholder={placeholder} />
-        </label>
-        <div className="hbPills">
-          {categories.map((cat) => (
-            <button key={cat} type="button" className={category === cat ? "active" : ""} onClick={() => { setCategory(cat); if (selected) onSelectEntry(null); }}>{cat}</button>
-          ))}
+    {!selected && (
+      <section className="homeHero">
+        <div className="heroIntro">
+          <p className="kicker">{heroKicker}</p>
+          <h1>{heroPrefix}<i>{heroAccent}</i></h1>
+          <p className="hbSub">{heroSub}</p>
         </div>
-      </div>
-    </section>
+        <div className="searchPanel">
+          <label>
+            <span>SÖK I HANDBOKEN</span>
+            <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={placeholder} />
+          </label>
+          <div className="hbPills">
+            {categories.map((cat) => (
+              <button key={cat} type="button" className={category === cat ? "active" : ""} onClick={() => setCategory(cat)}>{cat}</button>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
 
     <section className="latest">
       {error || !data ? (
         <div className="noResults"><b>{error ? "Kunde inte ladda handboken." : "Laddar handboken…"}</b></div>
       ) : selected ? (
-        <article className="hbDetail">
+        <article className="hbDetail" ref={detailRef}>
           <div className="hbBar">
-            <button type="button" className="back hbBack" onClick={() => pick(null)}>← Tillbaka till {heroPrefix}{heroAccent}</button>
+            <button type="button" className="back hbBack" onClick={closeEntry}>← Tillbaka till {heroPrefix}{heroAccent}</button>
             <button type="button" className={`back hbBack hbPin${pins[selected.id] ? " on" : ""}`} onClick={() => togglePin(selected.id)}>{pins[selected.id] ? "★ Pinnad" : "☆ Pinna favorit"}</button>
           </div>
           <div className="paper hbPaper">
@@ -180,6 +213,49 @@ export default function HandbookView({
               <div><span className="kicker">Kärl &amp; Redskap</span><b>{selected.meta.tool}</b></div>
               <div><span className="kicker">Passar till</span><b>{selected.meta.pair}</b></div>
             </div>
+
+            {selected.recipe && (
+              <section className="hbRecipe" aria-label="Recept">
+                <div className="hbRecipeHead">
+                  <div>
+                    <p className="kicker">RECEPT · STEG FÖR STEG</p>
+                    <h3>Så gör du {selected.title}</h3>
+                  </div>
+                  <div className="hbRecipeMeta">
+                    <span>{selected.recipe.yield}</span>
+                    <span>◷ {selected.recipe.time}</span>
+                    {selected.recipe.method && <span className="hbMethodTag">✦ {selected.recipe.method}</span>}
+                  </div>
+                </div>
+                <div className="hbRecipeCols">
+                  <div className="hbRecipeIng">
+                    <h4>Ingredienser</h4>
+                    <ul>
+                      {selected.recipe.ingredients.map((item, idx) => {
+                        const key = `${selected.id}-${idx}`;
+                        const done = Boolean(checked[key]);
+                        return (
+                          <li key={key} className={done ? "checked" : ""}>
+                            <button type="button" className="ingredientButton" aria-pressed={done} onClick={() => setChecked((c) => ({ ...c, [key]: !c[key] }))}>
+                              {item}
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                  <div className="hbRecipeSteps">
+                    <h4>Gör så här</h4>
+                    <ol>
+                      {selected.recipe.steps.map((step, idx) => (
+                        <li key={idx}><i>{idx + 1}</i><span>{step}</span></li>
+                      ))}
+                    </ol>
+                  </div>
+                </div>
+              </section>
+            )}
+
             <section className="hbPoints">
               <h4>I praktiken</h4>
               <ul>{selected.points.map((p, i) => <li key={i}>{p}</li>)}</ul>
@@ -217,7 +293,7 @@ export default function HandbookView({
           ) : (
             <div className="hbGrid">
               {filtered.map((item) => (
-                <div key={item.id} className="paper hbCard" onClick={() => pick(item.id)} role="button" tabIndex={0} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(item.id); } }}>
+                <div key={item.id} className="paper hbCard" onClick={() => openEntry(item.id)} role="button" tabIndex={0} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openEntry(item.id); } }}>
                   <div className="hbCardTop">
                     <span className="kicker">{item.category}</span>
                     <button type="button" className={`hbStar${pins[item.id] ? " on" : ""}`} aria-label={pins[item.id] ? "Avpinna favorit" : "Pinna favorit"} onClick={(e) => { e.stopPropagation(); togglePin(item.id); }}>{pins[item.id] ? "★" : "☆"}</button>
@@ -225,7 +301,7 @@ export default function HandbookView({
                   <h3>{item.title}</h3>
                   <p className="hbCardSub">{item.subtitle}</p>
                   <p className="hbCardIntro">{item.intro}</p>
-                  <span className="hbCardLink">Läs guiden →</span>
+                  <span className="hbCardLink">{item.recipe ? "Öppna recept & guide →" : "Läs guiden →"}</span>
                 </div>
               ))}
             </div>

@@ -1333,6 +1333,27 @@
         "temp": "Max 65 °C vid montering",
         "tool": "Tjockbottnad kastrull + visp",
         "pair": "Vit fisk, lax, sparris, skaldjur"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "1 schalottenlök, mycket finhackad",
+          "1 dl torrt vitt vin (t.ex. Sauvignon Blanc eller Muscadet)",
+          "2 msk vitvinsvinäger",
+          "2 msk vispgrädde (valfritt, men stabiliserar emulsionen)",
+          "150 g kallt, osaltat smör, skuret i ca 1,5 cm tärningar",
+          "1 tsk färskpressad citronsaft",
+          "0,5 tsk fint havssalt (smaka av)",
+          "1 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Lägg finhackad schalottenlök, vitt vin och vitvinsvinäger i en liten tjockbottnad kastrull (ca 1–1,5 liter). Koka upp på medelhög värme och låt reducera utan lock i 6–8 minuter tills vätskan nästan är borta och bara ca 2 msk syrlig, sirapsliknande reduktion återstår.",
+          "Tillsätt vispgrädden (om du använder den) och låt koka ihop i ca 30 sekunder så den tjocknar lätt.",
+          "Sänk värmen till absolut lägsta läge (eller dra kastrullen halvvägs av plattan) – temperaturen får aldrig överstiga 65 °C. Vispa ner det kalla smöret, 2–3 tärningar i taget, med en ballongvisp.",
+          "Vänta tills varje omgång smör nästan helt har smält in i en blank, krämig emulsion innan nästa tärningar går i. Fortsätt i 3–4 minuter tills allt smör är inarbetat och såsen är tjock, sammetslen och täcker baksidan av en sked.",
+          "Sila såsen genom en finmaskig sil om du vill ha den helt slät (eller behåll löken för rustik bistrokänsla). Smaka av med citronsaft, salt och vitpeppar och servera omedelbart."
+        ]
       }
     },
     {
@@ -1354,6 +1375,27 @@
         "temp": "Max 65 °C vid montering",
         "tool": "Kastrull + finmaskig sil",
         "pair": "Stekt fisk, anka, biff, rödbetor"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "1 schalottenlök, finhackad",
+          "1,5 dl lätt, fruktigt rödvin (t.ex. Pinot Noir eller Gamay)",
+          "1 msk rödvinsvinäger",
+          "1 kvist färsk timjan",
+          "4 hela svartpepparkorn, lätt krossade",
+          "150 g kallt, osaltat smör, skuret i ca 1,5 cm tärningar",
+          "0,5 tsk fint havssalt (smaka av)",
+          "1 krm nymalen svartpeppar"
+        ],
+        "steps": [
+          "Lägg schalottenlök, rödvin, rödvinsvinäger, timjan och krossade svartpepparkorn i en liten tjockbottnad kastrull (ca 1–1,5 liter).",
+          "Koka upp på medelhög värme och låt reducera i 8–10 minuter utan lock tills endast 2–3 msk djupt vinröd, trögflytande reduktion återstår.",
+          "Sila reduktionen genom en finmaskig sil ner i en ren, liten kastrull och pressa ur all smak från löken med baksidan av en sked.",
+          "Ställ kastrullen på absolut lägsta värme (håll temperaturen under 65 °C). Vispa ner det kalla smöret, 2–3 tärningar i taget, tills varje omgång bundit ihop sig innan du lägger i nästa. Lyft av kastrullen korta stunder om den blir för varm.",
+          "När allt smör är inarbetat efter ca 3–4 minuter ska såsen vara blank, rosa-violett och fyllig. Smaka av med salt och nymalen svartpeppar och servera direkt."
+        ]
       }
     },
     {
@@ -1388,7 +1430,23 @@
           "alt": "Bränt mörkbrunt smör som ryker med svarta flagor i kastrull",
           "caption": "Bränt smör: mörksvart bottensats och stickande rök – då går det inte att rädda utan måste göras om."
         }
-      ]
+      ],
+      "recipe": {
+        "yield": "4 portioner (ca 1,5 dl)",
+        "time": "8 min",
+        "ingredients": [
+          "150 g svenskt smör (normalsaltat eller osaltat), skuret i jämnstora kuber",
+          "1–2 tsk färskpressad citronsaft (valfritt, för att bryta fetman)",
+          "1 nypa flingsalt (om du använder osaltat smör)"
+        ],
+        "steps": [
+          "Lägg smörkuberna i en ljus, rostfri kastrull (ca 1–1,5 liter) så att du tydligt ser färgskiftningen i botten. Smält på medelhög värme under ständig vispning eller virvling.",
+          "Efter 2–3 minuter börjar vattnet i smöret koka bort med tydligt fräsande och bubblande ljud. Fortsätt röra så mjölkproteinerna inte bränner fast.",
+          "Efter ytterligare 2–3 minuter tystnar fräsandet och smöret skummar upp med små, täta bubblor. Håll full fokus nu – skiftningen går på 10–15 sekunder.",
+          "När skummet sjunker något, smöret når ca 145–150 °C, doftar intensivt av rostad hasselnöt och botten fylls av gyllenbruna prickar (aldrig svarta), drar du genast kastrullen av värmen.",
+          "Häll omedelbart över smöret – inklusive de goda bruna bottenprickarna – i en kall porslinsskål för att stoppa tillagningen. Rör eventuellt i citronsaft och flingsalt precis före servering."
+        ]
+      }
     },
     {
       "id": "sandefjordsas",
@@ -1409,7 +1467,27 @@
         "tool": "Kastrull + visp",
         "pair": "Lax, torsk, röding, nypotatis"
       },
-      "rescue": "Skar den sig? Värm 1–2 msk vispgrädde i en ren kastrull på lägsta värme och vispa försiktigt ner den skurna såsen lite i taget."
+      "rescue": "Skar den sig? Värm 1–2 msk vispgrädde i en ren kastrull på lägsta värme och vispa försiktigt ner den skurna såsen lite i taget.",
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "12 min",
+        "ingredients": [
+          "2 dl crème fraîche (34 % fetthalt) eller vispgrädde",
+          "100 g kallt smör, skuret i ca 1,5 cm tärningar",
+          "0,5 dl finhackad färsk dill (bara bladen)",
+          "1 msk färskpressad citronsaft",
+          "0,5 tsk fint havssalt (smaka av)",
+          "1 krm nymalen vitpeppar",
+          "2 msk löjrom eller stenbitsrom till servering"
+        ],
+        "steps": [
+          "Häll crème fraîche i en tjockbottnad kastrull (ca 1,5 liter) och koka upp på medelvärme. Låt sjuda under omrörning i 3–4 minuter så den reducerar något och tjocknar lätt.",
+          "Sänk värmen till absolut lägsta läge (eller dra kastrullen av plattan) så temperaturen sjunker under 65 °C.",
+          "Vispa ner det kalla smöret, några tärningar i taget, tills allt smör smält in i en blank, krämig och fyllig sås (ca 2–3 minuter). Såsen får inte koka efter att smöret tillsatts.",
+          "Ta kastrullen helt från värmen. Rör ner finhackad dill och citronsaft och smaka av med salt och vitpeppar.",
+          "Häll upp i en förvärmd såskanna eller skeda direkt över fisken och toppa med löjrom eller stenbitsrom precis vid servering."
+        ]
+      }
     },
     {
       "id": "bearnaise",
@@ -1444,7 +1522,32 @@
           "alt": "Skuren béarnaisesås med gryniga klumpar och separerat smör",
           "caption": "Skuren béarnaise (för varmt eller för fort vispat smör) – se räddningstipset nedan."
         }
-      ]
+      ],
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "15 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "150 g osaltat smör (till skirat smör)",
+          "1 liten schalottenlök, finhackad",
+          "3 msk vitvinsvinäger",
+          "3 msk vatten",
+          "5–6 stjälkar färsk dragon (spara bladen till slutet)",
+          "5 vitpepparkorn, krossade",
+          "3 rumstempererade äggulor",
+          "2 msk finhackade färska dragonblad",
+          "1 msk finhackad färsk bladpersilja",
+          "0,5 tsk fint havssalt",
+          "1 nypa kajennpeppar eller nymalen vitpeppar"
+        ],
+        "steps": [
+          "Lägg schalottenlök, vitvinsvinäger, vatten, dragonstjälkar och krossad vitpeppar i en liten kastrull (ca 1 liter). Koka upp och reducera i 5–7 minuter tills ca 2 msk vätska återstår. Sila reduktionen genom en finmaskig sil och låt svalna lätt.",
+          "Smält 150 g smör i en liten kastrull på medelhög värme tills det skummar upp, fräser lätt och når 95–100 °C (rykande hett, men utan att brynas). Skumma av ytan och häll det klara gula smöret i en tillbringare med pip, lämna kvar den vita mjölkbottensatsen i kastrullen.",
+          "Lägg de 3 rumstempererade äggulorna, 1,5–2 msk av den silade reduktionen och 0,5 tsk salt i botten av en smal, hög mixerbägare (ca 5–7 dl) vars diameter precis rymmer stavmixerns huvud.",
+          "Sätt stavmixern helt mot botten av bägaren och starta på hög hastighet. Ringla ner det rykande heta skirade smöret (95–100 °C) i en jämn, tunn stråle under 30–45 sekunder. Håll mixerhuvudet stilla i botten de första 15–20 sekunderna medan såsen tjocknar, och lyft sedan mixern långsamt uppåt i takt med att emulsionen binder.",
+          "När allt smör är inarbetat har du en tjock, blank och varm béarnaise. Rör ner finhackade dragonblad och persilja med en sked (mixa inte örterna), smaka av med kajennpeppar, extra reduktion och salt. Servera genast."
+        ]
+      }
     },
     {
       "id": "sauce-choron",
@@ -1464,6 +1567,31 @@
         "temp": "55–65 °C",
         "tool": "Vattenbad + visp",
         "pair": "Grillad biff, kalv, lax, kronärtskocka"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "18 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "150 g osaltat smör (till skirat smör) + 1 tsk smör till tomatpurén",
+          "1,5 msk koncentrerad tomatpuré",
+          "1 liten schalottenlök, finhackad",
+          "3 msk vitvinsvinäger",
+          "3 msk vatten",
+          "5–6 stjälkar färsk dragon (spara bladen)",
+          "5 vitpepparkorn, krossade",
+          "3 rumstempererade äggulor",
+          "1,5 msk finhackade färska dragonblad",
+          "0,5 tsk fint havssalt",
+          "1 nypa kajennpeppar"
+        ],
+        "steps": [
+          "Fräs tomatpurén med 1 tsk smör i en liten kastrull på medelvärme under omrörning i ca 1 minut tills den mörknar något och tappar sin råa syra. Skrapa över på ett litet fat och låt svalna helt till ljummen/rumstemperatur.",
+          "Koka ihop schalottenlök, vitvinsvinäger, vatten, dragonstjälkar och krossad vitpeppar i en liten kastrull (ca 1 liter) i 5–7 minuter tills ca 2 msk återstår. Sila genom finmaskig sil.",
+          "Smält 150 g smör på medelhög värme tills det når 95–100 °C och är rykande hett utan att ta färg. Skumma av ytan och häll det klara gula fettet i en pipkanna; lämna kvar den vita mjölkbottensatsen.",
+          "Lägg de 3 rumstempererade äggulorna, 1,5–2 msk silad reduktion och 0,5 tsk salt i en smal, hög mixerbägare (ca 5–7 dl) som precis rymmer stavmixerns huvud. Sätt mixern i botten, kör på hög effekt och ringla i det heta skirade smöret i en tunn, jämn stråle under 30–45 sekunder medan du långsamt lyfter mixern när såsen tjocknar.",
+          "Vänd försiktigt ner den avsvalnade, rostade tomatpurén och finhackade dragonblad i den varma béarnaisen tills såsen får en jämn, korallrosa färg. Smaka av med salt, kajennpeppar och eventuellt några droppar extra reduktion."
+        ]
       }
     },
     {
@@ -1485,6 +1613,26 @@
         "temp": "Max 65 °C",
         "tool": "Vattenbad + ballongvisp",
         "pair": "Vit sparris, Ägg Benedict, lax"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "10 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "150 g osaltat smör (till skirat smör)",
+          "3 rumstempererade äggulor",
+          "1 msk färskpressad citronsaft (plus eventuellt 1 tsk till avsmakning)",
+          "1 msk varmt vatten",
+          "0,5 tsk fint havssalt",
+          "1 nypa kajennpeppar eller nymalen vitpeppar"
+        ],
+        "steps": [
+          "Smält 150 g smör i en liten kastrull (ca 1 liter) på medelhög värme tills det bubblar lätt, skummar och når 95–100 °C (rykande hett, men fortfarande ljust gult). Skumma av ytan och häll över det klara smöret i en tillbringare med pip, men lämna kvar den vita mjölkbottensatsen.",
+          "Lägg de 3 rumstempererade äggulorna, 1 msk citronsaft, 1 msk varmt vatten och 0,5 tsk salt i en smal, hög mixerbägare (ca 5–7 dl) vars botten precis rymmer stavmixerns huvud.",
+          "Placera stavmixern stadigt mot bägarens botten och kör på hög hastighet. Ringla ner det rykande heta skirade smöret (95–100 °C) i en tunn, jämn stråle under 30–45 sekunder.",
+          "Håll stavmixern stilla i botten de första 15–20 sekunderna medan botten emulgerar till en tjock kräm, och dra sedan långsamt upp mixern genom såsen under de sista 15–20 sekunderna tills allt smör bundit ihop sig.",
+          "Smaka av den blanka, luftiga hollandaisen med kajennpeppar eller vitpeppar och eventuellt några droppar extra citronsaft eller salt. Servera omedelbart eller håll varm högst 15 minuter i ett fingervarmt (ca 50 °C) vattenbad."
+        ]
       }
     },
     {
@@ -1505,6 +1653,27 @@
         "temp": "Ljummen, ej kokhet",
         "tool": "Visp + slickepott",
         "pair": "Sparris, pocherad fisk, skaldjur"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "12 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "150 g osaltat smör (till skirat smör)",
+          "3 rumstempererade äggulor",
+          "1 msk färskpressad citronsaft",
+          "1 msk varmt vatten",
+          "0,5 tsk fint havssalt",
+          "1 nypa nymalen vitpeppar eller kajennpeppar",
+          "0,75 dl kall vispgrädde (40 %)"
+        ],
+        "steps": [
+          "Vispa den kalla vispgrädden i en liten bunke till mjuka, lösa toppar (absolut inte hårt vispad, då blir såsen grynig). Ställ åt sidan.",
+          "Smält 150 g smör i en liten kastrull på medelhög värme tills det når 95–100 °C (rykande hett, utan att brynas). Skumma av och häll över det klara gula smöret i en tillbringare med pip; lämna kvar den vita mjölkbottensatsen.",
+          "Lägg äggulor, citronsaft, varmt vatten och salt i en smal, hög mixerbägare (ca 5–7 dl) som precis rymmer stavmixerns huvud. Sätt mixern i botten, kör på hög effekt och ringla i det heta skirade smöret i en tunn stråle under 30–45 sekunder medan du långsamt lyfter mixern i takt med att såsen tjocknar.",
+          "Smaka av hollandaisen ordentligt med vitpeppar/kajennpeppar, salt och eventuellt en extra skvätt citron – den ska smaka något kraftigare än vanligt eftersom grädden rundar av smaken.",
+          "Precis före servering vänder du försiktigt ner den lättvispade grädden i den ljumma hollandaisen med en slickepott i stora, luftiga tag. Servera omedelbart – mousseline sjunker ihop efter 15 minuter."
+        ]
       }
     },
     {
@@ -1525,6 +1694,27 @@
         "temp": "Sjuda 10 min",
         "tool": "Traktörpanna eller kastrull",
         "pair": "Köttbullar, pannbiff, stekt fläsk, potatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4,5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "30 g (2 msk) smör",
+          "3 msk (ca 25–30 g) vetemjöl",
+          "3 dl god köttbuljong eller utspädd oxfond (varm)",
+          "1,5 dl vispgrädde",
+          "1–1,5 tsk kinesisk eller japansk soja",
+          "1 tsk svartvinbärsgelé",
+          "0,5 tsk fint havssalt (smaka av)",
+          "2 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Smält 30 g (2 msk) smör i en tjockbottnad kastrull eller traktörpanna (ca 1,5–2 liter) på medelvärme. Vispa ner 3 msk vetemjöl till en slät redning.",
+          "Fräs bottenredningen under ständig omrörning i 3–4 minuter tills den får en varm, gyllenbrun (hasselnötsliknande) färg och doftar nötigt – sänk värmen direkt om den riskerar att brännas.",
+          "Häll i den varma köttbuljongen lite i taget (börja med ca 1 dl) under kraftig vispning så att inga klumpar bildas. Har du just stekt köttbullar eller pannbiff, vispa gärna ur stekpannan med buljongen först så stekskyn följer med.",
+          "Tillsätt vispgrädden, koka upp och sänk sedan värmen till låg. Låt brunsåsen sjuda sakta utan lock i 10 minuter under omrörning då och då, så all rå mjölsmak försvinner och såsen blir blank och simmig.",
+          "Smaka av med soja (börja med 1 tsk), svartvinbärsgelé, salt och vitpeppar. Sila eventuellt såsen före servering."
+        ]
       }
     },
     {
@@ -1546,7 +1736,31 @@
         "tool": "Kastrull + finmaskig sil",
         "pair": "Oxfilé, ren, älg, lamm"
       },
-      "rescue": "För besk eller sträv? Runda av med en extra klick kallt smör och en nypa socker eller svartvinbärsgelé. För tunn? Red med 1 tsk beurre manié (mjukt smör + mjöl) eller maizena."
+      "rescue": "För besk eller sträv? Runda av med en extra klick kallt smör och en nypa socker eller svartvinbärsgelé. För tunn? Red med 1 tsk beurre manié (mjukt smör + mjöl) eller maizena.",
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "30 min",
+        "ingredients": [
+          "1 msk smör till fräsning + 25 g (ca 2 msk) kallt smör i kuber till montering",
+          "1 schalottenlök, finhackad",
+          "1 liten morot, fint tärnad (valfritt, för sötma)",
+          "1 tsk tomatpuré",
+          "2 kvistar färsk timjan",
+          "1 lagerblad",
+          "2 dl fylligt, ej alltför strävt rödvin",
+          "2,5 dl god oxfond (färdigspädd)",
+          "1 nypa strösocker",
+          "1 tsk majsstärkelse utrörd i 1 msk kallt vatten (valfritt)",
+          "0,5 tsk fint havssalt och nymalen svartpeppar"
+        ],
+        "steps": [
+          "Smält 1 msk smör i en tjockbottnad kastrull (ca 1,5–2 liter) på medelvärme. Fräs schalottenlök och eventuell morot mjuk utan att den bränns, ca 3 minuter. Rör ner tomatpurén och fräs 1 minut till.",
+          "Lägg i timjan och lagerblad, slå på rödvinet och koka upp. Låt reducera på medelhög värme i 8–10 minuter tills hälften av vinet återstår.",
+          "Tillsätt oxfond och en nypa socker. Låt sjuda i 10–12 minuter tills vätskan reducerat till ca 2,5 dl och smaken är djup och koncentrerad. Om du vill ha en något tjockare sås, vispa ner utrörd majsstärkelse och sjud 2 minuter.",
+          "Sila såsen genom en finmaskig sil ner i en ren kastrull och pressa ur all vätska från lök och örter.",
+          "Dra kastrullen av värmen och vispa ner det kalla smöret, en kub i taget, tills såsen blir spegelblank och rund. Smaka av med salt och nymalen svartpeppar – koka inte såsen igen efter smörmonteringen."
+        ]
+      }
     },
     {
       "id": "portvinssas",
@@ -1566,6 +1780,26 @@
         "temp": "Medelvärme vid reduktion",
         "tool": "Tjockbottnad kastrull + sil",
         "pair": "Vilt, anka, oxfilé, grönmögelost"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "25 min",
+        "ingredients": [
+          "1 msk smör till fräsning + 25 g (ca 2 msk) kallt smör i kuber till montering",
+          "1 schalottenlök, finhackad",
+          "2 kvistar färsk timjan",
+          "1,5 dl Ruby eller Tawny Port",
+          "2,5 dl viltfond eller oxfond (färdigspädd)",
+          "0,5–1 tsk rödvinsvinäger (till balans)",
+          "0,5 tsk fint havssalt och nymalen svartpeppar"
+        ],
+        "steps": [
+          "Smält 1 msk smör i en tjockbottnad kastrull (ca 1,5 liter) på medelvärme. Fräs schalottenlök och timjan mjuk i 2–3 minuter utan att löken tar färg.",
+          "Häll på portvinet och koka ner på medelvärme i 6–8 minuter tills hälften återstår. Håll uppsikt och sänk värmen om det bubblar häftigt – portvinets socker bränner lätt i botten.",
+          "Tillsätt vilt- eller oxfond och låt sjuda på medelvärme i 8–10 minuter tills såsen tjocknat till simmig, lätt sirapsliknande konsistens (ca 2–2,5 dl).",
+          "Sila såsen genom en finmaskig sil ner i en ren kastrull.",
+          "Dra kastrullen från värmen och vispa ner det kalla smöret i kuber tills såsen får djup glans. Balansera sötman med några droppar rödvinsvinäger och smaka av med salt och svartpeppar."
+        ]
       }
     },
     {
@@ -1586,6 +1820,27 @@
         "temp": "Sjuda 10 min",
         "tool": "Stekpanna / traktörpanna + mortel",
         "pair": "Entrecôte, ryggbiff, oxfilé"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "1 msk hela svartpepparkorn",
+          "1 msk smör",
+          "1 schalottenlök, finhackad",
+          "2 msk cognac",
+          "1,5 dl oxfond (färdigspädd)",
+          "2 dl vispgrädde",
+          "1 tsk kinesisk eller japansk soja",
+          "0,5 tsk fint havssalt (smaka av)"
+        ],
+        "steps": [
+          "Krossa svartpepparkornen grovt i en mortel (inte till fint pulver). Sikta gärna bort det finaste peppardammet om du vill ha en rundare hetta.",
+          "Smält smöret i en traktörpanna eller tjockbottnad kastrull (ca 1,5–2 liter) på medelvärme. Fräs schalottenlöken mjuk i 2 minuter, lägg sedan i den krossade svartpepparn och rosta i 30–45 sekunder tills det doftar kraftigt och kryddigt (bränn inte pepparn).",
+          "Slå på cognacen och låt den koka häftigt i 1–2 minuter (utan flambering, eller med köksfläkten avstängd) tills den råa spritdoften helt försvunnit och vätskan nästan kokat in.",
+          "Häll på oxfond och vispgrädde. Koka upp, sänk till medellåg värme och låt sjuda i 8–10 minuter under omrörning då och då tills såsen tjocknar och täcker baksidan av en sked.",
+          "Smaka av med soja och salt. Servera rykande varm till stekt nötkött."
+        ]
       }
     },
     {
@@ -1606,6 +1861,28 @@
         "temp": "Sjuda 5–8 min",
         "tool": "Kastrull eller traktörpanna",
         "pair": "Fläskfilé, oxfilé, kyckling"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3,5 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "1,5 msk inlagd grönpeppar (avrunnen)",
+          "1 msk smör",
+          "1 schalottenlök, finhackad",
+          "1 msk cognac (valfritt)",
+          "1 tsk dijonsenap",
+          "1 dl kalvfond (färdigspädd)",
+          "2,5 dl vispgrädde",
+          "0,5 tsk kinesisk soja",
+          "0,5 tsk fint havssalt och 1 krm vitpeppar"
+        ],
+        "steps": [
+          "Skölj den inlagda grönpepparn lätt i kallt vatten och låt rinna av. Krossa ungefär hälften av kornen lätt med baksidan av en sked och behåll resten hela.",
+          "Smält smöret i en kastrull eller traktörpanna (ca 1,5 liter) på medelvärme. Fräs schalottenlök och all grönpeppar i 2–3 minuter utan att löken bränns.",
+          "Häll på eventuell cognac och låt puttra i 1 minut så spritsmaken kokar bort.",
+          "Rör ner dijonsenap, kalvfond, vispgrädde och soja. Koka upp, sänk värmen och låt sjuda i 5–8 minuter tills såsen blivit krämig och rund.",
+          "Smaka av med salt och vitpeppar och servera direkt."
+        ]
       }
     },
     {
@@ -1626,6 +1903,28 @@
         "temp": "Sjuda 10 min",
         "tool": "Kastrull / panna",
         "pair": "Oxfilé, fläskfilé, vilt, svamp"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3,5 dl)",
+        "time": "18 min",
+        "ingredients": [
+          "1 msk smör",
+          "1 schalottenlök, finhackad",
+          "1 tsk tomatpuré (valfritt, för djup)",
+          "1 kvist färsk timjan",
+          "3 msk cognac",
+          "1,5 dl kalv- eller oxfond (färdigspädd)",
+          "2,5 dl vispgrädde",
+          "0,5 tsk färskpressad citronsaft",
+          "0,5 tsk fint havssalt och 1 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Smält smöret i en tjockbottnad kastrull eller traktörpanna (ca 1,5 liter) på medelvärme. Fräs schalottenlöken mjuk i 2–3 minuter utan att den tar färg. Rör eventuellt i tomatpuré och timjan och fräs 30 sekunder till.",
+          "Slå på cognacen och låt den koka ner kraftigt i 1,5–2 minuter tills den skarpa alkoholångan helt försvunnit och bara den varma, nötiga cognacsaromen återstår (stäng alltid av köksfläkten om du flamberar).",
+          "Häll i kalv- eller oxfond och vispgrädde. Koka upp och sänk sedan till medellåg värme.",
+          "Låt såsen sjuda i 8–10 minuter under omrörning då och då tills den reducerat till en blank, fyllig gräddsås som täcker en sked.",
+          "Sila gärna såsen genom en finmaskig sil, balansera med några droppar citronsaft och smaka av med salt och vitpeppar."
+        ]
       }
     },
     {
@@ -1660,7 +1959,29 @@
           "alt": "Överfull stekpanna där kött och svamp kokar grått i egen vätska",
           "caption": "Överfull panna: vätskan kan inte dunsta, temperaturen stannar vid 100 °C och maten kokar grå istället för att brynas."
         }
-      ]
+      ],
+      "recipe": {
+        "yield": "4 portioner (ca 3,5 dl)",
+        "time": "25 min",
+        "ingredients": [
+          "250 g färska kantareller, karljohan eller skogschampinjoner, ansade och skurna i grova bitar",
+          "25 g (ca 2 msk) smör",
+          "1 schalottenlök, finhackad",
+          "2 kvistar färsk timjan (repade blad)",
+          "0,5 dl torrt vitt vin eller torr sherry",
+          "1 dl kalv-, vilt- eller grönsaksfond (färdigspädd)",
+          "2 dl vispgrädde",
+          "1 tsk kinesisk eller japansk soja",
+          "0,5 tsk fint havssalt och nymalen svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp en rymlig stekpanna (26–28 cm) på medelhög till hög värme utan fett. Lägg i svampen i ett jämnt lager (stek i två omgångar om pannan är trång) och torrstek i 4–5 minuter tills all vätska kokat bort och svampen börjar knäppa lätt.",
+          "Sänk till medelhög värme, lägg i smöret, finhackad schalottenlök och timjan. Bryn svampen i 3–4 minuter tills den är djupt gyllenbrun och doftar skog.",
+          "Häll på vitt vin eller torr sherry och låt koka in nästan helt under ca 1 minut medan du skrapar loss brynta smakrester från botten.",
+          "Tillsätt fond och vispgrädde. Låt sjuda på medellåg värme i 8–10 minuter tills såsen tjocknat till krämig konsistens.",
+          "Smaka av med soja, salt och nymalen svartpeppar. Servera varm."
+        ]
+      }
     },
     {
       "id": "murkelsas",
@@ -1680,6 +2001,27 @@
         "temp": "Sjuda 10–15 min",
         "tool": "Kastrull + kaffefilter",
         "pair": "Kalv, kyckling, sparris, oxfilé"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3,5 dl)",
+        "time": "50 min (inkl. blötläggning)",
+        "ingredients": [
+          "25–30 g torkade äkta toppmurklor (Morchella – använd aldrig stenmurkla)",
+          "3 dl varmt vatten (ca 60 °C) till blötläggning",
+          "25 g (ca 2 msk) smör",
+          "1 schalottenlök, mycket finhackad",
+          "0,5 dl torrt vitt vin eller torr sherry",
+          "2,5 dl vispgrädde",
+          "0,5 dl kalvfond eller kycklingfond (valfritt, för extra djup)",
+          "0,5 tsk fint havssalt och 1 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Lägg de torkade toppmurklorna i en skål och häll över 3 dl varmt vatten. Låt blötläggas i 25–30 minuter tills de är helt mjuka.",
+          "Lyft upp murklorna ur vattnet (rör inte upp bottensatsen) och skölj dem noggrant i flera byten kallt vatten så all sand försvinner ur håligheterna. Krama ur och grovhacka dem. Sila blötläggningsspadet noggrant genom ett kaffefilter i en tratt för att fånga all sand, och mät upp 1,5 dl helt rent spad.",
+          "Smält smöret i en tjockbottnad kastrull (ca 1,5–2 liter) på medelvärme. Fräs schalottenlöken och de hackade murklorna i 3–4 minuter utan att löken bränns.",
+          "Slå på vitt vin eller torr sherry och koka in i 1 minut. Tillsätt 1,5 dl av det kaffefiltersilade murkelspadet, eventuell fond och vispgrädde.",
+          "Koka upp och sänk sedan till låg–medel värme. Låt murkelsåsen sjuda ordentligt i minst 12–15 minuter (viktigt: äkta toppmurklor måste alltid tillagas grundligt i minst 12–15 minuter) tills såsen är fyllig, krämig och mörkt aromrik. Smaka av med salt och vitpeppar."
+        ]
       }
     },
     {
@@ -1701,7 +2043,26 @@
         "tool": "Liten kastrull",
         "pair": "Gnocchi, pasta, ryggbiff, päron"
       },
-      "rescue": "Blev ostsåsen grynig eller oljig? Ta av värmen, tillsätt 1–2 msk varm mjölk eller stärkelserikt pastavatten och kör 2 sekunder med stavmixer."
+      "rescue": "Blev ostsåsen grynig eller oljig? Ta av värmen, tillsätt 1–2 msk varm mjölk eller stärkelserikt pastavatten och kör 2 sekunder med stavmixer.",
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "2 dl vispgrädde",
+          "0,5 dl mjölk eller torrt vitt vin",
+          "130 g gorgonzola (Dolce för mild och krämig, Piccante för mer bett), utan kant och skuren i små tärningar",
+          "1 krm nymalen svartpeppar",
+          "1 liten nypa färskriven muskotnöt",
+          "Fint havssalt (endast om det behövs efter avsmakning)"
+        ],
+        "steps": [
+          "Häll vispgrädde och mjölk (eller vitt vin) i en liten tjockbottnad kastrull (ca 1 liter). Värm på medelvärme till sjudning och låt puttra mjukt i 2–3 minuter så basen tjocknar lätt.",
+          "Sänk värmen till absolut lägsta läge (eller lyft kastrullen av plattan). Såsen får inte stormkoka efter detta steg.",
+          "Lägg i den tärnade gorgonzolan och rör lugnt med visp eller slickepott i 2–3 minuter tills osten smält helt till en jämn, blank och krämig sås.",
+          "Smaka av med nymalen svartpeppar och en liten nypa muskotnöt. Provsmaka innan du tillsätter salt – gorgonzolan bidrar vanligtvis med all sälta som behövs.",
+          "Servera direkt till nykokt pasta, gnocchi eller stekt nötkött."
+        ]
+      }
     },
     {
       "id": "bechamel",
@@ -1722,6 +2083,25 @@
         "temp": "Sjuda 5–10 min",
         "tool": "Tjockbottnad kastrull + visp",
         "pair": "Lasagne, gratänger, croque monsieur"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 5 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "30 g (2 msk) smör",
+          "3 msk (ca 25–30 g) vetemjöl",
+          "5 dl standardmjölk (3 %), gärna ljummen",
+          "0,5 tsk fint havssalt",
+          "1 krm nymalen vitpeppar",
+          "1–2 krm färskriven muskotnöt"
+        ],
+        "steps": [
+          "Smält 30 g (2 msk) smör i en tjockbottnad kastrull (ca 1,5–2 liter) på medellåg värme.",
+          "Vispa ner 3 msk vetemjöl och fräs redningen under omrörning i 1–2 minuter utan att den tar färg (den ska bara bubbla lätt och blekna).",
+          "Häll i ca 1 dl av mjölken och vispa kraftigt till en tjock, helt slät pasta. Tillsätt sedan resten av mjölken i 2–3 omgångar under fortsatt vispning så inga klumpar bildas.",
+          "Koka upp under omrörning, sänk sedan värmen till låg och låt såsen sjuda sakta i 7–10 minuter. Rör ofta i botten så den inte bränner fast – koktiden tar bort all rå mjölsmak.",
+          "Ta av från värmen och smaka av med salt, vitpeppar och färskriven muskotnöt. Om såsen ska vänta några minuter, lägg plastfolie dikt an mot ytan (eller stryk med en klick smör) så bildas inget skinn."
+        ]
       }
     },
     {
@@ -1743,7 +2123,29 @@
         "tool": "Kastrull + rivjärn",
         "pair": "Blomkål, torsk, pasta, varma mackor"
       },
-      "rescue": "Blev ostsåsen trådig eller grynig? Sänk värmen, vispa ner en skvätt varm mjölk och några droppar citronjuice (citronsyra hjälper ostproteiner att binda) eller mixa slät."
+      "rescue": "Blev ostsåsen trådig eller grynig? Sänk värmen, vispa ner en skvätt varm mjölk och några droppar citronjuice (citronsyra hjälper ostproteiner att binda) eller mixa slät.",
+      "recipe": {
+        "yield": "4 portioner (ca 5,5 dl)",
+        "time": "18 min",
+        "ingredients": [
+          "30 g (2 msk) smör",
+          "3 msk (ca 25–30 g) vetemjöl",
+          "5 dl standardmjölk (3 %)",
+          "100 g (ca 2 dl) vällagrad Gruyère, Comté eller Västerbottensost, finriven från bit (ej påspackad)",
+          "1 tsk dijonsenap",
+          "1 äggula (valfritt, för extra gyllene gratängyta)",
+          "0,5 tsk fint havssalt",
+          "1 krm nymalen svart- eller vitpeppar",
+          "1 krm färskriven muskotnöt"
+        ],
+        "steps": [
+          "Gör en klassisk béchamel: smält 30 g (2 msk) smör i en tjockbottnad kastrull (ca 2 liter) på medellåg värme, vispa ner 3 msk vetemjöl och fräs 1–2 minuter utan färg.",
+          "Vispa i mjölken i omgångar, koka upp och låt sjuda på låg värme i 7–8 minuter under omrörning tills såsen är tjock, blank och helt fri från mjölsmak.",
+          "Dra kastrullen helt av plattan så såsen slutar koka (ca 70–75 °C). Rör ner den finrivna osten i 2 omgångar och vispa lugnt tills den smält helt till en slät, silkeslen sås.",
+          "Rör ner dijonsenap, muskotnöt, peppar och eventuellt 1 äggula (vispa snabbt så äggulan binder utan att koagulera). Koka aldrig såsen igen efter att osten gått i.",
+          "Smaka av med salt och använd direkt till gratäng, pasta, pocherad fisk eller croque monsieur."
+        ]
+      }
     },
     {
       "id": "vitvinssas",
@@ -1763,6 +2165,27 @@
         "temp": "Sjuda 8 min",
         "tool": "Kastrull + finmaskig sil",
         "pair": "Torsk, lax, röding, musslor"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "1 msk smör till fräsning + 15 g (1 msk) kallt smör till montering",
+          "1 schalottenlök, finhackad",
+          "1,5 dl torrt, friskt vitt vin (t.ex. Sauvignon Blanc eller Pinot Grigio)",
+          "1 dl fiskfond (färdigspädd)",
+          "2 dl vispgrädde",
+          "1–2 tsk färskpressad citronsaft",
+          "0,5 tsk fint havssalt och 1 krm nymalen vitpeppar",
+          "1 msk finhackad gräslök, dill eller dragon (valfritt)"
+        ],
+        "steps": [
+          "Smält 1 msk smör i en tjockbottnad kastrull (ca 1,5 liter) på medelvärme och fräs schalottenlöken mjuk och glansig i 2–3 minuter utan att den tar färg.",
+          "Häll på det torra vita vinet och koka upp. Låt reducera utan lock på medelhög värme i 4–5 minuter tills hälften av vinet återstår.",
+          "Tillsätt fiskfond och vispgrädde. Koka upp, sänk till medellåg värme och låt sjuda i 6–8 minuter tills såsen tjocknat till en mjuk, krämig konsistens.",
+          "Sila såsen genom en finmaskig sil ner i en ren kastrull.",
+          "Ta kastrullen från värmen, vispa ner 1 msk kallt smör för extra glans och smaka av med citronsaft, salt och vitpeppar. Rör eventuellt i färska örter precis före servering."
+        ]
       }
     },
     {
@@ -1783,6 +2206,26 @@
         "temp": "Sjuda basen, dill i sist",
         "tool": "Kastrull + fint rivjärn",
         "pair": "Lax, fiskbullar, torsk, färskpotatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "12 min",
+        "ingredients": [
+          "1 knippe färsk dill (ca 30 g) – skilj stjälkarna från bladen",
+          "2 dl crème fraîche (34 %) eller vispgrädde",
+          "0,5 dl fisk- eller grönsaksbuljong",
+          "0,5 ekologisk citron, finrivet skal (bara det gula) samt 1–1,5 msk saft",
+          "0,5 tsk strösocker",
+          "0,5 tsk fint havssalt",
+          "1 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Lägg crème fraîche (eller vispgrädde), buljong och de grovt delade dillstjälkarna i en liten tjockbottnad kastrull (ca 1–1,5 liter).",
+          "Koka upp på medelvärme och låt sjuda lugnt i 5 minuter så stjälkarna ger ifrån sig djup dillarom och såsen tjocknar lätt.",
+          "Fiska upp och släng dillstjälkarna (eller sila såsen). Dra kastrullen helt av värmen.",
+          "Rör ner det finrivna citronskalet, 1 msk citronsaft, socker, salt och vitpeppar.",
+          "Vänd ner de finhackade färska dillbladen allra sist, utanför värmen, så att färgen förblir knallgrön och smaken fräsch. Smaka av med eventuellt mer citron och servera genast."
+        ]
       }
     },
     {
@@ -1803,6 +2246,28 @@
         "temp": "Rör i senap på låg värme / Kall",
         "tool": "Kastrull eller bunke + visp",
         "pair": "Fläsk, kyckling, korv (varm) · Gravad lax (kall)"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "1 msk smör",
+          "1 schalottenlök, finhackad",
+          "1 dl torrt vitt vin",
+          "0,5 dl kalv- eller kycklingfond (färdigspädd)",
+          "2 dl vispgrädde",
+          "1,5 msk slät dijonsenap",
+          "0,5–1 msk grovkornig senap (t.ex. Moutarde de Meaux)",
+          "0,5 tsk fint havssalt och 1 krm nymalen vitpeppar",
+          "1 msk finhackad färsk persilja eller dragon (valfritt)"
+        ],
+        "steps": [
+          "Smält smöret i en liten tjockbottnad kastrull (ca 1,5 liter) på medelvärme och fräs schalottenlöken mjuk i 2–3 minuter utan att den tar färg.",
+          "Häll på vitt vin och koka ner på medelhög värme i 3–4 minuter tills hälften återstår.",
+          "Tillsätt fond och vispgrädde. Koka upp, sänk till medellåg värme och låt sjuda i 5–6 minuter tills såsen tjocknar lätt.",
+          "Dra kastrullen av värmen så såsen slutar koka (hård kokning gör dijonsenap platt och besk). Vispa ner dijonsenap och grovkornig senap till en jämn, krämig sås.",
+          "Smaka av med salt, vitpeppar och eventuellt färska örter. Servera varm – eller rör ihop kall hovmästarsås på 3 msk sötstark senap, 1 msk vitvinsvinäger, 1,5 msk socker, 1 dl droppvis insvispad neutral olja och hackad dill till gravad lax."
+        ]
       }
     },
     {
@@ -1824,6 +2289,26 @@
         "temp": "Kall (gärna iskall olja)",
         "tool": "Matberedare eller stavmixer",
         "pair": "Grillad kyckling, kebab, rostad potatis, grönsaker"
+      },
+      "recipe": {
+        "yield": "ca 4 dl (6–8 portioner)",
+        "time": "12 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "60 g skalade vitlöksklyftor (ca 1 stor hel vitlök), kluvna och med den gröna grodden borttagen",
+          "1 tsk fint salt",
+          "3 dl kylskåpskall neutral rapsolja eller solrosolja",
+          "0,75 dl kylskåpskall färskpressad citronsaft (från ca 1,5–2 citroner)",
+          "2 msk iskallt vatten"
+        ],
+        "steps": [
+          "Kyl oljan och citronsaften i kylen (gärna 15 min i frysen så allt är riktigt kallt) innan du börjar. Klyv varje vitlöksklyfta på längden och pilla bort den gröna mittgrodden så smaken blir ren och mildare.",
+          "Lägg vitlöken och saltet i en smal mixerbägare (ca 600–800 ml) eller en liten matberedare. Mixa med stavmixer i 30–45 sekunder och skrapa ner väggarna med slickepott 2 gånger tills vitlöken blivit en helt slät, lätt klibbig pasta utan bitar.",
+          "Häll i 1 msk av den kalla oljan och mixa 10 sekunder tills pastan suger upp oljan och ljusnar. Upprepa med ytterligare 1 msk olja och mixa 10 sekunder – denna start skapar kärnan i emulsionen.",
+          "Fortsätt tillsätta oljan i omgångar om 2–3 msk (eller i mycket tunn stråle i matberedare) medan du mixar kontinuerligt. Så snart blandningen känns mycket tjock och seg, tillsätt 1 msk kall citronsaft och mixa slätt.",
+          "Varva resten av oljan (2–3 msk åt gången) med resterande citronsaft (1 msk åt gången) och avsluta med det iskalla vattnet. Rör stavmixern sakta upp och ner i bägaren så all olja binds jämnt – totalt tar varvningen 4–5 minuter.",
+          "Stanna när krämen är snövit, blank och lika luftigt tjock som hårt vispad grädde. Smaka av med salt, lägg i en ren burk med lock och låt mogna kallt i minst 30 minuter före servering."
+        ]
       }
     },
     {
@@ -1844,6 +2329,26 @@
         "temp": "Serveras kylskåpskall",
         "tool": "Bunke + fint rivjärn",
         "pair": "Gyros, kebab, grillat, falafel, potatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2 dl)",
+        "time": "5 min (+ 15 min vila)",
+        "ingredients": [
+          "1,5 dl grekisk eller turkisk yoghurt (10 % fett)",
+          "0,5 dl majonnäs (eller crème fraîche 34 % för lättare stil)",
+          "1–2 små vitlöksklyftor, finrivna på Microplane",
+          "1 tsk god extra jungfruolivolja",
+          "1 tsk färskpressad citronsaft",
+          "1 krm strösocker",
+          "0,5 tsk fint salt",
+          "1 krm nymald svartpeppar"
+        ],
+        "steps": [
+          "Lägg yoghurt och majonnäs i en bunke (ca 1 liter) och rör ihop med sked eller liten visp tills basen är helt slät och klumpfri.",
+          "Finriv vitlöksklyftorna direkt ner i bunken på ett fint rivjärn (undvik vitlökspress som ger skarpare, mer metallisk hetta). Rör ner olivolja, citronsaft, socker, salt och svartpeppar.",
+          "Blanda noggrant, täck bunken och ställ kallt i minst 15 minuter så att vitlöken hinner blomma ut i yoghurten.",
+          "Smaka av på nytt precis före servering – vitlökens styrka ökar i kylen. Justera vid behov med några droppar citron eller en nypa salt och servera kylskåpskall."
+        ]
       }
     },
     {
@@ -1865,6 +2370,26 @@
         "temp": "Rumstemperatur",
         "tool": "Stavmixer + smal bägare / Visp",
         "pair": "Skaldjur, pommes, bas till kalla såser"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2,5 dl)",
+        "time": "3 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "1 helt rumstempererat ägg (storlek M)",
+          "1 tsk dijonsenap",
+          "1 msk vitvinsvinäger eller färskpressad citronsaft",
+          "0,5 tsk fint salt",
+          "2 dl neutral rapsolja",
+          "1–2 msk god olivolja (valfritt, vänds ner för hand på slutet)"
+        ],
+        "steps": [
+          "Låt ägg och olja stå framme i 15–20 minuter så de håller rumstemperatur (ca 20 °C). Ta fram en smal, rak mixerbägare (ca 500–600 ml) vars botten bara är aningen bredare än stavmixerns huvud.",
+          "Knäck det hela ägget i botten av bägaren. Lägg i dijonsenap, vinäger eller citronsaft och salt. Häll till sist på hela mängden neutral rapsolja ovanpå och låt skikten lägga sig i 10 sekunder.",
+          "Sätt ner stavmixern stadigt mot bägarens botten så att ägget hamnar rakt under knivhuvudet. Starta på full effekt och håll mixern helt stilla mot botten i 10–15 sekunder tills en tjock, krämigt vit emulsion tydligt byggs upp i nedre delen.",
+          "Lyft stavmixern mycket långsamt rakt uppåt under 15–20 sekunder medan du lätt vickar på huvudet så den kvarvarande oljan på toppen dras ner i virveln. Kör inte längre än nödvändigt när allt gått ihop.",
+          "Stäng av mixern. Om du vill ha rund olivoljeton, vänd nu försiktigt ner 1–2 msk olivolja för hand med slickepott (mixa inte olivolja på hög hastighet, då blir den besk). Smaka av med salt och några droppar extra syra."
+        ]
       }
     },
     {
@@ -1885,6 +2410,28 @@
         "temp": "Kall / rumstemp vid slagning",
         "tool": "Mortel eller stavmixer",
         "pair": "Räkor, bouillabaisse, patatas bravas, grillat"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2,5 dl)",
+        "time": "5 min (+ 20 min vila)",
+        "method": "Stavmixer",
+        "ingredients": [
+          "1 helt rumstempererat ägg (storlek M)",
+          "2 vitlöksklyftor, kluvna, urkärnade från grön grodd och finrivna",
+          "1 tsk dijonsenap",
+          "1 msk färskpressad citronsaft",
+          "0,5 tsk fint salt",
+          "1,75 dl neutral rapsolja",
+          "2 msk mild, god extra jungfruolivolja",
+          "1 krm nymald vit- eller svartpeppar"
+        ],
+        "steps": [
+          "Se till att ägget och oljan är rumstempererade (ca 20 °C). Klyv vitlöksklyftorna, ta bort den gröna grodden och finriv dem på Microplane så smaken fördelas jämnt utan hårda bitar.",
+          "Ta fram en smal, rak mixerbägare (ca 500–600 ml). Lägg det hela ägget, finriven vitlök, dijonsenap, citronsaft och salt i botten. Häll den neutrala rapsoljan överst.",
+          "Sätt stavmixern helt mot botten av bägaren och starta på hög effekt. Håll helt stilla i 10–15 sekunder tills en tät, ljusgul emulsion bildas i botten, och dra sedan stavmixern långsamt uppåt under 15–20 sekunder tills all rapsolja bundits till en fast kräm.",
+          "Rör försiktigt ner den goda olivoljan och pepparn för hand med en slickepott så aiolin får fruktig medelhavskaraktär utan att olivoljan blir besk av mixerkniven.",
+          "Täck och låt aiolin vila i kyl i 20 minuter så vitlöken sätter sig. Smaka av igen med salt och eventuellt en skvätt citron före servering."
+        ]
       }
     },
     {
@@ -1905,6 +2452,28 @@
         "temp": "Kylskåpskall",
         "tool": "Skärbräda + bunke",
         "pair": "Fiskpinnar, stekt spätta, rostbiff"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "1 dl majonnäs",
+          "1 dl crème fraîche (34 %)",
+          "3 msk finhackad smörgåsgurka eller cornichons, väl avrunna",
+          "1 msk fint hackad kapris, väl avrunnen",
+          "1 tsk dijonsenap",
+          "0,5 tsk mild gul curry (valfritt, för klassisk nordisk ton)",
+          "2 msk finhackad bladpersilja (och gärna 1 msk gräslök)",
+          "1 tsk färskpressad citronsaft",
+          "0,25 tsk fint salt",
+          "1 krm nymald vitpeppar"
+        ],
+        "steps": [
+          "Lägg smörgåsgurka eller cornichons och kapris på dubbelvikt hushållspapper och tryck försiktigt ur all överflödig lag. Finhacka allt jämnt på skärbräda så att inga stora bitar sticker ut.",
+          "Rör ihop majonnäs, crème fraîche, dijonsenap och eventuell curry i en bunke (ca 1 liter) tills såsen är slät och jämnt färgad.",
+          "Vänd ner den finhackade gurkan, kaprisen, persiljan och gräslöken. Tillsätt citronsaft, salt och vitpeppar.",
+          "Ställ såsen i kylen i minst 15 minuter så smakerna gifter sig. Smaka av med extra citron eller peppar och servera kylskåpskall."
+        ]
       }
     },
     {
@@ -1925,6 +2494,28 @@
         "temp": "Kylskåpskall",
         "tool": "Bunke + sked",
         "pair": "Fish & chips, panerad torsk, krabbkakor"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "1,5 dl majonnäs",
+          "0,5 dl gräddfil eller crème fraîche",
+          "2 msk mycket finhackade cornichons, väl avrunna",
+          "1 msk mycket finhackad kapris, väl avrunnen",
+          "1 msk finhackad gräslök",
+          "1 msk finhackad färsk dill (eller bladpersilja)",
+          "0,5 tsk finrivet citronskal (endast det gula)",
+          "1–2 tsk färskpressad citronsaft",
+          "1 krm nymald svartpeppar",
+          "1 nypa fint salt"
+        ],
+        "steps": [
+          "Torka cornichons och kapris ordentligt på hushållspapper så att ingen lag späder ut såsen. Finhacka dem jämnt i små, likstora tärningar.",
+          "Lägg majonnäs och gräddfil eller crème fraîche i en bunke (ca 1 liter) och rör ihop till en tjock, jämn bas.",
+          "Vänd ner cornichons, kapris, gräslök, dill, rivet citronskal och 1 tsk citronsaft. Rör tills allt är helt fördelat.",
+          "Smaka av med svartpeppar, en försiktig nypa salt (kaprisen är redan salt) och eventuellt den sista teskeden citronsaft. Låt stå kallt i 15 minuter och servera kylskåpskall."
+        ]
       }
     },
     {
@@ -1945,6 +2536,26 @@
         "temp": "Kylskåpskall",
         "tool": "Bunke + visp",
         "pair": "Räksmörgås, avokado, skaldjurssallad"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "5 min",
+        "ingredients": [
+          "1 dl majonnäs",
+          "1 dl crème fraîche (eller 1 dl lättvispad vispgrädde för luftigare klassiker)",
+          "3 msk chilisås (t.ex. Heinz)",
+          "1 tsk färskpressad citronsaft",
+          "3–4 droppar worcestershiresås",
+          "1–2 droppar tabasco",
+          "1 krm fint salt",
+          "1 liten nypa cayennepeppar"
+        ],
+        "steps": [
+          "Vispa ihop majonnäs och crème fraîche i en bunke (ca 1 liter) tills blandningen är helt slät. (Använder du vispgrädde i stället: vispa grädden mycket löst och vänd ner den försiktigt allra sist.)",
+          "Rör ner chilisås, citronsaft, worcestershiresås och tabasco tills såsen får en jämn, blekt korallrosa färg.",
+          "Smaka av med salt och en liten nypa cayennepeppar – balansen ska vara krämig med pigg syra och mild värme, aldrig sliskigt söt.",
+          "Kyl såsen i 15–20 minuter före servering så smakerna rundas av och konsistensen sätter sig."
+        ]
       }
     },
     {
@@ -1965,6 +2576,26 @@
         "temp": "Kylskåpskall",
         "tool": "Rivjärn + ren kökshandduk",
         "pair": "Grillat, lamm, fetaost, ugnsrostad potatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "0,5 stor gurka (ca 180 g)",
+          "0,5 tsk fint salt till gurkan",
+          "2,5 dl tjock grekisk yoghurt (10 % fett)",
+          "1–2 vitlöksklyftor, finrivna",
+          "1 msk god extra jungfruolivolja",
+          "1 tsk färskpressad citronsaft eller vitvinsvinäger",
+          "1 krm nymald svartpeppar",
+          "Salt efter smak"
+        ],
+        "steps": [
+          "Dela gurkan på längden och skrapa ur det vattniga kärnhuset med en tesked. Riv gurkan grovt på rivjärn och lägg i ett durkslag eller en skål.",
+          "Strö över 0,5 tsk salt, blanda runt och låt stå i 5–10 minuter så vätskan dras ut. Lägg sedan gurkrivningen i en ren kökshandduk (eller stadigt hushållspapper) och vrid ur så hårt du kan över vasken tills gurkan känns nästan torr.",
+          "Lägg den grekiska yoghurten i en bunke (ca 1 liter). Vänd ner den urkramade gurkan, finriven vitlök, olivolja, citronsaft eller vinäger och svartpeppar.",
+          "Rör ihop jämnt, smaka av med extra salt och låt tzatzikin vila i kylen i minst 20 minuter. Servera kylskåpskall, gärna med några droppar olivolja ringlade över."
+        ]
       }
     },
     {
@@ -1985,6 +2616,26 @@
         "temp": "Serveras rumstempererad",
         "tool": "Vass kockkniv + skål",
         "pair": "Entrecôte, flankstek, grillad kyckling, rotfrukter"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2 dl)",
+        "time": "10 min (+ 15 min vila)",
+        "ingredients": [
+          "1 stort knippe färsk bladpersilja (ca 40 g blad, utan grova stjälkar)",
+          "2–3 vitlöksklyftor",
+          "0,5 röd chili (t.ex. spansk peppar), urkärnad",
+          "1 msk färsk oregano (eller 1 tsk torkad oregano)",
+          "1 dl god extra jungfruolivolja",
+          "2,5 msk rödvinsvinäger",
+          "0,75 tsk flingsalt",
+          "0,5 tsk nymald svartpeppar"
+        ],
+        "steps": [
+          "Skölj och torka bladpersiljan och oreganon helt torra. Finhacka bladen för hand med en vass kockkniv – använd inte matberedare, då blir såsen grumlig och besk.",
+          "Finhacka vitlöken och den urkärnade röda chilin mycket fint. Lägg örter, vitlök och chili i en skål (ca 5 dl).",
+          "Häll över rödvinsvinäger, flingsalt och svartpeppar och rör om så saltet löser sig i syran. Tillsätt sedan olivoljan och blanda försiktigt med sked tills allt täcks jämnt av oljan.",
+          "Låt chimichurrin stå i rumstemperatur i 15–30 minuter före servering så vitlöken och örterna smaksätter oljan. Smaka av med extra vinäger eller salt och servera rumstempererad."
+        ]
       }
     },
     {
@@ -2005,6 +2656,27 @@
         "temp": "Rumstemperatur",
         "tool": "Kniv eller mortel",
         "pair": "Rostbiff, grillad fisk, blomkål, potatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 1,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "1 stor kruka färsk bladpersilja (ca 35 g blad)",
+          "1 msk små kapris, väl avrunna",
+          "2–3 sardellfiléer i olja, avrunna",
+          "1 liten vitlöksklyfta",
+          "1 tsk dijonsenap",
+          "1,5 msk färskpressad citronsaft eller rödvinsvinäger",
+          "1 dl god extra jungfruolivolja",
+          "0,5 tsk nymald svartpeppar",
+          "Flingsalt efter behov (smaka först)"
+        ],
+        "steps": [
+          "Plocka och torka persiljebladen ordentligt. Finhacka persiljan, kaprisen, sardellfiléerna och vitlöken separat eller tillsammans på en skärbräda med en vass kniv tills allt bildar en grov, saftig örtmassa (eller stöt lätt i mortel).",
+          "Lägg den hackade blandningen i en skål (ca 5 dl). Rör ner dijonsenap, citronsaft eller vinäger och svartpeppar.",
+          "Tillsätt olivoljan lite i taget under omrörning med gaffel eller sked tills såsen får en lös, skedbar och glansig konsistens.",
+          "Smaka av innan du saltar – sardellerna och kaprisen ger rejäl sälta. Justera med lite extra citron eller en gnutta salt och servera rumstempererad."
+        ]
       }
     },
     {
@@ -2025,6 +2697,24 @@
         "temp": "Rumstemperatur",
         "tool": "Liten skål + visp (eller glasburk)",
         "pair": "Grönsallad, linser, sparris, chèvre"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 0,75 dl)",
+        "time": "3 min",
+        "ingredients": [
+          "1 msk vitvins- eller rödvinsvinäger",
+          "1 tsk dijonsenap",
+          "1 tsk mycket finhackad schalottenlök (valfritt)",
+          "0,25 tsk fint salt",
+          "1 krm nymald svartpeppar",
+          "3 msk god mild olivolja eller kallpressad rapsolja"
+        ],
+        "steps": [
+          "Lägg vinäger, dijonsenap, eventuell schalottenlök, salt och svartpeppar i en liten skål (ca 3–4 dl). Vispa med en liten ballongvisp i 10–15 sekunder tills saltet löst sig helt i vinägern (salt löser sig inte i olja).",
+          "Låt gärna schalottenlöken dra 3–5 minuter i vinägern så rå lökskärpa rundas av.",
+          "Häll i oljan i en tunn, jämn stråle samtidigt som du vispar raskt utan avbrott i ca 30 sekunder. När emulsionen tar ihop tjocknar dressingen synligt och blir lätt ogenomskinlig och krämig.",
+          "Smaka av på ett torrt salladsblad och justera balansen mellan syra och sälta. Vänd inte ner vinägretten i salladen förrän exakt vid servering."
+        ]
       }
     },
     {
@@ -2062,7 +2752,24 @@
           "alt": "Skuren och grynig sås som separerat",
           "caption": "När såsen ser grynig och oljig ut – dra genast från värmen och vispa ner i ny bas."
         }
-      ]
+      ],
+      "recipe": {
+        "yield": "1 räddad sås",
+        "time": "2 min",
+        "ingredients": [
+          "Till varm smörsås (bearnaise/hollandaise) som börjar spricka: 1–2 tsk iskallt vatten eller 1 ny rumstempererad äggula",
+          "Till kall emulsion (majonnäs/aioli) som skurit sig: 1 msk varmt vatten (ca 45 °C) eller 1 ny äggula + 0,5 tsk dijonsenap",
+          "Till lätt skuren grädd- eller skyemulsion: 1–2 msk kallt vatten eller kall grädde + 1 tsk kallt smör",
+          "Till koagulerad äggsås med synliga äggkorn: 1 finmaskig sil + 1–2 msk kall grädde eller mjölk + stavmixer"
+        ],
+        "steps": [
+          "STOPPA VÄRMEN DIREKT: Så snart en varm sås ser blankt oljig eller grynig ut, dra kastrullen från plattan omedelbart. Vispa aldrig bara hårdare på en het platta – högre värme bryter emulsionen helt.",
+          "SNABBRÄDDNING AV VARM SMÖRSÅS: Vispa kraftigt ner 1 tsk iskallt vatten direkt i kastrullen av värmen. Går den inte ihop inom 10 sekunder, lägg 1 ny äggula (eller 1 msk varmt vatten) i en ren, ljummen bunke och vispa ner den skurna såsen droppvis i början, sedan i mycket tunn stråle tills den binder och blir blank igen.",
+          "RÄDDNING AV KALL EMULSION (MAJONNÄS/AIOLI): Lägg 1 msk varmt vatten eller 1 ny äggula + 0,5 tsk dijonsenap i en ren bunke (eller smal bägare). Vispa eller mixa kraftigt medan du tillsätter den skurna såsen en tesked i taget i början; när en tjock kärna bildats kan du hälla i resten i tunn stråle.",
+          "RÄDDNING AV KOAGULERAD ÄGGSÅS (ÄGGRÖREKORN): Kyl kastrullens botten direkt i ett kallt vattenbad i 15 sekunder under vispning för att stoppa koaguleringen. Tillsätt 1–2 msk kall grädde eller mjölk, mixa slät med stavmixer i 15–20 sekunder och passera sedan såsen genom en finmaskig sil ner i en ren kastrull.",
+          "KONTROLLERA OCH SERVERA: Smaka av den räddade såsen eftersom den extra vätskan eller äggulan kan ha dämpat sälta och syra något. Värm en räddad äggsås försiktigt till högst 60–65 °C (aldrig kokning) före servering."
+        ]
+      }
     },
     {
       "id": "veloute",
@@ -2084,6 +2791,25 @@
         "temp": "Sjuda 15–20 min",
         "tool": "Tjockbottnad kastrull + visp",
         "pair": "Fågel, kalv, fisk, grönsaker, grund till avledningar"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4,5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "2 msk smör (30 g)",
+          "2 msk vetemjöl (ca 15 g)",
+          "5 dl varm, ljus kyckling-, kalv- eller fiskfond",
+          "0,5 tsk fint salt (justera efter fondens sälta)",
+          "1 krm nymald vitpeppar",
+          "0,5–1 tsk färskpressad citronsaft"
+        ],
+        "steps": [
+          "Värm fonden i en separat kastrull eller kanna så den är rykande het (ca 80–90 °C) innan du gör redningen – varm fond ger en klumpfri velouté.",
+          "Smält smöret på medellåg värme i en tjockbottnad kastrull (ca 1,5–2 liter). Vispa ner vetemjölet och fräs redningen (ljus roux) under ständig omrörning i 2 minuter tills den bubblar lätt och doftar milt nötigt utan att ta brun färg.",
+          "Vispa ner den varma fonden lite i taget – börja med ca 1 dl och vispa helt slätt innan du häller på resten i en jämn stråle. Koka upp under omrörning så såsen tjocknar.",
+          "Sänk till svag värme och låt veloutén sjuda sakta utan lock i 15 minuter. Rör regelbundet i botten så den inte bränner fast och skumma eventuellt av ytan. Efter 15 minuter är all rå mjölsmak borta och såsen täcker baksidan av en sked.",
+          "Sila gärna genom en finmaskig sil för extra len textur. Smaka av med salt, vitpeppar och några droppar citronsaft."
+        ]
       }
     },
     {
@@ -2106,6 +2832,29 @@
         "temp": "Sjuda 25–45 min",
         "tool": "Vid kastrull eller gjutjärnsgryta",
         "pair": "Pasta, köttbullar, kyckling, gratänger, pizza"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4 dl)",
+        "time": "35 min",
+        "ingredients": [
+          "3 msk god olivolja",
+          "1 medelstor gul lök, finhackad",
+          "2 vitlöksklyftor, tunt skivade",
+          "1 msk tomatpuré",
+          "1 burk (400 g) hela skalade plommontomater av god kvalitet (t.ex. San Marzano)",
+          "0,5 tsk strösocker",
+          "0,75 tsk fint salt",
+          "1 rejäl kvist färsk basilika (stjälk och blad)",
+          "1 msk smör eller 1 msk extra jungfruolivolja till avslutning",
+          "1 krm nymald svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp olivoljan på medellåg värme i en vid, tjockbottnad kastrull eller liten gjutjärnsgryta (ca 2 liter). Svetta den finhackade löken med en nypa salt i 6–8 minuter tills den är helt mjuk och genomskinlig utan att ta färg.",
+          "Tillsätt skivad vitlök och tomatpuré och fräs under omrörning i 1 minut tills tomatpurén mörknar lätt och doftar sött.",
+          "Häll i plommontomaterna och krossa dem varsamt med en träslev eller rena händer. Skölj ur burken med 0,5 dl vatten och häll med. Tillsätt socker, salt och basilikakvisten.",
+          "Koka upp, sänk genast till låg värme och låt såsen sjuda mycket lugnt utan lock i 25–30 minuter. Rör då och då tills såsen tjocknat, tappat sin vattniga kant och oljan börjar glänsa svagt på ytan.",
+          "Plocka ur basilikakvisten. Dra kastrullen från värmen, rör ner 1 msk smör eller god olivolja för rundhet och glans och smaka av med salt och nymald svartpeppar."
+        ]
       }
     },
     {
@@ -2128,6 +2877,33 @@
         "temp": "Sjuda 45–60 min (hemma)",
         "tool": "Tjockbottnad gryta + finmaskig sil",
         "pair": "Entrecôte, oxfilé, kalv, vilt, bas för bordelaise & chasseur"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 4 dl)",
+        "time": "70 min",
+        "ingredients": [
+          "2 msk smör (30 g)",
+          "1 gul lök, grovhackad",
+          "1 medelstor morot, skalad och tärnad",
+          "1 stjälk blekselleri, skivad",
+          "2 msk tomatpuré",
+          "2 msk vetemjöl",
+          "8 dl god mörk kalv- eller oxfond",
+          "1 dl torrt rödvin",
+          "2 kvistar färsk timjan",
+          "1 lagerblad",
+          "5 hela svartpepparkorn",
+          "1 msk kallt smör till blankning",
+          "Salt och nymald svartpeppar efter smak"
+        ],
+        "steps": [
+          "Smält 2 msk smör på medelhög värme i en tjockbottnad gryta (ca 2,5–3 liter). Bryn lök, morot och selleri i 8–10 minuter under omrörning tills grönsakerna fått djup gyllenbrun färg utan att brännas svarta.",
+          "Sänk till medelvärme, rör ner tomatpurén och fräs i 2 minuter tills den karamelliseras och blir tegelröd. Pudra över vetemjölet och bryn ytterligare 2 minuter under ständig omrörning till en nötbrun roux.",
+          "Häll på rödvinet och skrapa loss alla smakämnen från grytans botten med en träslev. Koka ner vinet till hälften (ca 2 minuter).",
+          "Vispa gradvis i den mörka fonden så att inga klumpar bildas. Lägg i timjan, lagerblad och svartpepparkorn och låt koka upp.",
+          "Sänk värmen och låt såsen sjuda lugnt utan lock i 45–60 minuter tills volymen halverats till ca 4 dl och konsistensen blivit blank och lätt sirapsliknande. Skumma av ytan då och då.",
+          "Sila såsen genom en finmaskig sil ner i en ren liten kastrull och pressa försiktigt ur smaken ur grönsakerna. Dra av värmen, vispa ner 1 msk kallt smör i tärningar för spegelblank yta och smaka av med salt och peppar."
+        ]
       }
     },
     {
@@ -2149,6 +2925,28 @@
         "temp": "Sjuda 20 min totalt",
         "tool": "Kastrull + visp + fin sil",
         "pair": "Pocherad eller stekt kyckling, pärlhöna, kalv, sparris"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4 dl)",
+        "time": "25 min",
+        "ingredients": [
+          "1,5 msk smör (22 g) till redning",
+          "1,5 msk vetemjöl (ca 12 g)",
+          "3,5 dl varm, ljus kycklingfond",
+          "1,5 dl vispgrädde",
+          "0,5 dl spad från smörstekta champinjoner (valfritt, men ger klassiskt djup)",
+          "1 msk kallt smör i tärningar till blankning",
+          "1 tsk färskpressad citronsaft",
+          "0,5 tsk fint salt (justera efter fonden)",
+          "1 krm nymald vitpeppar"
+        ],
+        "steps": [
+          "Smält 1,5 msk smör på medellåg värme i en tjockbottnad kastrull (ca 1,5–2 liter). Vispa ner vetemjölet och fräs 2 minuter utan att redningen tar färg.",
+          "Vispa gradvis i den varma kycklingfonden till en helt slät velouté. Sjud på svag värme i 15 minuter under regelbunden omrörning tills all mjölsmak försvunnit.",
+          "Tillsätt vispgrädden och eventuellt champinjonspad. Låt såsen sjuda utan lock i 5–8 minuter tills den reducerats lätt och täcker baksidan av en sked med elfenbensvit glans.",
+          "Sila såsen genom en finmaskig sil ner i en ren kastrull om du vill ha helt sammetslen restaurangfinish.",
+          "Dra kastrullen från värmen och vispa ner 1 msk kallt smör tills det smält in. Smaka av med salt, vitpeppar (aldrig svartpeppar) och citronsaft precis före servering."
+        ]
       }
     },
     {
@@ -2170,6 +2968,28 @@
         "temp": "Sjuda 10 min, senap av värmen",
         "tool": "Sauteuse eller tjockbottnad kastrull",
         "pair": "Fläskkotlett, fläskfilé, grillad korv, kycklinglår"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "25 min",
+        "ingredients": [
+          "1,5 msk smör (22 g) till stekning",
+          "1 medelstor gul lök, mycket finhackad",
+          "1,5 dl torrt vitt vin",
+          "2,5 dl mörk kalv- eller oxfond",
+          "1 tsk majsstärkelse (Maizena) utrörd i 1 msk kallt vatten",
+          "1,5 msk dijonsenap",
+          "1 msk kallt smör i tärningar",
+          "1 nypa strösocker (ca 1 krm)",
+          "Salt och nymald svartpeppar efter smak"
+        ],
+        "steps": [
+          "Smält 1,5 msk smör på medellåg värme i en sauteuse eller tjockbottnad kastrull (ca 1,5–2 liter). Stek den finhackade löken långsamt i 8 minuter under omrörning tills den är helt mjuk och bara lätt gyllene.",
+          "Häll på det torra vita vinet, höj till medelhög värme och koka ner tills nästan hälften återstår (ca 3–4 minuter) så vinets råa alkohol försvinner.",
+          "Tillsätt den mörka fonden och låt sjuda på medellåg värme i 8–10 minuter tills smakerna koncentrerats. Vispa ner den utrörda majsstärkelsen och låt koka upp 1 minut så såsen får lätt, blank simmighet.",
+          "Dra kastrullen helt från värmen – såsen får absolut inte koka efter detta steg. Vispa ner dijonsenapen, det kalla smöret och en nypa socker tills såsen är slät och glansig.",
+          "Smaka av med salt och nymald svartpeppar och servera direkt medan senapsaromen är frisk och livlig."
+        ]
       }
     },
     {
@@ -2191,6 +3011,31 @@
         "temp": "Hög värme till svamp, sjuda 10 min",
         "tool": "Traktörpanna eller sauteuse",
         "pair": "Kyckling, anka, kalv, rådjur, fläskkotlett"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3,5 dl)",
+        "time": "25 min",
+        "ingredients": [
+          "150 g skogschampinjoner (eller blandad skogssvamp), tunt skivade",
+          "1 msk smör + 1 msk neutral olja till stekning",
+          "2 schalottenlökar, finhackade",
+          "1 tsk tomatpuré",
+          "1,5 dl torrt vitt vin",
+          "1 msk cognac eller brandy (valfritt)",
+          "2,5 dl mörk kalv- eller oxfond",
+          "1 tsk majsstärkelse (Maizena) utrörd i 1 msk kallt vatten (vid behov)",
+          "1 msk kallt smör i tärningar",
+          "1 msk finhackad färsk dragon",
+          "1 msk finhackad bladpersilja",
+          "Salt och nymald svartpeppar efter smak"
+        ],
+        "steps": [
+          "Hetta upp 1 msk smör och 1 msk olja på hög värme i en vid traktörpanna eller sauteuse (ca 24–26 cm). Stek svampen i ett jämnt lager i 4–5 minuter tills vätskan kokat bort och skivorna blivit ordentligt gyllenbruna.",
+          "Sänk till medellåg värme, lägg i finhackad schalottenlök och tomatpuré och fräs under omrörning i 2 minuter tills löken mjuknat utan att brännas.",
+          "Häll i vitt vin och eventuell cognac och skrapa loss stekytan från botten. Koka på medelhög värme i 3–4 minuter tills vätskan reducerats till hälften.",
+          "Tillsätt den mörka fonden och låt sjuda utan lock i 10 minuter tills såsen smakmässigt dragit ihop sig. Önskas lite tjockare konsistens, vispa i majsstärkelse utrörd i kallt vatten och sjud 1 minut.",
+          "Dra pannan från värmen och vispa ner 1 msk kallt smör tills såsen blankas. Vänd ner finhackad dragon och bladpersilja, smaka av med salt och peppar och servera genast."
+        ]
       }
     },
     {
@@ -2212,6 +3057,27 @@
         "temp": "Svetta låg värme 25–30 min",
         "tool": "Tjockbottnad gryta med lock + stavmixer",
         "pair": "Lamm, kalv, rostad kyckling, pocherade ägg, blomkål"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4 dl)",
+        "time": "35 min",
+        "ingredients": [
+          "3 stora gula lökar (ca 450 g), skalade och tunt skivade",
+          "2 msk smör (30 g)",
+          "0,5 tsk fint salt (till löken)",
+          "2,5 dl färdig, ljummen béchamel",
+          "0,5 dl vispgrädde",
+          "1 krm nymald vitpeppar",
+          "1 liten nypa nyriven muskotnöt",
+          "Extra salt efter smak"
+        ],
+        "steps": [
+          "Smält smöret på mycket låg värme i en tjockbottnad gryta med tättslutande lock (ca 2–2,5 liter). Lägg i den tunt skivade löken och 0,5 tsk salt och vänd runt så all lök täcks av smör.",
+          "Lägg på locket och låt löken svettas mycket långsamt i 25 minuter. Rör om var 5:e minut och kontrollera värmen – löken ska bli helt mjuk, söt och smältande utan minsta antydan till bryning.",
+          "Häll i den färdiga béchamelen och vispgrädden. Låt alltsammans sjuda sakta utan lock i 5 minuter under omrörning så smakerna förenas.",
+          "Mixa såsen helt slät med stavmixer direkt i grytan (eller i blender) i 30–45 sekunder. Passera den gärna genom en finmaskig sil för äkta, sammetslen restaurangkänsla.",
+          "Smaka av med vitpeppar, en gnutta riven muskot och eventuellt mer salt. Servera varm till lamm, fågel, kalv eller grönsaker."
+        ]
       }
     },
     {
@@ -2234,6 +3100,28 @@
         "temp": "Kall / rumstempererad",
         "tool": "Skål + gaffel & visp",
         "pair": "Grön sparris, kokt fisk, kalv, kall rostbiff, pocherad kyckling"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "18 min",
+        "ingredients": [
+          "2 ägg (storlek M)",
+          "1 msk dijonsenap",
+          "1,5 msk vitvins- eller rödvinsvinäger",
+          "1,5 dl neutral rapsolja eller mycket mild olivolja",
+          "1 msk hackad kapris, väl avrunnen",
+          "2 msk finhackade cornichons, väl avrunna",
+          "3 msk finhackade färska örter (blandning av bladpersilja, gräslök och dragon)",
+          "0,5 tsk fint salt",
+          "1 krm nymald svart- eller vitpeppar"
+        ],
+        "steps": [
+          "Lägg äggen försiktigt i kokande vatten och koka i exakt 9 minuter (så gulan blir fast utan grågrön svavelring). Kyl äggen omedelbart i iskallt vatten i 5 minuter och skala dem.",
+          "Dela äggen och lyft ut gulorna i en medelstor skål (ca 1 liter). Finhacka eller fint strimla de kokta äggvitorna separat och ställ åt sidan.",
+          "Mosa de kokta äggulorna noggrant med baksidan av en gaffel tillsammans med dijonsenap, vinäger, salt och peppar tills du har en slät, tjock pasta.",
+          "Byt till visp och tillsätt oljan mycket långsamt – droppvis de första 2 matskedarna, därefter i tunn stråle under stadig vispning – tills såsen bildar en rustikt krämig, blank emulsion.",
+          "Vänd försiktigt ner den hackade äggvitan, avrunnen kapris, cornichons och de färska örterna. Smaka av med salt, peppar och eventuellt några droppar extra vinäger. Servera kall eller lätt rumstempererad."
+        ]
       }
     },
     {
@@ -2255,6 +3143,26 @@
         "temp": "Ljummen (max 55–60 °C)",
         "tool": "Liten kastrull + vass kniv",
         "pair": "Stekt vit fisk, lax, pilgrimsmussla, grillad kyckling, sommargrönsaker"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "2 stora, mogna tomater (ca 220 g)",
+          "1 dl riktigt god extra jungfruolivolja",
+          "1 vitlöksklyfta, mycket tunt skivad",
+          "0,5 tsk hela korianderfrön, lätt rostade och grovkrossade",
+          "0,5 ekologisk citron, finrivet skal och 1–1,5 msk pressad saft",
+          "1 generös näve färsk basilika (ca 0,5 dl), fint strimlad",
+          "0,5 tsk flingsalt",
+          "1 krm nymald svartpeppar"
+        ],
+        "steps": [
+          "Skär ett litet kryss i botten på tomaterna, lägg dem i kokande vatten i 15–20 sekunder och för direkt över till kallt vatten. Dra av skalet, dela i klyftor, skrapa ur kärnhuset och skär tomatköttet i prydliga små tärningar (concassé, ca 5 mm).",
+          "Lägg olivolja, tunt skivad vitlök och krossade korianderfrön i en liten kastrull (ca 0,5–1 liter). Värm mycket försiktigt på lägsta effekt i 3–4 minuter tills oljan precis blir ljummen (50–60 °C – du ska lätt kunna doppa ett rent finger utan att bränna dig).",
+          "Dra kastrullen från värmen så oljan aldrig kokar. Vänd ner tomattärningarna, rivet citronskal och 1 msk citronsaft och låt stå och dra i 2 minuter så aromerna förenas.",
+          "Precis före servering: vänd ner den strimlade basilikan (så den förblir klargrön), flingsalt och nymald svartpeppar. Skeda den ljumma såsen direkt över stekt fisk, skaldjur eller grönsaker."
+        ]
       }
     },
     {
@@ -2276,6 +3184,27 @@
         "temp": "Kall / rumstempererad",
         "tool": "Skål + liten visp",
         "pair": "Kokt eller grillad fisk, krabba, sparris, lamm, kokt kött"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 1,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "1 liten schalottenlök, mycket finhackad",
+          "3 msk vitvinsvinäger",
+          "1 msk dijonsenap",
+          "0,75 dl god neutral rapsolja eller mild olivolja",
+          "2 msk hackad kapris, väl avrunnen",
+          "2 msk finhackade cornichons, väl avrunna",
+          "0,5 dl finhackade färska örter (bladpersilja, gräslök, dragon och gärna körvel)",
+          "0,25 tsk fint salt",
+          "1 krm nymald vitpeppar"
+        ],
+        "steps": [
+          "Lägg den finhackade schalottenlöken, vitvinsvinägern, dijonsenapen och saltet i en skål (ca 5 dl). Vispa ihop och låt stå i 5 minuter så den råa lökskärpan mjuknar i syran.",
+          "Vispa ner oljan i en tunn, jämn stråle i ca 30 sekunder tills dressingen emulgerar och tjocknar lätt.",
+          "Vänd ner avrunnen kapris och finhackade cornichons samt vitpeppar.",
+          "Rör ner de nyhackade färska örterna så nära servering som möjligt (syran gör örter olivbruna om de ligger i timmar). Smaka av balansen och servera rumstempererad."
+        ]
       }
     },
     {
@@ -2298,6 +3227,25 @@
         "temp": "Hålls vid 65–75 °C (max 82 °C)",
         "tool": "Tjockbottnad kastrull + ballongvisp",
         "pair": "Hummer, torskrygg, pilgrimsmussla, sparris, färskpotatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "2 msk vatten",
+          "150 g kallt, osaltat eller normalsaltat smör, skuret i ca 2 cm kuber",
+          "1 nypa flingsalt (smaka av om du använder saltat smör)",
+          "1 tsk färskpressad citronsaft (valfritt)",
+          "1 msk finhackad gräslök eller körvel (valfritt)"
+        ],
+        "steps": [
+          "Ställ fram en liten, tjockbottnad kastrull (ca 1 liter) och en ballongvisp. Ha det kalla, tärnade smöret redo bredvid spisen.",
+          "Häll 2 msk vatten i kastrullen och koka upp på medelhög värme tills det bubblar ordentligt. Sänk direkt till allra lägsta värme.",
+          "Lägg i 2 kuber kallt smör och vispa kraftigt i cirklar tills smöret nästan helt smält in i vattnet och vätskan blivit mjölkig.",
+          "Tillsätt resten av smörkuberna, 1–2 kuber i taget, under ständig och stadig vispning. Låt varje klick smälta in nästan helt innan nästa går i. Håll temperaturen runt 65–75 °C (aldrig över 82 °C) – dra kastrullen från plattan i 10–15 sekunder om det känns för varmt eller börjar ryka.",
+          "När allt smör är inarbetat har du en tjock, blank och lätt gulvit smöremulsion som nappar baksidan av en sked.",
+          "Dra kastrullen helt från värmen och smaka av med flingsalt och eventuellt citronsaft och färska örter. Servera direkt eller håll varm vid 65–70 °C i vattenbad."
+        ]
       }
     },
     {
@@ -2320,6 +3268,23 @@
         "temp": "Karamell ca 165–175 °C, sjuda 2–3 min",
         "tool": "Ljus stålkastrull (så du ser färgen)",
         "pair": "Ankbröst, vilt, fläsksida, lever, rostad rotselleri"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 0,75 dl bas till 2–3 dl sky)",
+        "time": "10 min",
+        "ingredients": [
+          "3 msk strösocker",
+          "1 msk vatten",
+          "3–4 msk rödvins-, hallon- eller äppelcidervinäger"
+        ],
+        "steps": [
+          "Välj en liten kastrull (ca 1 liter) med ljus botten av rostfritt stål så att du tydligt ser färgen på karamellen.",
+          "Häll strösocker och vatten i kastrullen och sätt på medelhög värme. Rör inte med sked – snurra bara kastrullen försiktigt i handtaget om sockret smälter ojämnt.",
+          "Låt sockret koka i 3–4 minuter tills allt vatten avdunstat och karamellen får en djupt gyllene bärnstensfärg (ca 165–175 °C) med en lätt nötig doft. Vakta noga sista halvminuten så den inte blir svart och besk.",
+          "Dra kastrullen helt från plattan och luta ansiktet bort. Häll försiktigt i vinägern – det kommer att fräsa kraftigt och avge mycket het ånga, och karamellen stelnar tillfälligt i klumpar.",
+          "Sätt tillbaka kastrullen på låg värme och rör lugnt med träslev eller värmetålig slickepott i 2–3 minuter tills all karamell smält ut helt till en blank, mörk, lätt sirapslik vätska.",
+          "Använd gastriquen direkt som sötsyrlig smakbas genom att slå på 2–3 dl varm ank-, kyckling- eller viltsky i samma kastrull och låta sjuda ihop 3–5 minuter."
+        ]
       }
     },
     {
@@ -2341,6 +3306,32 @@
         "temp": "Sjuda lätt 10 min, montera av värmen",
         "tool": "Vid traktörpanna eller gryta",
         "pair": "Torskrygg, piggvar, blåmusslor, havskräfta, hummer"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4,5 dl)",
+        "time": "25 min",
+        "ingredients": [
+          "1 schalottenlök, skalad och fint strimlad",
+          "0,5 liten fänkål, tunt strimlad",
+          "0,5 morot, skalad och skuren i tunna tändsticksstavar (julienne)",
+          "0,5 dl fint strimlad purjolök (bara det vita och ljusgröna)",
+          "1 msk + 2 msk smör (de 2 sista msk ska vara kylskåpskalla och tärnade)",
+          "1,5 dl torrt vitt vin",
+          "3 dl mild, osaltad fisk- eller skaldjursfond",
+          "1 lagerblad",
+          "5 hela vitpepparkorn",
+          "1–2 tsk färskpressad citronsaft",
+          "2 msk finhackad färsk dill eller körvel",
+          "Salt efter smak (tillsätts sist)"
+        ],
+        "steps": [
+          "Smält 1 msk smör på medellåg värme i en vid traktörpanna eller låg gryta (ca 24–26 cm i diameter).",
+          "Lägg i schalottenlök, fänkål, morot och purjolök. Svetta grönsakerna mjuka och glansiga i 4–5 minuter under omrörning utan att de tar färg.",
+          "Häll på vitt vin, fisk- eller skaldjursfond, lagerblad och vitpepparkorn. Koka upp, sänk värmen och låt sjuda lugnt under lock på glänt i 10 minuter så att grönsakerna blir knappt mjuka och smakerna gifter sig.",
+          "Om du pocherar fisk eller skaldjur i nagen: lägg ner t.ex. 4 bitar torskrygg (eller skalade räkor) i det sjudande spadet, sänk till lägsta värme och låt dra under lock 4–6 minuter tills fisken precis faller i skivor (ca 52 °C). Lyft upp fisken och håll den varm.",
+          "Plocka ur lagerbladet och pepparkornen (eller sila om du vill ha en helt slät sås utan grönsaker). Koka upp spadet snabbt på medelhög värme i 1–2 minuter och dra sedan pannan helt från värmen.",
+          "Vispa ner de 2 msk kallt, tärnat smör i omgångar tills nagen blir lätt simmig och spegelblank. Rör i citronsaft och färsk dill, smaka av försiktigt med salt och skeda rikligt över fisken i förvärmda djupa tallrikar."
+        ]
       }
     },
     {
@@ -2362,6 +3353,29 @@
         "temp": "Sjuda 10 min, pepparrot av värmen",
         "tool": "Kastrull + visp + fint rivjärn",
         "pair": "Kokt oxbringa, rimmad oxtunga, kalvkött, pocherad torsk"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4,5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "2 msk smör",
+          "2 msk vetemjöl",
+          "3 dl varm kött- eller fiskbuljong (gärna silat kokspad)",
+          "1,5 dl vispgrädde",
+          "0,5 tsk strösocker",
+          "1 tsk färskpressad citronsaft eller vitvinsvinäger",
+          "0,5–1 tsk salt (beroende på buljongens sälta)",
+          "1 krm nymalen vitpeppar",
+          "2–3 msk finriven färsk pepparrot, plus extra till servering"
+        ],
+        "steps": [
+          "Värm buljongen i en separat liten kastrull eller i mikron så att den är rykande varm, och riv den färska pepparroten fint på ett rivjärn (täck med plastfolie tills den ska i så den behåller stinget).",
+          "Smält 2 msk smör i en tjockbottnad kastrull (ca 2 liter) på medellåg värme. Vispa ner 2 msk vetemjöl och låt bottenredningen fräsa försiktigt i 1 minut under omrörning utan att den tar färg.",
+          "Vispa ner den varma buljongen lite i taget – börja med ca 0,5 dl och vispa helt klumpfritt innan du häller i resten i en jämn stråle.",
+          "Tillsätt vispgrädden och koka upp under omrörning. Sänk till låg värme och låt såsen småsjuda i 8–10 minuter, vispa då och då i botten, tills mjölsmaken är helt borta och såsen täcker baksidan av en sked.",
+          "Smaka av med socker, citronsaft eller vitvinsvinäger, salt och vitpeppar. Syran och den lilla sötman ska runda av grädden utan att ta över.",
+          "Dra kastrullen helt från värmen och låt såsen svalna 1 minut så den slutar bubbla. Rör ner 2–3 msk finriven färsk pepparrot precis före servering och koka aldrig såsen igen. Toppa gärna med extra nyriven pepparrot vid bordet."
+        ]
       }
     },
     {
@@ -2383,6 +3397,30 @@
         "temp": "Sjuda 10 min, max 80 °C efter äggula",
         "tool": "Kastrull + visp",
         "pair": "Dillkött på kalv eller lamm, kokt kyckling, kokt potatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "2 msk smör",
+          "2 msk vetemjöl",
+          "4 dl silat, varmt kokspad från köttet (eller mild kalv-/kycklingbuljong)",
+          "1 dl vispgrädde",
+          "1–1,5 msk ättiksprit (12 %)",
+          "1–1,5 msk strösocker",
+          "0,5–1 tsk salt",
+          "1 krm nymalen vitpeppar",
+          "1 äggula (valfritt, för extra fyllighet)",
+          "1 dl finhackad färsk dill"
+        ],
+        "steps": [
+          "Se till att kokspadet är varmt och silat. Finhacka den färska dillen och ställ åt sidan.",
+          "Smält 2 msk smör på medellåg värme i en tjockbottnad kastrull (ca 2 liter). Vispa ner 2 msk vetemjöl och fräs försiktigt 1 minut utan att det tar färg.",
+          "Vispa gradvis ner det varma kokspadet, lite i taget i början för en helt slät sås, och tillsätt sedan vispgrädden.",
+          "Koka upp under vispning, sänk värmen och låt såsen sjuda lugnt i 8–10 minuter tills den tjocknat lätt och tappat all mjölsmak. Rör i botten med jämna mellanrum.",
+          "Börja med 1 msk ättiksprit (12 %) och 1 msk strösocker, rör om och smaka av. Justera med mer ättika, socker, salt och vitpeppar tills den klassiska, tydligt sötsyrliga dillköttssmaken sitter – var inte för blyg med syran.",
+          "Dra kastrullen från värmen (låt temperaturen sjunka under 80 °C). Om du använder äggula: vispa ut den i en liten skål med 2 msk av den varma såsen och vispa sedan ner blandningen i kastrullen – låt inte såsen koka efter detta. Vänd ner all finhackad dill precis före servering."
+        ]
       }
     },
     {
@@ -2404,6 +3442,30 @@
         "temp": "Kall",
         "tool": "Skål + sil + hushållspapper",
         "pair": "Smörstekt toast, bakad potatis, ugnsbakad lax, torsk, sallad"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3,5 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "250 g handskalade räkor (avrunnen vikt)",
+          "0,75 dl god majonnäs",
+          "0,5 dl crème fraîche (34 %)",
+          "2 msk finhackad färsk dill",
+          "1 msk mycket finhackad rödlök eller färsk gräslök",
+          "1 tsk färskriven pepparrot",
+          "0,5 tsk finrivet citronskal (ekologisk citron)",
+          "1–2 tsk färskpressad citronsaft",
+          "1 krm salt",
+          "0,5 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Häll av räkorna i en finmaskig sil och låt dem rinna av 5 minuter. Lägg dem på dubbelt hushållspapper och tryck försiktigt torra – blöta räkor gör röran rinnig.",
+          "Grovhacka räkorna lätt med en vass kniv (spara gärna några hela räkor till garnering) så att bitarna fortfarande har tuggmotstånd.",
+          "Rör ihop majonnäs, crème fraîche, finhackad dill, rödlök eller gräslök, färskriven pepparrot, citronskal och 1 tsk citronsaft i en mellanstor bunke tills blandningen är jämn.",
+          "Vänd försiktigt ner de hackade räkorna med en slickepott så att allt täcks jämnt utan att räkorna mosas.",
+          "Smaka av med salt, vitpeppar och eventuellt några droppar extra citronsaft. Täck och låt gärna stå kallt 15–30 minuter före servering så smakerna sätter sig.",
+          "Tips för Skagensås: vill du servera den som en kall, rinnigare sås till ugnsbakad fisk eller bakad potatis, rör bara ner 2–3 msk extra crème fraîche eller gräddfil."
+        ]
       }
     },
     {
@@ -2425,6 +3487,32 @@
         "temp": "Sjuda 10–15 min",
         "tool": "Kastrull + mortel + fin sil",
         "pair": "Ren, älg, rådjur, hjort, viltfärsbiffar, ankbröst"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl sky / 4 dl gräddig enbärssås)",
+        "time": "25 min",
+        "ingredients": [
+          "1 schalottenlök, skalad och finhackad",
+          "8 torkade enbär, grovt mortlade",
+          "1 kvist färsk timjan",
+          "1 msk + 1,5 msk smör (de sista 1,5 msk kylskåpskalla i kuber)",
+          "1 dl torrt rödvin eller ofiltrerad äppelmust",
+          "1 msk gin (valfritt, för extra enbärsdoft)",
+          "2,5 dl mörk vilt- eller oxfond (utspädd enligt anvisning eller hemgjord)",
+          "1,5 msk rårörda lingon eller lingonsylt",
+          "1 tsk japansk soja (eller 1 tsk messmör vid gräddvariant)",
+          "Salt och nymalen svartpeppar",
+          "Till gräddig enbärssås (valfritt): 1,5 dl vispgrädde",
+          "Till garnering (valfritt): 2 msk hela, tinade lingon"
+        ],
+        "steps": [
+          "Mortla enbären grovt så att skalen spricker och de aromatiska oljorna frigörs.",
+          "Smält 1 msk smör på medelvärme i en tjockbottnad kastrull (ca 1,5–2 liter). Fräs schalottenlök, mortlade enbär och timjan i 2–3 minuter tills löken är mjuk och det doftar kryddigt av skog utan att löken bränns.",
+          "Häll på rödvin (eller äppelmust) och eventuellt gin. Koka upp och låt reducera på medelhög värme i 4–5 minuter tills ungefär hälften av vätskan återstår.",
+          "Tillsätt vilt- eller oxfond och lingonsylt. Sjud utan lock på medellåg värme i 10 minuter tills skyn koncentrerats något. Sila såsen genom en finmaskig sil ner i en ren, liten kastrull och pressa ur smakerna med baksidan av en sked.",
+          "För klassisk lingonsky: koka upp skyn hastigt, dra kastrullen från värmen och vispa ner 1,5 msk kallt, tärnat smör lite i taget tills skyn blir blank och lätt simmig. Smaka av med soja, salt och svartpeppar och vänd ner några hela lingon.",
+          "För gräddig enbärssås: hoppa över det kalla smöret, tillsätt istället 1,5 dl vispgrädde i den silade skyn och låt sjuda 5 minuter tills såsen tjocknat lätt. Runda av med 1 tsk soja eller messmör, salt och svartpeppar."
+        ]
       }
     },
     {
@@ -2446,6 +3534,30 @@
         "temp": "Fräs kryddor kort, sjuda 10 min",
         "tool": "Kastrull + visp (ev. stavmixer)",
         "pair": "Stekt kyckling, fläskfilé, räkor, ugnsbakad fisk, jasminris"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4 dl)",
+        "time": "20 min",
+        "method": "Stavmixer (valfritt)",
+        "ingredients": [
+          "1 gul lök, skalad och finhackad",
+          "0,5 syrligt äpple (t.ex. Granny Smith), skalat och fint tärnat",
+          "1,5 msk smör eller neutral rapsolja",
+          "2 tsk god gul curry (t.ex. Madras eller mild curry)",
+          "1,5 msk söt-kryddig mango chutney (eller 1 dl mixad färsk/tinad mango)",
+          "2 dl kyckling- eller grönsaksbuljong",
+          "1,5 dl vispgrädde (eller krämig kokosmjölk)",
+          "1–2 tsk färskpressad limejuice",
+          "0,5–1 tsk salt och 1 krm nymalen svartpeppar"
+        ],
+        "steps": [
+          "Smält 1,5 msk smör på medellåg värme i en kastrull (ca 2 liter). Lägg i finhackad gul lök och tärnat äpple och fräs mjukt och glansigt i 4–5 minuter utan att det tar färg.",
+          "Strö över curryn och fräs under ständig omrörning i ca 45 sekunder tills kryddorna blommar ut och doftar varmt och aromatiskt (passa så de inte bränns vid).",
+          "Rör ner mango chutney (eller mixad mango) och låt fräsa med 30 sekunder. Slå sedan på kycklingbuljong och vispgrädde (eller kokosmjölk).",
+          "Koka upp under omrörning, sänk till låg värme och låt såsen småsjuda utan lock i 10 minuter tills den tjocknat lätt och rundats av i smaken.",
+          "Mixa såsen helt slät med stavmixer om du vill ha en sammetslen restaurangtextur, eller låt den vara rustik med små bitar.",
+          "Smaka av med färskpressad limejuice, salt och svartpeppar – syran från limen är det som lyfter sötman i mangon och gör såsen frisk."
+        ]
       }
     },
     {
@@ -2468,6 +3580,27 @@
         "temp": "Smält på lägsta värme (max 70 °C)",
         "tool": "Kastrull + visp eller stavmixer",
         "pair": "Smashburgare, mac & cheese, nachos, pommes, rostad broccoli"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl)",
+        "time": "12 min",
+        "ingredients": [
+          "200 g vällagrad cheddarost, grovriven direkt från block",
+          "1 msk majsstärkelse (Maizena)",
+          "1,5 dl osötad kondenserad mjölk (eller 1 dl standardmjölk + 0,5 dl vispgrädde)",
+          "0,5 tsk dijonsenap",
+          "1 nypa cayennepeppar",
+          "1–2 tsk spad från inlagd jalapeño eller några droppar het chilisås (valfritt)",
+          "Salt efter smak"
+        ],
+        "steps": [
+          "Riv cheddarosten grovt från ett helt block (undvik färdigriven påsost som innehåller klumpförebyggande medel och blir grynig).",
+          "Lägg den rivna osten i en bunke, strö över 1 msk majsstärkelse och blanda runt ordentligt med händerna eller en gaffel så att varje oststrimla är tunt pudrad.",
+          "Häll den kondenserade mjölken i en liten, tjockbottnad kastrull (ca 1,5 liter) och värm på medelvärme tills den precis börjar sjuda runt kanterna (ca 80 °C). Sänk direkt till allra lägsta värme.",
+          "Tillsätt ostblandningen en näve i taget under lugn, stadig vispning. Låt varje omgång smälta in helt innan du lägger i nästa. Håll temperaturen under 70 °C och låt aldrig såsen koka, då spricker ostproteinet och blir grynigt.",
+          "När all ost smält till en spegelblank, seg-krämig sås (ca 3–4 minuter), dra kastrullen från värmen och vispa ner dijonsenap, cayennepeppar och eventuellt jalapeñospad.",
+          "Smaka av med salt och servera direkt. Blir såsen för tjock när den svalnar, vispa bara ner 1–2 msk varm mjölk på mycket låg värme."
+        ]
       }
     },
     {
@@ -2489,6 +3622,33 @@
         "temp": "Sjuda 15–20 min",
         "tool": "Tjockbottnad kastrull + stavmixer",
         "pair": "Revbensspjäll, pulled pork, grillad kyckling, burgare, grillad spetskål"
+      },
+      "recipe": {
+        "yield": "ca 3,5 dl",
+        "time": "30 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "1 schalottenlök, finhackad",
+          "2 vitlöksklyftor, finrivna",
+          "1 msk neutral rapsolja",
+          "1 tsk rökt paprikapulver",
+          "0,5 tsk chiliflakes",
+          "2 dl finkrossade tomater eller god tomatketchup",
+          "0,5 dl äppelcidervinäger",
+          "0,5 dl mörkt farinsocker eller muscovadosocker",
+          "2 msk Worcestersås",
+          "1 msk dijonsenap",
+          "2 msk starkt bryggkaffe eller bourbon (valfritt)",
+          "0,5 tsk salt och 2 krm nymalen svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp 1 msk olja på medellåg värme i en tjockbottnad kastrull (ca 2 liter). Fräs schalottenlöken mjuk i 3–4 minuter utan att den bränns.",
+          "Tillsätt riven vitlök, rökt paprikapulver och chiliflakes och fräs ytterligare 30–45 sekunder under omrörning tills kryddorna doftar rökigt.",
+          "Rör ner krossade tomater (eller ketchup), äppelcidervinäger, farinsocker, Worcestersås, dijonsenap och eventuellt kaffe eller bourbon.",
+          "Koka upp under omrörning, sänk sedan till låg värme och låt såsen sjuda utan lock i 15–20 minuter. Rör regelbundet i botten (sockret gör att den lätt bränner fast) tills såsen tjocknat till en mörk, blank glaze som stannar kvar på skeden.",
+          "Dra kastrullen från värmen och mixa såsen helt slät med stavmixer. Smaka av med salt, svartpeppar och eventuellt några droppar extra äppelcidervinäger om du vill ha mer bett.",
+          "Låt svalna något före användning. Pensla på grillat kött eller grönsaker först under de sista 5–10 minuterna så att sockret karamelliserar utan att brännas."
+        ]
       }
     },
     {
@@ -2511,6 +3671,28 @@
         "temp": "Kall / rumstempererad (värms ej)",
         "tool": "Marmormortel eller matberedare i korta pulser",
         "pair": "Trofie, linguine, gnocchi, grillad kyckling, tomatsallad, rostad potatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2 dl)",
+        "time": "10 min",
+        "method": "Matberedare eller mortel",
+        "ingredients": [
+          "0,5 dl pinjenötter (ca 30 g)",
+          "50 g färska basilikablad (ca 1 stor, tät kruka, bara bladen)",
+          "1 liten vitlöksklyfta, skalad (ta bort ev. grön grodd i mitten)",
+          "0,5 tsk flingsalt",
+          "1 dl mild extra jungfruolivolja",
+          "1 dl finriven Parmigiano-Reggiano (ca 40 g)",
+          "Några droppar färskpressad citronsaft (valfritt)"
+        ],
+        "steps": [
+          "Rosta pinjenötterna mycket lätt i en torr, medelvarm stekpanna i 1–2 minuter under ständig skakning tills de precis börjar få lätt gyllene fläckar. Häll direkt upp på en kall tallrik och låt svalna helt.",
+          "Plocka basilikabladen och klappa dem försiktigt torra med hushållspapper om de sköljts.",
+          "Lägg avsvalnade pinjenötter, vitlök och flingsalt i en liten matberedare (eller stor marmormortel) och pulsa några snabba gånger tills det är grovhackat.",
+          "Tillsätt basilikabladen och hälften av olivoljan. Kör i mycket korta pulser (1–2 sekunder åt gången) och tillsätt resten av oljan gradvis tills du får en vackert smaragdgrön, lätt kornig pasta. Kör aldrig kontinuerligt på hög fart – friktionsvärmen gör oljan besk och basilikan mörk.",
+          "Skrapa över peston i en skål och vänd för hand ner den finrivna parmesanen med en sked. Smaka av med salt och eventuellt 2–3 droppar citronsaft.",
+          "Värm aldrig pesto i kastrull: blanda den istället i en stor skål med 2–4 msk stärkelserikt, varmt pastavatten precis före servering innan du vänder ner nykokt pasta."
+        ]
       }
     },
     {
@@ -2532,6 +3714,31 @@
         "temp": "Rumstempererad",
         "tool": "Matberedare eller stor mortel",
         "pair": "Grillad fisk, sparris, blomkål, grillad kyckling, lamm, surdegsbröd"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 3,5 dl)",
+        "time": "15 min",
+        "method": "Matberedare",
+        "ingredients": [
+          "2 stora grillade inlagda röda paprikor (ca 200 g avrunnen vikt), väl avrunna",
+          "4 soltorkade tomater i olja (eller 2 ugnsrostade plommontomater)",
+          "0,5 dl skalade mandlar",
+          "0,5 dl hasselnötter (gärna skalade)",
+          "1 tjock skiva dagsgammalt vitt bröd eller surdegsbröd (ca 35 g), utan kanter",
+          "1 liten vitlöksklyfta (rå för bett, eller rostad för mildare smak)",
+          "2 msk sherryvinäger (eller rödvinsvinäger)",
+          "1 tsk rökt paprikapulver (pimentón de la Vera)",
+          "0,75 dl god extra jungfruolivolja",
+          "0,5–0,75 tsk salt och 1 nypa cayennepeppar"
+        ],
+        "steps": [
+          "Rosta mandlar och hasselnötter i en torr stekpanna på medelvärme i 3–4 minuter tills de doftar nötigt och är lätt gyllene. Låt svalna (gnugga bort eventuellt löst hasselnötsskal i en kökshandduk).",
+          "Rosta brödskivan krispig och gyllene i brödrost eller i samma stekpanna med 1 tsk olivolja. Bryt den i grova bitar.",
+          "Lägg rostade nötter, brödbitar, vitlök, avrunnen grillad paprika, tomater, sherryvinäger och rökt paprikapulver i en matberedare.",
+          "Kör med pulser tills allt finfördelats till en grov röra. Låt sedan maskinen gå på medelfart medan du ringlar ner olivoljan i en tunn stråle i 20–30 sekunder tills såsen går ihop till en tjock, bredbar och lätt kornig kräm.",
+          "Smaka av med salt, cayennepeppar och eventuellt några droppar extra sherryvinäger för frisk syra.",
+          "Servera rumstempererad – romesco vinner på att stå 30 minuter före servering så att brödet och nötterna suger åt sig smakerna."
+        ]
       }
     },
     {
@@ -2554,6 +3761,26 @@
         "temp": "Kall (iskallt vatten)",
         "tool": "Skål + ballongvisp",
         "pair": "Falafel, rostad blomkål, aubergine, grillad kyckling, fisk, kebab"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "1 liten vitlöksklyfta, mycket finriven",
+          "3 msk färskpressad citronsaft",
+          "0,5 tsk fint salt",
+          "1 dl ljus, rinnig tahini av god kvalitet (väl omrörd i burken)",
+          "0,75–1 dl iskallt vatten",
+          "1 krm malen spiskummin (valfritt)",
+          "1 msk olivolja och 1 msk finhackad bladpersilja till servering"
+        ],
+        "steps": [
+          "Riv vitlöksklyftan direkt i en mellanstor skål. Tillsätt citronsaft och salt, rör om och låt stå 5 minuter – syran tar bort den råa vitlöksskärpan.",
+          "Rör ner 1 dl tahini med en ballongvisp. Blandningen kommer direkt att tjockna och se nästan grynig och stel ut – det är helt normalt.",
+          "Tillsätt det iskalla vattnet, 1 matsked i taget, och vispa ordentligt mellan varje sked. Efter 4–5 matskedar vänder emulsionen, ljusnar i färgen och blir silkeslen och fluffig.",
+          "Fortsätt späda med resten av det iskalla vattnet tills såsen har konsistensen av tjock, rinnande grädde som sakta rinner av skeden.",
+          "Smaka av med eventuellt mer salt, citronsaft och en nypa spiskummin. Häll upp i serveringsskål och ringla över god olivolja och finhackad bladpersilja."
+        ]
       }
     },
     {
@@ -2575,6 +3802,31 @@
         "temp": "Rumstempererad",
         "tool": "Matberedare eller mortel",
         "pair": "Grillat lamm, kyckling, halloumi, rostad aubergine, varmt pitabröd"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 3,5 dl)",
+        "time": "15 min",
+        "method": "Matberedare",
+        "ingredients": [
+          "1,5 dl valnötter (ca 70 g)",
+          "250 g avrunnen grillad inlagd röd paprika (ca 2–3 stora paprikor)",
+          "0,5 dl ströbröd eller panko",
+          "1 liten vitlöksklyfta, skalad",
+          "2 msk granatäppelsirap (pomegranate molasses)",
+          "1 msk färskpressad citronsaft",
+          "1 tsk Aleppo-chili (eller 0,5 tsk milda chiliflakes + 0,5 tsk sött paprikapulver)",
+          "0,5 tsk malen spiskummin",
+          "0,5 dl extra jungfruolivolja, plus extra till servering",
+          "0,5–0,75 tsk salt"
+        ],
+        "steps": [
+          "Rosta valnötterna i en torr stekpanna på medelvärme i 3–4 minuter under omrörning tills de doftar rostat och blir lätt gyllene. Häll över på en tallrik och låt svalna helt (spara 2 msk hackade till garnering).",
+          "Låt den grillade paprikan rinna av väl i en sil och torka lätt med hushållspapper så att dippen inte blir vattnig.",
+          "Lägg avsvalnade valnötter, paprika, ströbröd, vitlök, granatäppelsirap, citronsaft, Aleppo-chili och spiskummin i en matberedare.",
+          "Mixa i korta intervaller medan du tillsätter olivoljan i en jämn stråle tills du får en fyllig, tjock och behagligt grovkornig pasta (mixa inte helt slät som barnmat).",
+          "Smaka av med salt och justera balansen med några droppar extra granatäppelsirap eller citronsaft – muhammara ska vara sötsyrlig, nötig och milt het.",
+          "Bred ut i en låg skål, dra ett mönster med baksidan av en sked och toppa med extra olivolja, de sparade hackade valnötterna och gärna färska granatäppelkärnor."
+        ]
       }
     },
     {
@@ -2596,6 +3848,24 @@
         "temp": "Rumstempererad (strös på sist)",
         "tool": "Vass kockkniv + Microplane-rivjärn",
         "pair": "Ossobuco, lammgryta, långkok, grillad fisk, rostad blomkål"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 1 dl torr / 1,5 dl med olivolja)",
+        "time": "5 min",
+        "ingredients": [
+          "1 dl hårt packade blad av färsk slät bladpersilja (ca 1 kruka)",
+          "1 stor ekologisk citron, bara det yttersta gula skalet",
+          "1 liten vitlöksklyfta, skalad",
+          "1 nypa flingsalt",
+          "Valfritt för såslik gremolata: 3–4 msk god extra jungfruolivolja + 1 tsk citronsaft"
+        ],
+        "steps": [
+          "Skölj persiljebladen och torka dem helt torra i salladsslunga eller i en ren kökshandduk – fuktig persilja mosas istället för att bli luftig.",
+          "Finhacka persiljan med en mycket vass kockkniv utan att banka fram saften ur bladen. Lägg i en liten skål.",
+          "Tvätta citronen noga i ljummet vatten och torka av den. Riv enbart det yttersta gula skalet fint med ett Microplane-rivjärn (undvik det beska vita skiktet under) direkt ner i skålen.",
+          "Riv eller finhacka vitlöksklyftan extremt fint och blanda ner tillsammans med en nypa flingsalt. Luckra upp blandningen lätt med en gaffel.",
+          "För klassisk torr gremolata: strö direkt över rykande varma långkok eller grytor precis vid servering så att värmen frigör citronoljan. För såslik gremolata till grillad fisk eller grönsaker: rör ner 3–4 msk olivolja och 1 tsk citronsaft."
+        ]
       }
     },
     {
@@ -2618,6 +3888,24 @@
         "temp": "Aglio e Olio: låg–medel · Cacio e Pepe: max 65 °C",
         "tool": "Vid stekpanna/traktörpanna + tång + fint rivjärn",
         "pair": "Spaghetti, tonnarelli, bucatini, rigatoni"
+      },
+      "recipe": {
+        "yield": "2 portioner (pastaemulsion till 200 g pasta)",
+        "time": "15 min",
+        "ingredients": [
+          "200 g torkad pasta (t.ex. spaghetti, tonnarelli eller rigatoni) – kokas i knappt 1,5 liter lättsaltat vatten för extra stärkelse",
+          "2 tsk grovmalen svartpeppar",
+          "80 g Pecorino Romano, superfinriven på Microplane-rivjärn",
+          "1,5–2 dl stärkelserikt pastavatten (tas från kastrullen precis före avhällning)"
+        ],
+        "steps": [
+          "Koka 200 g pasta i en mindre mängd vatten än vanligt (ca 1,5 liter vatten och 1 tsk salt) så att vattnet blir riktigt grumligt och stärkelserikt. Koka pastan 1 minut kortare än förpackningens al dente-tid.",
+          "Riv Pecorino Romano så fint som möjligt till ett luftigt puder i en värmetålig skål. När pastan kokat ca 5 minuter, skopa upp 0,5 dl av det varma pastavattnet, låt det svalna 30 sekunder (till ca 60 °C) och vispa ihop med osten till en slät, tjock kräm utan klumpar.",
+          "Hetta upp en vid stekpanna eller traktörpanna (ca 28 cm) på medelvärme utan fett. Rosta 2 tsk grovmalen svartpeppar i den torra pannan i 30–45 sekunder tills det doftar intensivt.",
+          "Slå försiktigt 1 dl hett pastavatten direkt i pannan över pepparn (det fräser) och lyft över den knappt färdigkokta pastan med tång. Slunga pastan i pepparvattnet på medelvärme i 1 minut så stärkelsen binder sig.",
+          "Dra pannan helt från plattan och vänta 30 sekunder så att värmen sjunker under 65 °C – för hög värme får osten att klibba ihop till tuggummi.",
+          "Klicka ner ostkrämen över pastan och slunga eller rör kraftigt med tång i 30–45 sekunder, tillsätt 1–2 msk extra pastavatten vid behov, tills varje strå täcks av en spegelblank, sammetslen sås. Servera omedelbart. (Samma emulsionsprincip med 1 dl stärkelserikt pastavatten gäller för Aglio e Olio: fräs 3 tunt skivade vitlöksklyftor och 0,5 tsk chiliflakes mjukt i 0,75 dl olivolja, vänd i pasta + pastavatten och slunga blankt.)"
+        ]
       }
     },
     {
@@ -2641,6 +3929,33 @@
         "temp": "Sjuda sakta 88–95 °C (30 min el. 4–12 tim)",
         "tool": "Stor gryta + skumslev + finmaskig sil",
         "pair": "Grund till alla skysåser, veloutéer, risotto & grytor"
+      },
+      "recipe": {
+        "yield": "ca 5 dl smakrik vardagsfond",
+        "time": "35 min",
+        "ingredients": [
+          "1 schalottenlök eller liten gul lök, grovhackad (skalet kan vara kvar för färg)",
+          "1 morot, sköljd och grovt skivad",
+          "1 stjälk blekselleri (eller 50 g rotselleri), grovt skuren",
+          "100 g champinjoner, grovt skivade (eller 150 g kycklingvingar/köttputs)",
+          "1 msk neutral olja eller smör",
+          "1 tsk tomatpuré",
+          "1 dl torrt rödvin eller vitt vin (efter råvara)",
+          "5 dl vatten",
+          "1 msk bra koncentrerad fond eller 1 buljongtärning (gärna osaltad)",
+          "1 kvist färsk timjan",
+          "1 lagerblad",
+          "5 hela svartpepparkorn",
+          "1 gelatinblad, blötlagt i kallt vatten 5 minuter (valfritt, för restaurangglans)"
+        ],
+        "steps": [
+          "Hetta upp 1 msk olja på medelhög värme i en tjockbottnad kastrull eller liten gryta (ca 2,5–3 liter). Bryn lök, morot, selleri och champinjoner (eller kycklingvingar) hårt i 6–8 minuter tills grönsakerna fått tydlig, mörk gyllenbrun färg och fastnar lätt i botten.",
+          "Rör ner 1 tsk tomatpuré och låt den rosta med i 1 minut under omrörning tills den mörknar något och tappar sin råa syra.",
+          "Slå på 1 dl vin och skrapa loss alla karamelliserade smaker i botten med en träslev (deglasera). Låt vinet koka ihop till hälften i ca 2 minuter.",
+          "Häll på 5 dl vatten, koncentrerad fond/buljongtärning, timjan, lagerblad och svartpepparkorn. Koka upp, skumma av eventuellt skum på ytan och sänk direkt till låg värme.",
+          "Låt fonden småsjuda sakta (ca 90 °C, knappt bubblande) utan lock i 20–25 minuter. Sila sedan genom en finmaskig sil ner i en bunke eller kastrull och tryck försiktigt ur vätskan ur grönsakerna.",
+          "För restaurangkänsla och fyllig munkänsla: krama ur det blötlagda gelatinbladet och rör ner det i den varma, silade fonden tills det smält helt. Använd direkt som bas i skysåser, risotto eller grytor."
+        ]
       }
     },
     {
@@ -2661,6 +3976,24 @@
         "temp": "Serveras kall eller rumstempererad",
         "tool": "Liten skål / glasflaska + sil",
         "pair": "Laxtataki, rå fisk, dumplings, grillad biff, aubergine"
+      },
+      "recipe": {
+        "yield": "ca 1,2 dl (4–6 portioner)",
+        "time": "5 min (+ 1–24 tim dragning)",
+        "ingredients": [
+          "0,5 dl naturligt bryggd japansk soja (t.ex. Kikkoman eller Tamari)",
+          "0,5 dl färskpressad citrusjuice (t.ex. 0,25 dl citron/lime + 0,25 dl apelsin, eller yuzujuice)",
+          "1 msk risvinäger",
+          "1 msk mirin (eller 1 tsk strösocker upplöst i citrusjuicen)",
+          "1 liten bit torkad kombu (ca 3 × 3 cm, valfritt för extra umami)"
+        ],
+        "steps": [
+          "Pressa citrusfrukterna färska och sila bort eventuella kärnor och grovt fruktkött.",
+          "Blanda japansk soja, färskpressad citrusjuice, risvinäger och mirin i en liten ren glasburk eller flaska. Rör eller skaka om ordentligt (om du använder socker istället för mirin, rör tills sockret löst sig helt).",
+          "Torka försiktigt av kombun med en torr bit hushållspapper (skölj inte bort det vita umamipudret) och lägg ner den i burken.",
+          "Sätt på lock och låt ponzun dra i kylskåp i minst 1 timme, gärna över natten (upp till 24 timmar), så att syran och sältan gifter sig mjukt.",
+          "Lyft ur kombun (eller sila såsen) före servering. Servera kall eller rumstempererad – håller minst 2 veckor i sluten flaska i kylskåp."
+        ]
       }
     },
     {
@@ -2681,6 +4014,25 @@
         "temp": "Sjuda till sirap, pensla på slutet",
         "tool": "Liten kastrull + pensel",
         "pair": "Lax, kycklingspett, ankbröst, grillad svamp, tofu"
+      },
+      "recipe": {
+        "yield": "ca 1,2 dl glaze (4 portioner)",
+        "time": "12 min",
+        "ingredients": [
+          "0,5 dl naturligt bryggd japansk soja",
+          "0,5 dl mirin",
+          "0,5 dl sake (eller torrt vitt vin eller vatten)",
+          "1,5 msk ljust eller mörkt farinsocker",
+          "2 tunna skivor färsk ingefära (ca 5 g)",
+          "1 vitlöksklyfta, lätt krossad med knivbladet"
+        ],
+        "steps": [
+          "Häll japansk soja, mirin, sake och farinsocker i en liten kastrull (ca 1 liter). Lägg i ingefärsskivorna och den krossade vitlöksklyftan.",
+          "Värm på medelvärme och rör om tills allt socker löst sig helt.",
+          "När blandningen börjar koka, sänk till medellåg värme och låt sjuda utan lock i 6–8 minuter. Såsen ska reduceras med ungefär en tredjedel och få stora, blanka bubblor som påminner om tunn sirap – kom ihåg att den tjocknar ytterligare när den svalnar.",
+          "Dra kastrullen från värmen och sila genast bort ingefära och vitlök genom en fin sil ner i en liten skål.",
+          "Pensla glazen på stekt lax, grillade kycklingspett eller krispig tofu under sista minuten på värmen (hög sockerhalt bränns snabbt) och ringla gärna lite extra över vid servering."
+        ]
       }
     },
     {
@@ -2702,6 +4054,24 @@
         "temp": "<65 °C (smör) / 225 °C grill (glaze)",
         "tool": "Kastrull + visp / ugn med grill",
         "pair": "Torsk, lax, spetskål, aubergine, rostad blomkål"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 1,2 dl misosmör)",
+        "time": "10 min",
+        "ingredients": [
+          "75 g smör (osaltat eller normalsaltat)",
+          "1,5 msk vit miso (shiro miso)",
+          "1–1,5 msk varmt vatten (eller mild dashi)",
+          "1–2 tsk färskpressad citronsaft (eller yuzujuice)",
+          "1 nypa flingsalt (bara vid behov – smaka av först)"
+        ],
+        "steps": [
+          "Skär smöret i bitar och lägg i en liten kastrull med ljus botten (ca 1 liter). Bryn smöret på medelhög värme i 3–4 minuter under lätt vispning tills det tystnar, skummar upp kraftigt och mjölkproteinerna i botten blir hasselnötsbruna med nötig doft.",
+          "Häll genast över det brynta smöret (inklusive de bruna smakprickarna) i en liten skål så att bryningen avstannar, och låt det svalna 2–3 minuter till ca 60–65 °C.",
+          "Vispa ut den vita mison med 1 msk varmt vatten i en separat liten kopp tills den är helt slät och klumpfri.",
+          "Vispa ner den utspädda mison och citronsaften i det lätt avsvalnade brynta smöret i ca 20–30 sekunder tills såsen går ihop till en blank, nötigt krämig emulsion. Koka aldrig såsen efter att mison tillsatts.",
+          "Smaka av med eventuellt några droppar extra citron eller lite mer varmt vatten om såsen känns för tjock. Skeda genast över bakad torsk, lax eller rostad spetskål. (För ugnskaramelliserad miso-glaze: rör istället ihop 3 msk vit miso, 2 msk mirin, 1 msk sake och 1 msk socker, pensla på fisk eller aubergine och gratinera högt i ugnen på 225 °C i 4–6 min.)"
+        ]
       }
     },
     {
@@ -2722,6 +4092,25 @@
         "temp": "Rumstemperatur eller sval",
         "tool": "Liten skål + mortel eller vass kniv",
         "pair": "Vårrullar, nudelsallad, grillad kyckling, krispigt fläsk"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 1,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "2 msk strösocker",
+          "0,75 dl ljummet vatten",
+          "2,5 msk god vietnamesisk fisksås (bara ansjovis och salt)",
+          "2 msk färskpressad limejuice (eller 1 msk lime + 1 msk risvinäger)",
+          "1 vitlöksklyfta, skalad och mycket finhackad",
+          "0,5–1 färsk röd chili (t.ex. spansk peppar eller fågelögonchili), fint hackad"
+        ],
+        "steps": [
+          "Häll det ljumma vattnet och strösockret i en liten skål och rör om i 30–60 sekunder tills vartenda sockerkorn löst sig helt och vätskan är klar.",
+          "Rör ner fisksås och färskpressad limejuice i sockervattnet och blanda väl.",
+          "Finhacka vitlök och chili så fint som möjligt (kärna ur chilin för mildare hetta, eller behåll kärnorna för mer sting). Rör ner dem i såsen.",
+          "Smaka av och justera balansen – en perfekt nuoc cham ska vara piggt syrlig, tydligt salt, rundat söt och lätt het i eftersmaken.",
+          "Låt stå 10 minuter i rumstemperatur före servering så att vitlök och chili hinner smaksätta lagen. Servera sval eller rumstempererad i små dippskålar."
+        ]
       }
     },
     {
@@ -2743,6 +4132,28 @@
         "temp": "Sjuda varsamt på låg värme",
         "tool": "Liten kastrull + visp",
         "pair": "Kycklingspett, sommarrullar, krispig tofu, kålsallad"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "1 dl krämig kokosmjölk (väl omskakad)",
+          "1 tsk röd currypasta",
+          "1 vitlöksklyfta, finriven",
+          "1 tsk färskriven ingefära",
+          "0,75 dl grovt, osötat jordnötssmör (gärna 100 % rostade jordnötter)",
+          "1 msk japansk soja (eller kecap manis för sötare profil)",
+          "1 msk färskpressad limejuice",
+          "1 tsk farinsocker eller flytande honung",
+          "0,5–1 dl kokhett vatten till spädning"
+        ],
+        "steps": [
+          "Häll kokosmjölken i en liten kastrull (ca 1–1,5 liter) och värm på låg värme tillsammans med röd currypasta, riven vitlök och riven ingefära. Låt sjuda varsamt 1–2 minuter under omrörning tills kryddorna doftar.",
+          "Sänk till allra lägsta värme och vispa ner jordnötssmör, soja, limejuice och farinsocker (eller honung) tills allt smält ihop till en jämn, tjock sås.",
+          "Späd gradvis med 1–2 msk kokhett vatten i taget under vispning tills såsen når en len, skedbar konsistens (kom ihåg att jordnötssås tjocknar ytterligare när den svalnar).",
+          "Låt såsen bara värmas igenom försiktigt i 1 minut under ständig omrörning – koka inte på hög värme eftersom jordnötssmör bränner fast blixtsnabbt i botten.",
+          "Dra från värmen, smaka av med eventuellt några extra droppar lime eller soja och servera ljummen eller rumstempererad. Toppa gärna med grovhackade rostade jordnötter."
+        ]
       }
     },
     {
@@ -2764,6 +4175,30 @@
         "temp": "Häll olja vid 140–155 °C",
         "tool": "Kastrull, fin sil, värmetålig glasskål",
         "pair": "Nudlar, dumplings, stekt ägg, blomkål, ris, pizza"
+      },
+      "recipe": {
+        "yield": "1 burk (ca 2,5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "2 dl neutral rapsolja",
+          "2 medelstora schalottenlökar, tunt skivade (ca 1 mm)",
+          "3 vitlöksklyftor, tunt skivade",
+          "2 tunna skivor färsk ingefära",
+          "1 hel stjärnanis",
+          "1 tsk lätt krossad sichuanpeppar (eller grovkrossad svartpeppar)",
+          "3 msk koreanska (gochugaru) eller kinesiska chiliflakes",
+          "2 msk rostade vita sesamfrön",
+          "1 tsk flingsalt",
+          "0,5 tsk strösocker",
+          "1 tsk japansk soja"
+        ],
+        "steps": [
+          "Lägg chiliflakes, rostade sesamfrön, flingsalt och strösocker i en värmetålig glasskål (minst 5 dl) och placera en finmaskig metallsil ovanpå skålen.",
+          "Häll rapsoljan i en liten kastrull (1–1,5 liter) tillsammans med skivad schalottenlök, vitlök, ingefära, stjärnanis och sichuanpeppar. Värm på medelvärme (ca 130–140 °C) i 8–10 minuter under omrörning då och då tills löken och vitlöken är jämnt gyllenbruna – passa noga sista minuten så vitlöken inte blir bränd.",
+          "Lyft upp schalottenlöken och vitlöken med en hålslev och bred ut dem på hushållspapper; de hårdnar och blir helt krispiga medan de svalnar.",
+          "Värm den kvarvarande kryddoljan till exakt 145–150 °C (testa med en enda chiliflaga – den ska fräsa livligt men inte mörkna direkt). Häll oljan sakta genom silen ner över chiliblandningen i skålen så de hela kryddorna fångas upp och chilin fräser upp aromatiskt. Rör om lugnt.",
+          "Låt chilioljan svalna till ljummen (under 50 °C, ca 10 minuter) innan du vänder ner den krispiga löken, vitlöken och den japanska sojan. Häll upp i en ren glasburk med lock – håller i flera veckor i kyl."
+        ]
       }
     },
     {
@@ -2784,6 +4219,27 @@
         "temp": "Sjuda 2–3 min på medel-låg värme",
         "tool": "Liten kastrull + visp",
         "pair": "Krispig kyckling, revben, blomkål, lax, smashburgare"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 1,5 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "2 msk gochujang (koreansk fermenterad chilipasta)",
+          "1,5 msk flytande honung (eller lönnsirap)",
+          "1 msk japansk soja",
+          "1 msk risvinäger",
+          "2 msk vatten (eller äppeljuice)",
+          "1 vitlöksklyfta, finriven",
+          "1 tsk färsk ingefära, finriven",
+          "1 tsk rostad sesamolja",
+          "1 tsk rostade vita sesamfrön"
+        ],
+        "steps": [
+          "Vispa ihop gochujang, honung, japansk soja, risvinäger, vatten, finriven vitlök och ingefära i en liten kastrull (0,5–1 liter) tills chilipastan lösts upp helt utan klumpar.",
+          "Koka upp på medelvärme och låt sjuda lugnt i 2–3 minuter under ständig omrörning med visp eller slickepott tills glazen mörknar något, tjocknar och täcker baksidan av en sked med spegelblank yta (passa noga eftersom socker och stärkelse bränner lätt).",
+          "Dra kastrullen av värmen och rör ner den rostade sesamoljan och sesamfröna när bubblandet lagt sig så att den nötiga sesamaromen bevaras.",
+          "Vänd nyfriterad kyckling, ugnsrostad blomkål eller stekt lax direkt i den varma glazen i en rymlig skål precis före servering."
+        ]
       }
     },
     {
@@ -2804,6 +4260,30 @@
         "temp": "Torrosta kryddor, mixa kallt",
         "tool": "Stekpanna, mortel & stavmixer",
         "pair": "Lamm, kyckling, rostade morötter, kikärtor, fisk"
+      },
+      "recipe": {
+        "yield": "1 liten burk (ca 2 dl)",
+        "time": "20 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "3 torkade röda chilifrukter, urkärnade (t.ex. guajillo eller mild/medelstark röd chili – alternativt 1 inlagd grillad röd paprika + 1 färsk röd chili)",
+          "1 dl kokhett vatten (till blötläggning)",
+          "1 tsk hela spiskumminfrön",
+          "1 tsk hela korianderfrön",
+          "0,5 tsk hel brödkummin",
+          "2 vitlöksklyftor, grovhackade",
+          "1 msk tomatpuré",
+          "1 msk rödvinsvinäger (eller färskpressad citronjuice)",
+          "0,75 dl extra jungfruolivolja",
+          "0,75 tsk flingsalt"
+        ],
+        "steps": [
+          "Lägg de urkärnade torkade chilifrukterna i en skål, häll över 1 dl kokhett vatten och låt ligga 10 minuter tills de är helt mjuka (hoppa över detta steg om du använder grillad paprika och färsk chili). Häll av vattnet men spara 2 msk.",
+          "Torrosta spiskummin, korianderfrö och kummin i en torr, liten stekpanna på medelvärme i 30–45 sekunder under skakning tills kryddorna doftar kraftigt och börjar knäppa lätt. Häll genast ut på en kall tallrik så de inte bränns, och mortla dem fint.",
+          "Lägg blötlagd chili, mortlade kryddor, vitlök, tomatpuré, rödvinsvinäger, olivolja och salt i en hög, smal mixerbägare (ca 5 dl).",
+          "Mixa med stavmixer i 45–60 sekunder till en helt slät, röd och sammetslen pasta. Späd med 1–2 msk av blötläggningsvattnet om konsistensen är för fast.",
+          "Smaka av med extra salt eller syra och lägg upp i en ren glasburk. Häll ett tunt lager olivolja över ytan för bättre hållbarhet i kyl."
+        ]
       }
     },
     {
@@ -2824,6 +4304,34 @@
         "temp": "Sjuda sakta 10–20 min",
         "tool": "Tjockbottnad kastrull + kannmixer",
         "pair": "Kycklinglår, långkokt fläsk, anka, ugnsrostad pumpa"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4 dl)",
+        "time": "25 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "1 msk neutral rapsolja",
+          "1 gul lök, finhackad",
+          "2 vitlöksklyftor, finhackade",
+          "1 msk tomatpuré",
+          "1,5 tsk rökt paprikapulver",
+          "1 tsk mald spiskummin",
+          "0,5 tsk mald kanel",
+          "0,5 tsk chiliflakes (eller 1 tsk anchochilipulver)",
+          "2 msk slätt mandelsmör (eller osötat jordnötssmör)",
+          "1 msk russin",
+          "3,5 dl kyckling- eller grönsaksbuljong",
+          "25 g mörk choklad (70 %), finhackad",
+          "1–2 tsk färskpressad limejuice (eller äppelcidervinäger)",
+          "0,5 tsk salt och 1 krm nymalen svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp rapsoljan i en tjockbottnad kastrull (2 liter) på medelvärme och fräs den finhackade löken mjuk och lätt gyllene i 4–5 minuter.",
+          "Tillsätt vitlök, tomatpuré, rökt paprika, spiskummin, kanel och chiliflakes. Fräs under omrörning i 1 minut tills kryddorna doftar varmt utan att brännas.",
+          "Rör ner mandelsmör, russin och buljong. Koka upp, sänk till låg värme och låt sjuda utan lock i 12 minuter tills löken är helt mjuk och såsen tjocknat något.",
+          "Mixa såsen helt slät med stavmixer direkt i kastrullen (eller i kannmixer) i 45–60 sekunder tills den är sammetslen och jämnt mörkbrun.",
+          "Dra kastrullen av värmen och rör ner den finhackade mörka chokladen tills den smält helt och ger en blank yta. Smaka av med limejuice, salt och svartpeppar – såsen ska vara djupt kryddig, nötig och balanserad, aldrig söt."
+        ]
       }
     },
     {
@@ -2845,6 +4353,27 @@
         "temp": "Kall eller <60 °C (koka aldrig)",
         "tool": "Bunke + visp / stavmixer",
         "pair": "Pilgrimsmussla, vit fisk, råbiff, grillad kyckling, sparris"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2 dl)",
+        "time": "5 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "1 rumsvarm äggula (eller 1 litet helt rumsvarmt ägg)",
+          "1–1,5 tsk grön yuzu kosho",
+          "1 msk färskpressad limejuice (eller yuzujuice)",
+          "0,5 tsk finrivet limeskal",
+          "1,25 dl neutral rapsolja eller druvkärneolja",
+          "0,5 dl crème fraîche (34 %)",
+          "1 msk kallt vatten (vid behov för mjukare konsistens)"
+        ],
+        "steps": [
+          "Lägg äggula, yuzu kosho, limejuice och finrivet limeskal i botten av en hög, smal mixerbägare (ca 5–7 dl) som precis rymmer stavmixerns huvud.",
+          "Häll försiktigt över all rapsolja på en gång och vänta 5 sekunder så oljan lägger sig som ett separat lager överst.",
+          "Sätt stavmixern helt plant mot botten av bägaren. Kör på full effekt utan att lyfta i 8–10 sekunder tills en tjock, ljusgrön emulsion bildas i botten, och dra sedan mixern långsamt uppåt i 5–8 sekunder tills all olja sugits in till en helt slät och blank emulsion.",
+          "Vänd ner crème fraîche försiktigt med sked eller slickepott utan att övermixa. Späd eventuellt med 1 msk kallt vatten om du vill ha en mjukare konsistens att ringla eller pricklägga på tallrik.",
+          "Smaka av försiktigt – yuzu kosho är mycket salt och parfymerad, så tillsätt bara extra salt om det verkligen behövs. Servera kylskåpskall till halstrad pilgrimsmussla, vit fisk eller råbiff."
+        ]
       }
     },
     {
@@ -2867,6 +4396,30 @@
         "temp": "60–70 °C (skum) / Kall (örtolja)",
         "tool": "Stavmixer, sil / ev. iSi-sifon",
         "pair": "Pocherad fisk, skaldjur, sparris, soppor, kalv"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 3 dl skumsås + 1 dl örtolja)",
+        "time": "20 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "Örtolja – 1 dl neutral rapsolja",
+          "Örtolja – 1 stor kruka färsk dill eller gräslök (ca 30 g), grovhackad",
+          "Örtolja – 1 nypa salt",
+          "Skumsås – 1 schalottenlök, finhackad",
+          "Skumsås – 1 msk smör (till fräsning) + 30 g iskallt smör i tärningar",
+          "Skumsås – 1,5 dl torrt vitt vin",
+          "Skumsås – 2 dl fisk- eller kycklingfond",
+          "Skumsås – 1 dl vispgrädde (40 %)",
+          "Skumsås – 0,5 dl mjölk (hjälper bubblorna att stabiliseras)",
+          "Skumsås – 1–2 tsk pressad citron, salt och nymalen vitpeppar"
+        ],
+        "steps": [
+          "Gör örtoljan först: Lägg dill eller gräslök, rapsolja och en nypa salt i en hög, smal mixerbägare och mixa med stavmixer på full effekt i 60–90 sekunder tills oljan är intensivt smaragdgrön och ljummen. Sila genom finmaskig sil klädd med kaffefilter eller hushållspapper ner i en liten skål (låt självrinna 5–10 minuter utan att pressa hårt för kristallklar färg).",
+          "Gör skumsåsen: Fräs schalottenlöken mjuk utan färg i 1 msk smör i en kastrull (1,5–2 liter) på medelvärme i 2 minuter. Häll på vitt vin och koka ner tills bara 2–3 msk återstår (ca 4 minuter).",
+          "Tillsätt fond och vispgrädde, koka upp och sjud i 5 minuter tills såsen tjocknat lätt. Sila genom finmaskig sil tillbaka i den rena kastrullen.",
+          "Tillsätt mjölken, värm såsen till 65–70 °C (den ska ånga lätt men inte koka) och vispa ner det iskalla smöret. Smaka av med citron, salt och vitpeppar – gör smaken aningen tydligare än vanligt eftersom luft dämpar sältan.",
+          "Luta kastrullen lätt och håll stavmixern precis i vätskeytan i 20–30 sekunder tills hela ytan täcks av ett tjockt, sammetslent skum. Skeda skummet runt varm fisk eller grönsaker på förvärmda tallrikar och bryt såsen med 1–2 tsk grön örtolja precis vid servering."
+        ]
       }
     },
     {
@@ -2890,6 +4443,25 @@
         "temp": "Kall eller 2 min på spisen",
         "tool": "Stekpannan du redan använder",
         "pair": "Fiskpinnar, korv, kyckling, pasta, ugnsgrönsaker"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "2 min",
+        "ingredients": [
+          "2 dl fullfet crème fraîche (32–34 %, tål kokning)",
+          "0,5 dl vatten",
+          "0,5 kött-, kyckling- eller grönsaksbuljongtärning",
+          "1 tsk japansk soja",
+          "1 tsk färskpressad citronjuice (eller äppelcidervinäger)",
+          "1 krm nymalen svartpeppar",
+          "Smakvariant (välj en i steg 3): 1 msk dijonsenap + 1 tsk torkad dragon | ELLER 1 msk kapris + 2 msk hackad dill + skal av 0,5 citron | ELLER 1,5 msk sweet chili + 1 riven vitlöksklyfta"
+        ],
+        "steps": [
+          "Lyft ur det nystekta köttet, fisken eller korven ur stekpannan (26–28 cm) men spara den goda stekskyn och sänk till medelvärme.",
+          "Slå i 0,5 dl vatten och smula ner 0,5 buljongtärning. Vispa loss alla bruna smakrester i botten av pannan i 20 sekunder tills tärningen lösts upp.",
+          "Klicka ner crème fraîche och japansk soja, vispa slätt och välj en av tre snabba smakvarianter: 1) Fransk panna (kyckling/fläsk): rör ner 1 msk dijonsenap + 1 tsk torkad dragon. 2) Fiskpanna: rör ner 1 msk kapris med lite spad + 2 msk hackad dill + finrivet skal av 0,5 citron. 3) Vardagskick (korv/ugnsgrönsaker): rör ner 1,5 msk sweet chili + 1 riven vitlöksklyfta.",
+          "Låt såsen koka ihop kraftigt i exakt 60–90 sekunder under omrörning tills den blir blank och lagom tjock. Dra av värmen, smaka av med citronjuice och svartpeppar och servera direkt."
+        ]
       }
     },
     {
@@ -2913,6 +4485,27 @@
         "temp": "Sjuda 5 min (fusk) / 6–24 tim (äkta)",
         "tool": "Kastrull + finmaskig sil",
         "pair": "Brunsås, rödvinssås, grytor, soppor"
+      },
+      "recipe": {
+        "yield": "Ca 4,5 dl färdig fusk-krogfond",
+        "time": "5 min",
+        "ingredients": [
+          "5 dl kallt vatten",
+          "1,5 msk koncentrerad kalvfond på flaska (eller 0,75 köttbuljongtärning – medvetet låg dos för att tåla reducering)",
+          "1 tsk neutralt gelatinpulver (eller 2 gelatinblad)",
+          "1 vitlöksklyfta, lätt krossad med knivbladet",
+          "1 liten schalottenlök, halverad (med skalet på för djupare färg)",
+          "1 kvist färsk timjan (eller 0,5 tsk torkad timjan)",
+          "0,5 tsk tomatpuré",
+          "4 hela svartpepparkorn"
+        ],
+        "steps": [
+          "Häll 5 dl kallt vatten i en kastrull (1,5 liter) och strö gelatinpulvret jämnt över ytan. Låt svälla 1 minut utan värme (använder du gelatinblad, blötlägg dem i kallt vatten 3 minuter och krama ur).",
+          "Tillsätt koncentrerad kalvfond (eller buljongtärning), krossad vitlök, halverad schalottenlök, timjan, tomatpuré och svartpepparkorn.",
+          "Koka upp på medelhög värme och låt sedan sjuda lugnt utan lock i exakt 5 minuter så att gelatinet smälter helt och smakerna från lök, örter och tomatpuré drar ut i fonden.",
+          "Sila fonden genom en finmaskig sil ner i en tillbringare och pressa lätt mot lök och kryddor med baksidan av en sked.",
+          "Använd direkt som bas till rödvinssås, brunsås eller pepparsås – salta aldrig såsen förrän den reducerat färdigt, eftersom köpt fond redan innehåller salt."
+        ]
       }
     },
     {
@@ -2934,6 +4527,25 @@
         "temp": "82–84 °C (aldrig koka!)",
         "tool": "Tjockbottnad kastrull + slickepott + termometer",
         "pair": "Äppelpaj, Tarte Tatin, bär, kladdkaka"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "2,5 dl standardmjölk (3 %)",
+          "2,5 dl vispgrädde (40 %)",
+          "1 färsk vaniljstång (eller 2 tsk äkta vaniljpasta)",
+          "5 stora äggulor (ca 90 g)",
+          "0,75 dl strösocker (ca 65 g)",
+          "1 liten nypa salt"
+        ],
+        "steps": [
+          "Dela vaniljstången på längden, skrapa ur fröna med baksidan av en kniv och lägg både frön och skida i en tjockbottnad kastrull (2 liter) med mjölk, vispgrädde och en nypa salt. Värm till precis under kokpunkten (ca 85–90 °C, när det ångar och små bubblor syns vid kanten) och dra av värmen.",
+          "Vispa ihop äggulor och strösocker lätt i en medelstor bunke (ca 2 liter) tills det precis blandats – undvik att vispa in mycket skum.",
+          "Häll ungefär hälften av den heta gräddmjölken över äggen i en jämn stråle under ständig vispning för att temperera äggulorna. Häll sedan tillbaka hela blandningen i kastrullen.",
+          "Sjud på låg värme under oavbruten omrörning i åttor med en värmetålig slickepott (skrapa botten och kanter hela tiden) i 4–6 minuter tills såsen når exakt 82–84 °C och tjocknar lätt (nappant – dra ett finger över baksidan av sleven så ska spåret stå kvar tydligt utan att rinna igen). Koka aldrig, över 85 °C koagulerar äggen!",
+          "Dra genast kastrullen av värmen och sila direkt genom en finmaskig sil ner i en kall skål för att ta bort vaniljskidan och stoppa eftervärmen. Rör om då och då under avsvalning (eller kyl snabbt i isbad) så inget skinn bildas."
+        ]
       }
     },
     {
@@ -2955,6 +4567,24 @@
         "temp": "175–185 °C (karamell)",
         "tool": "Hög ljus kastrull + lång visp",
         "pair": "Vaniljglass, äppelpaj, pannkakor, brownie"
+      },
+      "recipe": {
+        "yield": "6 portioner (ca 3 dl)",
+        "time": "15 min",
+        "ingredients": [
+          "2 dl strösocker (180 g)",
+          "50 g rumsvarmt smör i tärningar",
+          "1,5 dl vispgrädde (40 %)",
+          "0,5–1 tsk flingsalt",
+          "0,5 tsk äkta vaniljextrakt (valfritt)"
+        ],
+        "steps": [
+          "Värm vispgrädden i en liten kastrull eller mikrovågsugn tills den är rykande het (ca 70–80 °C) och ställ åt sidan – varm grädde gör att karamellen inte stelnar i hårda klumpar.",
+          "Häll strösockret i en hög, torr kastrull med ljus botten (minst 2 liter) på medelvärme. Rör inte i början utan låt sockret smälta från kanterna i 4–6 minuter och snurra kastrullen varsamt när det börjar smälta tills allt är helt flytande och djupt bärnstensfärgat (175–180 °C, doftar lätt rostat).",
+          "Dra genast kastrullen av värmen och vispa ner smörtärningarna med en långskaftad visp tills smöret smält helt (det bubblar kraftigt).",
+          "Häll i den varma grädden i en tunn stråle under ständig vispning – akta händerna för den heta ångan. Ställ tillbaka kastrullen på låg värme och låt småkoka 1–2 minuter tills såsen är helt slät och blank.",
+          "Dra av värmen, rör ner flingsalt (börja med 0,5 tsk och smaka av när såsen svalnat något) och ev. vaniljextrakt. Häll upp i en ren glasburk – såsen tjocknar ytterligare när den svalnar."
+        ]
       }
     },
     {
@@ -2976,6 +4606,24 @@
         "temp": "Grädde 85–95 °C, rör ihop av värmen",
         "tool": "Bunke + slickepott",
         "pair": "Glass, päron, kladdkaka, pannkakor, bär"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 3 dl)",
+        "time": "10 min",
+        "ingredients": [
+          "150 g mörk kvalitetschoklad (60–70 % kakaohalt), extremt finhackad",
+          "2,25 dl vispgrädde (40 %) – ger varm, rinnande sås (använd 1,5 dl för tjockare glasyr/kräm)",
+          "15 g rumsvarmt smör",
+          "1 liten nypa flingsalt",
+          "1 tsk starkt bryggkaffe eller mörk rom (valfritt, fördjupar kakaosmaken)"
+        ],
+        "steps": [
+          "Hacka chokladen mycket fint med en stor vass kniv och lägg i en värmetålig medelstor bunke tillsammans med en nypa flingsalt.",
+          "Hetta upp vispgrädden i en liten kastrull (1 liter) tills den precis kokar upp (90–95 °C) och dra genast av värmen.",
+          "Häll hälften av den heta grädden över chokladen och låt stå helt orörd i exakt 1 minut så värmen smälter chokladen skonsamt.",
+          "Rör lugnt med en slickepott i små cirklar i mitten av bunken tills en blank, mörk emulsion bildas. Tillsätt resten av grädden i två omgångar och fortsätt röra lugnt från mitten och utåt utan att vispa in luftbubblor.",
+          "Rör slutligen ner smöret och ev. kaffe när såsen är ca 45–50 °C tills ytan blir helt spegelblank och elastisk. Servera varm till glass eller päron, eller låt svalna i rumstemperatur till len chokladkräm."
+        ]
       }
     },
     {
@@ -2996,6 +4644,23 @@
         "temp": "Kall (eller lätt uppvärmd)",
         "tool": "Stavmixer + finmaskig sil",
         "pair": "Pannacotta, glass, cheesecake, maräng"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2,5 dl)",
+        "time": "5 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "250 g hallon (frysta tinade eller färska – jordgubbar eller mango fungerar lika bra)",
+          "0,5 dl florsocker (ca 30 g)",
+          "1–2 tsk färskpressad citronjuice",
+          "1 msk kallt vatten (endast vid behov om bären är mycket fasta)"
+        ],
+        "steps": [
+          "Lägg de tinade eller färska bären i en hög mixerbägare (ca 7 dl) tillsammans med florsocker och 1 tsk citronjuice.",
+          "Mixa helt slätt med stavmixer i 30–45 sekunder tills sockret lösts upp helt och purén är intensivt färgsprakande.",
+          "Häll bärpurén i en finmaskig sil placerad över en skål och pressa igenom purén med baksidan av en sked eller slickepott tills bara torra kärnor återstår i silen (skrapa även undersidan av silen).",
+          "Smaka av med resten av citronjuicen för frisk syra och späd med 1 msk kallt vatten om coulisen känns för tjock. Förvara kylskåpskall fram till servering – koka inte såsen så behålls den klarröda färgen."
+        ]
       }
     },
     {
@@ -3017,6 +4682,32 @@
         "temp": "Sjuda 20–25 min + reducera",
         "tool": "Stor gryta + finmaskig sil",
         "pair": "Torsk, piggvar, hummer, pilgrimsmussla, pasta"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 4 dl)",
+        "time": "40 min",
+        "ingredients": [
+          "300 g skal från hummer, kräftor eller räkor",
+          "1 msk neutral rapsolja + 25 g smör (delat i två lika delar)",
+          "1 schalottenlök, grovhackad",
+          "1 liten morot, skivad i tunna slantar",
+          "2 vitlöksklyftor, krossade",
+          "1,5 msk tomatpuré",
+          "0,5 tsk fänkålsfrön, lätt krossade",
+          "2 msk cognac",
+          "1,5 dl torrt vitt vin",
+          "3 dl vatten",
+          "2 dl vispgrädde (40 %)",
+          "1–2 tsk pressad citron, 1 krm cayennepeppar, salt och ev. 0,5 tsk fiskfond"
+        ],
+        "steps": [
+          "Hetta upp olja och hälften av smöret i en vid, tjockbottnad gryta (3–4 liter) på medelhög värme. Rosta skaldjursskalen hårt i 4–5 minuter under omrörning tills de doftar intensivt och får gyllene färg.",
+          "Tillsätt schalottenlök, morot, vitlök, tomatpuré och fänkålsfrön. Fräs ytterligare 2–3 minuter så tomatpurén karamelliseras lätt utan att brännas.",
+          "Dra grytan från värmen (stäng av köksfläkten om du väljer att flambera) och häll på cognac. Ställ tillbaka på plattan, låt alkoholen koka bort i 30 sekunder och slå sedan på vitt vin och vatten.",
+          "Koka upp, skumma av ytan och låt sjuda lugnt under lock på glänt i exakt 20 minuter – koka aldrig skalen längre än 25–30 minuter då fonden lätt blir besk.",
+          "Sila av i en finmaskig sil över en ren kastrull (1,5–2 liter) och pressa skalen hårt med en slev så varje droppe smak kommer med.",
+          "Tillsätt vispgrädde och koka ner utan lock i 8–10 minuter tills såsen tjocknat till simmig, blank konsistens. Vispa ner resten av smöret utanför värmen och smaka av med citron, cayennepeppar, salt och ev. 0,5 tsk fiskfond."
+        ]
       }
     },
     {
@@ -3037,6 +4728,27 @@
         "temp": "Reducera, tryffel i av värmen",
         "tool": "Liten kastrull + sil",
         "pair": "Oxfilé, kalv, kyckling, potatispuré, pasta"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "20 min",
+        "ingredients": [
+          "1 schalottenlök, finhackad",
+          "1 msk smör (till fräsning) + 25 g iskallt smör i tärningar",
+          "1 dl halvtorr Madeira (eller torr sherry/portvin)",
+          "2,5 dl god kalvfond (eller 5-minuters fusk-krogfond med 0,5 tsk gelatinpulver)",
+          "1 kvist färsk timjan",
+          "1,5–2 tsk finhackad svart tryffel + 1 tsk av tryffelspadet (alternativt 1 tsk fin tryffelkräm)",
+          "Salt och nymalen svartpeppar"
+        ],
+        "steps": [
+          "Fräs den finhackade schalottenlöken mjuk och glansig utan färg i 1 msk smör i en liten kastrull (1–1,5 liter) på medel-låg värme i 3 minuter.",
+          "Häll på Madeiran och lägg i timjankvisten. Koka upp och reducera utan lock i 4–5 minuter tills ungefär hälften av vätskan återstår.",
+          "Slå på kalvfonden och sjud på medelvärme i 6–8 minuter tills såsen reducerat med ungefär en tredjedel och känns lätt simmig och glansig.",
+          "Sila såsen genom en finmaskig sil tillbaka ner i den rena kastrullen (kasta lök och timjan).",
+          "Dra kastrullen av värmen (låt temperaturen sjunka till ca 70 °C) och vispa ner det iskalla smöret en tärning i taget till en spegelblank sky.",
+          "Rör ner den finhackade svarta tryffeln och tryffelspadet allra sist – koka aldrig såsen efter detta så den flyktiga tryffelaromen bevaras. Låt dra 2 minuter, smaka av med salt och svartpeppar och servera direkt."
+        ]
       }
     },
     {
@@ -3057,6 +4769,25 @@
         "temp": "Kylskåpskall",
         "tool": "Bunke + sked",
         "pair": "Ugnslax, varmrökt lax, torsk, nypotatis"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2,5 dl)",
+        "time": "5 min",
+        "ingredients": [
+          "2 dl crème fraîche (34 %) eller gräddfil",
+          "2 msk majonnäs",
+          "2 msk rödlök, extremt finhackad",
+          "3 msk färsk dill, finhackad",
+          "0,5 ekologisk citron (finrivet skal + 1–2 tsk pressad saft)",
+          "1 burk (75–80 g) röd eller svart stenbitsrom (skölj gärna svart rom lätt i fin sil)",
+          "1 krm salt och 1 krm nymalen vitpeppar"
+        ],
+        "steps": [
+          "Rör ihop crème fraîche och majonnäs i en medelstor bunke (ca 1 liter) med sked tills basen är helt slät och krämig.",
+          "Vänd ner finhackad rödlök, dill, finrivet citronskal, 1 tsk citronsaft, salt och vitpeppar.",
+          "Tillsätt stenbitsrommen allra sist och vänd ner den försiktigt med 3–4 lätta tag med sked så att kornen förblir hela och inte blöder färg i såsen.",
+          "Smaka av med eventuellt några droppar extra citron och ställ kylskåpskall i minst 15 minuter före servering så smakerna hinner sätta sig."
+        ]
       }
     },
     {
@@ -3077,6 +4808,30 @@
         "temp": "Kall",
         "tool": "Stavmixer eller mortel + skål",
         "pair": "Romansallad, grillad kyckling, räkor, grönkål"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2,5 dl)",
+        "time": "5 min",
+        "method": "Stavmixer",
+        "ingredients": [
+          "1 stort rumsvarmt ägg (eller 2 äggulor)",
+          "4 sardellfiléer i olja, avrunna",
+          "1 liten vitlöksklyfta, skalad",
+          "1 tsk dijonsenap",
+          "1 tsk worcestershiresås",
+          "2 msk färskpressad citronjuice",
+          "1,5 dl neutral rapsolja",
+          "0,75 dl finriven Parmigiano-Reggiano (ca 30 g)",
+          "0,5 tsk nymalen svartpeppar",
+          "1–2 msk kallt vatten (för lagom ringlande konsistens)"
+        ],
+        "steps": [
+          "Lägg ägg, sardellfiléer, vitlöksklyfta, dijonsenap, worcestershiresås och citronjuice i botten av en hög, smal mixerbägare (ca 7 dl) som passar stavmixerns huvud.",
+          "Häll över all rapsolja på en gång och vänta 5 sekunder så oljan lägger sig som ett separat lager överst.",
+          "Sätt stavmixern helt plant mot botten av bägaren och kör på full effekt utan att lyfta i 10 sekunder tills en tjock, krämig emulsion formas och sardellerna mixas helt släta. Dra sedan mixern långsamt uppåt genom oljelagret i 5–10 sekunder tills allt bildar en tjock, blank majonnäsbas.",
+          "Rör ner finriven parmesan och rikligt med nymalen svartpeppar med en sked.",
+          "Späd med 1–2 msk kallt vatten tills dressingen är mjuk nog att klä krispiga romansalladsblad. Smaka av innan du eventuellt tillsätter salt – både sardeller och parmesan ger mycket sälta."
+        ]
       }
     },
     {
@@ -3097,6 +4852,34 @@
         "temp": "Kylskåpskall (vila 1 tim)",
         "tool": "Bunke + visp",
         "pair": "Kebab, gyros, pizza, falafel, pommes"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2,5 dl vit + ca 2,5 dl röd sås)",
+        "time": "10 min (+ 1 tim i kyl)",
+        "ingredients": [
+          "Vit sås – 1,5 dl gräddfil (eller tjock turkisk yoghurt)",
+          "Vit sås – 0,5 dl majonnäs",
+          "Vit sås – 2 msk spad från inlagda feferoni",
+          "Vit sås – 1 liten vitlöksklyfta, finriven",
+          "Vit sås – 1 tsk italiensk salladskrydda (eller torkad oregano)",
+          "Vit sås – 1 krm mald spiskummin",
+          "Vit sås – 1 tsk strösocker (eller 1 msk apelsinläsk)",
+          "Vit sås – 0,5 tsk salt och 1 krm svartpeppar",
+          "Röd sås – 2 dl passerade tomater",
+          "Röd sås – 1 msk tomatpuré",
+          "Röd sås – 1–1,5 tsk sambal oelek (eller 0,5 tsk cayennepeppar)",
+          "Röd sås – 1 vitlöksklyfta, finriven",
+          "Röd sås – 0,5 tsk mald spiskummin",
+          "Röd sås – 1 tsk torkad oregano",
+          "Röd sås – 1 tsk rödvinsvinäger (eller äppelcidervinäger)",
+          "Röd sås – 1 tsk strösocker och 0,5 tsk salt"
+        ],
+        "steps": [
+          "Gör den vita kebabsåsen: Vispa ihop gräddfil, majonnäs, feferonispad, finriven vitlök, italiensk salladskrydda/oregano, spiskummin, socker, salt och svartpeppar i en skål (ca 5 dl) tills såsen är helt slät. Justera tjockleken med 1 msk vatten eller filmjölk om du vill kunna ringla den ur flaska.",
+          "Gör den röda kebabsåsen: Rör ihop passerade tomater, tomatpuré, sambal oelek, finriven vitlök, spiskummin, oregano, vinäger, socker och salt i en egen skål (ca 5 dl) tills allt blandats jämnt.",
+          "Täck båda skålarna och låt såserna vila i kylskåp i minst 1 timme (gärna över natten) så att torkade örter, vitlök och kryddor hinner blomma ut.",
+          "Smaka av båda såserna en sista gång före servering – den vita ska ha pigg feferonisyra och rund vitlök, den röda tydlig tomat, spiskummin och behaglig chilihetta."
+        ]
       }
     },
     {
@@ -3117,6 +4900,27 @@
         "temp": "Koka upp 1–2 min",
         "tool": "Liten kastrull + visp",
         "pair": "Krispig kyckling, fläsk, vårrullar, wok"
+      },
+      "recipe": {
+        "yield": "4 portioner (ca 2 dl)",
+        "time": "5 min",
+        "ingredients": [
+          "1 dl ananasjuice (från burk eller flaska, alternativt vatten)",
+          "3 msk risvinäger (eller äppelcidervinäger)",
+          "3 msk strösocker",
+          "2 msk tomatketchup",
+          "1 msk japansk soja",
+          "1 tsk färsk ingefära, finriven",
+          "1 msk majsstärkelse (Maizena)",
+          "2 msk kallt vatten (att röra ut stärkelsen i)"
+        ],
+        "steps": [
+          "Rör ut majsstärkelsen helt klumpfritt i 2 msk kallt vatten i ett litet glas och ställ åt sidan.",
+          "Vispa ihop ananasjuice, risvinäger, strösocker, ketchup, japansk soja och finriven ingefära i en liten kastrull (1 liter) och koka upp på medelhög värme så sockret smälter helt (ca 1 minut).",
+          "Rör om i stärkelseblandningen en gång till och häll ner den i en tunn stråle i den sjudande såsen under kraftig vispning.",
+          "Låt koka under omrörning i exakt 1–2 minuter tills den grumliga färgen klarnar och såsen blir spegelblank, genomskinlig och lagom tjock för att täcka baksidan av en sked.",
+          "Dra av värmen och vänd ner krispig kyckling, fläsk eller wokgrönsaker precis sekunden före servering, eller servera som varm dipp till vårrullar."
+        ]
       }
     },
     {
@@ -3137,6 +4941,27 @@
         "temp": "Kylskåpskall",
         "tool": "Bunke + gaffel",
         "pair": "Buffalo wings, burgare, entrecôte, selleri, wedge salad"
+      },
+      "recipe": {
+        "yield": "4–6 portioner (ca 2,5 dl)",
+        "time": "5 min (+ 30 min i kyl)",
+        "ingredients": [
+          "1 dl majonnäs",
+          "1 dl gräddfil (eller crème fraîche)",
+          "2 msk filmjölk (eller standardmjölk)",
+          "90 g grönmögelost (t.ex. Kvibille Ädel, Stilton eller Roquefort), delad i två lika delar",
+          "1 tsk färskpressad citronjuice",
+          "0,5 tsk worcestershiresås",
+          "0,5 liten vitlöksklyfta, mycket finriven (eller 1 krm vitlökspulver)",
+          "2 msk färsk gräslök, finskuren",
+          "0,5 tsk nymalen svartpeppar"
+        ],
+        "steps": [
+          "Lägg hälften av grönmögelosten (45 g) i en medelstor bunke (ca 1 liter) och mosa den helt slät med en gaffel tillsammans med majonnäs, gräddfil och filmjölk så hela basen får rik ostsmak.",
+          "Rör ner citronjuice, worcestershiresås, finriven vitlök, finskuren gräslök och nymalen svartpeppar.",
+          "Smula ner den resterande halvan av ädelosten (45 g) i små, ojämna bitar och vänd ner försiktigt med sked så dressingen får härlig textur.",
+          "Låt dressingen stå kallt i minst 30 minuter före servering så smakerna gifter sig och dressingen sätter sig. Smaka av med ev. en nypa salt (ädelosten är ofta tillräckligt salt i sig)."
+        ]
       }
     }
   ],

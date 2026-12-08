@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.11.0 – 2026-12-08
+
+- Tar bort hoppig skroll till toppen i **Le Savoir-Faire** och **Les Sauces** – valda guider och såser visas direkt utan hero-bannern i vägen och *Tillbaka* återställer exakt tidigare skrollposition.
+- Lägger till **kompletta recept med exakta mängder, tider, avbockningsbara ingredienser och numrerade steg för samtliga 85 såser** i **Les Sauces**, inklusive den enkla **stavmixer-metoden** för bl.a. *Béarnaise*, *Hollandaise*, *Choron*, *Mousseline*, *Majonnäs*, *Aioli*, *Toum* och *Caesardressing*.
+
 ## 1.10.0 – 2026-12-08
 
 - Utökar handboken till **140 poster** (55 i *Le Savoir-Faire* + 85 i *Les Sauces*): grilla, fritera, råberedning, maräng/choklad, kökshygien, ny kategori **Efterrättssåser** (*Crème Anglaise*, *Salt kolasås*, *Chokladganache*, *Bärcoulis*) samt *Hummersås*, *Tryffelsås*, *Kall romsås*, *Caesardressing*, *Kebabsås*, *Sötsur sås* och *Blue cheese-dressing*.
