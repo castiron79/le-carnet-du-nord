@@ -13,11 +13,12 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
   assert.equal(staticJson, publicJson, "static/public/handbook-data.json måste matcha public/handbook-data.json");
 
   const data = JSON.parse(publicJson);
-  assert.ok(Array.isArray(data.savoir) && data.savoir.length >= 50, "Le Savoir-Faire ska ha minst 50 tekniker och guider");
-  assert.ok(Array.isArray(data.sauces) && data.sauces.length >= 70, "Les Sauces ska ha minst 70 såser och guider");
+  assert.ok(Array.isArray(data.savoir) && data.savoir.length >= 55, "Le Savoir-Faire ska ha minst 55 tekniker och guider");
+  assert.ok(Array.isArray(data.sauces) && data.sauces.length >= 85, "Les Sauces ska ha minst 85 såser och guider");
 
+  const idsBySection = { savoir: new Set(), sauces: new Set() };
   for (const section of ["savoir", "sauces"]) {
-    const ids = new Set();
+    const ids = idsBySection[section];
     for (const entry of data[section]) {
       assert.ok(entry.id && !ids.has(entry.id), `Unikt id krävs i ${section}: ${entry.id}`);
       ids.add(entry.id);
@@ -43,7 +44,13 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     }
   }
 
-  const sauceIds = new Set(data.sauces.map((item) => item.id));
+  assert.ok(Array.isArray(data.links) && data.links.length >= 30, "Korslänkar ska finnas i handbook-data.json");
+  for (const [kw, sec, id, label] of data.links) {
+    assert.ok(kw && label && (sec === "savoir" || sec === "sauces"));
+    assert.ok(idsBySection[sec].has(id), `Korslänk pekar på okänt id: ${sec}/${id}`);
+  }
+
+  const sauceIds = idsBySection.sauces;
   for (const required of [
     "beurre-blanc",
     "bearnaise",
@@ -56,6 +63,9 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     "svampsas",
     "murkelsas",
     "gorgonzolasas",
+    "creme-anglaise",
+    "hummersas-sauce-americaine",
+    "kebabsas-rod-och-vit",
     "radda-skuren-sas",
   ]) {
     assert.ok(sauceIds.has(required), `Saknar begärd sås/guide: ${required}`);

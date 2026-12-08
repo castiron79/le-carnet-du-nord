@@ -955,10 +955,17 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbWatch,.hbRescue{padding:14px 16px;border:1px solid var(--line);background:#eee8db;border-left:4px solid var(--gold)}
 .hbRescue{border-left-color:var(--forest)}
 .hbNotes p{margin:5px 0 0;font-size:14px;line-height:1.5}
+.hbBar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.hbStar{border:0;background:none;cursor:pointer;font-size:20px;line-height:1;color:var(--muted);padding:2px 4px}
+.hbStar.on{color:var(--gold)}
+.hbPin.on{background:var(--forest);color:#faf6eb}
+.hbLinks>div{display:flex;flex-wrap:wrap;gap:6px}
+.hbLinks button{border:1px solid var(--line);padding:6px 10px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+.hbLinks button:hover{background:var(--forest);color:#faf6eb;border-color:var(--forest)}
 [data-theme="dark"] .sectionBar{background:#141a17;border-color:var(--line)}
 [data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig){background:#1b211e;border-color:var(--line);color:var(--ink)}
 [data-theme="dark"] .sectionBar button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}
-[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2){color:var(--ink)}
+[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbLinks button){color:var(--ink)}
 @media (max-width:1100px){.hbGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:720px){.sectionBar{padding:8px 14px}.hbGrid,.hbCompare,.hbFacts,.hbGallery{grid-template-columns:1fr}.hbFacts>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child{border-bottom:0}}
 

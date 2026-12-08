@@ -54,7 +54,21 @@
         "temp": "85 °C (confit) – 220 °C (bryna)",
         "tool": "Gjutjärn eller ugnssäker gryta",
         "pair": "Anka, kycklinglår, nöt, vitlök"
-      }
+      },
+      "illustrations": [
+        {
+          "file": "handbook-illustrations/pan-crowd-right.webp",
+          "verdict": "right",
+          "alt": "Gjutjärnspanna med gott om luft mellan kött- och svampbitar som bryns gyllenbruna",
+          "caption": "Luft mellan bitarna i het panna: ångan hinner försvinna och Maillard-reaktionen ger mörk, smakrik stekskorpa."
+        },
+        {
+          "file": "handbook-illustrations/pan-crowd-wrong.webp",
+          "verdict": "wrong",
+          "alt": "Överfull stekpanna där kött och svamp kokar grått i egen vätska",
+          "caption": "Överfull panna: vätskan kan inte dunsta, temperaturen stannar vid 100 °C och maten kokar grå istället för att brynas."
+        }
+      ]
     },
     {
       "id": "sautera-brasera-glasera",
@@ -224,7 +238,21 @@
         "temp": ">140 °C (yta) / Vila 5–15 min",
         "tool": "Het panna + galler/träbräda",
         "pair": "Biff, filé, kyckling, lamm"
-      }
+      },
+      "illustrations": [
+        {
+          "file": "handbook-illustrations/pan-crowd-right.webp",
+          "verdict": "right",
+          "alt": "Gjutjärnspanna med gott om luft mellan kött- och svampbitar som bryns gyllenbruna",
+          "caption": "Luft mellan bitarna i het panna: ångan hinner försvinna och Maillard-reaktionen ger mörk, smakrik stekskorpa."
+        },
+        {
+          "file": "handbook-illustrations/pan-crowd-wrong.webp",
+          "verdict": "wrong",
+          "alt": "Överfull stekpanna där kött och svamp kokar grått i egen vätska",
+          "caption": "Överfull panna: vätskan kan inte dunsta, temperaturen stannar vid 100 °C och maten kokar grå istället för att brynas."
+        }
+      ]
     },
     {
       "id": "emulsioner",
@@ -326,7 +354,14 @@
         "temp": "Rumstemperatur",
         "tool": "Vass kockkniv + stabil träbräda",
         "pair": "Grytor, wok, såsbaser, garnityr"
-      }
+      },
+      "illustrations": [
+        {
+          "file": "handbook-illustrations/knife-cuts-overview.webp",
+          "alt": "Skärbräda med julienne-stavar, brunoise-tärningar och chiffonnade-strimlor av basilika",
+          "caption": "Från vänster till höger: Julienne (tunna stavar), Brunoise (fina 2 mm tärningar) och Chiffonnade (fint strimlade rullade blad)."
+        }
+      ]
     },
     {
       "id": "mise-en-place",
@@ -1169,6 +1204,113 @@
         "tool": "Ren kastrull + smaksked",
         "pair": "Grytor, soppor, såser, torrt kött"
       }
+    },
+    {
+      "id": "grilla-och-oppen-eld",
+      "category": "Tillagningsmetoder",
+      "kicker": "METOD · GRILLER / TVÅZONSGRILLNING",
+      "title": "Grilla & öppen eld",
+      "subtitle": "Direkt vs. indirekt värme – hemligheten bakom saftig grillmat utan bränd yta",
+      "intro": "Det vanligaste felet vid grillen är att sprida ut kolen jämnt över hela botten. Utan en sval zon finns ingenstans att fly när fettet fattar eld eller köttet fått färg men fortfarande är rått i mitten.",
+      "points": [
+        "Direkt zon (het glöd / hög låga): För snabb bryning, burgare, tunna skivor och grönsaker.",
+        "Indirekt zon (ingen glöd under / släckt brännare): Fungerar som en rökig ugn med locket på – för tjocka biffar, kycklinglår och hel fisk.",
+        "Pensla sockerrika glazer (BBQ, teriyaki, honung) först de sista 3–5 minuterna – socker bränner svart vid 170 °C."
+      ],
+      "maison": "Lägg all glödande brikett/kol på ena halvan av klotgrillen (eller ha en gasolbrännare avstängd). Bryn köttet över glöden, flytta över till den svala sidan, lägg på locket och grilla klart med termometer.",
+      "restaurant": "På krog grillas över vitglödande björk- eller binchotankol i öppen eldstad/Josperugn. Köttet penslas med klarnat smör eller talg (istället för marinad som droppar och sotar), vilar över varm glödbädd på högt galler och får en sista kyss av het glöd sekunden före tranchering.",
+      "watchout": "Att grilla över svarta, rykande briketter eller höga fettlågor – lågorna ger bitter sot, inte god grillsmak. Vänta tills kolen är askgrå och glödande, och stäng locket om fettet tar fyr.",
+      "rescue": "Fick ytan färg för fort? Flytta direkt till den indirekta sidan (eller in i 150 °C ugn) och låt gå klart i lugn och ro.",
+      "meta": {
+        "temp": "Direkt >250 °C / Indirekt 140–180 °C",
+        "tool": "Klot-/gasolgrill + lång tång + termometer",
+        "pair": "Kött, kyckling, korv, grönsaker, fisk"
+      }
+    },
+    {
+      "id": "fritera-sakert-hemma",
+      "category": "Tillagningsmetoder",
+      "kicker": "METOD · FRITURE",
+      "title": "Fritera säkert hemma & dubbel-fritera pommes",
+      "subtitle": "Krispigt resultat utan oljestänk och panik vid spisen",
+      "intro": "Fritering är egentligen en torr, blixtsnabb tillagningsmetod: ångan som strömmar ut ur råvaran hindrar oljan från att tränga in – så länge oljan håller rätt temperatur.",
+      "points": [
+        "Använd hög, tjockbottnad kastrull eller gjutjärnsgryta – fyll aldrig mer än till hälften med neutral olja (raps, solros eller jordnöt).",
+        "Dubbel-fritering (pommes): Första omgången vid 150–160 °C (tillagar potatisen mjuk utan färg), svalna ordentligt, sedan andra omgången vid 180–190 °C i 2–3 min för glaskrispig yta.",
+        "Släck ALDRIG brinnande olja med vatten! Kväv elden genom att lugnt skjuta på ett lock och stänga av spisen."
+      ],
+      "maison": "Ha alltid ett passande lock redo bredvid spisen, stäng av köksfläkten (fett i fläktfiltret kan antändas!) och använd en digital termometer. Fritera i små omgångar så oljetemperaturen inte dyker, och låt rinna av på hushållspapper eller galler med salt direkt.",
+      "restaurant": "Pommes görs på mjölig potatis som först sjuds nästan sönder i lättsaltat vatten, ångas torra på galler i kylskåp, förfriteras i 130 °C neutral olja/oxtalg, kyls igen och slutfriteras i 190 °C (Heston-metoden) för maximal kontrast mellan krämigt inre och sprött skal.",
+      "watchout": "För kall olja (<160 °C vid slutfritering) gör maten tung och oljeindränkt; blöt mat som släpps ner för fort får oljan att skumma över.",
+      "rescue": "Blev pommes eller kyckling mjuk efter 5 minuter? Kör 3–4 minuter på ett galler i 225 °C varmluft så kommer krispet tillbaka.",
+      "meta": {
+        "temp": "150–160 °C (förkok) / 180–190 °C (krisp)",
+        "tool": "Gjutjärnsgryta + hålslev + termometer + lock",
+        "pair": "Pommes, tempura, kyckling, fisk, munkar"
+      }
+    },
+    {
+      "id": "raberedning-tartar-ceviche-gravning",
+      "category": "Råvaruhantering & Bakning",
+      "kicker": "RÅVARA · CRUDO / TARTARE / CEVICHE",
+      "title": "Råberedning: Tartar, Carpaccio, Ceviche & Gravning",
+      "subtitle": "Säker hantering av rå fisk och rått kött",
+      "intro": "Att servera rå fisk eller rått kött kräver varken krångliga maskiner eller dyra kryddor – bara iskall råvara, vassa knivar och stenkoll på livsmedelshygien.",
+      "points": [
+        "Rå vildfångad fisk (torsk, gös, vildlax, strömming): Måste frysas vid minst -20 °C i 24 timmar (gärna 3 dygn i vanlig hemmafrys på -18 °C) för att döda eventuella parasiter. Odlad norsk lax omfattas normalt inte av fryskrav, men många fryser ändå.",
+        "Rått nötkött (tartar/carpaccio): Använd hel, välputsad muskel (innanlår, oxfilé, rostas) och skär/mal själv precis före servering – använd aldrig färdigköpt köttfärs.",
+        "Ceviche: Syran (lime/citron) denaturerar fiskproteinerna så ytan blir fast och mjölkvit – men dödar INTE parasiter!"
+      ],
+      "maison": "Lägg köttet i frysen 20 minuter före skärning – då går det löjligt lätt att skära lövtunna carpaccioskivor eller fina tartartärningar med en vass kniv. Till ceviche: marinera tärnad fisk i färskpressad lime i bara 10–15 minuter så den behåller spänst.",
+      "restaurant": "Råbiff handskärs alltid i 3–4 mm tärningar (aldrig mald, så fettet inte smetar), blandas kall i en skål över isbad med dijon, schalottenlök, kapris, äggula och varmt skirat smör eller benmärgsolja. Ceviche vänds i leche de tigre (lime, fiskskrap, chili, ingefära, korianderstjälkar) sekunden före passet.",
+      "watchout": "Låt inte ceviche ligga i lime i flera timmar – då blir fisken kritvit, torr och gummiaktig rakt igenom. Och blanda aldrig rå kyckling eller fläsk i råberedningar.",
+      "meta": {
+        "temp": "0–4 °C (frys fisk -18 °C i 3 dygn)",
+        "tool": "Rakbladsvass kniv + kall skål",
+        "pair": "Oxfilé, innanlår, lax, hälleflundra, pilgrimsmussla"
+      }
+    },
+    {
+      "id": "sota-grunder-marang-choklad",
+      "category": "Råvaruhantering & Bakning",
+      "kicker": "PÂTISSERIE · MERINGUE & TEMPÉRAGE",
+      "title": "Söta grunder: Maräng & tempererad choklad",
+      "subtitle": "Två klassiska dessertmoment som verkar svårare än de är",
+      "intro": "Två knep som lyfter alla efterrätter: luftig, blank maräng som inte sjunker ihop, och choklad som knäcker snyggt istället för att smälta i handen.",
+      "points": [
+        "Fransk maräng: Äggvita + socker vispas kallt (bäst för pavlova och spröda maränger). Schweizisk: Värms till 60 °C över vattenbad och vispas kall (blank och stabil). Italiensk: 121 °C sockerlag vispas ner i äggvitan (silkeslen, säker att äta obakad).",
+        "Temperera choklad: Smält mörk choklad till 45–48 °C, kyl ner till 27–28 °C (gärna genom ympning med finhackad choklad) och värm upp igen till 31–32 °C."
+      ],
+      "maison": "Torka skål och visp med några droppar citron eller ättika innan du vispar maräng – minsta fettfläck eller äggula förstör skummet. För snabb fusktemperering: smält 2/3 av chokladen försiktigt i mikro (15 sek åt gången), ta av värmen och rör ner den sista 1/3 finhackad choklad tills allt smält och är blankt.",
+      "restaurant": "Choklad tempereras på kall marmorskiva (tablage) till exakt kristallform V (31–32 °C mörk, 29–30 °C mjölk, 28–29 °C vit) och testas på en palettkniv: den ska stelna matt-blank på 3 minuter utan vita fettstrimmor.",
+      "watchout": "En enda droppe vatten i smält choklad får hela skålen att skära sig till en hård, grynig klump (seizing)! Håll skålar och slevar helt torra.",
+      "rescue": "Skar sig chokladen av vatten? Den går inte att temperera längre, men vispa ner en skvätt varm grädde så har du istället räddat den som en perfekt chokladganache!",
+      "meta": {
+        "temp": "60 °C (schweizisk) / 31–32 °C (mörk choklad)",
+        "tool": "Metall-/glasbunke + termometer",
+        "pair": "Pavlova, citronmarängpaj, praliner, tarte"
+      }
+    },
+    {
+      "id": "kokshygien-och-forvaring",
+      "category": "Guider, Tabeller & Köksakuten",
+      "kicker": "HYGIEN · SÄKERHET & HÅLLBARHET",
+      "title": "Kökshygien, snabb nedkylning & hållbarhet",
+      "subtitle": "Så håller maten längre – och så undviker du magsjuka utan att slänga ätbar mat",
+      "intro": "De flesta bakterier trivs bäst mellan +8 °C och +60 °C (farozonen). Två enkla vanor gör ditt kök lika säkert som en restaurang.",
+      "points": [
+        "Snabb nedkylning: Ställ inte en stor, kokhet gryta direkt på bänken i 5 timmar (och inte heller in i kylen så kylen blir varm). Kyl ner i kallt vattenbad i diskhon eller dela upp i låga matlådor.",
+        "Bäst före vs. Sista förbrukningsdag: 'Bäst före' är kvalitet (titta, lukta, smaka – mjölk, yoghurt och ägg håller ofta veckor efter). 'Sista förbrukningsdag' är säkerhet (rå kyckling, färs, färsk fisk – ät eller frys in senast den dagen).",
+        "Ris & pasta: Kokt ris som står varmt på bänken över natten kan bilda värmetåliga sporer (Bacillus cereus) – kyl alltid ner ris snabbt!"
+      ],
+      "maison": "Ha en separat plastskärbräda för rå kyckling och köttfärs (som tål diskmaskin), och träbräda för grönsaker, bröd och färdiglagat. Håll kylen på +4 °C – skillnaden mellan +4 °C och +8 °C kan halvera hållbarheten på färskvaror.",
+      "restaurant": "All tillagad mat måste enligt HACCP-regler kylas från +60 °C till under +8 °C inom 4 timmar (ofta i blästerkyl/blast chiller på 45 min), märks alltid med datum och innehåll på maskeringstejp och roteras enligt FIFO (First In, First Out).",
+      "watchout": "Skölj aldrig rå kyckling under kranen! Det gör inte köttet renare – det sprider bara campylobacter via vattendroppar över hela diskbänken.",
+      "meta": {
+        "temp": "Kyl +4 °C / Frys -18 °C / Varmhåll >60 °C",
+        "tool": "Låga lådor + kyltermometer",
+        "pair": "Matlådor, grytor, ris, rått protein"
+      }
     }
   ],
   "sauces": [
@@ -1504,7 +1646,21 @@
         "temp": "Hög värme (svamp), sjuda (sås)",
         "tool": "Stekpanna + kastrull",
         "pair": "Vilt, kyckling, pasta, toast"
-      }
+      },
+      "illustrations": [
+        {
+          "file": "handbook-illustrations/pan-crowd-right.webp",
+          "verdict": "right",
+          "alt": "Gjutjärnspanna med gott om luft mellan kött- och svampbitar som bryns gyllenbruna",
+          "caption": "Luft mellan bitarna i het panna: ångan hinner försvinna och Maillard-reaktionen ger mörk, smakrik stekskorpa."
+        },
+        {
+          "file": "handbook-illustrations/pan-crowd-wrong.webp",
+          "verdict": "wrong",
+          "alt": "Överfull stekpanna där kött och svamp kokar grått i egen vätska",
+          "caption": "Överfull panna: vätskan kan inte dunsta, temperaturen stannar vid 100 °C och maten kokar grå istället för att brynas."
+        }
+      ]
     },
     {
       "id": "murkelsas",
@@ -2758,6 +2914,230 @@
         "tool": "Kastrull + finmaskig sil",
         "pair": "Brunsås, rödvinssås, grytor, soppor"
       }
+    },
+    {
+      "id": "creme-anglaise",
+      "category": "Efterrättssåser",
+      "kicker": "SÖT SÅS · CRÈME ANGLAISE",
+      "title": "Crème Anglaise (Äkta vaniljsås)",
+      "subtitle": "Silkeslen vaniljsås på äggula, grädde, mjölk och äkta vaniljstång",
+      "intro": "Grundstenen i det söta såsköket – både som varm eller kall sås till äppelpaj och Tarte Tatin, och som exakt bas för hemgjord vaniljglass.",
+      "points": [
+        "Sjuds till exakt 82–84 °C (nappant) så äggulorna tjocknar såsen utan att koagulera.",
+        "Skrapa ur fröna ur vaniljstången OCH låt själva skidan sjuda med i mjölken."
+      ],
+      "maison": "Koka upp 2,5 dl mjölk, 2,5 dl grädde och 1 delad vaniljstång (eller 2 tsk äkta vaniljpasta). Vispa 4–5 äggulor med 0,75 dl socker. Häll den varma gräddmjölken över äggen under vispning, häll tillbaka i kastrullen och sjud på låg värme under ständig omrörning med slickepott tills den tjocknar (82–84 °C). Sila genast ner i en kall skål!",
+      "restaurant": "Sjuds à la nappe utan termometer – testas genom att dra ett finger över baksidan av träsleven (spåret ska stå kvar tydligt). Kyls blixtsnabbt ner i isbad efter silning genom chinoise för att stoppa eftervärmen exakt på 83 °C.",
+      "watchout": "Över 85 °C koagulerar äggulan och såsen blir grynig äggröra! Håll låg värme och lämna aldrig kastrullen.",
+      "rescue": "Blev den lätt grynig? Häll genast över i en kall bägare med 1–2 msk iskall mjölk och kör 15 sekunder med stavmixer – sila sedan genom fin sil.",
+      "meta": {
+        "temp": "82–84 °C (aldrig koka!)",
+        "tool": "Tjockbottnad kastrull + slickepott + termometer",
+        "pair": "Äppelpaj, Tarte Tatin, bär, kladdkaka"
+      }
+    },
+    {
+      "id": "salt-kolasas",
+      "category": "Efterrättssåser",
+      "kicker": "SÖT SÅS · CARAMEL AU BEURRE SALÉ",
+      "title": "Salt kolasås (Caramel au beurre salé)",
+      "subtitle": "Bretagnes beroendeframkallande karamell med smör, grädde och flingsalt",
+      "intro": "Skillnaden mellan en platt kolasås och en oförglömlig salt karamell är hur djupt bärnstensfärgad du vågar låta sockret bli innan smör och grädde går i.",
+      "points": [
+        "Smält socker till djup bärnstensfärg (lätt rökig beska balanserar sötman).",
+        "Värm grädden innan den hälls i karamellen – då sprätter det mycket mindre och sockret stelnar inte till en hård klump."
+      ],
+      "maison": "Smält 2 dl strösocker i en ljus, torr kastrull på medelvärme (rör inte i början, bara snurra kastrullen) tills det är djupt gyllenbrunt. Dra av värmen, vispa i 50 g smör och sedan 1,5 dl varm vispgrädde (akta ångan!). Koka 1–2 min till slät sås och smaka av med ½–1 tsk flingsalt.",
+      "restaurant": "Görs med lätt glukossirap (10 % av sockermängden) som förhindrar kristallisering, kokas till 185 °C torr karamell, deglaseras med varm grädde infuserad med vanilj och monteras med halvsaltat bretonskt smör (beurre demi-sel) med kristaller av fleur de sel.",
+      "watchout": "Smält socker håller 170–185 °C och fastnar som napalm på huden – använd hög kastrull och långskaftad visp när du häller i grädden.",
+      "rescue": "Stelnade karamellen i klumpar när grädden gick i? Ingen fara – ställ tillbaka på låg värme och rör lugnt i 2–3 minuter så smälter allt ihop igen.",
+      "meta": {
+        "temp": "175–185 °C (karamell)",
+        "tool": "Hög ljus kastrull + lång visp",
+        "pair": "Vaniljglass, äppelpaj, pannkakor, brownie"
+      }
+    },
+    {
+      "id": "chokladganache-chokladsas",
+      "category": "Efterrättssåser",
+      "kicker": "SÖT SÅS · GANACHE AU CHOCOLAT",
+      "title": "Chokladganache & chokladsås",
+      "subtitle": "Två ingredienser, spegelblank lyx – varm som sås eller sval som kräm",
+      "intro": "En äkta ganache är en emulsion av choklad och grädde. Ändrar du proportionerna får du allt från rinnande varm chokladsås till fast tryffel.",
+      "points": [
+        "Proportioner (mörk choklad 60–70 %): 1 del choklad : 1,5 delar grädde = rinnande sås; 1:1 = glasyr/kräm; 2:1 = fast tryffel.",
+        "Hacka chokladen riktigt fint och häll den varma grädden ÖVER chokladen – koka aldrig chokladen."
+      ],
+      "maison": "Finhacka 150 g mörk choklad i en bunke. Koka upp 2 dl vispgrädde (gärna med en nypa salt och 1 tsk smör eller kaffe) och häll över chokladen. Vänta 1 minut, rör sedan lugnt från mitten och utåt tills den blir spegelblank.",
+      "restaurant": "Emulgeras som en majonnäs i tre omgångar (tillsätt en tredjedel av den varma grädden åt gången med slickepott i små cirklar i mitten) med en skvätt invertsocker/honung och rumstempererat smör vid 40 °C för en elastisk, blank spegelyta.",
+      "watchout": "För varm vätska eller för vild vispning kan få kakaofettet att skära sig så såsen ser oljig ut.",
+      "rescue": "Skar sig ganachen? Tillsätt 1–2 msk varm mjölk eller grädde och kör 5 sekunder med stavmixer så går emulsionen ihop direkt.",
+      "meta": {
+        "temp": "Grädde 85–95 °C, rör ihop av värmen",
+        "tool": "Bunke + slickepott",
+        "pair": "Glass, päron, kladdkaka, pannkakor, bär"
+      }
+    },
+    {
+      "id": "barcoulis",
+      "category": "Efterrättssåser",
+      "kicker": "SÖT SÅS · COULIS DE FRUITS ROUGES",
+      "title": "Bärcoulis",
+      "subtitle": "Intensiv, silkeslen och färgsprakande bärsås på 5 minuter",
+      "intro": "Franska kökets enklaste och snyggaste sätt att ge syra, färg och friskhet åt feta desserter som pannacotta, cheesecake och chokladtårta.",
+      "points": [
+        "Frysta hallon, jordgubbar, mango eller blåbär fungerar minst lika bra som färska.",
+        "Passera alltid genom finmaskig sil för att ta bort kärnor – det är det som skiljer en coulis från en bärmix."
+      ],
+      "maison": "Tina 250 g hallon (eller andra bär), mixa med 0,5 dl florsocker och 1–2 tsk pressad citronjuice. Pressa genom en finmaskig sil med baksidan av en sked. Klar att servera kall!",
+      "restaurant": "Bären värms kort med en sockerlag smaksatt med vanilj eller en kvist basilika/timjan (eller vakuummarineras råa för maximal färg), mixas i höghastighetsblender och passeras genom etamin-duk/fin chinoise så ytan blir helt blank utan luftbubblor.",
+      "watchout": "Koka inte hallon eller jordgubbar för länge – då tappar de sin klarröda färg och får kokt syltsmak istället för frisk bärsmak.",
+      "meta": {
+        "temp": "Kall (eller lätt uppvärmd)",
+        "tool": "Stavmixer + finmaskig sil",
+        "pair": "Pannacotta, glass, cheesecake, maräng"
+      }
+    },
+    {
+      "id": "hummersas-sauce-americaine",
+      "category": "Skysåser, Vin & Peppar",
+      "kicker": "SÅS · SAUCE AMÉRICAINE / BISQUE",
+      "title": "Hummersås (Sauce Américaine)",
+      "subtitle": "Rostade skaldjursskal, cognac, tomat och grädde – havets kungasås",
+      "intro": "Släng aldrig räks-, kräft- eller hummerskal! All den djupa, söta skaldjurssmaken sitter i skalen och blir med rätt teknik årets festligaste sås.",
+      "points": [
+        "Rosta skalen hårt i olja/smör (eller ugn) med morot, schalottenlök, vitlök och tomatpuré innan vätskan går i.",
+        "Koka inte skaldjursfonden längre än 20–30 minuter – kokar skalen för länge blir smaken besk."
+      ],
+      "maison": "Fräs 300 g räk- eller hummerskal med 1 hackad schalottenlök, 1 morot och 1 msk tomatpuré i olja och smör. Slå på 2 msk cognac, 1,5 dl torrt vitt vin och 3 dl vatten. Sjud 20 min, sila och pressa ur skalen hårt. Koka ner med 2 dl vispgrädde till simmig sås, smaka av med citron, cayennepeppar och salt.",
+      "restaurant": "Skalen krossas, rostas med mirepoix och fänkålsfrö, flamberas med cognac, deglaseras med vitt vin och fiskfumet, sjuds 25 min med dragonstjälkar och monteras med hummer-smör (beurre de homard) och en nypa cayenne till en spegelblank sauce américaine.",
+      "watchout": "Koka aldrig skaldjursskal i timmar som en köttfond – 20–30 minuter är max, därefter dras bittra ämnen ut.",
+      "rescue": "Smakar såsen lite blekt? Tillsätt ½ tsk fiskfond eller en droppe fisksås, en nypa socker och 2 droppar citron – skaldjurssmaken hoppar fram direkt.",
+      "meta": {
+        "temp": "Sjuda 20–25 min + reducera",
+        "tool": "Stor gryta + finmaskig sil",
+        "pair": "Torsk, piggvar, hummer, pilgrimsmussla, pasta"
+      }
+    },
+    {
+      "id": "tryffelsas-sauce-perigueux",
+      "category": "Skysåser, Vin & Peppar",
+      "kicker": "SÅS · SAUCE PÉRIGUEUX",
+      "title": "Tryffelsås (Sauce Périgueux)",
+      "subtitle": "Madeira, mörk sky och svart tryffel – fransk nyårslyx",
+      "intro": "En av de mest klassiska festsåserna i Frankrike: en silkeslen, mörk Madeira-sky där den jordiga aromen från svart tryffel får spela huvudrollen.",
+      "points": [
+        "Tryffelns arom är flyktig och förstörs av kokning – den ska ALLTID i på slutet utanför värmen.",
+        "Halvtorr Madeira eller torr sherry är den klassiska vinpartnern som gifter sig med tryffel."
+      ],
+      "maison": "Fräs 1 finhackad schalottenlök i smör. Häll på 1 dl Madeira (eller portvin/sherry) och koka ner till hälften. Tillsätt 2 dl bra kalvfond (gärna + ½ tsk gelatinpulver) och reducera till simmig konsistens. Sila, ta av värmen, vispa i 1–2 msk kallt smör och rör ner 1–2 tsk finhackad tryffel (eller några droppar bra tryffelolja/tryffelkräm).",
+      "restaurant": "Byggs på 24-timmars demi-glace, reducerad Madeira och färsk Périgord-tryffel (Tuber melanosporum) skuren i fin brunoise plus spadet från tryffeln, som bara får dra i den 70 °C varma såsen i 2 minuter före servering.",
+      "watchout": "Billig syntetisk tryffelolja (ofta 2,4-ditiapentan) kan lätt ta över hela rätten och smaka parfym – använd den bokstavligen droppvis eller välj riktig tryffel/tryffelkräm.",
+      "meta": {
+        "temp": "Reducera, tryffel i av värmen",
+        "tool": "Liten kastrull + sil",
+        "pair": "Oxfilé, kalv, kyckling, potatispuré, pasta"
+      }
+    },
+    {
+      "id": "kall-romsas",
+      "category": "Kalla emulsioner, Majonnäs & Röror",
+      "kicker": "SÅS · SVENSK FISKKLASSIKER",
+      "title": "Kall romsås",
+      "subtitle": "Gräddfil, rödlök, dill, citron och stenbitsrom – Sveriges bästa snabbsås till lax",
+      "intro": "Frisk, salt, krämig och klar på tre minuter. Ett absolut måste till ugnsbakad lax, varmrökt lax, färskpotatis och fiskbiffar.",
+      "points": [
+        "Blanda gräddfil eller crème fraîche med lite majonnäs för extra rund fyllighet.",
+        "Vänd ner rommen allra sist så att de små kornen inte mosas eller färgar hela såsen grå."
+      ],
+      "maison": "Blanda 2 dl crème fraîche (eller gräddfil) med 2 msk majonnäs, 2 msk extremt finhackad rödlök, 3 msk hackad dill, skal och några droppar saft av citron, salt och vitpeppar. Vänd försiktigt ner 1 burk (75–80 g) röd eller svart stenbitsrom.",
+      "restaurant": "Crème fraîche vispas lätt luftig med citronzest och finskuren gräslök, smaksätts med en aning riven pepparrot, och toppas först på tallriken med generös sked handsköljd Kalixlöjrom och dillolja – så varje korn behåller sin klara orange glans.",
+      "watchout": "Rör inte om hårt med svart stenbitsrom – den blöder färg snabbt och kan göra såsen blålila. Skölj gärna röd/svart rom lätt i fin sil om du vill ha helt ren vit sås.",
+      "meta": {
+        "temp": "Kylskåpskall",
+        "tool": "Bunke + sked",
+        "pair": "Ugnslax, varmrökt lax, torsk, nypotatis"
+      }
+    },
+    {
+      "id": "caesardressing",
+      "category": "Kalla emulsioner, Majonnäs & Röror",
+      "kicker": "SÅS · CAESAR DRESSING",
+      "title": "Caesardressing",
+      "subtitle": "Sardell, vitlök, parmesan, citron och äggula – umamibomben",
+      "intro": "En riktig Caesardressing smakar inte fisk – sardellerna smälter in och ger den djupa, beroendeframkallande umamin som gör att ingen köpeflaska någonsin kommer i närheten.",
+      "points": [
+        "Grunden är en vitlöks- och sardellsmaksatt majonnäs med rikligt med färsk citron, worcestershiresås och finriven parmesan.",
+        "Mixa eller mortla sardeller och vitlök helt släta så smaken fördelas jämnt."
+      ],
+      "maison": "Mixa 1 äggula (eller 1 dl majonnäs som genväg), 3–4 sardellfiléer, 1 liten vitlöksklyfta, 1 tsk dijonsenap, 1 tsk worcestershiresås och 2 msk citronsaft med 1 dl neutral olja (hoppa över oljan om du började med majonnäs). Rör ner 0,75 dl finriven parmesan, svartpeppar och ev. 1 msk vatten till lagom konsistens.",
+      "restaurant": "Görs vid bordet (à la guéridon) i en stor träskål som gnids in med vitlök: sardellfiléer mosas till pasta med gaffel, vispas med coddled egg (1-minuterskokt ägg), färsk citron, worcestershire och olivolja, och vänds direkt med krispig romansallad, vitlökskrutonger och hyvlad 24-månaders Parmigiano-Reggiano.",
+      "watchout": "För mycket vitlök eller salt – både sardeller och parmesan är rejält salta, så smaka alltid av innan du tillsätter extra salt.",
+      "meta": {
+        "temp": "Kall",
+        "tool": "Stavmixer eller mortel + skål",
+        "pair": "Romansallad, grillad kyckling, räkor, grönkål"
+      }
+    },
+    {
+      "id": "kebabsas-rod-och-vit",
+      "category": "Kalla emulsioner, Majonnäs & Röror",
+      "kicker": "SÅS · SVENSK GATUKÖKSKLASSIKER",
+      "title": "Kebabsås (Röd & Vit)",
+      "subtitle": "Den mytomspunna svenska pizzeriasåsen – både krämig vit och kryddig röd",
+      "intro": "Sveriges mest googlade hemlighet! En riktigt bra vit kebabsås balanserar syra, vitlök, örter och en liten aning sötma, medan den röda ger tomat, spiskummin och chilihetta.",
+      "points": [
+        "Vit kebabsås: Gräddfil/yoghurt + majonnäs + pressad vitlök + feferonispad (det hemliga syraknepet!) + oregano/spiskummin + en gnutta socker eller Fanta.",
+        "Röd kebabsås: Passerade tomater/tomatpuré + sambal oelek/cayenne + vitlök + spiskummin + oregano + en skvätt vinäger och socker."
+      ],
+      "maison": "Vit: Blanda 1,5 dl gräddfil (eller filmjölk/yoghurt), 0,5 dl majonnäs, 1–2 msk spad från inlagda feferoni, 1 riven vitlöksklyfta, 1 tsk italiensk salladskrydda eller oregano, 1 krm spiskummin, 1 tsk socker (eller 1 msk apelsinläsk!) och salt. Röd: Rör ihop 2 dl passerade tomater, 1 msk tomatpuré, 1 tsk sambal oelek, 1 riven vitlök, ½ tsk spiskummin, 1 tsk oregano, 1 tsk vinäger, 1 tsk socker och salt. Låt stå kallt minst 1 timme!",
+      "restaurant": "I en förfinad bistro-kebab görs den vita på tjock avrunnen turkisk yoghurt (labneh), rostad + rå vitlök, citron, sumak och mynta (eller luftig toum), och den röda som en långsamt rostad harissa- och paprikasås (ezme) med granatäppelsirap.",
+      "watchout": "Ät inte såserna direkt efter att du rört ihop dem – både den vita och den röda smakar dubbelt så bra efter 1–2 timmar i kylen när kryddorna och vitlöken satt sig.",
+      "meta": {
+        "temp": "Kylskåpskall (vila 1 tim)",
+        "tool": "Bunke + visp",
+        "pair": "Kebab, gyros, pizza, falafel, pommes"
+      }
+    },
+    {
+      "id": "sotsur-sas",
+      "category": "Asiatiskt, Fusion & Moderna komponenter",
+      "kicker": "SÅS · SWEET & SOUR / TANGCU",
+      "title": "Sötsur sås",
+      "subtitle": "Blank, fruktig och syrlig – utan neonröd färg från burk",
+      "intro": "Hemgjord sötsur sås tar fem minuter av rena skafferivaror och smakar friskt och balanserat istället för sockerlag.",
+      "points": [
+        "Gyllene balansen: Sötma (socker/ananasjuice) + syra (risvinäger/äppelcidervinäger) + umami (soja + ketchup/tomatpuré).",
+        "Reds med maizena till en blank, genomskinlig glaze som fäster på krispiga bitar."
+      ],
+      "maison": "Vispa ihop 1 dl ananasjuice (eller vatten), 3 msk ris- eller äppelcidervinäger, 3 msk socker, 2 msk ketchup, 1 msk japansk soja, 1 tsk riven ingefära och 1 msk maizena. Koka upp under omrörning i 1–2 minuter tills den blir klar, tjock och blank.",
+      "restaurant": "Kinesisk tangcu görs utan ketchup: karamelliserat socker deglaseras med kinesisk svart risvinäger (Chinkiang), färsk riven ingefära, vitlök, Shaoxing-vin och lätt kycklingfond, och reds med potatisstärkelse för maximal glans.",
+      "watchout": "Vänd ner friterad kyckling eller fläsk i såsen precis sekunden före servering – ligger den i såsen i fem minuter blir paneringen svampig.",
+      "meta": {
+        "temp": "Koka upp 1–2 min",
+        "tool": "Liten kastrull + visp",
+        "pair": "Krispig kyckling, fläsk, vårrullar, wok"
+      }
+    },
+    {
+      "id": "blue-cheese-dressing",
+      "category": "Kalla emulsioner, Majonnäs & Röror",
+      "kicker": "SÅS · BLUE CHEESE DIP",
+      "title": "Blue cheese-dressing",
+      "subtitle": "Krämig, salt och pikant ädelostdipp till buffalo wings, burgare och krispig sallad",
+      "intro": "Den självklara svalkande motvikten till heta kycklingvingar, rökig BBQ och en krispig isbergssallad (wedge salad).",
+      "points": [
+        "Mosa hälften av osten helt slät i basen för smak, och smula ner resten i små bitar för textur.",
+        "Lite filmjölk eller gräddfil + citron + worcestershire ger fräsch syra som lyfter ädelosten."
+      ],
+      "maison": "Blanda 1 dl majonnäs, 1 dl gräddfil (eller crème fraîche) och 2 msk filmjölk eller mjölk. Mosa ner 75–100 g smulad grönmögelost (t.ex. Kvibille, Stilton eller Roquefort), 1 tsk citronsaft, ½ tsk worcestershiresås, 1 liten riven vitlöksklyfta, hackad gräslök och nymalen svartpeppar.",
+      "restaurant": "Görs på hemgjord majonnäs, kärnmjölk (buttermilk), färsk dragon och lagrad Roquefort eller Saint Agur – hälls över en iskall klyfta krispig isbergssallad med knaperstekt bacon, rödlök och svartpeppar.",
+      "watchout": "Använd inte överdrivet stark vitlök – den tar lätt över ädelostens nyanser. En liten gnuggning eller gnutta vitlökspulver räcker.",
+      "meta": {
+        "temp": "Kylskåpskall",
+        "tool": "Bunke + gaffel",
+        "pair": "Buffalo wings, burgare, entrecôte, selleri, wedge salad"
+      }
     }
   ],
   "meta": {
@@ -2777,5 +3157,247 @@
       "Sök sås, råvara eller räddning…",
       "Såser från grunden"
     ]
-  }
+  },
+  "links": [
+    [
+      "karamelliser",
+      "savoir",
+      "karamellisera-lok",
+      "Karamellisera lök"
+    ],
+    [
+      "karamell",
+      "savoir",
+      "karamell-och-sockerkokning",
+      "Karamell & socker"
+    ],
+    [
+      "pocher",
+      "savoir",
+      "pochera-sjuda-koka",
+      "Pochera vs. sjuda"
+    ],
+    [
+      "bräser",
+      "savoir",
+      "sautera-brasera-glasera",
+      "Sautera & bräsera"
+    ],
+    [
+      "deglaser",
+      "savoir",
+      "reducera-deglasera-montera",
+      "Deglasera & montera"
+    ],
+    [
+      "monter",
+      "savoir",
+      "reducera-deglasera-montera",
+      "Montera med smör"
+    ],
+    [
+      "traktörpanna",
+      "savoir",
+      "traktorpanna-vs-stekpanna",
+      "Traktörpanna vs. stekpanna"
+    ],
+    [
+      "gjutjärn",
+      "savoir",
+      "material-pannor",
+      "Pannmaterial"
+    ],
+    [
+      "pajdeg",
+      "savoir",
+      "pajdeg-och-mordeg",
+      "Pajdeg & mördeg"
+    ],
+    [
+      "smördeg",
+      "savoir",
+      "smordeg-och-laminering",
+      "Smördeg"
+    ],
+    [
+      "innertemperatur",
+      "savoir",
+      "innertemperaturer",
+      "Innertemperaturer"
+    ],
+    [
+      "kärntemperatur",
+      "savoir",
+      "innertemperaturer",
+      "Innertemperaturer"
+    ],
+    [
+      "vila",
+      "savoir",
+      "maillard-och-vila",
+      "Maillard & vila kött"
+    ],
+    [
+      "bryn",
+      "savoir",
+      "bryna-steka-confit",
+      "Bryna & steka"
+    ],
+    [
+      "långkok",
+      "savoir",
+      "langkok-och-grytor",
+      "Långkok & grytor"
+    ],
+    [
+      "paner",
+      "savoir",
+      "panering-a-langlaise",
+      "Panering à l'anglaise"
+    ],
+    [
+      "blancher",
+      "savoir",
+      "blanchering-chockkylning",
+      "Blanchering"
+    ],
+    [
+      "beurre blanc",
+      "sauces",
+      "beurre-blanc",
+      "Beurre Blanc"
+    ],
+    [
+      "béarnaise",
+      "sauces",
+      "bearnaise",
+      "Sauce Béarnaise"
+    ],
+    [
+      "bearnaise",
+      "sauces",
+      "bearnaise",
+      "Sauce Béarnaise"
+    ],
+    [
+      "hollandaise",
+      "sauces",
+      "hollandaise",
+      "Hollandaise"
+    ],
+    [
+      "béchamel",
+      "sauces",
+      "bechamel",
+      "Béchamel"
+    ],
+    [
+      "bechamel",
+      "sauces",
+      "bechamel",
+      "Béchamel"
+    ],
+    [
+      "brunsås",
+      "sauces",
+      "brunsas",
+      "Klassisk Brunsås"
+    ],
+    [
+      "gräddsås",
+      "sauces",
+      "brunsas",
+      "Gräddsås"
+    ],
+    [
+      "rödvinssås",
+      "sauces",
+      "rodvinssas",
+      "Rödvinssås"
+    ],
+    [
+      "vitvinssås",
+      "sauces",
+      "vitvinssas",
+      "Vitvinssås"
+    ],
+    [
+      "pepparsås",
+      "sauces",
+      "pepparsas",
+      "Pepparsås"
+    ],
+    [
+      "svampsås",
+      "sauces",
+      "svampsas",
+      "Svampsås"
+    ],
+    [
+      "murkelsås",
+      "sauces",
+      "murkelsas",
+      "Murkelsås"
+    ],
+    [
+      "gorgonzola",
+      "sauces",
+      "gorgonzolasas",
+      "Gorgonzolasås"
+    ],
+    [
+      "tzatziki",
+      "sauces",
+      "tzatziki",
+      "Tzatziki"
+    ],
+    [
+      "vitlökssås",
+      "sauces",
+      "vitlokssas",
+      "Vitlökssås"
+    ],
+    [
+      "pesto",
+      "sauces",
+      "pesto-genovese",
+      "Pesto"
+    ],
+    [
+      "aioli",
+      "sauces",
+      "aioli",
+      "Aioli"
+    ],
+    [
+      "majonnäs",
+      "sauces",
+      "majonnas",
+      "Majonnäs"
+    ],
+    [
+      "vinägrett",
+      "sauces",
+      "fransk-vinagrett",
+      "Fransk vinägrett"
+    ],
+    [
+      "brynt smör",
+      "sauces",
+      "beurre-noisette",
+      "Brynt smör"
+    ],
+    [
+      "vaniljsås",
+      "sauces",
+      "creme-anglaise",
+      "Crème Anglaise"
+    ],
+    [
+      "kolasås",
+      "sauces",
+      "salt-kolasas",
+      "Salt kolasås"
+    ]
+  ]
 }

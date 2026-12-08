@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.10.0 – 2026-12-08
+
+- Utökar handboken till **140 poster** (55 i *Le Savoir-Faire* + 85 i *Les Sauces*): grilla, fritera, råberedning, maräng/choklad, kökshygien, ny kategori **Efterrättssåser** (*Crème Anglaise*, *Salt kolasås*, *Chokladganache*, *Bärcoulis*) samt *Hummersås*, *Tryffelsås*, *Kall romsås*, *Caesardressing*, *Kebabsås*, *Sötsur sås* och *Blue cheese-dressing*.
+- Lägger till 3 nya kokboksillustrationer (**RÄTT/FEL** för luft i pannan vs. överfull panna + skärtekniksöversikt för *Julienne, Brunoise, Chiffonnade*).
+- Lägger till **pinnbara favoriter** (`★ Favoriter`) i handboken och **smarta korslänkar** (*Ur handboken*) direkt på varje receptsida.
+
 ## 1.9.0 – 2026-12-08
 
 - Lägger till två nya sektioner i appen via en ny navigeringsrad under sidhuvudet: **Le Savoir-Faire** (50 tekniker, metoder, kärl, bakning, matvetenskap, fransk krogordlista, myter & *Köksakuten*) och **Les Sauces** (74 såser & räddningsguider – från alla 5 franska grundsåser och svensk brunsås till *Toum*, *Murkelsås*, *Gorgonzolasås*, *Ponzu*, *Chili Crisp* och *2-minuters nödsåser*).

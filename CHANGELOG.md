@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.10.0 – 2026-12-08
+
+- Utökar **Le Savoir-Faire** till **55 guider** med *Grilla & öppen eld*, *Fritera säkert hemma & dubbel-fritera pommes*, *Råberedning (Tartar, Carpaccio, Ceviche & Gravning)*, *Söta grunder (Maräng & tempererad choklad)* och *Kökshygien, snabb nedkylning & hållbarhet*.
+- Utökar **Les Sauces** till **85 såser & guider** med en ny kategori **Efterrättssåser** (*Crème Anglaise*, *Salt kolasås*, *Chokladganache*, *Bärcoulis*) samt *Hummersås (Sauce Américaine)*, *Tryffelsås (Sauce Périgueux)*, *Kall romsås*, *Caesardressing*, *Kebabsås (röd & vit)*, *Sötsur sås* och *Blue cheese-dressing*.
+- Lägger till 3 nya kokboksillustrationer i WebP (**RÄTT/FEL** för luft i pannan vs. överfull panna samt översiktsbild för *Julienne*, *Brunoise* och *Chiffonnade*).
+- Lägger till **pinna favoriter** (`★ Favoriter`) i handboken och **smarta korslänkar** (*Ur handboken*) direkt i receptsidans sidopanel i [`HandbookView.tsx`](app/HandbookView.tsx) och [`page.tsx`](app/page.tsx).
+
 ## 1.9.0 – 2026-12-08
 
 - Lägger till de två nya handbokssektionerna **Le Savoir-Faire** (50 tekniker, metoder, kärl & knivar, råvaruhantering & bakning, kökets fysik, köksordlista, avlivade myter, innertemperaturer och *Köksakuten* i 6 kategorier) och **Les Sauces** (74 såser, fonder & räddningsguider i 8 kategorier – från alla 5 franska grundsåser och svensk brunsås/gräddsås till *Toum*, *Vitlökssås*, *Svampsås*, *Murkelsås*, *Gorgonzolasås*, *Ponzu*, *Miso*, *Chili Crisp* och *Nödsåser på 2 minuter*) i [`HandbookView.tsx`](app/HandbookView.tsx) och [`handbook-data.json`](public/handbook-data.json).
