@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.13.1 – 2026-12-08
+
+- **Live-QA-fixar i layout & mörkt tema**: `+ Snabbtimer` flyter nu kompakt i nedre högra hörnet utan att täcka innehållet, tydlig kontrast i mörkt tema, kortare sök-placeholder och luftigare portionsrad på mobil samt vinröd aktiv `Favoriter`-knapp i arkivet.
+- **Svenska tecken i snabbtimers**: etiketter som *"Vila kött"* behåller `å/ä/ö/é` på Green.
+- **Bättre såsmatchning i *L’Atelier*** för de nya vardagsproteinerna (*Pannbiff*, *Salsiccia*, *Pocherad torsk*, *Schnitzel*, *Räkor*).
+
 ## 1.13.0 – 2026-12-08
 
 - **Generaliserade tekniktexter i *Le Savoir-Faire***: 26 generella teknikguider omskrivna så att de beskriver generella principer istället för enskilda råvaror (t.ex. pochering utan äggspecifik ättiksregel).

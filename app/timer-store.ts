@@ -44,7 +44,7 @@ function subscribe(listener:()=>void){
 }
 export function useTimers(){return useSyncExternalStore(subscribe,()=>current,()=>empty);}
 export function timerIdentity(recipeId:string,timerId:string,seconds:number){return `${recipeId}:${timerId}:${seconds}`;}
-export function quickTimerKey(label:string,minutes:number){const slug=label.toLocaleLowerCase('sv').replace(/[åä]/g,'a').replace(/ö/g,'o').replace(/[éè]/g,'e').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'snabbtimer';const secs=Math.max(10,Math.min(43200,Math.round(minutes*60)));return `quick:${slug}:${secs}`;}
+export function quickTimerKey(label:string,minutes:number){const slug=label.toLocaleLowerCase('sv').replace(/[^a-z0-9åäöé]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'snabbtimer';const secs=Math.max(10,Math.min(43200,Math.round(minutes*60)));return `quick:${slug}:${secs}`;}
 export function timerRemaining(timer:CentralTimer,now:number){return timer.status==='running'?Math.max(0,Math.ceil((timer.deadline??now)-now)):timer.seconds;}
 
 export async function timerAction(key:string,action:string,revision:number,alarmId?:string){

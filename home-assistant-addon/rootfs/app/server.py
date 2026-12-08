@@ -380,7 +380,7 @@ def recipe_folders(root):
     return sorted({p.parent for p in root.rglob("recipe.md") if ".git" not in p.parts}, key=lambda p: p.name)
 
 
-QUICK_TIMER = re.compile(r"^quick:([a-z0-9][a-z0-9-]{0,60}):([0-9]{2,5})$")
+QUICK_TIMER = re.compile(r"^quick:([a-z0-9åäöé][a-z0-9åäöé-]{0,60}):([0-9]{2,5})$")
 
 
 def timer_definition(key):

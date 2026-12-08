@@ -1,5 +1,14 @@
 # Ändringslogg
 
+## 1.13.1 – 2026-12-08
+
+- **Åtgärdar layout & mörkt tema efter live-QA i webbläsare** ([`TimerOverview.tsx`](app/TimerOverview.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`page.tsx`](app/page.tsx)):
+  - Gör `+ Snabbtimer` till en kompakt flytande knapp/panel i nedre högra hörnet (`left: auto`) istället för en helbreddslist som täcker innehållet.
+  - Åtgärdar mörkt-tema-kontrasten på `+ Snabbtimer` / `✕ Stäng`-knapparna samt etikett-placeholdern.
+  - Kortar sökrads-placeholdern på startsidan så den inte klipps på `390px`-mobil, ger mer luft kring *portioner* i mobilfaktaraden och ger aktiv `Favoriter`-knapp i arkivet vinröd markering utan vänsterindrag på mobil.
+- **Svenska tecken i snabbtimer-etiketter** ([`server.py`](home-assistant-addon/rootfs/app/server.py), [`timer-store.ts`](app/timer-store.ts)): tillåter `å/ä/ö/é` i snabbtimer-etiketter så t.ex. *"Vila kött"* visas korrekt på Green.
+- **Fintrimmad såsmatchning i *L’Atelier*** ([`atelier-data.json`](public/atelier-data.json)): uppdaterar `pairHints` för de fem nya vardagsproteinerna (*Pannbiff*, *Salsiccia*, *Pocherad torsk*, *Schnitzel*, *Räkor*).
+
 ## 1.13.0 – 2026-12-08
 
 - **Generaliserade tekniktexter i *Le Savoir-Faire***: granskar och skriver om 26 generella teknikguider i [`handbook-data.json`](public/handbook-data.json) (bl.a. *Pochera, sjuda & koka* utan äggspecifik ättiksregel, *Bryna & confit*, *Maillard & vila*, *Reverse sear*, *Sous-vide*, *Långkok*, *Rimning*, *Pickling & fermentering*, *Fritera*) så att generella tekniker beskriver generella principer istället för enskilda råvaror.

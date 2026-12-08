@@ -284,6 +284,8 @@ main > footer { margin-top: auto; }
 }
 
 .archiveSort .favoritesFilter { margin-left: 8px; border-color: #a2463d; color: #8d3f38; }
+.archiveSort .favoritesFilter.active,
+.archiveSort .favoritesFilter:hover { background: #a2463d; border-color: #a2463d; color: #f8f4eb; }
 
 .archiveToggle button:hover,
 .archiveToggle button:focus-visible,
@@ -1015,8 +1017,9 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbDrawerBar button{border:1px solid var(--line);background:#f8f5ee;color:var(--forest);padding:8px 12px;min-height:38px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
 .hbDrawerBar button:hover{background:var(--forest);color:#faf6eb;border-color:var(--forest)}
 .hbDrawerBody{overflow-y:auto;padding:20px 24px 36px}
-.timerOverview.isCompact{padding:8px 12px;width:auto}
-.quickTimerBtn{border:1px solid var(--gold)!important;color:var(--forest)!important}
+.timerOverview.isCompact{left:auto;right:16px;width:auto;padding:6px;border-radius:8px}
+.timerOverview.isFloatingQuick{left:auto;right:16px;width:min(370px,calc(100vw - 24px))}
+.timerOverview .quickTimerBtn{border-color:var(--gold);color:var(--forest);min-height:38px;padding:7px 13px}
 .quickTimerPanel{margin-top:8px;display:grid;gap:8px}
 .quickPresets{display:flex;flex-wrap:wrap;gap:6px}
 .quickPresets button,.quickForm button{padding:7px 11px;min-height:36px;border:1px solid var(--line);background:#f8f5ee;color:var(--forest);cursor:pointer;font:700 11px Arial,sans-serif}
@@ -1072,12 +1075,13 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 [data-theme="dark"] .sectionBar,[data-theme="dark"] .hbDrawerBar{background:#141a17;border-color:var(--line)}
 [data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.hbScale,.hbToolGrid>div,.hbToolRow select,.hbToolRow input,.hbToolChips button,.hbTempHead,.hbDrawerBar button,.quickPresets button,.quickForm button,.quickForm input,.atList button,.atStepCard,.atSauceSearch){background:#1b211e;border-color:var(--line);color:var(--ink)}
 [data-theme="dark"] :is(.sectionBar button.active,.atList button.active,.hbToolChips button.active,.atModeBtn.active){background:var(--forest);border-color:var(--forest);color:#faf6eb}
-[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbRecipeHead h3,.hbLinks button,.hbScale button,.hbScale b,.hbToolOut b,.atGanttMeta b,.atStepCardHead h3,.atOpenSauce,.atModeBtn,.quickTimerBtn){color:var(--ink)}
+[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbRecipeHead h3,.hbLinks button,.hbScale button,.hbScale b,.hbToolOut b,.atGanttMeta b,.atStepCardHead h3,.atOpenSauce,.atModeBtn,.timerOverview .quickTimerBtn){color:var(--ink)}
+[data-theme="dark"] .quickForm input::placeholder{color:#b6bcb3}
 [data-theme="dark"] .hbRecipeIng li{border-color:var(--line)}
 [data-theme="dark"] .atOvenWarn{background:#2d2514;color:#f4e6c1;border-color:var(--gold)}
 [data-theme="dark"] .atGanttTrack{background:#242c27}
 @media (max-width:1100px){.hbGrid,.atPickers{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}
+@media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.archiveSort .favoritesFilter{margin-left:0}.facts>div{padding:12px 10px;column-gap:8px}.facts .portionValue{min-width:8.5ch;font-size:15px}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}
 
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }

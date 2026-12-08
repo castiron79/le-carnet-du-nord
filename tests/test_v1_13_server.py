@@ -54,12 +54,12 @@ class TestV113Server(unittest.TestCase):
             return exc.code, json.loads(exc.read().decode())
 
     def test_quick_timer_definition(self):
-        d = self.mod.timer_definition("quick:vila-kott:300")
+        d = self.mod.timer_definition("quick:vila-kött:300")
         self.assertEqual(d["recipe_id"], "quick")
-        self.assertEqual(d["timer_id"], "vila-kott")
+        self.assertEqual(d["timer_id"], "vila-kött")
         self.assertEqual(d["initial"], 300)
         self.assertEqual(d["title"], "Snabbtimer")
-        self.assertEqual(d["label"], "Vila kott")
+        self.assertEqual(d["label"], "Vila kött")
         self.assertIsNone(self.mod.timer_definition("quick:bad:5"))
         self.assertIsNone(self.mod.timer_definition("quick:bad:99999"))
         self.assertIsNone(self.mod.timer_definition("quick:INVALID:300"))

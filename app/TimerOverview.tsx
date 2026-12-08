@@ -28,7 +28,8 @@ export default function TimerOverview(){
     startQuick(parsed,label);
   }
 
-  return <section className={`timerOverview ${alarm?'isRinging':''} ${!timers.length&&!alarm&&!quickOpen&&!store.error?'isCompact':''}`} aria-label="Gemensamma recepttimers">
+  const floatingOnly=!timers.length&&!alarm&&!store.error;
+  return <section className={`timerOverview ${alarm?'isRinging':''} ${floatingOnly&&!quickOpen?'isCompact':''} ${floatingOnly&&quickOpen?'isFloatingQuick':''}`} aria-label="Gemensamma recepttimers">
     <div className="timerOverviewHeading">
       {(timers.length>0||alarm)&&<button type="button" aria-expanded={expanded} onClick={()=>setExpanded(!expanded)}>{timers.length?`${timers.length} ${timers.length===1?'timer':'timers'}`:'Timerlarm'} · {expanded?'Dölj':'Visa'}</button>}
       <button type="button" className="quickTimerBtn" aria-expanded={quickOpen} onClick={()=>setQuickOpen(v=>!v)}>{quickOpen?'✕ Stäng':'◷ + Snabbtimer'}</button>
