@@ -8,6 +8,7 @@ import SpotifyButton from "./SpotifyButton";
 import StepTimer from './StepTimer';
 import type {StepTimerDefinition} from './step-timers.mjs';
 import { buildPrintableHtml, buildRecipePdfBytes, loadRecipeImageJpeg, type PrintableRecipe } from "./recipe-pdf.mjs";
+import HandbookView, { type HandbookSection } from "./HandbookView";
 
 type Recipe = {
   id: string; title: string; subtitle: string; swedishTitle: string; description: string;
@@ -21,17 +22,7 @@ type Recipe = {
   tips: string[]; why: string[];
 };
 
-const seedRecipes: Recipe[] = [
-  { id:"gyros-i-pita", title:"GYROS I PITA", subtitle:"MED FETA & VITLÖKSSÅS", swedishTitle:"Gyros i pita med feta och vitlökssås", description:"Varm pita fylld med kryddig gyros, krispiga grönsaker, snabbpicklad rödlök, fetaost och krämig vitlökssås.", protein:"Gyros", carb:"Pitabröd", category:"Snabb middag", tags:["Grekiskt","Vardag"], allergens:["gluten","mjölk"], storage:"Förvara kött, sås och grönsaker var för sig i kylskåp i upp till 2 dagar.", sommelier:"Ett krispigt, kallt mineralvatten med citron eller en torr, lättsam lager.", prep:15, active:15, totalMinutes:30, total:"30 min", servings:2, occasion:"Vardag",
-    macros:{kcal:540,protein:38,carbs:42,fat:28,fiber:6}, ingredients:[{heading:"Gyros",items:["250–300 g gyroskebab","2 pitabröd","Några droppar citron"]},{heading:"Grönsaker & tillbehör",items:["2 nävar sallad","1 tomat","10 cm gurka","½ rödlök","40–50 g fetaost"]},{heading:"Vitlökssås",items:["150 g grekisk yoghurt","1 vitlöksklyfta","1 tsk olivolja","½ tsk citronjuice"]}], steps:[{title:"Snabbpickla rödlöken",items:["Blanda vinäger, vatten, socker och salt.","Vänd ner rödlöken och låt stå."]},{title:"Gör vitlökssåsen",items:["Blanda yoghurt, vitlök, olja och citron.","Smaka av med salt och peppar."]},{title:"Stek och bygg",items:["Stek gyrosen med krispiga kanter.","Värm bröden och fyll med alla tillbehör."]}], tips:["Servera extra sås vid bordet."], why:["Picklad lök balanserar fettet.","Fetaost ger sälta och frisk syra."] },
-  { id:"le-filet-de-renne", title:"LE FILET DE RENNE", subtitle:"DU NORD", swedishTitle:"Renytterfilé med rödvinssås", description:"En hyllning till nordiska skogar och franska smaker – mör renytterfilé, silkeslen rödvinssås och rostade grönsaker.", protein:"Ren", carb:"Potatis", category:"Helgmiddag", tags:["Vilt","Helg"], allergens:["mjölk"], storage:"Kyl rester snabbt och ät inom 2 dagar. Värm köttet varsamt så att det förblir saftigt.", sommelier:"En kryddig Syrah från norra Rhône eller en mogen Rioja Reserva.", prep:15, active:45, totalMinutes:60, total:"1 tim", servings:2, occasion:"Helg",
-    macros:{kcal:550,protein:43,carbs:37,fat:20,fiber:6}, ingredients:[{heading:"Renytterfilé",items:["300–400 g renytterfilé","1 msk neutral olja","1 msk smör","Vitlök och färsk timjan"]},{heading:"Rödvinssås",items:["1 schalottenlök","2 dl rödvin","1 dl kalvfond","1 tsk tomatpuré"]},{heading:"Rostade grönsaker",items:["400 g nypotatis","3–4 morötter","200 g brysselkål","Olivolja och timjan"]}], steps:[{title:"Stek renytterfilén",items:["Bryn köttet runt om och ös med smör.","Låt vila till 52–54°C kärntemperatur."]},{title:"Koka rödvinssåsen",items:["Reducera vin och lök till hälften.","Tillsätt fond och montera med smör."]},{title:"Rosta och servera",items:["Rosta grönsakerna gyllene i 225°C.","Skiva köttet och servera med såsen."]}], tips:["Häll lite extra sås över köttet vid servering."], why:["Ren är mört och viltsmakande.","Rödvinssåsen ger djup och syra."] },
-  { id:"civet-delan", title:"CIVET D’ÉLAN", subtitle:"DES FORÊTS DU NORD", swedishTitle:"Älggryta med enbär och rönnbärsgelé", description:"En mustig vilträtt där mört älgkött får koka länge i rödvin med enbär, timjan, rotfrukter och äpple.", protein:"Älg", carb:"Potatis", category:"Långkok", tags:["Vilt","Långkok"], allergens:[], storage:"Grytan blir ännu godare dagen efter och håller 3–4 dagar i kyl eller 3 månader i frys.", sommelier:"En fyllig Côtes du Rhône med mörka bär och pepprig kryddighet.", prep:25, active:25, totalMinutes:210, total:"3–4 tim", servings:6, occasion:"Middagsrätt",
-    macros:{kcal:580,protein:46,carbs:40,fat:22,fiber:6}, ingredients:[{heading:"Älggryta",items:["800 g älggrytbitar","2 gula lökar","3 morötter","2 palsternackor","1 liten rotselleri"]},{heading:"Kryddor & vätska",items:["6–8 enbär","3 lagerblad","3 kvistar timjan","2 dl rödvin","5 dl kalvfond"]},{heading:"Syra & sötma",items:["1 syrligt äpple","1 msk rönnbärsgelé"]}], steps:[{title:"Bryn köttet",items:["Torka köttet och bryn i omgångar.","Ta upp köttet och lägg åt sidan."]},{title:"Bygg grytan",items:["Fräs grönsaker och kryddor.","Tillsätt vin, fond och kött."]},{title:"Koka långsamt",items:["Sjud under lock i 3–4 timmar.","Avsluta med äpple och rönnbärsgelé."]}], tips:["Grytan blir ännu godare dagen efter.","Servera med rustikt potatismos."], why:["Lång koktid gör älgköttet mört.","Enbär och timjan ger viltkaraktär."] },
-  { id:"poulet-au-citron", title:"POULET AU CITRON", subtitle:"ET À L’ESTRAGON", swedishTitle:"Citronkyckling med dragon", description:"Gyllene kyckling i en ljus, örtig citronsås med smör och dragon.", protein:"Kyckling", carb:"Pasta", category:"Vardag", tags:["Vardag","Snabbt"], allergens:["gluten","mjölk"], storage:"Förvara kyckling och pasta i kyl i upp till 3 dagar.", sommelier:"En frisk Chablis eller en lättdrucken Pinot Blanc.", prep:10, active:25, totalMinutes:35, total:"35 min", servings:4, occasion:"Vardag", macros:{kcal:610,protein:44,carbs:58,fat:22,fiber:4}, ingredients:[{heading:"Kyckling",items:["600 g kycklinglårfilé","1 citron","2 dl matlagningsgrädde","Färsk dragon"]},{heading:"Tillbehör",items:["320 g tagliatelle","Sallad efter säsong"]}], steps:[{title:"Bryn",items:["Bryn kycklingen gyllene."]},{title:"Koka såsen",items:["Tillsätt citron, grädde och dragon."]},{title:"Servera",items:["Vänd ihop med nykokt pasta."]}], tips:["Spara lite pastavatten till såsen."],why:["Citronen bryter gräddens fyllighet."] },
-  { id:"saumon-roti", title:"SAUMON RÔTI", subtitle:"À L’ANETH", swedishTitle:"Ugnslax med dill och potatis", description:"Saftig lax, brynt smör, dill och rostad småpotatis i enkel nordisk kostym.", protein:"Lax", carb:"Potatis", category:"Snabb middag", tags:["Vardag","Nordiskt"], allergens:["fisk","mjölk"], storage:"Förvara i kyl vid högst 4 °C och ät inom 2 dagar.", sommelier:"En torr Riesling med hög syra eller ett glas svalt vitt från Loire.", prep:10, active:20, totalMinutes:30, total:"30 min", servings:4, occasion:"Vardag", macros:{kcal:570,protein:39,carbs:45,fat:26,fiber:5}, ingredients:[{heading:"Lax",items:["600 g laxfilé","1 citron","1 knippe dill"]},{heading:"Potatis",items:["800 g småpotatis","1 msk olivolja"]}], steps:[{title:"Rosta",items:["Rosta potatisen i 225°C."]},{title:"Baka laxen",items:["Baka laxen till 48–50°C."]},{title:"Servera",items:["Toppa med dill och citron."]}],tips:["En kall yoghurtsås passar bra."],why:["Brynt smör och dill är klassiskt till lax."] },
-  { id:"crepes-aux-myrtilles", title:"CRÊPES AUX MYRTILLES", subtitle:"DU MATIN", swedishTitle:"Blåbärspannkakor", description:"Fluffiga små pannkakor med blåbär, lättvispad crème fraîche och lönnsirap.", protein:"Ägg", carb:"Bröd", category:"Frukost", tags:["Frukost","Sött"], allergens:["gluten","mjölk","ägg"], storage:"Förvara svalt i upp till 2 dagar och värm varsamt i torr panna.", sommelier:"Nymalet bryggkaffe eller ett mjukt Earl Grey med bergamott.", prep:10, active:15, totalMinutes:25, total:"25 min", servings:3, occasion:"Frukost", macros:{kcal:430,protein:13,carbs:61,fat:15,fiber:5}, ingredients:[{heading:"Smet",items:["2,5 dl vetemjöl","2,5 dl mjölk","1 ägg","2 tsk bakpulver"]},{heading:"Servering",items:["2 dl blåbär","Crème fraîche","Lönnsirap"]}],steps:[{title:"Blanda",items:["Vispa ihop en slät smet."]},{title:"Stek",items:["Stek små pannkakor i smör."]},{title:"Servera",items:["Toppa med blåbär."]}],tips:["Vänd pannkakan när bubblor syns."],why:["Bakpulvret gör dem höga och mjuka."] }
-];
+const seedRecipes: Recipe[] = [];
 
 type Note = { id?:number; text:string; date:string; status?:"open"|"resolved" };
 type SortMode = "name" | "newest" | "fastest" | "rating" | "cooked";
@@ -134,6 +125,8 @@ export default function Home() {
   const [recipes,setRecipes]=useState<Recipe[]>(seedRecipes);
   const recipesRef=useRef<Recipe[]>(seedRecipes);
   const [query,setQuery]=useState(""); const [protein,setProtein]=useState("Alla"); const [carb,setCarb]=useState("Alla"); const [selected,setSelected]=useState<Recipe|null>(null); const [showAll,setShowAll]=useState(false);
+  const [activeSection,setActiveSection]=useState<"recipes"|HandbookSection>("recipes");
+  const [handbookEntryId,setHandbookEntryId]=useState<string|null>(null);
   const [sortBy,setSortBy]=useState<SortMode>("name"); const [sortAsc,setSortAsc]=useState(true);
   const [archiveName,setArchiveName]=useState(""); const [archiveProtein,setArchiveProtein]=useState("Alla"); const [archiveCarb,setArchiveCarb]=useState("Alla"); const [archiveTag,setArchiveTag]=useState("Alla"); const [archiveOccasion,setArchiveOccasion]=useState("Alla"); const [archiveMaxTime,setArchiveMaxTime]=useState<"Alla"|"30"|"60">("Alla"); const [favoritesOnly,setFavoritesOnly]=useState(false);
   const [checkedIngredients,setCheckedIngredients]=useState<Record<string,boolean>>({});
@@ -158,6 +151,24 @@ export default function Home() {
   function applyHash(list:Recipe[]){
     if(typeof window==="undefined")return;
     const hash=window.location.hash;
+    if(hash==="#savoir-faire"||hash.startsWith("#savoir-faire=")){
+      setSelected(null);
+      setKeepAwake(false);
+      setPrintMenuOpen(false);
+      setActiveSection("savoir");
+      setHandbookEntryId(hash.startsWith("#savoir-faire=")?decodeURIComponent(hash.slice("#savoir-faire=".length)):null);
+      return;
+    }
+    if(hash==="#sauces"||hash.startsWith("#sauces=")){
+      setSelected(null);
+      setKeepAwake(false);
+      setPrintMenuOpen(false);
+      setActiveSection("sauces");
+      setHandbookEntryId(hash.startsWith("#sauces=")?decodeURIComponent(hash.slice("#sauces=".length)):null);
+      return;
+    }
+    setActiveSection("recipes");
+    setHandbookEntryId(null);
     if(hash.startsWith("#recept=")){
       const id=decodeURIComponent(hash.slice("#recept=".length));
       const match=list.find(item=>item.id===id);
@@ -193,7 +204,9 @@ export default function Home() {
         applyHash(normalized);
       }
     }).catch(()=>{
-      if(active)applyHash(recipesRef.current);
+      fetch("seed-recipes.json").then(r=>r.ok?r.json():Promise.reject()).then(data=>{
+        if(active&&Array.isArray(data)&&data.length){const normalized=data.map(normRecipe);recipesRef.current=normalized;setRecipes(normalized);applyHash(normalized);}
+      }).catch(()=>{if(active)applyHash(recipesRef.current);});
     });
     const onHash=()=>{applyHash(recipesRef.current);};
     window.addEventListener("hashchange",onHash);
@@ -247,8 +260,9 @@ export default function Home() {
   const favoriteRecipes=useMemo(()=>recipes.filter(recipe=>favorites[recipe.id]).sort((a,b)=>favorites[b.id].localeCompare(favorites[a.id])).slice(0,12),[recipes,favorites]);
   const importantIngredients=(recipe:Recipe)=>recipe.ingredients.flatMap(group=>group.items).slice(0,3).map(text=>renderQuantityText(text,recipe.quantities)).join(" · ");
   function pushHash(nextHash:string){if(typeof window==="undefined")return;const target=nextHash||(window.location.pathname+window.location.search);if((window.location.hash||"")!==nextHash)window.history.pushState(null,"",target);}
-  function selectRecipe(recipe:Recipe|null,syncHistory=true){setSelected(recipe);setDisplayServings(recipe?.servings||1);setCopyState("idle");setPrintMenuOpen(false);setPrintNotice("");setCommentOpen(false);setDraft("");setCheckedIngredients({});if(!recipe)setKeepAwake(false);if(syncHistory)pushHash(recipe?`#recept=${encodeURIComponent(recipe.id)}`:(showAll?"#alla":""));}
-  function goHome(){selectRecipe(null);setShowAll(false);setQuery("");setProtein("Alla");setCarb("Alla");if(typeof window!=="undefined"&&window.location.hash)window.history.replaceState(null,"",window.location.pathname+window.location.search);window.scrollTo({top:0,behavior:"smooth"});}
+  function selectRecipe(recipe:Recipe|null,syncHistory=true){setActiveSection("recipes");setHandbookEntryId(null);setSelected(recipe);setDisplayServings(recipe?.servings||1);setCopyState("idle");setPrintMenuOpen(false);setPrintNotice("");setCommentOpen(false);setDraft("");setCheckedIngredients({});if(!recipe)setKeepAwake(false);if(syncHistory)pushHash(recipe?`#recept=${encodeURIComponent(recipe.id)}`:(showAll?"#alla":""));}
+  function goHome(){selectRecipe(null);setShowAll(false);setActiveSection("recipes");setHandbookEntryId(null);setQuery("");setProtein("Alla");setCarb("Alla");if(typeof window!=="undefined"&&window.location.hash)window.history.replaceState(null,"",window.location.pathname+window.location.search);window.scrollTo({top:0,behavior:"smooth"});}
+  function openHandbook(section:HandbookSection,entryId:string|null=null){setSelected(null);setKeepAwake(false);setPrintMenuOpen(false);setActiveSection(section);setHandbookEntryId(entryId);const base=section==="savoir"?"#savoir-faire":"#sauces";pushHash(entryId?`${base}=${encodeURIComponent(entryId)}`:base);window.scrollTo({top:0,behavior:"smooth"});}
   function toggleIngredient(key:string){setCheckedIngredients(current=>({...current,[key]:!current[key]}));}
   function markCookedToday(id:string){const current=cooked[id]||{count:0,lastCookedAt:null};const optimistic={count:current.count+1,lastCookedAt:new Date().toISOString()};const next={...cooked,[id]:optimistic};setCooked(next);try{localStorage.setItem("carnet-cooked",JSON.stringify(next));}catch{void 0;}fetch("api/cooked",{method:"POST",headers:{"Content-Type":"application/json","X-Carnet-Request":"1"},body:JSON.stringify({recipe_id:id})}).then(r=>r.ok?r.json():Promise.reject()).then(data=>{if(typeof data.count==="number"){setCooked(prev=>{const updated={...prev,[id]:{count:data.count,lastCookedAt:data.lastCookedAt||optimistic.lastCookedAt}};try{localStorage.setItem("carnet-cooked",JSON.stringify(updated));}catch{void 0;}return updated;});}}).catch(()=>{});}
   function rate(id:string,value:number){const next={...ratings,[id]:value};setRatings(next);localStorage.setItem("carnet-ratings",JSON.stringify(next));fetch("api/ratings",{method:"POST",headers:{"Content-Type":"application/json","X-Carnet-Request":"1"},body:JSON.stringify({recipe_id:id,rating:value})}).catch(()=>{});}
@@ -263,7 +277,8 @@ export default function Home() {
   const wakeAvailable=typeof navigator!=="undefined"&&"wakeLock"in navigator;
   return <main>
     <header className="masthead"><button className="wordmark" onClick={goHome}><span className="crown">♛</span><b>LE CARNET DU NORD</b><small>RECETTES DE LA MAISON</small></button><div className="syncArea"><span className={`syncState ${sync.state}`} title={sync.message}>● {sync.state==="current"?"RECEPTEN ÄR AKTUELLA":sync.state==="error"?"SYNKFEL":"PRIVAT ARKIV"}</span><button type="button" className="themeToggle" onClick={toggleTheme} aria-pressed={theme==="dark"}>{theme==="dark"?"☀ Ljust tema":"☾ Mörkt tema"}</button><button onClick={syncNow} disabled={syncing} aria-label="Hämta nya recept från GitHub">{syncing?"Hämtar…":"Uppdatera recept"}</button></div></header>
-    {!selected ? <>
+    <nav className="sectionBar" aria-label="Huvudsektioner"><button type="button" className={activeSection==="recipes"?"active":""} aria-current={activeSection==="recipes"?"page":undefined} onClick={goHome}>Recept</button><button type="button" className={activeSection==="savoir"?"active":""} aria-current={activeSection==="savoir"?"page":undefined} onClick={()=>openHandbook("savoir")}>Le Savoir-Faire</button><button type="button" className={activeSection==="sauces"?"active":""} aria-current={activeSection==="sauces"?"page":undefined} onClick={()=>openHandbook("sauces")}>Les Sauces</button></nav>
+    {activeSection!=="recipes" ? <HandbookView key={activeSection} section={activeSection} entryId={handbookEntryId} onSelectEntry={id=>openHandbook(activeSection,id)} /> : !selected ? <>
       {!showAll && <section className="homeHero clickableHero"><button type="button" className="heroHomeButton" onClick={goHome} aria-label="Återställ sökning och visa de senaste recepten" title="Återställ sökning och visa de senaste recepten"/><div className="heroIntro"><p className="kicker">NORDISKA RÅVAROR · FRANSK SJÄL</p><h1>Vad vill du<br/><i>laga idag?</i></h1></div><div className="searchPanel"><label><span>SÖK I REPERTOAREN</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Namn, protein eller kolhydrat"/></label><div className="selects"><label>PROTEIN<select value={protein} onChange={e=>setProtein(e.target.value)}>{proteins.map(x=><option key={x}>{x}</option>)}</select></label><span>+</span><label>KOLHYDRAT<select value={carb} onChange={e=>setCarb(e.target.value)}>{carbs.map(x=><option key={x}>{x}</option>)}</select></label></div></div></section>}
       <section className={`latest ${showAll?"archiveMode":""}`}>
         <div className="latestHead">

@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.9.0 – 2026-12-08
+
+- Lägger till två nya sektioner i appen via en ny navigeringsrad under sidhuvudet: **Le Savoir-Faire** (50 tekniker, metoder, kärl, bakning, matvetenskap, fransk krogordlista, myter & *Köksakuten*) och **Les Sauces** (74 såser & räddningsguider – från alla 5 franska grundsåser och svensk brunsås till *Toum*, *Murkelsås*, *Gorgonzolasås*, *Ponzu*, *Chili Crisp* och *2-minuters nödsåser*).
+- Varje kort visar både **À la maison** (vardagens väg) och **Au restaurant** (fransk finkrog & Michelin-fusion), med sök, kategorifilter, hash-länkar (`#savoir-faire`, `#sauces`), 9 utvalda **RÄTT/FEL**-illustrationer i kokboksgravyrstil och stöd för mörkt tema.
+
 ## 1.8.4 – 2026-12-02
 
 - Ger korten *L’accord du sommelier*, *Förvaring* och *Allergener* (utan deklarerade allergener) samma vänsterindrag som *Serveringstips* och övriga listkort.

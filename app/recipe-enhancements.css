@@ -904,9 +904,67 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
   .recipeUtilityBar { padding: 14px 18px 0; }
 }
 
+.sectionBar{display:flex;gap:8px;padding:10px clamp(22px,5vw,72px);background:#f2ece0;border-bottom:1px solid #d8cfbd;overflow-x:auto;scrollbar-width:none}
+.sectionBar::-webkit-scrollbar{display:none}
+.sectionBar button,.hbPills button,.hbBadge,.hbCardLink,.hbVerdict{font:700 10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.sectionBar button,.hbPills button{cursor:pointer;white-space:nowrap}
+.sectionBar button{flex:0 0 auto;border:1px solid var(--line);background:#f8f5ee;padding:8px 14px}
+.sectionBar button:hover{border-color:var(--forest);color:var(--forest)}
+.sectionBar button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}
+.hbSub{margin:12px 0 0;max-width:560px;font-size:15px;line-height:1.5;color:#e9e2d3}
+.hbPills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.hbPills button{border:1px solid #d7b15c66;color:#f4f0e7;padding:6px 10px;font-size:9px}
+.hbPills button.active{background:#d7b15c;border-color:#d7b15c;color:#123d2b}
+.hbGrid,.hbFacts,.hbCompare,.hbGallery,.hbNotes{display:grid;gap:16px}
+.hbGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hbCard{display:flex;flex-direction:column;text-align:left;cursor:pointer;border-radius:0;transition:transform .16s,box-shadow .16s}
+.hbCard:hover{transform:translateY(-2px);box-shadow:0 10px 24px #1b33221a;border-color:var(--gold)}
+.hbCardTop{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.hbBadge{padding:3px 7px;background:var(--forest);color:#e6c677;font-size:8px}
+.hbCard h3,.hbHead h2{margin:0;color:var(--forest);font-weight:400;text-transform:none}
+.hbCard h3{font-size:21px;line-height:1.15}
+.hbCardSub,.hbLead{margin:6px 0 0;font-style:italic;color:var(--muted)}
+.hbCardSub{font-size:13px}
+.hbCardIntro{margin:10px 0 0;font-size:14px;line-height:1.45;flex:1}
+.hbCardLink{margin-top:14px;padding-top:10px;border-top:1px solid var(--line);color:var(--forest)}
+.hbDetail{max-width:960px;margin:0 auto}
+.hbBack{margin:0 0 18px}
+.hbPaper{border-radius:0;padding:clamp(22px,3.5vw,42px)}
+.hbHead{text-align:center;max-width:680px;margin:0 auto;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.hbHead h2{margin-top:8px;font-size:clamp(28px,4vw,46px);line-height:1.05}
+.hbLead{font-size:clamp(16px,2vw,21px);color:var(--gold)}
+.hbIntro,.hbPoints li,.hbCompare p:last-child{font-size:15px;line-height:1.55}
+.hbIntro{margin:12px 0 0}
+.hbFacts,.hbPoints,.hbGallery{padding:18px 0;border-bottom:1px solid var(--line)}
+.hbFacts{grid-template-columns:repeat(3,1fr)}
+.hbFacts>div{padding:0 12px;border-right:1px solid var(--line);display:grid;gap:4px}
+.hbFacts>div:last-child{border-right:0}
+.hbPoints li{list-style:disc}
+.hbGallery,.hbCompare{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hbGallery.single{grid-template-columns:minmax(0,560px);justify-content:center}
+.hbFig{position:relative;margin:0;border:1px solid var(--line);background:#f9f6ef}
+.hbFig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hbFig figcaption{padding:10px 14px;font-size:13px;line-height:1.45;color:var(--muted)}
+.hbVerdict{position:absolute;top:10px;left:10px;padding:4px 9px;color:#fff;background:var(--forest)}
+.hbVerdict.wrong{background:#8f3229}
+.hbCompare{padding:22px 0}
+.hbCompare h3{text-transform:none;font-size:23px;margin:6px 0 10px}
+.hbCompare p:last-child{margin:0}
+.hbResto .kicker{color:#d7b15c}
+.hbResto p::first-letter{color:inherit}
+.hbWatch,.hbRescue{padding:14px 16px;border:1px solid var(--line);background:#eee8db;border-left:4px solid var(--gold)}
+.hbRescue{border-left-color:var(--forest)}
+.hbNotes p{margin:5px 0 0;font-size:14px;line-height:1.5}
+[data-theme="dark"] .sectionBar{background:#141a17;border-color:var(--line)}
+[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig){background:#1b211e;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] .sectionBar button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}
+[data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2){color:var(--ink)}
+@media (max-width:1100px){.hbGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.sectionBar{padding:8px 14px}.hbGrid,.hbCompare,.hbFacts,.hbGallery{grid-template-columns:1fr}.hbFacts>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child{border-bottom:0}}
+
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }
-  .masthead, .recipeUtilityBar, .timerOverview, footer, .community, .back, .illustrationBulkActions, .stepControls, .ingredientHint, .portionControls, .nutritionMethod { display: none !important; }
+  .masthead, .sectionBar, .recipeUtilityBar, .timerOverview, footer, .community, .back, .illustrationBulkActions, .stepControls, .ingredientHint, .portionControls, .nutritionMethod { display: none !important; }
   .recipeHero { min-height: auto; grid-template-columns: 1.2fr .8fr; border-bottom: 1px solid #ccc; }
   .recipeTitle { width: 100%; min-height: auto; padding: 18px 16px; background: #fff !important; }
   .heroDish { position: relative; inset: auto; min-height: 200px; max-height: 260px; }

@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.9.0 – 2026-12-08
+
+- Lägger till de två nya handbokssektionerna **Le Savoir-Faire** (50 tekniker, metoder, kärl & knivar, råvaruhantering & bakning, kökets fysik, köksordlista, avlivade myter, innertemperaturer och *Köksakuten* i 6 kategorier) och **Les Sauces** (74 såser, fonder & räddningsguider i 8 kategorier – från alla 5 franska grundsåser och svensk brunsås/gräddsås till *Toum*, *Vitlökssås*, *Svampsås*, *Murkelsås*, *Gorgonzolasås*, *Ponzu*, *Miso*, *Chili Crisp* och *Nödsåser på 2 minuter*) i [`HandbookView.tsx`](app/HandbookView.tsx) och [`handbook-data.json`](public/handbook-data.json).
+- Varje teknik- och såskort har strukturen **À la maison** (vardagens smarta väg) sida vid sida med **Au restaurant** (fransk finkrog och Michelin-fusion), samt sök, kategorifilter, snabb-faktarad, *Se upp för*, *Räddning* och hash-navigering (`#savoir-faire` och `#sauces`).
+- Lägger till 9 utvalda kokboksillustrationer i WebP (bl.a. **RÄTT/FEL**-jämförelser för pochering vs. stormkokning, knivgrepp, brynt vs. bränt smör, blank vs. skuren emulsion samt profiljämförelse av stekpanna vs. traktörpanna).
+- Lägger till en ny sektionsnavigering (*Recept*, *Le Savoir-Faire*, *Les Sauces*) under sidhuvudet med stöd för både ljust och mörkt tema samt responsiv mobilvy i [`recipe-enhancements.css`](app/recipe-enhancements.css).
+
 ## 1.8.4 – 2026-12-02
 
 - Ger sektionerna *L’accord du sommelier*, *Förvaring* och *Allergener* (utan deklarerade allergener) samma `18px` vänsterindrag som *Serveringstips* och allergenlistan i [`recipe-enhancements.css`](app/recipe-enhancements.css).
