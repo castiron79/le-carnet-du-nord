@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.15.1 – 2026-12-12
+
+- **Åtgärdar cachning av handboks- och *L’Atelier*-data efter appuppdatering** ([`server.py`](home-assistant-addon/rootfs/app/server.py), [`HandbookView.tsx`](app/HandbookView.tsx), [`AtelierView.tsx`](app/AtelierView.tsx), [`static/vite.config.ts`](static/vite.config.ts)): skickar nu `Cache-Control: no-store, max-age=0` för statiska `.json`-filer (`/handbook-data.json`, `/atelier-data.json`, `/seed-recipes.json`), `no-cache` för `/handbook-illustrations/` samt hämtar datafilerna och handboksillustrationerna med `{ cache: "no-store" }` och versionsstämpel (`?v=1.15.1`) så att uppdateringar i Home Assistants Ingress-ram alltid slår igenom direkt utan inkognitoläge.
+
 ## 1.15.0 – 2026-12-12
 
 - **Omstrukturerad *Le Savoir-Faire* (65 guider i 7 tydliga kategorier)** ([`handbook-data.json`](public/handbook-data.json), [`atelier-data.json`](public/atelier-data.json)): delar upp omaka tekniker och samlar närbesläktade metoder i rätt guider — *Bryna, steka & sautera* (utan confit), *Bräsera, långkok & grytor*, egna guider för *Confit*, *Glasera & smörslunga grönsaker*, *Färska örter*, *Rotfrukter*, *Kökstermometrar*, *Sil, nätsil & chinoise*, *Maräng*, *Temperera choklad*, *Ört- & kryddoljor*, *Husrökning* och *Potatisguiden*. Städade dessutom bort den ensamma extrakategorin (`Kökets fysik & felsökning`), samlade lök- och smörkunskapen i respektive guide, renodlade *Syror, vinägrar & kryddrostning* mot *Umami-byggstenar* och sorterade korten konsekvent per kategori.

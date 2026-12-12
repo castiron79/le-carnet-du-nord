@@ -614,10 +614,12 @@ class Handler(SimpleHTTPRequestHandler):
 
     def end_headers(self):
         path = urlparse(self.path).path
-        if path in ("/", "/index.html"):
+        if path in ("/", "/index.html") or path.endswith(".json"):
             self.send_header("Cache-Control", "no-store, max-age=0")
             self.send_header("Pragma", "no-cache")
             self.send_header("Expires", "0")
+        elif path.startswith("/handbook-illustrations/"):
+            self.send_header("Cache-Control", "no-cache")
         elif path.startswith("/assets/"):
             self.send_header("Cache-Control", "public, max-age=31536000, immutable")
         self.send_header("X-Content-Type-Options", "nosniff")

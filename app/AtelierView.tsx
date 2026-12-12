@@ -30,13 +30,16 @@ type AtelierData = {
 const EXCLUDED_SAUCE_CATS = new Set(["Efterrättssåser", "Snabbsåser & Räddningsguider"]);
 const EXCLUDED_SAUCE_IDS = new Set(["radda-skuren-sas", "fond-och-buljong", "buljongtarning-vs-kalvfond"]);
 
+const APP_VERSION = (import.meta as { env?: { VITE_APP_VERSION?: string } }).env?.VITE_APP_VERSION || "";
+
 let atelierCache: AtelierData | null = null;
 let atelierInflight: Promise<AtelierData> | null = null;
 
 export function loadAtelier(): Promise<AtelierData> {
   if (atelierCache) return Promise.resolve(atelierCache);
   if (!atelierInflight) {
-    atelierInflight = fetch("atelier-data.json")
+    const url = APP_VERSION ? `atelier-data.json?v=${encodeURIComponent(APP_VERSION)}` : "atelier-data.json";
+    atelierInflight = fetch(url, { cache: "no-store" })
       .then((r) => (r.ok ? (r.json() as Promise<AtelierData>) : Promise.reject()))
       .then((d) => (atelierCache = d))
       .catch((e) => { atelierInflight = null; throw e; });

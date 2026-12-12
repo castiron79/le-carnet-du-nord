@@ -97,5 +97,14 @@ class IngressServerTests(unittest.TestCase):
             self.assertEqual((status, json.loads(body)), (200, {"state": "current"}))
             sync.assert_called_once_with(force=True)
 
+    def test_static_json_disables_browser_cache(self):
+        (self.app.ROOT / "handbook-data.json").write_text('{"savoir":[]}', encoding="utf-8")
+        (self.app.ROOT / "atelier-data.json").write_text('{"proteins":[]}', encoding="utf-8")
+        port = self.serve("172.30.32.2")
+        for path in ("/handbook-data.json?v=1.15.1", "/atelier-data.json?v=1.15.1"):
+            status, _, headers = self.request(port, "GET", path)
+            self.assertEqual(status, 200)
+            self.assertEqual(dict(headers).get("Cache-Control"), "no-store, max-age=0")
+
 
 if __name__ == "__main__": unittest.main()

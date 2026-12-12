@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.15.1 – 2026-12-12
+
+- **Direkt genomslag efter appuppdatering i Home Assistant**: förhindrar att webbläsaren cachar gamla versioner av `handbook-data.json`, `atelier-data.json` och handboksillustrationer inne i Ingress-ramen (`Cache-Control: no-store` på servern samt versionsmärkta `no-store`-anrop från appen).
+
 ## 1.15.0 – 2026-12-12
 
 - **Omstrukturerad *Le Savoir-Faire* (65 guider i 7 rena kategorier)**: delar upp omaka tekniker och samlar närbesläktade metoder i rätt guider (*Bryna, steka & sautera*, *Bräsera, långkok & grytor*, samt egna guider för *Confit*, *Glasera grönsaker*, *Färska örter*, *Rotfrukter*, *Kökstermometrar*, *Sil & chinoise*, *Maräng*, *Temperera choklad*, *Ört- & kryddoljor*, *Husrökning* och *Potatisguiden*), tar bort den trasiga enpostskategorin och ordnar korten konsekvent per kategori.

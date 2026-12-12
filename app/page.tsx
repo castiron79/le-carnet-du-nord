@@ -223,7 +223,7 @@ export default function Home() {
         applyHash(normalized);
       }
     }).catch(()=>{
-      fetch("seed-recipes.json").then(r=>r.ok?r.json():Promise.reject()).then(data=>{
+      fetch("seed-recipes.json", { cache: "no-store" }).then(r=>r.ok?r.json():Promise.reject()).then(data=>{
         if(active&&Array.isArray(data)&&data.length){const normalized=data.map(normRecipe);recipesRef.current=normalized;setRecipes(normalized);applyHash(normalized);}
       }).catch(()=>{if(active)applyHash(recipesRef.current);});
     });

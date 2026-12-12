@@ -51,12 +51,20 @@ test("Home Assistant-paketet använder Ingress-säkra relativa resurser och är 
   assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 370_000, "JS och CSS ska tillsammans vara under 370 KB");
 });
 
-test("Home Assistant hämtar ny startsida efter varje appuppdatering", async () => {
-  const server = await read("home-assistant-addon/rootfs/app/server.py");
+test("Home Assistant hämtar ny startsida och handboksdata efter varje appuppdatering", async () => {
+  const [server, handbook, atelier] = await Promise.all([
+    read("home-assistant-addon/rootfs/app/server.py"),
+    read("app/HandbookView.tsx"),
+    read("app/AtelierView.tsx"),
+  ]);
   assert.match(server, /path in \("\/", "\/index\.html"\)/);
+  assert.match(server, /path\.endswith\("\.json"\)/);
   assert.match(server, /Cache-Control", "no-store, max-age=0"/);
+  assert.match(server, /path\.startswith\("\/handbook-illustrations\/"\)/);
   assert.match(server, /path\.startswith\("\/assets\/"\)/);
   assert.match(server, /Cache-Control", "public, max-age=31536000, immutable"/);
+  assert.match(handbook, /cache:\s*"no-store"/);
+  assert.match(atelier, /cache:\s*"no-store"/);
 });
 
 test("synkroniserade receptbilder får revisionsmärkta URL:er", async () => {

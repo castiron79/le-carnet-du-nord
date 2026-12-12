@@ -40,13 +40,19 @@ type HandbookData = {
   links?: [string, HandbookSection, string, string][];
 };
 
+const APP_VERSION = (import.meta as { env?: { VITE_APP_VERSION?: string } }).env?.VITE_APP_VERSION || "";
+
+function withAppVersion(url: string): string {
+  return APP_VERSION ? `${url}${url.includes("?") ? "&" : "?"}v=${encodeURIComponent(APP_VERSION)}` : url;
+}
+
 let cache: HandbookData | null = null;
 let inflight: Promise<HandbookData> | null = null;
 
 export function loadHandbookData(): Promise<HandbookData> {
   if (cache) return Promise.resolve(cache);
   if (!inflight) {
-    inflight = fetch("handbook-data.json")
+    inflight = fetch(withAppVersion("handbook-data.json"), { cache: "no-store" })
       .then((r) => (r.ok ? (r.json() as Promise<HandbookData>) : Promise.reject()))
       .then((d) => (cache = d))
       .catch((e) => {
@@ -511,7 +517,7 @@ function HandbookEntryBody({
             <figure key={i} className="hbFig">
               {pic.verdict && <span className={`hbVerdict ${pic.verdict}`}>{pic.verdict === "right" ? "✓ RÄTT" : "✕ FEL"}</span>}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={pic.file} alt={pic.alt} loading="lazy" />
+              <img src={withAppVersion(pic.file)} alt={pic.alt} loading="lazy" />
               <figcaption>{pic.caption}</figcaption>
             </figure>
           ))}
