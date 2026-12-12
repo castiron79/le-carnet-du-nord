@@ -73,11 +73,14 @@ export default function AtelierView({
   const [sauces, setSauces] = useState<HandbookEntry[]>([]);
   const [savoirTitles, setSavoirTitles] = useState<Record<string, string>>({});
   const [error, setError] = useState(false);
-  const [servings, setServings] = useState(initialSelection?.port || 4);
-  const [proteinId, setProteinId] = useState(initialSelection?.p || "stekt-torskrygg");
-  const [carbId, setCarbId] = useState(initialSelection?.c ?? "potatispure");
-  const [vegId, setVegId] = useState(initialSelection?.v ?? "smorslungad-sparris");
-  const [sauceId, setSauceId] = useState(initialSelection?.s ?? "beurre-blanc");
+  const [servings, setServings] = useState(initialSelection?.port || 2);
+  const [proteinId, setProteinId] = useState(initialSelection?.p ?? "");
+  const [carbId, setCarbId] = useState(initialSelection?.c ?? "");
+  const [vegId, setVegId] = useState(initialSelection?.v ?? "");
+  const [sauceId, setSauceId] = useState(initialSelection?.s ?? "");
+  const [proteinQuery, setProteinQuery] = useState("");
+  const [carbQuery, setCarbQuery] = useState("");
+  const [vegQuery, setVegQuery] = useState("");
   const [sauceQuery, setSauceQuery] = useState("");
   const [cookMode, setCookMode] = useState(false);
   const [kitchenMode, setKitchenMode] = useState(false);
@@ -127,10 +130,25 @@ export default function AtelierView({
     setDoneSteps({});
   }
 
-  const protein = useMemo(() => data?.proteins.find((p) => p.id === proteinId) || data?.proteins[0] || null, [data, proteinId]);
+  const protein = useMemo(() => data?.proteins.find((p) => p.id === proteinId) || null, [data, proteinId]);
   const carb = useMemo(() => data?.carbs.find((c) => c.id === carbId) || null, [data, carbId]);
   const veg = useMemo(() => data?.vegetables.find((v) => v.id === vegId) || null, [data, vegId]);
   const sauce = useMemo(() => sauces.find((s) => s.id === sauceId) || null, [sauces, sauceId]);
+
+  const filterParts = (items: AtelierPart[] | undefined, query: string) => {
+    if (!items) return [];
+    const q = query.toLocaleLowerCase("sv").trim();
+    if (!q) return items;
+    return items.filter((item) =>
+      `${item.name} ${item.sub} ${item.tool} ${item.ingredients.map(([, , l]) => l).join(" ")}`
+        .toLocaleLowerCase("sv")
+        .includes(q)
+    );
+  };
+
+  const filteredProteins = useMemo(() => filterParts(data?.proteins, proteinQuery), [data, proteinQuery]);
+  const filteredCarbs = useMemo(() => filterParts(data?.carbs, carbQuery), [data, carbQuery]);
+  const filteredVegs = useMemo(() => filterParts(data?.vegetables, vegQuery), [data, vegQuery]);
 
   const sauceMatches = useMemo(() => {
     const hints = protein?.pairHints || [];
@@ -290,22 +308,28 @@ export default function AtelierView({
                 🎲 Slumpa smart middag
               </button>
             )}
-            {!kitchenMode && (
+            {!kitchenMode && activeBlocks.length > 0 && (
               <button type="button" className={`atModeBtn${cookMode ? " active" : ""}`} onClick={() => setCookMode((v) => !v)}>
                 {cookMode ? "✎ Ändra dina val" : "Dölj väljarna"}
               </button>
             )}
-            <button type="button" className={`atModeBtn${kitchenMode ? " active" : ""}`} aria-pressed={kitchenMode} onClick={() => setKitchenMode((v) => !v)}>
-              {kitchenMode ? "✕ Avsluta köksläge" : "🍳 Köksläge"}
-            </button>
+            {activeBlocks.length > 0 && (
+              <button type="button" className={`atModeBtn${kitchenMode ? " active" : ""}`} aria-pressed={kitchenMode} onClick={() => setKitchenMode((v) => !v)}>
+                {kitchenMode ? "✕ Avsluta köksläge" : "🍳 Köksläge"}
+              </button>
+            )}
           </div>
 
           {!cookMode && !kitchenMode && (
             <div className="atPickers">
               <div className="paper atCol">
                 <p className="kicker">1. PROTEIN ({data.proteins.length})</p>
+                <input className="atSauceSearch" value={proteinQuery} onChange={(e) => setProteinQuery(e.target.value)} placeholder="Sök protein (t.ex. lax, entrecôte)…" aria-label="Sök protein" />
                 <div className="atList">
-                  {data.proteins.map((item) => (
+                  <button type="button" className={!proteinId ? "active" : ""} onClick={() => { setProteinId(""); setChecked({}); setDoneSteps({}); }}>
+                    <b>Inget protein</b><small>Hoppa över</small>
+                  </button>
+                  {filteredProteins.map((item) => (
                     <button key={item.id} type="button" className={proteinId === item.id ? "active" : ""} onClick={() => { setProteinId(item.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{item.name}</b><small>{item.sub}</small>
                     </button>
@@ -315,11 +339,12 @@ export default function AtelierView({
 
               <div className="paper atCol">
                 <p className="kicker">2. KOLHYDRAT ({data.carbs.length})</p>
+                <input className="atSauceSearch" value={carbQuery} onChange={(e) => setCarbQuery(e.target.value)} placeholder="Sök kolhydrat (t.ex. potatis, ris)…" aria-label="Sök kolhydrat" />
                 <div className="atList">
                   <button type="button" className={!carbId ? "active" : ""} onClick={() => { setCarbId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen kolhydrat</b><small>Hoppa över</small>
                   </button>
-                  {data.carbs.map((item) => (
+                  {filteredCarbs.map((item) => (
                     <button key={item.id} type="button" className={carbId === item.id ? "active" : ""} onClick={() => { setCarbId(item.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{item.name}</b><small>{item.sub}</small>
                     </button>
@@ -329,11 +354,12 @@ export default function AtelierView({
 
               <div className="paper atCol">
                 <p className="kicker">3. GRÖNSAK ({data.vegetables.length})</p>
+                <input className="atSauceSearch" value={vegQuery} onChange={(e) => setVegQuery(e.target.value)} placeholder="Sök grönsak (t.ex. sparris, broccoli)…" aria-label="Sök grönsak" />
                 <div className="atList">
                   <button type="button" className={!vegId ? "active" : ""} onClick={() => { setVegId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen grönsak</b><small>Hoppa över</small>
                   </button>
-                  {data.vegetables.map((item) => (
+                  {filteredVegs.map((item) => (
                     <button key={item.id} type="button" className={vegId === item.id ? "active" : ""} onClick={() => { setVegId(item.id); setChecked({}); setDoneSteps({}); }}>
                       <b>{item.name}</b><small>{item.sub}</small>
                     </button>
@@ -343,7 +369,7 @@ export default function AtelierView({
 
               <div className="paper atCol">
                 <p className="kicker">4. SÅS ({sauces.length} MIDDAGSSÅSER)</p>
-                <input className="atSauceSearch" value={sauceQuery} onChange={(e) => setSauceQuery(e.target.value)} placeholder="Sök sås (t.ex. béarnaise, brunsås)…" />
+                <input className="atSauceSearch" value={sauceQuery} onChange={(e) => setSauceQuery(e.target.value)} placeholder="Sök sås (t.ex. béarnaise, brunsås)…" aria-label="Sök sås" />
                 <div className="atList">
                   <button type="button" className={!sauceId ? "active" : ""} onClick={() => { setSauceId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen sås</b><small>Hoppa över</small>
@@ -361,10 +387,14 @@ export default function AtelierView({
 
           <article className={`paper hbPaper atMeal${kitchenMode ? " isKitchen" : ""}`}>
             <header className="hbHead">
-              <p className="kicker">KVÄLLENS KOMPOSITION · {servings} {servings === 1 ? "PORTION" : "PORTIONER"} · CA {totalMinutes} MIN</p>
+              <p className="kicker">KVÄLLENS KOMPOSITION · {servings} {servings === 1 ? "PORTION" : "PORTIONER"}{activeBlocks.length > 0 ? ` · CA ${totalMinutes} MIN` : ""}</p>
               <h2>{mealTitle}</h2>
             </header>
 
+            {activeBlocks.length === 0 ? (
+              <p className="atEmpty">Välj en eller flera delar ovan (protein, kolhydrat, grönsak eller sås) — eller tryck på <b>🎲 Slumpa smart middag</b> för att skapa en komplett komposition med ingredienslista och startordning.</p>
+            ) : (
+            <>
             {ovenConflict && (
               <div className="atOvenWarn" role="status">
                 <strong>⚠ Olika ugnstemperaturer:</strong>{" "}
@@ -482,6 +512,8 @@ export default function AtelierView({
                 </div>
               </div>
             </div>
+            </>
+            )}
           </article>
         </div>
       )}

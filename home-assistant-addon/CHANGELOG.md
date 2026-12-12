@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.15.2 – 2026-12-12
+
+- **Enhetlig layout och 2 portioner som standard i *L’Atelier***: alla fyra kolumner (*Protein*, *Kolhydrat*, *Grönsak* och *Sås*) har nu sökruta överst och *”Inget/Ingen …”* (inkl. **Inget protein**) som översta förvalda alternativ, och standardantalet är satt till **2 portioner**.
+
 ## 1.15.1 – 2026-12-12
 
 - **Direkt genomslag efter appuppdatering i Home Assistant**: förhindrar att webbläsaren cachar gamla versioner av `handbook-data.json`, `atelier-data.json` och handboksillustrationer inne i Ingress-ramen (`Cache-Control: no-store` på servern samt versionsmärkta `no-store`-anrop från appen).

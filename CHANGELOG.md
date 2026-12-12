@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.15.2 – 2026-12-12
+
+- **Enhetliga väljare och 2 portioner som standard i *L’Atelier*** ([`AtelierView.tsx`](app/AtelierView.tsx), [`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css)): ger nu alla fyra kolumner (*Protein*, *Kolhydrat*, *Grönsak*, *Sås*) varsin sökruta överst och ett förvalt *”Inget/Ingen …”*-alternativ längst upp (inklusive nytt **Inget protein**), sätter **2 portioner** som standardval och visar en ren vägledning i kompositionskortet innan första delen valts.
+
 ## 1.15.1 – 2026-12-12
 
 - **Åtgärdar cachning av handboks- och *L’Atelier*-data efter appuppdatering** ([`server.py`](home-assistant-addon/rootfs/app/server.py), [`HandbookView.tsx`](app/HandbookView.tsx), [`AtelierView.tsx`](app/AtelierView.tsx), [`static/vite.config.ts`](static/vite.config.ts)): skickar nu `Cache-Control: no-store, max-age=0` för statiska `.json`-filer (`/handbook-data.json`, `/atelier-data.json`, `/seed-recipes.json`), `no-cache` för `/handbook-illustrations/` samt hämtar datafilerna och handboksillustrationerna med `{ cache: "no-store" }` och versionsstämpel (`?v=1.15.1`) så att uppdateringar i Home Assistants Ingress-ram alltid slår igenom direkt utan inkognitoläge.

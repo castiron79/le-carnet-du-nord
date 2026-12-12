@@ -1060,6 +1060,7 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .atCol{padding:16px;border-radius:0;display:grid;gap:10px}
 .atSauceSearch{width:100%;padding:8px 9px;border:1px solid var(--line);background:#fff;font-size:13px}
 .atList{display:grid;gap:6px;max-height:340px;overflow-y:auto;padding-right:2px}
+.atEmpty{margin:16px 0 4px;font-size:15px;line-height:1.55;color:var(--muted)}
 .atList button{text-align:left;padding:9px 10px;border:1px solid #d4c5a5;background:#f9f6ef;cursor:pointer;display:grid;gap:2px}
 .atList button:hover{border-color:var(--forest)}
 .atList button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}

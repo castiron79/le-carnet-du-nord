@@ -32,7 +32,7 @@ test("atelier-data.json är giltig, synkroniserad och innehåller proteiner, kol
   }
 });
 
-test("appen kopplar L’Atelier med hash-navigering, skalade såser, Gantt-tidslinje och ugnsvarning", async () => {
+test("appen kopplar L’Atelier med hash-navigering, skalade såser, Gantt-tidslinje, ugnsvarning och enhetliga väljare", async () => {
   const [page, atelier] = await Promise.all([read("app/page.tsx"), read("app/AtelierView.tsx")]);
   assert.match(page, /#atelier/);
   assert.match(page, /L’Atelier/);
@@ -41,4 +41,10 @@ test("appen kopplar L’Atelier med hash-navigering, skalade såser, Gantt-tidsl
   assert.match(atelier, /scaleIngredientText/);
   assert.match(atelier, /atGantt/);
   assert.match(atelier, /ovenConflict/);
+  assert.match(atelier, /initialSelection\?\.port \|\| 2/);
+  assert.match(atelier, /Inget protein/);
+  assert.match(atelier, /Ingen kolhydrat/);
+  assert.match(atelier, /Ingen grönsak/);
+  assert.match(atelier, /Ingen sås/);
+  assert.equal((atelier.match(/className="atSauceSearch"/g) || []).length, 4, "Alla fyra L’Atelier-kolumner ska ha en sökruta");
 });
