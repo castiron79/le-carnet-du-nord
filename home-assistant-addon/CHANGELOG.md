@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.15.0 – 2026-12-12
+
+- **Omstrukturerad *Le Savoir-Faire* (65 guider i 7 rena kategorier)**: delar upp omaka tekniker och samlar närbesläktade metoder i rätt guider (*Bryna, steka & sautera*, *Bräsera, långkok & grytor*, samt egna guider för *Confit*, *Glasera grönsaker*, *Färska örter*, *Rotfrukter*, *Kökstermometrar*, *Sil & chinoise*, *Maräng*, *Temperera choklad*, *Ört- & kryddoljor*, *Husrökning* och *Potatisguiden*), tar bort den trasiga enpostskategorin och ordnar korten konsekvent per kategori.
+- **Förbättrad *Mått, ugn & omvandlingar***: ny interaktiv omräknare med **1 enhet** som standard, valfri **från- och till-enhet** (volym, vikt och US-mått med `⇄`-byte), **28 vanliga råvaror**, snabbval för ugnstemperaturer samt fyra rena snabbtabeller i stället för kommaseparerade textblock.
+- **Uppdaterade gravyr-illustrationer**: tar bort dubblerade stekbilder från *Maillard & vila* och lägger till nya illustrationer där de gör verklig nytta — vilat vs. direkt uppskuret kött, vätskenivå vid bräsering samt lökkaramelliseringens tre stadier.
+
 ## 1.14.0 – 2026-12-08
 
 - **Köksläge för surfplatta & mobil**: 1-klicks *🍳 Köksläge* i både recept och *L’Atelier* ger delad spalt med låst ingredienslista + större stegtext på liggande surfplatta, *Ingredienser | Steg*-flikar på stående mobil och avbockningsbara stegnummer.

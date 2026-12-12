@@ -29,6 +29,7 @@ export type HandbookEntry = {
   storage?: { fridge: string; freeze: string; reheat: string };
   recipe?: SauceRecipe;
   illustrations?: { file: string; verdict?: "right" | "wrong"; alt: string; caption: string }[];
+  tables?: { title: string; columns: string[]; rows: string[][] }[];
   meta: { temp: string; tool: string; pair: string };
 };
 
@@ -122,52 +123,178 @@ export function RecipeHandbookLinks({
   );
 }
 
+type MeasureUnit = {
+  id: string;
+  label: string;
+  short: string;
+  kind: "vol" | "weight";
+  /** ml for volume units, grams for weight units */
+  factor: number;
+};
+
+const MEASURE_UNITS: MeasureUnit[] = [
+  { id: "dl", label: "Deciliter (dl)", short: "dl", kind: "vol", factor: 100 },
+  { id: "msk", label: "Matsked (msk)", short: "msk", kind: "vol", factor: 15 },
+  { id: "tsk", label: "Tesked (tsk)", short: "tsk", kind: "vol", factor: 5 },
+  { id: "krm", label: "Kryddmått (krm)", short: "krm", kind: "vol", factor: 1 },
+  { id: "ml", label: "Milliliter (ml)", short: "ml", kind: "vol", factor: 1 },
+  { id: "l", label: "Liter (l)", short: "l", kind: "vol", factor: 1000 },
+  { id: "cup", label: "US cup", short: "US cup", kind: "vol", factor: 236.588 },
+  { id: "tbsp", label: "US tbsp", short: "US tbsp", kind: "vol", factor: 14.787 },
+  { id: "tsp", label: "US tsp", short: "US tsp", kind: "vol", factor: 4.929 },
+  { id: "floz", label: "US fl oz", short: "fl oz", kind: "vol", factor: 29.5735 },
+  { id: "g", label: "Gram (g)", short: "g", kind: "weight", factor: 1 },
+  { id: "kg", label: "Kilogram (kg)", short: "kg", kind: "weight", factor: 1000 },
+  { id: "oz", label: "Ounce (oz)", short: "oz", kind: "weight", factor: 28.3495 },
+  { id: "lb", label: "Pound (lb)", short: "lb", kind: "weight", factor: 453.592 },
+];
+
 const ING_DENSITY: [string, number][] = [
   ["Vetemjöl", 60],
-  ["Strösocker", 85],
-  ["Smör", 95],
-  ["Ris (okokt)", 85],
+  ["Grahamsmjöl / fullkornsmjöl", 60],
+  ["Rågmjöl", 55],
+  ["Mandelmjöl", 50],
+  ["Maizena / potatismjöl", 65],
+  ["Ströbröd", 50],
+  ["Panko", 30],
   ["Havregryn", 35],
+  ["Strösocker", 85],
+  ["Florsocker", 60],
+  ["Farinsocker / muscovado", 75],
+  ["Honung / sirap", 140],
   ["Kakao", 40],
-  ["Salt (fint)", 125],
+  ["Kokosflingor", 35],
+  ["Smör", 95],
+  ["Matolja / olivolja", 90],
+  ["Vatten / mjölk / buljong", 100],
+  ["Vispgrädde / crème fraîche", 100],
+  ["Yoghurt / gräddfil", 105],
+  ["Riven hårdost", 40],
+  ["Salt (fint bordssalt)", 125],
   ["Flingsalt", 55],
-  ["Honung / Sirap", 140],
+  ["Bakpulver / bikarbonat", 90],
+  ["Ris (okokt)", 85],
+  ["Quinoa / bulgur / couscous", 80],
+  ["Torkade linser (röda/gröna)", 85],
+  ["Mandel / hasselnötter (hela)", 65],
+  ["Russin / torkad frukt", 65],
 ];
+
+function formatMeasure(value: number): string {
+  if (!Number.isFinite(value) || value === 0) return "0";
+  const abs = Math.abs(value);
+  let raw: string;
+  if (abs >= 100) raw = String(Math.round(value));
+  else if (abs >= 10) raw = value.toFixed(1).replace(/\.0$/, "");
+  else raw = value.toFixed(2).replace(/\.?0+$/, "");
+  const [intPart, decPart] = raw.split(".");
+  const spacedInt = intPart.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0");
+  return decPart ? `${spacedInt},${decPart}` : spacedInt;
+}
+
+export function convertMeasure(
+  amount: number,
+  fromId: string,
+  toId: string,
+  gramsPerDl: number,
+): number {
+  const from = MEASURE_UNITS.find((u) => u.id === fromId) || MEASURE_UNITS[0];
+  const to = MEASURE_UNITS.find((u) => u.id === toId) || MEASURE_UNITS[10];
+  if (from.kind === to.kind) {
+    return (amount * from.factor) / to.factor;
+  }
+  const gPerMl = gramsPerDl / 100;
+  if (from.kind === "vol" && to.kind === "weight") {
+    return (amount * from.factor * gPerMl) / to.factor;
+  }
+  return (amount * from.factor) / (gPerMl * to.factor);
+}
+
+const OVEN_PRESETS = [150, 175, 200, 225, 250];
 
 function OvenMeasureTool() {
   const [ovenC, setOvenC] = useState(200);
   const [ingIdx, setIngIdx] = useState(0);
-  const [dl, setDl] = useState("2");
-  const dlNum = Number.parseFloat(dl.replace(",", ".")) || 0;
+  const [amount, setAmount] = useState("1");
+  const [fromId, setFromId] = useState("dl");
+  const [toId, setToId] = useState("g");
+
+  const parsedAmount = Math.max(0, Number.parseFloat(amount.replace(",", ".")) || 0);
+  const fromUnit = MEASURE_UNITS.find((u) => u.id === fromId) || MEASURE_UNITS[0];
+  const toUnit = MEASURE_UNITS.find((u) => u.id === toId) || MEASURE_UNITS[10];
+  const [ingName, gramsPerDl] = ING_DENSITY[ingIdx] || ING_DENSITY[0];
+  const needsIngredient = fromUnit.kind !== toUnit.kind;
+  const result = convertMeasure(parsedAmount, fromId, toId, gramsPerDl);
+
   const fanC = Math.max(50, ovenC - 20);
   const fahr = Math.round((ovenC * 9) / 5 + 32);
-  const grams = Math.round(dlNum * ING_DENSITY[ingIdx][1]);
-  const cups = (dlNum / 2.366).toFixed(2).replace(".", ",");
+  const volUnits = MEASURE_UNITS.filter((u) => u.kind === "vol");
+  const weightUnits = MEASURE_UNITS.filter((u) => u.kind === "weight");
+
+  const swapUnits = () => {
+    setFromId(toId);
+    setToId(fromId);
+  };
+
   return (
     <section className="hbTool" aria-label="Interaktiv mått- och ugnsomvandlare">
-      <p className="kicker">INTERAKTIV OMRAKNARE</p>
+      <p className="kicker">INTERAKTIV OMRÄKNARE</p>
       <div className="hbToolGrid">
         <div>
-          <label>
-            <span>Över/undervärme ({ovenC} °C)</span>
-            <input type="range" min={80} max={275} step={5} value={ovenC} onChange={(e) => setOvenC(Number(e.target.value))} />
+          <span className="hbToolTitle">Mått &amp; vikt</span>
+          <div className="hbToolRow hbToolConvertRow">
+            <input
+              type="number"
+              min={0}
+              step="any"
+              value={amount}
+              onChange={(e) => setAmount(e.target.value)}
+              aria-label="Mängd"
+            />
+            <select value={fromId} onChange={(e) => setFromId(e.target.value)} aria-label="Från enhet">
+              <optgroup label="Volym">
+                {volUnits.map((u) => <option key={u.id} value={u.id}>{u.label}</option>)}
+              </optgroup>
+              <optgroup label="Vikt">
+                {weightUnits.map((u) => <option key={u.id} value={u.id}>{u.label}</option>)}
+              </optgroup>
+            </select>
+            <button type="button" className="hbSwapBtn" onClick={swapUnits} aria-label="Byt från- och till-enhet" title="Byt riktning">⇄</button>
+            <select value={toId} onChange={(e) => setToId(e.target.value)} aria-label="Till enhet">
+              <optgroup label="Vikt">
+                {weightUnits.map((u) => <option key={u.id} value={u.id}>{u.label}</option>)}
+              </optgroup>
+              <optgroup label="Volym">
+                {volUnits.map((u) => <option key={u.id} value={u.id}>{u.label}</option>)}
+              </optgroup>
+            </select>
+          </div>
+          <label className={`hbToolIngLabel${needsIngredient ? "" : " muted"}`}>
+            <span>Råvara {needsIngredient ? `(${gramsPerDl} g / dl)` : "(används vid volym ↔ vikt)"}</span>
+            <select value={ingIdx} onChange={(e) => setIngIdx(Number(e.target.value))} aria-label="Råvara">
+              {ING_DENSITY.map(([name, gdl], i) => <option key={name} value={i}>{name} ({gdl} g/dl)</option>)}
+            </select>
           </label>
-          <div className="hbToolOut">
-            <span>Varmluft: <b>{fanC} °C</b></span>
-            <span>Fahrenheit: <b>{fahr} °F</b></span>
+          <div className="hbToolOut hbToolResult">
+            <span>
+              {formatMeasure(parsedAmount)} {fromUnit.short}{needsIngredient ? ` ${ingName.toLocaleLowerCase("sv")}` : ""} {needsIngredient ? "≈" : "="}{" "}
+              <b>{formatMeasure(result)} {toUnit.short}</b>
+            </span>
           </div>
         </div>
         <div>
-          <div className="hbToolRow">
-            <select value={ingIdx} onChange={(e) => setIngIdx(Number(e.target.value))} aria-label="Råvara">
-              {ING_DENSITY.map(([name], i) => <option key={name} value={i}>{name}</option>)}
-            </select>
-            <input type="number" min={0} step={0.5} value={dl} onChange={(e) => setDl(e.target.value)} aria-label="Deciliter" />
-            <span>dl</span>
+          <label>
+            <span>Ugn · över/undervärme ({ovenC} °C)</span>
+            <input type="range" min={80} max={275} step={5} value={ovenC} onChange={(e) => setOvenC(Number(e.target.value))} />
+          </label>
+          <div className="hbToolChips" aria-label="Snabbval ugnstemperatur">
+            {OVEN_PRESETS.map((t) => (
+              <button key={t} type="button" className={ovenC === t ? "active" : ""} onClick={() => setOvenC(t)}>{t} °C</button>
+            ))}
           </div>
           <div className="hbToolOut">
-            <span>Vikt: <b>≈ {grams} g</b></span>
-            <span>US cups: <b>{cups} cup</b></span>
+            <span>Varmluft: <b>{fanC} °C</b></span>
+            <span>Fahrenheit: <b>{fahr} °F</b></span>
           </div>
         </div>
       </div>
@@ -286,6 +413,32 @@ function HandbookEntryBody({
       {entry.id === "matt-ugn-omvandlingar" && <OvenMeasureTool />}
       {entry.id === "innertemperaturer" && <CoreTempTool />}
       {entry.id === "smakkompassen-lharmonie" && <FlavorCompassTool />}
+
+      {entry.tables?.length ? (
+        <section className="hbTables" aria-label="Referenstabeller">
+          {entry.tables.map((tbl) => (
+            <div key={tbl.title} className="hbTableBlock">
+              <h4>{tbl.title}</h4>
+              <div className="hbTableWrap">
+                <table className="hbTable">
+                  <thead>
+                    <tr>
+                      {tbl.columns.map((col) => <th key={col} scope="col">{col}</th>)}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {tbl.rows.map((row, rIdx) => (
+                      <tr key={rIdx}>
+                        {row.map((cell, cIdx) => (cIdx === 0 ? <th key={cIdx} scope="row">{cell}</th> : <td key={cIdx}>{cell}</td>))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))}
+        </section>
+      ) : null}
 
       {entry.recipe && (
         <section className="hbRecipe" aria-label="Recept">
@@ -487,7 +640,8 @@ export default function HandbookView({
       .filter((i) => {
         if (category !== "Alla" && (category === "★ Favoriter" ? !pins[i.id] : i.category !== category)) return false;
         if (!tokens.length) return true;
-        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`.toLocaleLowerCase("sv");
+        const tableText = (i.tables || []).map((t) => `${t.title} ${t.columns.join(" ")} ${t.rows.flat().join(" ")}`).join(" ");
+        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${tableText} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`.toLocaleLowerCase("sv");
         return tokens.every((t) => hay.includes(t));
       })
       .sort((a, b) => Number(Boolean(pins[b.id])) - Number(Boolean(pins[a.id])));

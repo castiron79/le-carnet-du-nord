@@ -53,6 +53,51 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
   const poach = data.savoir.find((e) => e.id === "pochera-sjuda-koka");
   assert.ok(poach && !poach.points.join(" ").toLowerCase().includes("ättika"), "Generell pochering får inte ange äggspecifik ättika som universell regel");
 
+  const categories = new Set(data.savoir.map((e) => e.category));
+  assert.equal(categories.size, 7, "Le Savoir-Faire ska ha exakt 7 konsekventa kategorier");
+  assert.ok(!categories.has("Kökets fysik & felsökning"), "Ensam specialkategori ska inte finnas kvar");
+
+  for (const requiredSavoir of [
+    "bryna-steka-sautera",
+    "langkok-och-grytor",
+    "confit",
+    "glasera-gronsaker",
+    "farska-orter",
+    "rotfrukter-koka-rosta",
+    "termometrar-i-koket",
+    "sil-och-chinoise",
+    "marang-tre-metoder",
+    "temperera-choklad",
+    "smaksatta-oljor",
+    "husrokning",
+    "potatisguide",
+    "matt-ugn-omvandlingar",
+  ]) {
+    assert.ok(idsBySection.savoir.has(requiredSavoir), `Saknar omstrukturerad guide: ${requiredSavoir}`);
+  }
+
+  const measureEntry = data.savoir.find((e) => e.id === "matt-ugn-omvandlingar");
+  assert.ok(Array.isArray(measureEntry?.tables) && measureEntry.tables.length >= 4, "Mått, ugn & omvandlingar ska ha strukturerade tabeller");
+  for (const tbl of measureEntry.tables) {
+    assert.ok(tbl.title && Array.isArray(tbl.columns) && tbl.columns.length >= 2);
+    assert.ok(Array.isArray(tbl.rows) && tbl.rows.length >= 3);
+    for (const row of tbl.rows) {
+      assert.equal(row.length, tbl.columns.length, `Tabellrad matchar inte kolumnantal i ${tbl.title}`);
+    }
+  }
+
+  const maillard = data.savoir.find((e) => e.id === "maillard-och-vila");
+  assert.ok(maillard?.illustrations?.every((p) => !p.file.includes("pan-crowd")), "Maillard & vila ska inte duplicera stekpanns-bilderna");
+
+  const atelier = JSON.parse(await read("public/atelier-data.json"));
+  for (const key of ["proteins", "carbs", "vegetables"]) {
+    for (const part of atelier[key]) {
+      for (const sid of part.savoirIds || []) {
+        assert.ok(idsBySection.savoir.has(sid), `Atelier ${key}/${part.id} pekar på okänt savoirId: ${sid}`);
+      }
+    }
+  }
+
   assert.ok(Array.isArray(data.links) && data.links.length >= 30, "Korslänkar ska finnas i handbook-data.json");
   for (const [kw, sec, id, label] of data.links) {
     assert.ok(kw && label && (sec === "savoir" || sec === "sauces"));
@@ -100,5 +145,8 @@ test("appen och HA-paketet har navigering, drawer och hash-stöd för Le Savoir-
   assert.match(handbook, /Au restaurant/);
   assert.match(handbook, /handbook-data\.json/);
   assert.match(handbook, /OvenMeasureTool/);
+  assert.match(handbook, /convertMeasure/);
+  assert.match(handbook, /useState\("1"\)/);
   assert.match(handbook, /CoreTempTool/);
+  assert.match(handbook, /hbTables/);
 });

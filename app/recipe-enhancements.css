@@ -995,14 +995,22 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbLinks button{border:1px solid var(--line);padding:7px 11px;min-height:36px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
 .hbLinks button:hover{background:var(--forest);color:#faf6eb;border-color:var(--forest)}
 .hbTool{display:grid;gap:12px}
-.hbToolGrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.hbToolGrid>div{padding:12px;border:1px solid var(--line);background:#f4efe3;display:grid;gap:8px}
+.hbToolGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.hbToolGrid>div{padding:14px;border:1px solid var(--line);background:#f4efe3;display:grid;gap:10px;align-content:start}
+.hbToolTitle{font:700 11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
 .hbToolGrid label{display:grid;gap:6px;font:600 12px Arial,sans-serif}
-.hbToolRow{display:flex;align-items:center;gap:6px}
-.hbToolRow select,.hbToolRow input{padding:6px 8px;border:1px solid var(--line);background:#fff;font-size:13px}
-.hbToolRow input{width:70px}
+.hbToolIngLabel.muted span{color:var(--muted);font-weight:400}
+.hbToolIngLabel select{padding:7px 9px;border:1px solid var(--line);background:#fff;font-size:13px;width:100%}
+.hbToolRow{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hbToolConvertRow{display:grid;grid-template-columns:68px minmax(0,1fr) auto minmax(0,1fr);gap:6px;align-items:center}
+.hbToolRow select,.hbToolRow input{padding:7px 8px;border:1px solid var(--line);background:#fff;font-size:13px;min-width:0}
+.hbToolRow input{width:100%}
+.hbSwapBtn{padding:6px 10px;min-height:34px;border:1px solid var(--line);background:#f8f5ee;color:var(--forest);cursor:pointer;font:700 14px/1 Arial,sans-serif}
+.hbSwapBtn:hover{background:var(--forest);border-color:var(--forest);color:#faf6eb}
 .hbToolOut{display:flex;flex-wrap:wrap;gap:14px;font:13px Arial,sans-serif;color:var(--muted)}
 .hbToolOut b{color:var(--forest)}
+.hbToolResult{padding-top:6px;border-top:1px solid var(--line);font-size:15px}
+.hbToolResult b{font-size:17px}
 .hbToolChips{display:flex;flex-wrap:wrap;gap:6px}
 .hbToolChips button{padding:6px 10px;min-height:34px;border:1px solid var(--line);background:#f8f5ee;cursor:pointer;font:700 10px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
 .hbToolChips button.active{background:var(--forest);border-color:var(--forest);color:#faf6eb}
@@ -1011,6 +1019,15 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbTempHead{background:#eee8db;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 .hbTempRow{border-top:1px solid var(--line)}
 .hbTempRow b{font-weight:600}
+.hbTables{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:20px}
+.hbTableBlock{display:grid;gap:8px}
+.hbTableBlock h4{margin:0;font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.hbTableWrap{overflow-x:auto;border:1px solid var(--line)}
+.hbTable{width:100%;border-collapse:collapse;font:13px/1.45 Arial,sans-serif}
+.hbTable thead th{background:#eee8db;color:var(--gold);font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:9px 12px;white-space:nowrap}
+.hbTable tbody th,.hbTable tbody td{padding:8px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.hbTable tbody th{font-weight:600;color:var(--ink)}
+.hbTable tbody tr:nth-child(even){background:rgba(24,55,37,.025)}
 .hbDrawerBackdrop{position:fixed;inset:0;z-index:60;background:rgba(11,23,18,.58);display:flex;justify-content:flex-end}
 .hbDrawer{width:min(760px,96vw);height:100%;background:var(--paper);border-left:1px solid var(--line);display:flex;flex-direction:column;box-shadow:-12px 0 36px rgba(0,0,0,.28)}
 .hbDrawerBar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line);background:#f2ece0}
@@ -1122,7 +1139,8 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
   .suggestBox{margin:0 14px;padding:14px}
 }
 [data-theme="dark"] .sectionBar,[data-theme="dark"] .hbDrawerBar,[data-theme="dark"] .kitchenMobileTabs{background:#141a17;border-color:var(--line)}
-[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.hbScale,.hbToolGrid>div,.hbToolRow select,.hbToolRow input,.hbToolChips button,.hbTempHead,.hbDrawerBar button,.quickPresets button,.quickForm button,.quickForm input,.atList button,.atStepCard,.atSauceSearch,.hbCompassCard>div,.suggestBox,.suggestRow button,.suggestItem,.kitchenMobileTabs button){background:#1b211e;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.hbScale,.hbToolGrid>div,.hbToolRow select,.hbToolRow input,.hbToolIngLabel select,.hbSwapBtn,.hbToolChips button,.hbTempHead,.hbTable thead th,.hbDrawerBar button,.quickPresets button,.quickForm button,.quickForm input,.atList button,.atStepCard,.atSauceSearch,.hbCompassCard>div,.suggestBox,.suggestRow button,.suggestItem,.kitchenMobileTabs button){background:#1b211e;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] .hbTable tbody tr:nth-child(even){background:rgba(255,255,255,.03)}
 [data-theme="dark"] :is(.sectionBar button.active,.atList button.active,.hbToolChips button.active,.atModeBtn.active,.suggestToggle.active,.suggestRow button.active,.kitchenMobileTabs button.active){background:var(--forest);border-color:var(--forest);color:#faf6eb}
 [data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbRecipeHead h3,.hbLinks button,.hbScale button,.hbScale b,.hbToolOut b,.atGanttMeta b,.atStepCardHead h3,.atOpenSauce,.atModeBtn,.timerOverview .quickTimerBtn,.suggestHead h2,.suggestToggle,.suggestItem b){color:var(--ink)}
 [data-theme="dark"] .quickForm input::placeholder{color:#b6bcb3}
@@ -1130,7 +1148,7 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 [data-theme="dark"] .atOvenWarn{background:#2d2514;color:#f4e6c1;border-color:var(--gold)}
 [data-theme="dark"] .atGanttTrack{background:#242c27}
 @media (max-width:1100px){.hbGrid,.atPickers{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.archiveSort .favoritesFilter{margin-left:0}.facts>div{padding:12px 10px;column-gap:8px}.facts .portionValue{min-width:8.5ch;font-size:15px}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}
+@media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.archiveSort .favoritesFilter{margin-left:0}.facts>div{padding:12px 10px;column-gap:8px}.facts .portionValue{min-width:8.5ch;font-size:15px}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.hbToolConvertRow{grid-template-columns:64px 1fr;gap:8px}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}
 
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }
