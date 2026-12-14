@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.16.3 – 2026-12-14
+
+- **Filtrerade favoriter vid sökning** ([`page.tsx`](app/page.tsx)): *Mina favoriter* på startsidan filtreras nu tillsammans med sökningen samt protein- och kolhydratfiltren, och visar en tydlig text när inga favoriter matchar den aktiva sökningen.
+- **Rensa-knapp (`×`) i alla sökrutor över hela sajten** ([`page.tsx`](app/page.tsx), [`HandbookView.tsx`](app/HandbookView.tsx), [`AtelierView.tsx`](app/AtelierView.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css)): alla 7 sökrutor (startsidan, *Alla recept*, *Le Savoir-Faire*, *Les Sauces* och alla fyra kolumner i *L’Atelier*) har nu en tydlig `×`-knapp till höger när text är inskriven för att tömma fältet med ett klick.
+
 ## 1.16.2 – 2026-12-14
 
 - **Accent-okänslig ”lazy search” + ordgräns vid avslutande mellanslag över hela sajten** ([`search-utils.mjs`](app/search-utils.mjs), [`HandbookView.tsx`](app/HandbookView.tsx), [`AtelierView.tsx`](app/AtelierView.tsx), [`page.tsx`](app/page.tsx)):

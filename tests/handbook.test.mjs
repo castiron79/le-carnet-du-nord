@@ -267,9 +267,10 @@ test("lazy search stöder accenter, alternativa stavningar, stavfel och ordgrän
 });
 
 test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställning och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {
-  const [page, handbook, globalsCss] = await Promise.all([
+  const [page, handbook, atelier, globalsCss] = await Promise.all([
     read("app/page.tsx"),
     read("app/HandbookView.tsx"),
+    read("app/AtelierView.tsx"),
     read("app/globals.css"),
   ]);
   assert.match(page, /#savoir-faire/);
@@ -279,6 +280,10 @@ test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställni
   assert.match(page, /Les Sauces/);
   assert.match(page, /useLayoutEffect/);
   assert.match(page, /scrollRestoration/);
+  assert.match(page, /favoriteRecipes=useMemo\(\(\)=>filtered\.filter/);
+  assert.equal((page.match(/className="searchClearBtn"/g) || []).length, 2, "Startsidan och Alla recept ska ha rensa-knapp i sökrutan");
+  assert.equal((handbook.match(/className="searchClearBtn"/g) || []).length, 1, "Handbokssökningen ska ha rensa-knapp");
+  assert.equal((atelier.match(/className="searchClearBtn"/g) || []).length, 4, "Alla fyra L’Atelier-sökrutor ska ha rensa-knapp");
   assert.match(handbook, /À la maison/);
   assert.match(handbook, /Au restaurant/);
   assert.match(handbook, /handbook-data\.json/);

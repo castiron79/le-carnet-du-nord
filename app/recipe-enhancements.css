@@ -1147,6 +1147,14 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 [data-theme="dark"] .quickForm input::placeholder{color:#b6bcb3}
 [data-theme="dark"] .hbRecipeIng li{border-color:var(--line)}
 [data-theme="dark"] .atOvenWarn{background:#2d2514;color:#f4e6c1;border-color:var(--gold)}
+.searchInputWrap{position:relative;display:block;width:100%;font-size:inherit;letter-spacing:normal;text-transform:none}
+.searchInputWrap input{width:100%;padding-right:34px!important}
+.searchClearBtn{position:absolute;top:50%;right:6px;transform:translateY(-50%);width:24px;height:24px;border:0!important;border-radius:50%;background:transparent!important;color:var(--muted);font:400 17px/1 Arial,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0!important;letter-spacing:0!important;text-transform:none!important;transition:background-color .15s,color .15s}
+.searchClearBtn:hover,.searchClearBtn:focus-visible{background:rgba(18,61,43,.12)!important;color:var(--forest)}
+.searchPanel .searchClearBtn{color:rgba(255,255,255,.78)}
+.searchPanel .searchClearBtn:hover,.searchPanel .searchClearBtn:focus-visible{background:rgba(255,255,255,.16)!important;color:#fff}
+[data-theme="dark"] .searchClearBtn{color:#b6bcb3}
+[data-theme="dark"] .searchClearBtn:hover,[data-theme="dark"] .searchClearBtn:focus-visible{background:rgba(255,255,255,.12)!important;color:var(--ink)}
 [data-theme="dark"] .atGanttTrack{background:#242c27}
 @media (max-width:1100px){.hbGrid,.atPickers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.archiveSort .favoritesFilter{margin-left:0}.facts>div{padding:12px 10px;column-gap:8px}.facts .portionValue{min-width:8.5ch;font-size:15px}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.hbToolConvertRow{grid-template-columns:64px 1fr;gap:8px}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}

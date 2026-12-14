@@ -322,7 +322,10 @@ export default function AtelierView({
             <div className="atPickers">
               <div className="paper atCol">
                 <p className="kicker">1. PROTEIN ({data.proteins.length})</p>
-                <input className="atSauceSearch" value={proteinQuery} onChange={(e) => setProteinQuery(e.target.value)} placeholder="Sök protein (t.ex. lax, entrecôte)…" aria-label="Sök protein" />
+                <span className="searchInputWrap">
+                  <input className="atSauceSearch" value={proteinQuery} onChange={(e) => setProteinQuery(e.target.value)} placeholder="Sök protein (t.ex. lax, entrecôte)…" aria-label="Sök protein" />
+                  {proteinQuery && <button type="button" className="searchClearBtn" onClick={() => setProteinQuery("")} aria-label="Rensa proteinsökning">×</button>}
+                </span>
                 <div className="atList">
                   <button type="button" className={!proteinId ? "active" : ""} onClick={() => { setProteinId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Inget protein</b><small>Hoppa över</small>
@@ -337,7 +340,10 @@ export default function AtelierView({
 
               <div className="paper atCol">
                 <p className="kicker">2. KOLHYDRAT ({data.carbs.length})</p>
-                <input className="atSauceSearch" value={carbQuery} onChange={(e) => setCarbQuery(e.target.value)} placeholder="Sök kolhydrat (t.ex. potatis, ris)…" aria-label="Sök kolhydrat" />
+                <span className="searchInputWrap">
+                  <input className="atSauceSearch" value={carbQuery} onChange={(e) => setCarbQuery(e.target.value)} placeholder="Sök kolhydrat (t.ex. potatis, ris)…" aria-label="Sök kolhydrat" />
+                  {carbQuery && <button type="button" className="searchClearBtn" onClick={() => setCarbQuery("")} aria-label="Rensa kolhydratsökning">×</button>}
+                </span>
                 <div className="atList">
                   <button type="button" className={!carbId ? "active" : ""} onClick={() => { setCarbId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen kolhydrat</b><small>Hoppa över</small>
@@ -352,7 +358,10 @@ export default function AtelierView({
 
               <div className="paper atCol">
                 <p className="kicker">3. GRÖNSAK ({data.vegetables.length})</p>
-                <input className="atSauceSearch" value={vegQuery} onChange={(e) => setVegQuery(e.target.value)} placeholder="Sök grönsak (t.ex. sparris, broccoli)…" aria-label="Sök grönsak" />
+                <span className="searchInputWrap">
+                  <input className="atSauceSearch" value={vegQuery} onChange={(e) => setVegQuery(e.target.value)} placeholder="Sök grönsak (t.ex. sparris, broccoli)…" aria-label="Sök grönsak" />
+                  {vegQuery && <button type="button" className="searchClearBtn" onClick={() => setVegQuery("")} aria-label="Rensa grönsakssökning">×</button>}
+                </span>
                 <div className="atList">
                   <button type="button" className={!vegId ? "active" : ""} onClick={() => { setVegId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen grönsak</b><small>Hoppa över</small>
@@ -367,7 +376,10 @@ export default function AtelierView({
 
               <div className="paper atCol">
                 <p className="kicker">4. SÅS ({sauces.length} MIDDAGSSÅSER)</p>
-                <input className="atSauceSearch" value={sauceQuery} onChange={(e) => setSauceQuery(e.target.value)} placeholder="Sök sås (t.ex. béarnaise, brunsås)…" aria-label="Sök sås" />
+                <span className="searchInputWrap">
+                  <input className="atSauceSearch" value={sauceQuery} onChange={(e) => setSauceQuery(e.target.value)} placeholder="Sök sås (t.ex. béarnaise, brunsås)…" aria-label="Sök sås" />
+                  {sauceQuery && <button type="button" className="searchClearBtn" onClick={() => setSauceQuery("")} aria-label="Rensa såssökning">×</button>}
+                </span>
                 <div className="atList">
                   <button type="button" className={!sauceId ? "active" : ""} onClick={() => { setSauceId(""); setChecked({}); setDoneSteps({}); }}>
                     <b>Ingen sås</b><small>Hoppa över</small>

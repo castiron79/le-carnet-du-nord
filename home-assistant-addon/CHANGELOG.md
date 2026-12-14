@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.16.3 – 2026-12-14
+
+- **Filtrerade favoriter vid sökning**: *Mina favoriter* på startsidan filtreras nu direkt när du skriver i sökrutan eller väljer protein/kolhydrat.
+- **Rensa-knapp (`×`) i alla sökrutor**: varje sökruta på sajten (startsidan, *Alla recept*, *Le Savoir-Faire*, *Les Sauces* och alla fyra fält i *L’Atelier*) har nu ett `×` till höger så du enkelt tömmer sökningen med ett klick.
+
 ## 1.16.2 – 2026-12-14
 
 - **Smartare ”lazy search” & ordgräns vid mellanslag över hela sajten**: du slipper nu franska accenter (`bearnaise`, `bechamel`, `veloute`, `creme`, `entrecote`, `jalapeno`), vanliga stavningsvarianter och små stavfel accepteras (`kajenn`, `vinaigrette`, `majonäs`, `tsatsiki`, `gorgonsola`, `holandais`), och ett mellanslag efter ordet (t.ex. `"Rödvin "` eller `"tartar "`) begränsar träffen till exakt det ordet utan sammansättningar som *rödvinsvinäger* eller *tartarsås*.

@@ -697,7 +697,12 @@ export default function HandbookView({
         <div className="searchPanel">
           <label>
             <span>SÖK I HANDBOKEN</span>
-            <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={placeholder} />
+            <span className="searchInputWrap">
+              <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={placeholder} />
+              {query && (
+                <button type="button" className="searchClearBtn" onClick={() => setQuery("")} aria-label="Rensa sökning">×</button>
+              )}
+            </span>
           </label>
           <div className="hbPills">
             {categories.map((cat) => (
