@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.16.1 – 2026-12-14
+
+- **Renodlar *Franska grundsåser (Sauces Mères)* i *Les Sauces*** ([`handbook-data.json`](public/handbook-data.json), [`handbook.test.mjs`](tests/handbook.test.mjs)): samlar exakt Escoffiers fem franska grundsåser (*Béchamel*, *Velouté*, *Sauce Tomate*, *Espagnole & Demi-glace* och *Hollandaise*) under kategorin **Franska grundsåser (Sauces Mères)** med enhetlig formulering om Escoffiers fem grundsåser på alla fem korten, och flyttar *Gastrique* till **Skysåser, Vin & Peppar**.
+- **Synkade dottersåser & städade stegmått i *Les Sauces*** ([`handbook-data.json`](public/handbook-data.json)): *Sauce Choron* följer nu *Sauce Béarnaise* steg för steg fram till att den frästa tomatpurén vänds ner, *Sauce Mousseline* matchar *Hollandaise* steg för steg före grädden, *À la maison*-proportionerna på *Béarnaise*/*Hollandaise* stämmer med 2 portioner, och kvarvarande 4-portionsmått i stegtext (*Béchamel*, *Sauce Mornay*, *Brunsås*, *Pepparrotssås*, *Dillsås till kött*, *Rödvinssås*, *Portvinssås*, *Murkelsås*, *Beurre Blanc/Rouge/Monté*, *Gremolata*, *Sötsur sås*, *Blue cheese-dressing*, *Balsamicoglaze* m.fl.) är rättade.
+- **Ny guide i *Le Savoir-Faire* (71 guider): *Vinägretter & salladsdressingar*** ([`handbook-data.json`](public/handbook-data.json)): ny grundguide under *Kökets fysik & Smaksättning* (bredvid *Ört- & kryddoljor*) med 3:1/2:1-proportioner, salt-i-syra-regeln, emulgerare, salladshantering samt två byggtabeller (*Bygg din egen vinägrett* och *Krämiga salladsdressingar & salladsmatchning*).
+
 ## 1.16.0 – 2026-12-14
 
 - **Helgenomgång av *Les Sauces* (91 renodlade såser i 8 sammanhängande kategorier)** ([`handbook-data.json`](public/handbook-data.json), [`AtelierView.tsx`](app/AtelierView.tsx)):

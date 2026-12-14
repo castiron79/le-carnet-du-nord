@@ -86,6 +86,17 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     }
   }
 
+  const vinaigretteGuide = data.savoir.find((e) => e.id === "vinagretter-och-dressingar");
+  assert.equal(vinaigretteGuide?.category, "Kökets fysik & Smaksättning", "Vinägretter & salladsdressingar ska ligga under Kökets fysik & Smaksättning");
+  assert.ok(Array.isArray(vinaigretteGuide?.tables) && vinaigretteGuide.tables.length >= 2, "Vinägretter & salladsdressingar ska ha byggtabeller");
+  for (const tbl of vinaigretteGuide.tables) {
+    assert.ok(tbl.title && Array.isArray(tbl.columns) && tbl.columns.length >= 4);
+    assert.ok(Array.isArray(tbl.rows) && tbl.rows.length >= 4);
+    for (const row of tbl.rows) {
+      assert.equal(row.length, tbl.columns.length, `Tabellrad matchar inte kolumnantal i ${tbl.title}`);
+    }
+  }
+
   const maillard = data.savoir.find((e) => e.id === "maillard-och-vila");
   assert.ok(maillard?.illustrations?.every((p) => !p.file.includes("pan-crowd")), "Maillard & vila ska inte duplicera stekpanns-bilderna");
 
@@ -169,6 +180,29 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
 
   const svampsas = data.sauces.find((s) => s.id === "svampsas");
   assert.ok(!svampsas?.illustrations?.length, "Svampsås ska inte ha den malplacerade kött/svamp-bilden");
+
+  const motherSauces = data.sauces.filter((s) => s.category === "Franska grundsåser (Sauces Mères)");
+  assert.deepEqual(
+    motherSauces.map((s) => s.id),
+    ["bechamel", "veloute", "sauce-tomate", "espagnole-demi-glace", "hollandaise"],
+    "Franska grundsåser (Sauces Mères) ska innehålla exakt Escoffiers fem grundsåser",
+  );
+  for (const ms of motherSauces) {
+    assert.match(ms.intro, /Escoffiers fem franska grundsåser/i, `${ms.id} ska nämna Escoffiers fem franska grundsåser`);
+  }
+  const gastrique = data.sauces.find((s) => s.id === "gastrique");
+  assert.equal(gastrique?.category, "Skysåser, Vin & Peppar", "Gastrique ska ligga under Skysåser, Vin & Peppar");
+
+  const choron = data.sauces.find((s) => s.id === "sauce-choron");
+  const bearnaise = data.sauces.find((s) => s.id === "bearnaise");
+  assert.equal(choron?.recipe?.steps?.[1], bearnaise?.recipe?.steps?.[1], "Sauce Choron ska ha samma reduktionssteg som Sauce Béarnaise");
+  assert.equal(choron?.recipe?.steps?.[2], bearnaise?.recipe?.steps?.[2], "Sauce Choron ska ha samma stavmixer-förberedelse som Sauce Béarnaise");
+  const mousseline = data.sauces.find((s) => s.id === "sauce-mousseline");
+  const hollandaise = data.sauces.find((s) => s.id === "hollandaise");
+  assert.equal(mousseline?.recipe?.steps?.[2], hollandaise?.recipe?.steps?.[1], "Sauce Mousseline ska matcha Hollandaises mixersteg");
+  for (const s of data.sauces) {
+    assert.doesNotMatch(s.recipe.steps.join(" "), /30 g \(2 msk\) smör/, `Gammalt 4-portionsmått kvar i stegtext för ${s.id}`);
+  }
 });
 
 test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställning och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {

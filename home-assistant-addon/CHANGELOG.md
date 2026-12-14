@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.16.1 – 2026-12-14
+
+- **Renodlade *Franska grundsåser (Sauces Mères)* i *Les Sauces***: samlar nu exakt Escoffiers fem franska grundsåser (*Béchamel*, *Velouté*, *Sauce Tomate*, *Espagnole & Demi-glace* och *Hollandaise*) under **Franska grundsåser (Sauces Mères)** med tydlig hänvisning till Escoffiers fem grundsåser på samtliga fem, och flyttar *Gastrique* till **Skysåser, Vin & Peppar**.
+- **Enhetliga steg i *Sauce Choron* och *Sauce Mousseline* samt rättade stegmått**: *Sauce Choron* följer nu exakt samma tillvägagångssätt som *Sauce Béarnaise* fram till tomatpurén, *Sauce Mousseline* matchar *Hollandaise* fram till grädden, och kvarvarande 4-portionssiffror i stegtexten på ett dussintal såser (*Béchamel*, *Mornay*, *Brunsås*, *Pepparrotssås*, *Dillsås till kött*, *Rödvinssås*, *Murkelsås* m.fl.) är rättade till 2-portionsbasen.
+- **Ny guide i *Le Savoir-Faire*: *Vinägretter & salladsdressingar***: grundprinciperna för proportioner (3:1/2:1), emulgering och salladshantering samt två *"Bygg din egen"*-tabeller för vinägretter och krämiga salladsdressingar.
+
 ## 1.16.0 – 2026-12-14
 
 - **Stor genomgång av *Les Sauces* (91 såser i 8 rena kategorier)**: delar upp alla två-i-ett-såser (*Hovmästarsås*, *Vitlökssmör*, *Vit/Röd kebabsås*, *Guacamole/Pico de Gallo*, *Lingonsky/Enbärssås*, *Misosmör/Miso-glaze*), lägger till ny **Kall dillsås (yoghurt, senap & citron)**, flyttar alla icke-såser (*Rädda skuren sås*, *Nödsåser*, *Fonder*, *Cacio e Pepe*) till *Le Savoir-Faire*, anger **allt smör i gram**, utgår från **2 portioner** med praktiska mått utan bråkdelar av ägg, lägger till **räddningstips på alla 91 såser** och tar bort malplacerad bild från *Svampsås*.
