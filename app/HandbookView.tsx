@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { scaleIngredientText } from "./portion-scaling.mjs";
 import { quickTimerKey, timerAction, useTimers } from "./timer-store";
 
@@ -48,6 +48,15 @@ function withAppVersion(url: string): string {
 
 let cache: HandbookData | null = null;
 let inflight: Promise<HandbookData> | null = null;
+const sectionScrollStore = new Map<HandbookSection, number>();
+
+function saveSectionScroll(section: HandbookSection, y: number) {
+  sectionScrollStore.set(section, y);
+}
+
+function readSectionScroll(section: HandbookSection): number {
+  return sectionScrollStore.get(section) || 0;
+}
 
 export function loadHandbookData(): Promise<HandbookData> {
   if (cache) return Promise.resolve(cache);
@@ -74,10 +83,10 @@ export function parseActiveMinutes(timeStr?: string): number {
 }
 
 export function parseBaseServings(yieldStr?: string): number {
-  if (!yieldStr) return 4;
+  if (!yieldStr) return 2;
   const m = yieldStr.match(/(\d+)\s*(?:–\d+\s*)?port/i);
   if (m) return Math.max(1, Number(m[1]));
-  return 4;
+  return 2;
 }
 
 function escapeReg(s: string) {
@@ -600,8 +609,8 @@ export default function HandbookView({
     if (typeof window === "undefined") return {};
     try { return JSON.parse(localStorage.getItem("carnet-hb-pins") || "{}"); } catch { return {}; }
   });
-  const savedScrollRef = useRef<number>(0);
   const detailRef = useRef<HTMLElement | null>(null);
+  const prevEntryIdRef = useRef<string | null>(entryId);
 
   useEffect(() => {
     let active = true;
@@ -653,25 +662,32 @@ export default function HandbookView({
       .sort((a, b) => Number(Boolean(pins[b.id])) - Number(Boolean(pins[a.id])));
   }, [entries, category, query, pins]);
 
+  useLayoutEffect(() => {
+    const prev = prevEntryIdRef.current;
+    prevEntryIdRef.current = entryId;
+    if (typeof window === "undefined") return;
+    if (!prev && entryId) {
+      const el = detailRef.current;
+      const top = el ? Math.max(0, el.getBoundingClientRect().top + window.scrollY - 16) : 0;
+      if (window.scrollY > top) {
+        document.documentElement.scrollTop = top;
+        window.scrollTo({ top, left: 0, behavior: "instant" as ScrollBehavior });
+      }
+    } else if (prev && !entryId) {
+      const y = readSectionScroll(section);
+      document.documentElement.scrollTop = y;
+      window.scrollTo({ top: y, left: 0, behavior: "instant" as ScrollBehavior });
+    }
+  }, [entryId, section]);
+
   const openEntry = (id: string) => {
-    savedScrollRef.current = window.scrollY;
+    saveSectionScroll(section, window.scrollY);
     setChecked({});
     onSelectEntry(id);
-    requestAnimationFrame(() => {
-      const el = detailRef.current;
-      if (el) {
-        const top = el.getBoundingClientRect().top + window.scrollY - 16;
-        if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
-      }
-    });
   };
 
   const closeEntry = () => {
-    const y = savedScrollRef.current;
     onSelectEntry(null);
-    requestAnimationFrame(() => {
-      window.scrollTo({ top: y, behavior: "auto" });
-    });
   };
 
   return <>

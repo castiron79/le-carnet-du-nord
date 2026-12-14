@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.16.0 – 2026-12-14
+
+- **Stor genomgång av *Les Sauces* (91 såser i 8 rena kategorier)**: delar upp alla två-i-ett-såser (*Hovmästarsås*, *Vitlökssmör*, *Vit/Röd kebabsås*, *Guacamole/Pico de Gallo*, *Lingonsky/Enbärssås*, *Misosmör/Miso-glaze*), lägger till ny **Kall dillsås (yoghurt, senap & citron)**, flyttar alla icke-såser (*Rädda skuren sås*, *Nödsåser*, *Fonder*, *Cacio e Pepe*) till *Le Savoir-Faire*, anger **allt smör i gram**, utgår från **2 portioner** med praktiska mått utan bråkdelar av ägg, lägger till **räddningstips på alla 91 såser** och tar bort malplacerad bild från *Svampsås*.
+- **Omedelbar tillbaka-skroll över hela sajten**: när du går tillbaka från en sås, en guide eller ett recept hamnar du direkt på exakt den plats du var – utan att först hoppa till toppen och skrolla ner.
+
 ## 1.15.2 – 2026-12-12
 
 - **Enhetlig layout och 2 portioner som standard i *L’Atelier***: alla fyra kolumner (*Protein*, *Kolhydrat*, *Grönsak* och *Sås*) har nu sökruta överst och *”Inget/Ingen …”* (inkl. **Inget protein**) som översta förvalda alternativ, och standardantalet är satt till **2 portioner**.

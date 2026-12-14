@@ -27,8 +27,8 @@ type AtelierData = {
   vegetables: AtelierPart[];
 };
 
-const EXCLUDED_SAUCE_CATS = new Set(["Efterrättssåser", "Snabbsåser & Räddningsguider"]);
-const EXCLUDED_SAUCE_IDS = new Set(["radda-skuren-sas", "fond-och-buljong", "buljongtarning-vs-kalvfond"]);
+const EXCLUDED_SAUCE_CATS = new Set(["Efterrättssåser"]);
+const EXCLUDED_SAUCE_IDS = new Set(["gastrique"]);
 
 const APP_VERSION = (import.meta as { env?: { VITE_APP_VERSION?: string } }).env?.VITE_APP_VERSION || "";
 

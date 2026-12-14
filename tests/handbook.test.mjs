@@ -119,28 +119,71 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     "gorgonzolasas",
     "creme-anglaise",
     "hummersas-sauce-americaine",
-    "kebabsas-rod-och-vit",
-    "radda-skuren-sas",
+    "vit-kebabsas",
+    "rod-kebabsas",
     "kryddsmor-cafe-de-paris",
+    "vitlokssmor",
     "aggsas",
+    "hovmastarsas",
+    "kall-dillsas",
     "raita-myntayoghurt",
-    "guacamole-pico-de-gallo",
+    "guacamole",
+    "pico-de-gallo",
+    "lingonsky",
+    "enbarssas",
+    "misosmor",
+    "miso-glaze",
     "balsamicoglaze",
   ]) {
-    assert.ok(sauceIds.has(required), `Saknar begärd sås/guide: ${required}`);
+    assert.ok(sauceIds.has(required), `Saknar begärd sås: ${required}`);
   }
+
+  for (const movedToSavoir of [
+    "radda-skuren-sas",
+    "nodsaser-tva-minuter",
+    "fond-och-buljong",
+    "buljongtarning-vs-kalvfond",
+    "aglio-olio-cacio-pepe",
+  ]) {
+    assert.ok(idsBySection.savoir.has(movedToSavoir), `Flyttad guide saknas i Le Savoir-Faire: ${movedToSavoir}`);
+    assert.ok(!sauceIds.has(movedToSavoir), `Icke-sås ska inte ligga kvar i Les Sauces: ${movedToSavoir}`);
+  }
+
+  const seenSauceCats = new Set();
+  let prevSauceCat = null;
+  for (const s of data.sauces) {
+    if (s.category !== prevSauceCat) {
+      assert.ok(!seenSauceCats.has(s.category), `Såskategori är utspridd i listan: ${s.category}`);
+      seenSauceCats.add(s.category);
+      prevSauceCat = s.category;
+    }
+    assert.ok(s.rescue, `Sås saknar räddningstips (rescue): ${s.id}`);
+    for (const ing of s.recipe.ingredients) {
+      if (/smör/i.test(ing) && !/smörgås|mandelsmör|jordnötssmör|messmör|brynt smör|kryddsmör|smörstekta/i.test(ing)) {
+        assert.doesNotMatch(ing, /\bmsk\b/i, `Smör ska anges i gram i ${s.id}: ${ing}`);
+      }
+      assert.doesNotMatch(ing, /(?:^|\s)0,\d+\s+(?:ägg|äggul)/i, `Inga bråkdelar av ägg i grundrecept för ${s.id}: ${ing}`);
+    }
+  }
+  assert.equal(seenSauceCats.size, 8, "Les Sauces ska ha exakt 8 sammanhängande kategorier");
+
+  const svampsas = data.sauces.find((s) => s.id === "svampsas");
+  assert.ok(!svampsas?.illustrations?.length, "Svampsås ska inte ha den malplacerade kött/svamp-bilden");
 });
 
-test("appen och HA-paketet har navigering, drawer och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {
-  const [page, handbook] = await Promise.all([
+test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställning och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {
+  const [page, handbook, globalsCss] = await Promise.all([
     read("app/page.tsx"),
     read("app/HandbookView.tsx"),
+    read("app/globals.css"),
   ]);
   assert.match(page, /#savoir-faire/);
   assert.match(page, /#sauces/);
   assert.match(page, /HandbookDrawer/);
   assert.match(page, /Le Savoir-Faire/);
   assert.match(page, /Les Sauces/);
+  assert.match(page, /useLayoutEffect/);
+  assert.match(page, /scrollRestoration/);
   assert.match(handbook, /À la maison/);
   assert.match(handbook, /Au restaurant/);
   assert.match(handbook, /handbook-data\.json/);
@@ -149,4 +192,7 @@ test("appen och HA-paketet har navigering, drawer och hash-stöd för Le Savoir-
   assert.match(handbook, /useState\("1"\)/);
   assert.match(handbook, /CoreTempTool/);
   assert.match(handbook, /hbTables/);
+  assert.match(handbook, /useLayoutEffect/);
+  assert.match(handbook, /behavior:\s*"instant"/);
+  assert.doesNotMatch(globalsCss, /html\{[^}]*scroll-behavior:smooth/);
 });

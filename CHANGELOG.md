@@ -1,5 +1,13 @@
 # Ändringslogg
 
+## 1.16.0 – 2026-12-14
+
+- **Helgenomgång av *Les Sauces* (91 renodlade såser i 8 sammanhängande kategorier)** ([`handbook-data.json`](public/handbook-data.json), [`AtelierView.tsx`](app/AtelierView.tsx)):
+  - **Uppdelade två-i-ett-såser & ny favorit:** delar upp *Varm fransk senapssås* + *Hovmästarsås*, *Café de Paris-smör* + *Vitlökssmör & örtsmör*, *Vit kebabsås* + *Röd kebabsås*, *Guacamole* + *Pico de Gallo*, *Lingonsky* + *Gräddig enbärssås* och *Misosmör* + *Miso-glaze*, samt lägger till ny **Kall dillsås (med yoghurt, senap & citron)**.
+  - **Flyttade guider till *Le Savoir-Faire* (nu 70 guider):** *Så räddar du en skuren sås* (med ny felsökningstabell), *Nödsåser på 2 minuter* (med 5-raders tabell), *Hemgjord fond & buljong*, *Buljongtärning, flaskfond & gelatintricket* och *Pastaemulsioner: Cacio e Pepe & Aglio e Olio* ligger nu utan fejkad portionsskalare i *Le Savoir-Faire*, och dubbletten *Skum, espuma & örtolja* är sammanslagen med *Modern textur*.
+  - **2 portioner som praktiskt grundmått + allt smör i gram:** alla vanliga såser utgår nu från **2 portioner** med lagbara, jämna mått utan bråkdelar av ägg (t.ex. 2 äggulor + 100 g smör för bearnaise/hollandaise, 1 helt ägg för majonnäs/aioli), allt smör anges konsekvent i **gram** i både ingredienser och steg, samtliga **91 såser har räddningstips (`rescue`)**, och den malplacerade kött/svamp-bilden på *Svampsås* är borttagen.
+- **Omedelbar skrollåterställning utan hopp över hela sajten** ([`HandbookView.tsx`](app/HandbookView.tsx), [`page.tsx`](app/page.tsx), [`globals.css`](app/globals.css)): tar bort global mjukskroll på `html`, sätter `history.scrollRestoration = "manual"` och återställer exakt tidigare skrollposition synkront i `useLayoutEffect` (före browser paint) när du trycker **Tillbaka** i *Les Sauces*, *Le Savoir-Faire* och *Recept/Alla recept*.
+
 ## 1.15.2 – 2026-12-12
 
 - **Enhetliga väljare och 2 portioner som standard i *L’Atelier*** ([`AtelierView.tsx`](app/AtelierView.tsx), [`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css)): ger nu alla fyra kolumner (*Protein*, *Kolhydrat*, *Grönsak*, *Sås*) varsin sökruta överst och ett förvalt *”Inget/Ingen …”*-alternativ längst upp (inklusive nytt **Inget protein**), sätter **2 portioner** som standardval och visar en ren vägledning i kompositionskortet innan första delen valts.
