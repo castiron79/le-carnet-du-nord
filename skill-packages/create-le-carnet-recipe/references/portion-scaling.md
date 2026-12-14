@@ -36,7 +36,7 @@ I Markdown används samma referens i lista och instruktion:
 mängd och enhet, till exempel när råvaran behöver en annan grammatisk form.
 `{{q:olja*0.5}}` anger halva mängden; `{{q:olja*0.5:amount}}` kombinerar formerna.
 Andelen ska vara större än noll och högst ett. Talen skrivs med decimalpunkt i JSON
-och referenser, men visas med svensk decimal och exakta vanliga bråk.
+och referenser, men visas med svenska decimaltal (t.ex. `3,5`, `0,5`, `0,25`) utan bråktecken.
 
 ID:n är unika och matchar `[a-z][a-z0-9-]*`. `amount` är ett positivt ändligt tal
 eller två positiva tal i stigande ordning. `name` krävs. `unit` är valfri. Båda är
@@ -90,6 +90,6 @@ inte till syntaxen och kan visa råa referenser. Uppdatera därefter de två god
 piloterna. Övriga recept behöver ingen massmigration. Vid återgång ska pilotreceptens
 tidigare revision återställas före nedgradering av appen. SQLite berörs inte.
 
-Skillpaketet byggs med `python scripts/package-recipe-skill.py`; det synkroniserar
-validatorns fristående modul med appens kontrakt och skapar v12. Den installerade
-ChatGPT-skillen ersätts separat med `skill-packages/create-le-carnet-recipe-v13.zip`.
+Skillpaketet byggs med `python3 scripts/package-recipe-skill.py`; det synkroniserar
+validatorns fristående modul med appens kontrakt och skapar v16. Den installerade
+skillen uppdateras med `skill-packages/create-le-carnet-recipe-v16.zip`.

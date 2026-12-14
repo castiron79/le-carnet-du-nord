@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { scaleIngredientText } from "./portion-scaling.mjs";
+import { matchesCrossLinkKeyword, matchesSearchQuery } from "./search-utils.mjs";
 import { quickTimerKey, timerAction, useTimers } from "./timer-store";
 
 export type HandbookSection = "savoir" | "sauces";
@@ -89,10 +90,6 @@ export function parseBaseServings(yieldStr?: string): number {
   return 2;
 }
 
-function escapeReg(s: string) {
-  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-}
-
 export function RecipeHandbookLinks({
   text,
   onOpen,
@@ -109,13 +106,12 @@ export function RecipeHandbookLinks({
 
   const matches = useMemo(() => {
     if (!links?.length) return [];
-    const low = text.toLocaleLowerCase("sv");
     const seen = new Set<string>();
     const out: [HandbookSection, string, string][] = [];
     for (const [kw, sec, id, label] of links) {
       if (seen.has(id)) continue;
-      const re = new RegExp(`(^|[^a-zåäöé])${escapeReg(kw)}`, "i");
-      if (!re.test(low)) continue;
+      if (id === "dillsas-till-kott" && seen.has("kall-dillsas")) continue;
+      if (!matchesCrossLinkKeyword(text, kw)) continue;
       seen.add(id);
       out.push([sec, id, label]);
       if (out.length >= 6) break;
@@ -650,14 +646,14 @@ export default function HandbookView({
   const categories = useMemo(() => ["Alla", "★ Favoriter", ...new Set(entries.map((e) => e.category))], [entries]);
   const selected = useMemo(() => (entryId ? entries.find((e) => e.id === entryId) || null : null), [entries, entryId]);
   const filtered = useMemo(() => {
-    const tokens = query.toLocaleLowerCase("sv").trim().split(/\s+/).filter(Boolean);
+    const hasQuery = query.trim().length > 0;
     return entries
       .filter((i) => {
         if (category !== "Alla" && (category === "★ Favoriter" ? !pins[i.id] : i.category !== category)) return false;
-        if (!tokens.length) return true;
+        if (!hasQuery) return true;
         const tableText = (i.tables || []).map((t) => `${t.title} ${t.columns.join(" ")} ${t.rows.flat().join(" ")}`).join(" ");
-        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${tableText} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`.toLocaleLowerCase("sv");
-        return tokens.every((t) => hay.includes(t));
+        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${tableText} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`;
+        return matchesSearchQuery(hay, query);
       })
       .sort((a, b) => Number(Boolean(pins[b.id])) - Number(Boolean(pins[a.id])));
   }, [entries, category, query, pins]);

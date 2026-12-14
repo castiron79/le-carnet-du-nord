@@ -44,12 +44,6 @@ export function validateQuantityReferences(manifest, ingredientText, stepText) {
 }
 
 export function formatQuantityNumber(value) {
-  // Exact common fractions only: do not turn 0.4 into 3/8 or lose tiny quantities.
-  const whole = Math.floor(value);
-  const fractions = [[1/8,"⅛"],[1/4,"¼"],[1/3,"⅓"],[3/8,"⅜"],[1/2,"½"],[5/8,"⅝"],[2/3,"⅔"],[3/4,"¾"],[7/8,"⅞"]];
-  for (const [part, glyph] of fractions) {
-    if (Math.abs(value - whole - part) < 1e-9) return whole ? `${whole} ${glyph}` : glyph;
-  }
   return new Intl.NumberFormat("sv-SE", { maximumSignificantDigits: 4, useGrouping: false }).format(value);
 }
 

@@ -1,5 +1,18 @@
 # Ändringslogg
 
+## 1.16.2 – 2026-12-14
+
+- **Accent-okänslig ”lazy search” + ordgräns vid avslutande mellanslag över hela sajten** ([`search-utils.mjs`](app/search-utils.mjs), [`HandbookView.tsx`](app/HandbookView.tsx), [`AtelierView.tsx`](app/AtelierView.tsx), [`page.tsx`](app/page.tsx)):
+  - Sökningar utan franska accenter fungerar nu överallt (`bearnaise`, `bechamel`, `veloute`, `creme`, `entrecote`, `jalapeno`, `patisserie` m.fl.), accepterar alternativa stavningar (`kajenn`/`cayenne`, `vinaigrette`/`vinägrett`, `majonäs`/`majonnäs`, `tsatsiki`/`tzatziki`, `citronjuice`/`citronsaft`, `worcestersås`/`worcestershiresås`, `yuzu-kosho`/`yuzu kosho`, `sous vide`/`sous-vide`) samt tolererar enstaka stavfel (1-teckenstolerans på längre ord som `gorgonsola`, `holandais`, `bernaise`).
+  - Ett avslutande mellanslag låser sista ordet till hel ordgräns: t.ex. matchar `"Rödvin "` bara såser med fristående *rödvin* (inte *rödvinsvinäger*), och `"tartar "` matchar fristående *tartar* (inte *tartarsås*), medan `"Rödvin"` och `"tartar"` utan mellanslag fortsätter träffa sammansättningar.
+- **Skarpare korslänkar i receptvyn** ([`handbook-data.json`](public/handbook-data.json), [`HandbookView.tsx`](app/HandbookView.tsx)): `"vin "` ger inte längre falska *Dryckesguide (La Cave)*-träffar på *vinäger/vinägrett*, `"tartar "` länkar inte *Tartar, ceviche & gravning* på *tartarsås*, `"kall dillsås"` prioriteras före varm *Dillsås*, `"termometer"`/`"stektermometer"` pekar på *Kökstermometrar*, och nya nyckelord lagts till (*sous-vide*, *grilla*, *mandolin*, *pocherat ägg*, *färska örter*, *kökshygien/nedkylning*, *vinaigrette*).
+- **Helhetsstädning av *Les Sauces* & *Le Savoir-Faire*** ([`handbook-data.json`](public/handbook-data.json), [`handbook.test.mjs`](tests/handbook.test.mjs)):
+  - Rättar alla 20+ kvarvarande plural-/halveringsfel i ingredienslistorna, tar bort *"2-minutersräddningar"* ur *Les Sauces*-ingressen, byter samtliga kvarvarande `msk`/`tsk`-smörmått till **gram** i både *Les Sauces* och *Le Savoir-Faire* och synkar samtliga *À la maison*-texter med 2-portionsbasen.
+  - Enhetligt språkbruk (Variant A) genomgående: `citronsaft`/`limesaft`, `cayennepeppar`, `nymalen`, `worcestershiresås`, `yuzu kosho`, `0,5`/`0,25`/`0,75` istället för `½`/`¼`/`¾`, samt enhetligt `SÅS · …`-prefix på alla 91 såskickers.
+- **Svenska decimaltal i alla recept & receptskillpaket v16** ([`quantity-references.mjs`](app/quantity-references.mjs), [`validate-recipe.mjs`](skills/create-le-carnet-recipe/scripts/validate-recipe.mjs), [`create-le-carnet-recipe-v16.zip`](skill-packages/create-le-carnet-recipe-v16.zip), [`RECIPE-SPEC.md`](docs/RECIPE-SPEC.md), [`EDITORIAL-GUIDE.md`](docs/EDITORIAL-GUIDE.md)):
+  - Receptens mängdreferenser och portionsskalare visar nu svenska decimaltal (t.ex. `3,5`, `6,5`, `3,25`, `0,5`) istället för bråktecken (`3 ½`, `6 ½`, `3 ¼`, `½`).
+  - Receptskillen uppdaterad till **v16** med inbyggda regler och validator-kontroller för smör alltid i gram (fel vid `msk`/`tsk`/`dl`), svenska decimaltal och Variant A-språkbruk.
+
 ## 1.16.1 – 2026-12-14
 
 - **Renodlar *Franska grundsåser (Sauces Mères)* i *Les Sauces*** ([`handbook-data.json`](public/handbook-data.json), [`handbook.test.mjs`](tests/handbook.test.mjs)): samlar exakt Escoffiers fem franska grundsåser (*Béchamel*, *Velouté*, *Sauce Tomate*, *Espagnole & Demi-glace* och *Hollandaise*) under kategorin **Franska grundsåser (Sauces Mères)** med enhetlig formulering om Escoffiers fem grundsåser på alla fem korten, och flyttar *Gastrique* till **Skysåser, Vin & Peppar**.

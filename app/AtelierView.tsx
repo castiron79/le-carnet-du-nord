@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { loadHandbookData, parseActiveMinutes, parseBaseServings, type HandbookEntry, type HandbookSection } from "./HandbookView";
 import { scaleIngredientText } from "./portion-scaling.mjs";
+import { matchesSearchQuery } from "./search-utils.mjs";
 import { quickTimerKey, timerAction, useTimers } from "./timer-store";
 
 export type AtelierPart = {
@@ -137,12 +138,9 @@ export default function AtelierView({
 
   const filterParts = (items: AtelierPart[] | undefined, query: string) => {
     if (!items) return [];
-    const q = query.toLocaleLowerCase("sv").trim();
-    if (!q) return items;
+    if (!query.trim()) return items;
     return items.filter((item) =>
-      `${item.name} ${item.sub} ${item.tool} ${item.ingredients.map(([, , l]) => l).join(" ")}`
-        .toLocaleLowerCase("sv")
-        .includes(q)
+      matchesSearchQuery(`${item.name} ${item.sub} ${item.tool} ${item.ingredients.map(([, , l]) => l).join(" ")}`, query)
     );
   };
 
@@ -152,13 +150,13 @@ export default function AtelierView({
 
   const sauceMatches = useMemo(() => {
     const hints = protein?.pairHints || [];
-    const q = sauceQuery.toLocaleLowerCase("sv").trim();
+    const hasQ = sauceQuery.trim().length > 0;
     const isMatch = (s: HandbookEntry) => {
       const pair = `${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv");
       return hints.some((h) => pair.includes(h));
     };
     return sauces
-      .filter((s) => !q || `${s.title} ${s.subtitle} ${s.category} ${s.meta.pair}`.toLocaleLowerCase("sv").includes(q))
+      .filter((s) => !hasQ || matchesSearchQuery(`${s.title} ${s.subtitle} ${s.category} ${s.meta.pair} ${(s.recipe?.ingredients || []).join(" ")}`, sauceQuery))
       .map((s) => ({ entry: s, match: isMatch(s) }))
       .sort((a, b) => Number(b.match) - Number(a.match) || a.entry.title.localeCompare(b.entry.title, "sv"));
   }, [sauces, protein, sauceQuery]);

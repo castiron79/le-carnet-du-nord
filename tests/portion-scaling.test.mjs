@@ -4,9 +4,10 @@ import { scaleIngredientText, updateRecipePrompt } from "../app/portion-scaling.
 
 test("skalar vikter, decimaler, bråk och intervall", () => {
   assert.equal(scaleIngredientText("320 g pasta", 0.5), "160 g pasta");
-  assert.equal(scaleIngredientText("2,5 dl mjölk", 0.5), "1 ¼ dl mjölk");
+  assert.equal(scaleIngredientText("7 dl vatten", 0.5), "3,5 dl vatten");
+  assert.equal(scaleIngredientText("2,5 dl mjölk", 0.5), "1,25 dl mjölk");
   assert.equal(scaleIngredientText("½ rödlök", 2), "1 rödlök");
-  assert.equal(scaleIngredientText("1 1/2 dl fond", 0.5), "¾ dl fond");
+  assert.equal(scaleIngredientText("1 1/2 dl fond", 0.5), "0,75 dl fond");
   assert.equal(scaleIngredientText("250–300 g kött", 0.5), "125–150 g kött");
 });
 

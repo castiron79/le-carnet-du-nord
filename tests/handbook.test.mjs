@@ -202,7 +202,68 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
   assert.equal(mousseline?.recipe?.steps?.[2], hollandaise?.recipe?.steps?.[1], "Sauce Mousseline ska matcha Hollandaises mixersteg");
   for (const s of data.sauces) {
     assert.doesNotMatch(s.recipe.steps.join(" "), /30 g \(2 msk\) smör/, `Gammalt 4-portionsmått kvar i stegtext för ${s.id}`);
+    assert.ok(s.kicker.startsWith("SÅS · "), `Såskicker ska börja med "SÅS · ": ${s.id} (${s.kicker})`);
   }
+
+  assert.doesNotMatch(data.meta.sauces[3], /2-minutersräddningar/i, "Les Sauces-ingressen ska inte längre hänvisa till flyttade 2-minutersräddningar");
+
+  const fullText = JSON.stringify({ savoir: data.savoir, sauces: data.sauces });
+  assert.doesNotMatch(fullText, /\bcitronjuice\b/i, "Använd citronsaft konsekvent (Variant A)");
+  assert.doesNotMatch(fullText, /\blimejuice\b/i, "Använd limesaft konsekvent (Variant A)");
+  assert.doesNotMatch(fullText, /\bkajennpeppar\b/i, "Använd cayennepeppar konsekvent (Variant A)");
+  assert.doesNotMatch(fullText, /\bnymal[dt]\b/i, "Använd nymalen konsekvent (Variant A)");
+  assert.doesNotMatch(fullText, /\bworcestersås\b/i, "Använd worcestershiresås konsekvent (Variant A)");
+  assert.doesNotMatch(fullText, /[½¼¾]/, "Använd decimaltal (0,5 / 0,25 / 0,75) istället för ½/¼/¾");
+  assert.doesNotMatch(
+    fullText,
+    /\b\d+(?:[.,–-]\d+)?\s*(?:msk|tsk|dl)\s+(?:kallt\s+|rumsvarmt\s+|smält\s+|osaltat\s+)?smör\b/i,
+    "Smör ska anges i gram även i brödtext",
+  );
+});
+
+test("lazy search stöder accenter, alternativa stavningar, stavfel och ordgräns vid avslutande mellanslag", async () => {
+  const { matchesSearchQuery, matchesCrossLinkKeyword } = await import("../app/search-utils.mjs");
+  const data = JSON.parse(await read("public/handbook-data.json"));
+
+  const searchSauces = (q) =>
+    data.sauces
+      .filter((i) => {
+        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`;
+        return matchesSearchQuery(hay, q);
+      })
+      .map((s) => s.id);
+
+  // Trailing space locks to whole word
+  const redNoSpace = searchSauces("Rödvin");
+  const redWithSpace = searchSauces("Rödvin ");
+  assert.ok(redNoSpace.includes("tzatziki"), "Utan mellanslag matchar Rödvin även rödvinsvinäger");
+  assert.ok(!redWithSpace.includes("tzatziki"), "Med avslutande mellanslag ska 'Rödvin ' inte matcha rödvinsvinäger");
+  assert.ok(redWithSpace.includes("rodvinssas") && redWithSpace.includes("beurre-rouge"), "'Rödvin ' ska fortfarande matcha riktiga rödvinssåser");
+
+  assert.ok(searchSauces("tartar").includes("tartarsas"), "'tartar' utan mellanslag ska matcha tartarsås");
+  assert.ok(!searchSauces("tartar ").includes("tartarsas"), "'tartar ' med mellanslag ska inte matcha tartarsås");
+
+  // Accent-insensitive & spelling variants & 1-typo lazy search
+  assert.ok(searchSauces("bearnaise").includes("bearnaise"));
+  assert.ok(searchSauces("bernaise").includes("bearnaise"));
+  assert.ok(searchSauces("bechamel").includes("bechamel"));
+  assert.ok(searchSauces("veloute").includes("veloute"));
+  assert.ok(searchSauces("creme").includes("creme-anglaise"));
+  assert.ok(searchSauces("kajenn").includes("hollandaise"));
+  assert.ok(searchSauces("vinaigrette").includes("fransk-vinagrett"));
+  assert.ok(searchSauces("majonäs").includes("majonnas"));
+  assert.ok(searchSauces("tsatsiki").includes("tzatziki"));
+  assert.ok(searchSauces("gorgonsola").includes("gorgonzolasas"));
+  assert.ok(searchSauces("holandais").includes("hollandaise"));
+  assert.ok(searchSauces("worcestersås").includes("bbq-sas-glaze"));
+  assert.ok(searchSauces("citronjuice").includes("hollandaise"));
+  assert.ok(searchSauces("yuzu-kosho").includes("yuzu-kosho-emulsion"));
+
+  // Cross-links respect trailing space word boundaries
+  assert.equal(matchesCrossLinkKeyword("Blanda med rödvinsvinäger och olja", "vin "), false);
+  assert.equal(matchesCrossLinkKeyword("Häll på 1 dl torrt vitt vin och reducera", "vin "), true);
+  assert.equal(matchesCrossLinkKeyword("Servera fiskpinnar med tartarsås", "tartar "), false);
+  assert.equal(matchesCrossLinkKeyword("Skär fin råbiff till klassisk tartar", "tartar "), true);
 });
 
 test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställning och hash-stöd för Le Savoir-Faire och Les Sauces", async () => {
@@ -228,5 +289,6 @@ test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställni
   assert.match(handbook, /hbTables/);
   assert.match(handbook, /useLayoutEffect/);
   assert.match(handbook, /behavior:\s*"instant"/);
+  assert.match(handbook, /matchesSearchQuery/);
   assert.doesNotMatch(globalsCss, /html\{[^}]*scroll-behavior:smooth/);
 });

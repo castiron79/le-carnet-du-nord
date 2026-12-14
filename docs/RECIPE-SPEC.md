@@ -79,7 +79,7 @@ Sektionerna ska förekomma exakt en gång och i denna ordning:
 Förvara kylt i högst två dagar.
 ```
 
-Ingredienser ska ha mängd, enhet och råvara när mängden är känd. Använd svenska hushållsmått (`tsk`, `msk`, `dl`) och gram för precision. Skriv ugnstemperatur i °C. Numrerade moment ska vara genomförbara och kronologiska.
+Ingredienser ska ha mängd, enhet och råvara när mängden är känd. Använd svenska hushållsmått (`tsk`, `msk`, `dl`) och gram för precision; **smör anges alltid i gram (`g`)**, aldrig i `msk`, `tsk` eller `dl`. Skriv **svenska decimaltal** (t.ex. `3,5`, `0,5`, `0,25`) istället för bråktecken (`3 ½`, `½`, `¼`), ugnstemperatur i `°C`, och följ enhetligt språkbruk (Variant A: `citronsaft`, `limesaft`, `cayennepeppar`, `nymalen`, `worcestershiresås`, `yuzu kosho`, `vinägrett`). Numrerade moment ska vara genomförbara och kronologiska.
 
 ## Makrostandard
 

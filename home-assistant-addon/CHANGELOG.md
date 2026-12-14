@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.16.2 – 2026-12-14
+
+- **Smartare ”lazy search” & ordgräns vid mellanslag över hela sajten**: du slipper nu franska accenter (`bearnaise`, `bechamel`, `veloute`, `creme`, `entrecote`, `jalapeno`), vanliga stavningsvarianter och små stavfel accepteras (`kajenn`, `vinaigrette`, `majonäs`, `tsatsiki`, `gorgonsola`, `holandais`), och ett mellanslag efter ordet (t.ex. `"Rödvin "` eller `"tartar "`) begränsar träffen till exakt det ordet utan sammansättningar som *rödvinsvinäger* eller *tartarsås*.
+- **Träffsäkrare korslänkar i recept**: förhindrar falska *Dryckesguide*-länkar på *vinäger/vinägrett* och *Tartar*-länkar på *tartarsås*, och lägger till länkar för bl.a. *sous-vide*, *grilla*, *mandolin*, *kökstermometrar*, *pocherat ägg*, *färska örter* och *kökshygien*.
+- **Genomstädad *Les Sauces* & *Le Savoir-Faire***: rättar pluralrester i ingredienslistor, uppdaterar *Les Sauces*-ingressen, anger allt smör i **gram** även i brödtexter, synkar *À la maison*-texterna med 2-portionsmåtten och inför enhetligt språkbruk (`citronsaft`/`limesaft`, `cayennepeppar`, `nymalen`, `worcestershiresås`, `yuzu kosho`, `0,5` samt `SÅS ·`-kickers på alla 91 såser).
+- **Svenska decimaltal i recept & receptskill v16**: receptmängder och portionsskalning visas nu som decimaltal (`3,5`, `0,5`, `0,25`) istället för bråktecken (`3 ½`, `½`, `¼`), och receptskillen + validatorn (v16) säkrar framöver smör i gram, decimaler och enhetligt språkbruk för alla nya recept.
+
 ## 1.16.1 – 2026-12-14
 
 - **Renodlade *Franska grundsåser (Sauces Mères)* i *Les Sauces***: samlar nu exakt Escoffiers fem franska grundsåser (*Béchamel*, *Velouté*, *Sauce Tomate*, *Espagnole & Demi-glace* och *Hollandaise*) under **Franska grundsåser (Sauces Mères)** med tydlig hänvisning till Escoffiers fem grundsåser på samtliga fem, och flyttar *Gastrique* till **Skysåser, Vin & Peppar**.

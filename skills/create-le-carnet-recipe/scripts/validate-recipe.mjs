@@ -134,6 +134,35 @@ if (fs.existsSync(timerFile)) {
 }
 for (const error of validateTimerCoverage(instructionLines, timerManifest)) fail(error);
 
+// Skill v16: Smör ska alltid anges i gram (g), och Variant A + decimaltal ska användas konsekvent.
+const butterExclude = /jordnötssmör|mandelsmör|messmör|smörgås|smördeg|smörstekt/i;
+if (quantities && Array.isArray(quantities.quantities)) {
+  for (const item of quantities.quantities) {
+    const name = typeof item.name === 'string' ? item.name : `${item.name?.one || ''} ${item.name?.other || ''}`;
+    const unit = typeof item.unit === 'string' ? item.unit : (item.unit ? `${item.unit.one || ''} ${item.unit.other || ''}` : '');
+    if (/\bsmör\b/i.test(name) && !butterExclude.test(name) && /\b(msk|tsk|dl)\b/i.test(unit)) {
+      fail(`Smör ska anges i gram (g), inte volymmått (${unit.trim()}): ${item.id}`);
+    }
+  }
+}
+const editorialText = `${ingredientText}\n${sectionText('Gör så här')}\n${sectionText('Serveringstips')}\n${sectionText('Varför det blir så gott')}\n${quantities ? JSON.stringify(quantities) : ''}`;
+const butterVolInText = editorialText.match(/\b\d+(?:[.,–-]\d+)?\s*(?:msk|tsk|dl)\s+(?:kallt\s+|rumsvarmt\s+|smält\s+|osaltat\s+|brynt\s+)?smör\b/i);
+if (butterVolInText && !butterExclude.test(butterVolInText[0])) {
+  fail(`Smör ska anges i gram (g), inte volymmått ("${butterVolInText[0]}")`);
+}
+const styleChecks = [
+  [/\bcitronjuice\b/i, 'Använd "citronsaft" istället för "citronjuice" (Variant A)'],
+  [/\blimejuice\b/i, 'Använd "limesaft" istället för "limejuice" (Variant A)'],
+  [/\bkajennpeppar\b/i, 'Använd "cayennepeppar" istället för "kajennpeppar" (Variant A)'],
+  [/\bnymal[dt]\b/i, 'Använd "nymalen"/"nymalet" istället för "nymald"/"nymalt" (Variant A)'],
+  [/\bworcestersås\b/i, 'Använd "worcestershiresås" istället för "worcestersås" (Variant A)'],
+  [/\byuzu-kosho\b/i, 'Använd "yuzu kosho" istället för "yuzu-kosho" (Variant A)'],
+  [/[½¼¾⅓⅔⅛⅜⅝⅞]/, 'Använd svenska decimaltal (t.ex. 3,5 eller 0,5) istället för bråktecken (½, ¼, ¾)'],
+];
+for (const [re, msg] of styleChecks) {
+  if (re.test(editorialText)) warnings.push(msg);
+}
+
 for (const warning of warnings) console.warn(`VARNING: ${warning}`);
 for (const error of errors) console.error(`FEL: ${error}`);
 if (errors.length) process.exit(1);

@@ -45,4 +45,10 @@ Alla nya eller uppdaterade receptpaket ska innehålla `timers.json`, även om `t
 
 ## Filgräns vid publicering
 
-Skillpaket v12 kräver en platt receptmapp med enbart tillåtna datafiler och refererade bilder. Se `recipe-files.md`; ingen ändring av schema_version eller befintliga recept krävs.
+Skillpaket v12 och senare kräver en platt receptmapp med enbart tillåtna datafiler och refererade bilder. Se `recipe-files.md`; ingen ändring av schema_version eller befintliga recept krävs.
+
+## Mått, decimaler och språkbruk (skill v16)
+
+- **Smör anges alltid i gram (`g`)** – aldrig i volymmått (`msk`, `tsk` eller `dl`), varken i `quantities.json`, ingredienslistan eller stegen. Validatorn stoppar recept som anger smör i volymmått.
+- **Svenska decimaltal istället för bråktecken:** använd alltid decimalkomma (`3,5`, `0,5`, `0,25`, `0,75`) i både recepttext och renderade mängdreferenser – inte bråktecken (`3 ½`, `½`, `¼`, `¾`).
+- **Enhetligt språkbruk (Variant A):** använd konsekvent `citronsaft` (inte `citronjuice`), `limesaft` (inte `limejuice`), `cayennepeppar` (inte `kajennpeppar`), `nymalen` (inte `nymald`), `worcestershiresås` (inte `worcestersås`), `yuzu kosho` (inte `yuzu-kosho`) och `vinägrett` i svensk löptext. Validatorn varnar vid avvikande former.

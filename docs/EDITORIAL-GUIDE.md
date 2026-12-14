@@ -17,7 +17,8 @@ Faktaraden får sina fem ikoner automatiskt från receptets tider, portioner, kc
 - Håll serveringstips praktiska. Förklara smakbalans konkret under “Varför det blir så gott”.
 - Ange säker, försiktig förvaring. Ge inte råd som förlänger hållbarhet utan stöd.
 - Skriv alt-text som beskriver maten, inte “bild av”.
-- Korrekturläs svenska tecken, decimaler och enheter.
+- Korrekturläs svenska tecken, decimaltal (`3,5`, `0,5`, `0,25` istället för bråktecken `½`/`¼`/`¾`) och enheter: **smör anges alltid i gram (`g`)**, aldrig i `msk`/`tsk`/`dl`.
+- Följ enhetligt **Variant A-språkbruk**: `citronsaft`, `limesaft`, `cayennepeppar`, `nymalen`, `worcestershiresås`, `yuzu kosho` och `vinägrett` (i löptext).
 
 ## Bildregler
 

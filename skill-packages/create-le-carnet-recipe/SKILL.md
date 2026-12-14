@@ -35,7 +35,9 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 ## Regler
 
 - Följ den lokala projektspecifikationen om den är nyare än den bundlade referensen.
-- Använd svenska mått, °C och ISO-datum.
+- Använd svenska mått, °C och ISO-datum. **Smör anges alltid i gram (`g`)** – aldrig i `msk`, `tsk` eller `dl`.
+- Skriv **svenska decimaltal** (t.ex. `3,5`, `0,5`, `0,25`, `0,75`) istället för bråktecken (`3 ½`, `½`, `¼`, `¾`) i både recepttext och mått.
+- Följ enhetligt **Variant A-språkbruk**: använd `citronsaft` (inte `citronjuice`), `limesaft` (inte `limejuice`), `cayennepeppar` (inte `kajennpeppar`), `nymalen` (inte `nymald`), `worcestershiresås` (inte `worcestersås`), `yuzu kosho` (inte `yuzu-kosho`) och `vinägrett` i svensk löptext.
 - Ange allergener efter aktiv kontroll.
 - Ange en kort, passande dryckesrekommendation i frontmatter-fältet `sommelier` (1–2 meningar – t.ex. vin, öl, cider, must, kaffe, te eller alkoholfritt, anpassat efter rätt och måltidstyp). Lägg **inte** dryckesförslag i `Serveringstips` så att det inte dubbleras på receptsidan.
 - Bevara `id` efter första publicering och uppdatera `updated_at` vid innehållsändring.
@@ -44,6 +46,8 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 - Ändra styrande dokument och validator tillsammans när schemaformatet ändras.
 - Efter lyckad validering är hela paketet låst. Publicera exakt de validerade filbytesen och ändra eller räkna aldrig om innehåll, mängder, bilder eller näringsvärden i publiceringssteget.
 - Varje steg under `Gör så här` ska ligga på exakt en egen rad och ha exakt en yttre numrering. Lämna aldrig kvar en extra `2.`, `5.` eller annan listmarkör i stegets rubrik eller brödtext.
+
+*(Skillpaket v16 – 2026-12-14)*
 
 
 ## Normerande illustrationsstandard

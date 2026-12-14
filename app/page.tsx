@@ -9,6 +9,7 @@ import StepTimer from './StepTimer';
 import type {StepTimerDefinition} from './step-timers.mjs';
 import { buildPrintableHtml, buildRecipePdfBytes, loadRecipeImageJpeg, type PrintableRecipe } from "./recipe-pdf.mjs";
 import HandbookView, { HandbookDrawer, RecipeHandbookLinks, type HandbookSection } from "./HandbookView";
+import { matchesSearchQuery } from "./search-utils.mjs";
 import AtelierView from "./AtelierView";
 import SuggestionBox from "./SuggestionBox";
 
@@ -286,13 +287,13 @@ export default function Home() {
   useEffect(()=>{ if(!selected)return; fetch(`api/state/${selected.id}`).then(r=>r.ok?r.json():Promise.reject()).then(data=>{setRatings(current=>({...current,[selected.id]:data.rating||0}));setFavorites(current=>{const next={...current};if(data.favorite)next[selected.id]=data.favorite_updated_at||new Date().toISOString();else delete next[selected.id];return next;});if(data.cooked)setCooked(current=>({...current,[selected.id]:data.cooked}));setNotes(current=>({...current,[selected.id]:data.notes||[]}));}).catch(()=>{}); },[selected]);
   const svSort=(list:string[])=>["Alla",...[...new Set(list)].sort((a,b)=>a.localeCompare(b,"sv"))];
   const proteins=svSort(recipes.map(r=>r.protein)), carbs=svSort(recipes.map(r=>r.carb)), occasions=svSort(recipes.map(r=>r.occasion)), allTags=svSort(recipes.flatMap(r=>r.tags||[]));
-  const filtered=useMemo(()=>{const tokens=query.toLocaleLowerCase("sv").trim().split(/\s+/).filter(Boolean);return recipes.filter(r=>(protein==="Alla"||r.protein===protein)&&(carb==="Alla"||r.carb===carb)&&(!tokens.length||tokens.every(t=>`${r.title} ${r.swedishTitle} ${r.protein} ${r.carb} ${(r.tags||[]).join(" ")} ${r.ingredients.flatMap(g=>g.items).map(item=>renderQuantityText(item,r.quantities)).join(" ")}`.toLocaleLowerCase("sv").includes(t)))).sort(newestFirst);},[query,protein,carb,recipes]);
+  const filtered=useMemo(()=>{const hasQ=query.trim().length>0;return recipes.filter(r=>(protein==="Alla"||r.protein===protein)&&(carb==="Alla"||r.carb===carb)&&(!hasQ||matchesSearchQuery(`${r.title} ${r.swedishTitle} ${r.protein} ${r.carb} ${(r.tags||[]).join(" ")} ${r.ingredients.flatMap(g=>g.items).map(item=>renderQuantityText(item,r.quantities)).join(" ")}`,query))).sort(newestFirst);},[query,protein,carb,recipes]);
   const archive=useMemo(()=>recipes.filter(recipe=>{
-    const name=archiveName.toLocaleLowerCase("sv").trim();
-    const searchable=name?`${recipe.swedishTitle} ${recipe.title} ${recipe.protein} ${recipe.carb} ${(recipe.tags||[]).join(" ")} ${recipe.ingredients.flatMap(g=>g.items).map(item=>renderQuantityText(item,recipe.quantities)).join(" ")}`.toLocaleLowerCase("sv"):"";
+    const hasName=archiveName.trim().length>0;
+    const searchable=hasName?`${recipe.swedishTitle} ${recipe.title} ${recipe.protein} ${recipe.carb} ${(recipe.tags||[]).join(" ")} ${recipe.ingredients.flatMap(g=>g.items).map(item=>renderQuantityText(item,recipe.quantities)).join(" ")}`:"";
     const mins=estimatedMinutes(recipe);
     const timeMatch=archiveMaxTime==="Alla"||(archiveMaxTime==="30"?mins<=30:mins<=60);
-    return (!favoritesOnly||Boolean(favorites[recipe.id]))&&(!name||searchable.includes(name))&&(archiveProtein==="Alla"||recipe.protein===archiveProtein)&&(archiveCarb==="Alla"||recipe.carb===archiveCarb)&&(archiveTag==="Alla"||(recipe.tags||[]).includes(archiveTag))&&(archiveOccasion==="Alla"||recipe.occasion===archiveOccasion)&&timeMatch;
+    return (!favoritesOnly||Boolean(favorites[recipe.id]))&&(!hasName||matchesSearchQuery(searchable,archiveName))&&(archiveProtein==="Alla"||recipe.protein===archiveProtein)&&(archiveCarb==="Alla"||recipe.carb===archiveCarb)&&(archiveTag==="Alla"||(recipe.tags||[]).includes(archiveTag))&&(archiveOccasion==="Alla"||recipe.occasion===archiveOccasion)&&timeMatch;
   }).sort((a,b)=>{
     if(sortBy==="newest")return newestFirst(a,b);
     if(sortBy==="fastest")return estimatedMinutes(a)-estimatedMinutes(b)||a.swedishTitle.localeCompare(b.swedishTitle,"sv",{sensitivity:"base"});
