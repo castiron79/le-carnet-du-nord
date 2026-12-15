@@ -163,3 +163,28 @@ test("receptvyn och arkivet har utökade funktioner och utskrifts-/PDF-stöd i H
   assert.ok(scripts.includes("Markera klar"), "Bygg om HA-paketet efter anteckningsstöd");
 });
 
+test("NYTT-markeringen på receptkort visas bara i 15 dagar för obetygsatta recept", async () => {
+  const page = await read("app/page.tsx");
+  assert.match(page, /const NEW_RECIPE_DAYS = 15;/);
+  assert.match(page, /function isNewRecipe\(recipe: Recipe, now = new Date\(\)\): boolean/);
+  assert.match(page, /const badge=ratings\[recipe\.id\]\?`\$\{ratings\[recipe\.id\]\} ★`:isNewRecipe\(recipe,now\)\?"NYTT":null;/);
+  assert.match(page, /\{badge&&<em>\{badge\}<\/em>\}/);
+
+  // Verifiera gränsvärdena (dag 0, dag 14, dag 15, saknat datum, gammalt publiceringsdatum med ny updatedAt)
+  const checkNew = (publishedAt, updatedAt, nowStr) => {
+    const raw = publishedAt || updatedAt || "";
+    const match = raw.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!match) return false;
+    const published = Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+    const now = new Date(`${nowStr}T12:00:00Z`);
+    const today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    return Math.floor((today - published) / 86_400_000) < 15;
+  };
+  assert.equal(checkNew("2026-12-15", "", "2026-12-15"), true, "Dag 0 ska visa NYTT");
+  assert.equal(checkNew("2026-12-01", "", "2026-12-15"), true, "Dag 14 (15:e dagen) ska fortfarande visa NYTT");
+  assert.equal(checkNew("2026-11-30", "", "2026-12-15"), false, "Dag 15 ska inte längre visa NYTT");
+  assert.equal(checkNew("2026-08-24", "2026-12-14", "2026-12-15"), false, "Gammalt recept med färsk updatedAt ska inte bli NYTT");
+  assert.equal(checkNew("", "", "2026-12-15"), false, "Recept utan datum ska inte visa NYTT för alltid");
+});
+
+

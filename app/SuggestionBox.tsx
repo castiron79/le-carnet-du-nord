@@ -35,9 +35,9 @@ const VIBES = [
 
 function proteinGroup(text: string): string {
   const low = text.toLocaleLowerCase("sv");
-  if (/lax|torsk|kolja|röding|fisk|skrei|räk|scampi|mussl|pilgrim|skaldjur/.test(low)) return "Fisk & skaldjur";
-  if (/kyckling|anka|fågel|kalkon/.test(low)) return "Fågel";
-  if (/vegetar|grön|halloumi|blomkål|lins|tofu|svamp|ost|pannkak/.test(low)) return "Grönt";
+  if (/lax|torsk|kolja|röding|spätta|gös|sej|tonfisk|strömming|fisk|skrei|räk|scampi|mussl|pilgrim|skaldjur/.test(low)) return "Fisk & skaldjur";
+  if (/kyckling|anka|anklår|fågel|kalkon/.test(low)) return "Fågel";
+  if (/vegetar|grön|halloumi|blomkål|rotselleri|portabello|falafel|bönbiff|lins|tofu|svamp|chèvre|ost|omelett|pannkak/.test(low)) return "Grönt";
   return "Kött & vilt";
 }
 
@@ -47,8 +47,8 @@ function estMins(r: RecipeSummary): number {
   return Number.isFinite(n) ? n : 40;
 }
 
-const EXCLUDED_CATS = new Set(["Efterrättssåser", "Snabbsåser & Räddningsguider"]);
-const EXCLUDED_IDS = new Set(["radda-skuren-sas", "fond-och-buljong", "buljongtarning-vs-kalvfond"]);
+const EXCLUDED_CATS = new Set(["Efterrättssåser"]);
+const EXCLUDED_IDS = new Set(["gastrique"]);
 
 export default function SuggestionBox({
   recipes,
@@ -118,7 +118,7 @@ export default function SuggestionBox({
         return true;
       };
       const matchedSauce =
-        sauces.find((s) => vibeFilter(s) && hints.some((h) => `${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv").includes(h))) ||
+        sauces.find((s) => vibeFilter(s) && hints.some((h) => `${s.title} ${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv").includes(h))) ||
         sauces.find((s) => vibeFilter(s)) ||
         sauces[i];
       const compatibleCarb =

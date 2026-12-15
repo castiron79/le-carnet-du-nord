@@ -1,5 +1,14 @@
 # Ändringslogg
 
+## 1.17.0 – 2026-12-15
+
+- **Stor påfyllning i *L’Atelier* (nu 128 byggblock i kategorierna 1–3)**:
+  - **1. Protein (52 st, +32 nya)**: nu finns både vardagsklassiker (*fläskkotlett*, *stekt & ugnsbakad falukorv*, *köttbullar*, *Wallenbergare*, *rimmat sidfläsk*, *fläskkarré*, *chorizo*, *smashburgare*, *kycklingklubba*, *snabbstekt kycklingfilé*, *kalkonfilé*, *rödspätta*, *pannstekt lax*, *ugnsbakad torsk/sej*, *fiskbiffar*, *strömming*, *falafel*, *svarta bönbiffar*) och bistrofavoriter (*ryggbiff*, *flankstek/bavette*, *kalvkotlett*, *lammracks*, *fläsksida*, *confit de canard*, *gösfilé*, *halstrad tonfisk*, *blåmusslor*, *rotselleristek*, *portabello*, *fransk omelett*, *gratinerad chèvre*).
+  - **2. Kolhydrat (38 st, +22 nya)**: bl.a. *kokt potatis*, *hemlagat potatismos*, *stuvade makaroner*, *vardagspasta*, *råstekt potatis*, *bakad potatis*, *rotmos*, *krossad ugnspotatis*, *hasselbackspotatis*, *sötpotatis*, *fransk & krämig potatissallad*, *mathavre/matvete*, *basmatiris*, *potatisfondant*, *potatisrösti*, *Pommes Duchesse*, *blomkåls-/palsternackspuré*, *puylinser*, *citronrisotto*, *krämig orzo* och *pitabröd/naan*.
+  - **3. Grönsak (38 st, +24 nya)**: bl.a. *smörslungade gröna ärter*, *vitkålssallad/pizzasallad*, *rårivna morötter*, *lättkokt broccoli & blomkål*, *tomat- & gurksallad*, *grekisk sallad*, *coleslaw*, *smörstekt vitkål*, *stekt gullök*, *zucchini*, *paprika & rödlök*, *smörstekt majs*, *rårörda lingon*, *grönkål*, *ugnsrostade rödbetor*, *smörbräserad fänkål*, *fänkåls- & äppelsallad*, *ratatouille*, *smörbräserad purjolök*, *vit sparris*, *grön ärtpuré*, *aubergine*, *butternutpumpa* och *pak choi*.
+  - **4. Sås (86 middagssåser)**: speglar fortsatt enbart dina faktiska såsrecept från *Les Sauces*, med skarpare *Passar*-matchning för samtliga 52 proteiner.
+- **Tidsbegränsad *NYTT*-markering (15 dagar)**: etiketten *NYTT* uppe till vänster på receptkort utan betyg visas nu bara under de första **15 dagarna** från publiceringsdatumet och tas därefter bort automatiskt.
+
 ## 1.16.4 – 2026-12-15
 
 - **Receptskill v17 & skärpt receptvalidator**: låser fasta filterlistor för `protein_group` och `meal_type` (stoppar synonymer som `mejeri` och `varmrätt`), stoppar böjliga enheter utan singular/plural i `quantities.json` (t.ex. *"1 kvistar"* / *"1 skivor"*), samt varnar vid hårdkodade cirkatal på ingrediensrader, extra `## Allergener`-sektioner och *"utan skal"* på ägg.

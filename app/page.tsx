@@ -32,6 +32,15 @@ type SortMode = "name" | "newest" | "fastest" | "rating" | "cooked";
 type SyncStatus = { state:string; message:string; last_sync?:string|null; revision?:string|null };
 const newestFirst=(a:Recipe,b:Recipe)=>(b.publishedAt||b.updatedAt||"").localeCompare(a.publishedAt||a.updatedAt||"")||a.swedishTitle.localeCompare(b.swedishTitle,"sv",{sensitivity:"base"});
 const isBaseRecipe=(r:Recipe)=>/grundrecept|tillbehör|sås/i.test(`${r.category} ${r.occasion} ${(r.tags||[]).join(" ")}`);
+const NEW_RECIPE_DAYS = 15;
+function isNewRecipe(recipe: Recipe, now = new Date()): boolean {
+  const raw = recipe.publishedAt || recipe.updatedAt || "";
+  const match = raw.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!match) return false;
+  const published = Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+  const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.floor((today - published) / 86_400_000) < NEW_RECIPE_DAYS;
+}
 
 function formatDuration(recipe: Recipe) {
   if (typeof recipe.totalMinutes === "number" && recipe.totalMinutes > 0) {
@@ -115,9 +124,10 @@ function FrenchMenuTitle({ text }: { text: string }) {
 function RecipeCarousel({recipes,ratings,onSelect,label}:{recipes:Recipe[];ratings:Record<string,number>;onSelect:(recipe:Recipe)=>void;label:string}) {
   const track=useRef<HTMLDivElement>(null);
   const scroll=(direction:number)=>track.current?.scrollBy({left:direction*track.current.clientWidth,behavior:"smooth"});
+  const now=new Date();
   return <div className="carousel">
     <button type="button" className="carouselArrow previous" onClick={()=>scroll(-1)} aria-label={`Visa föregående recept i ${label}`}>‹</button>
-    <div className="recipeCarousel" ref={track} aria-label={label}>{recipes.slice(0,12).map((recipe,index)=><button className={`recipeTile tile${index+1}`} key={recipe.id} onClick={()=>onSelect(recipe)}><div className="tileImage">{recipe.image?<img src={recipe.image} alt=""/>:<span>{recipe.protein.slice(0,1)}</span>}<em>{ratings[recipe.id]?`${ratings[recipe.id]} ★`:"NYTT"}</em></div><div className="tileCopy"><small>{formatDuration(recipe)}</small><h3><FrenchMenuTitle text={recipe.title}/></h3><p>{recipe.swedishTitle}</p></div></button>)}</div>
+    <div className="recipeCarousel" ref={track} aria-label={label}>{recipes.slice(0,12).map((recipe,index)=>{const badge=ratings[recipe.id]?`${ratings[recipe.id]} ★`:isNewRecipe(recipe,now)?"NYTT":null;return <button className={`recipeTile tile${index+1}`} key={recipe.id} onClick={()=>onSelect(recipe)}><div className="tileImage">{recipe.image?<img src={recipe.image} alt=""/>:<span>{recipe.protein.slice(0,1)}</span>}{badge&&<em>{badge}</em>}</div><div className="tileCopy"><small>{formatDuration(recipe)}</small><h3><FrenchMenuTitle text={recipe.title}/></h3><p>{recipe.swedishTitle}</p></div></button>;})}</div>
     <button type="button" className="carouselArrow next" onClick={()=>scroll(1)} aria-label={`Visa fler recept i ${label}`}>›</button>
   </div>;
 }

@@ -121,7 +121,7 @@ export default function AtelierView({
     const okVegs = data.vegetables.filter((v) => (!p.ovenTemp || !v.ovenTemp || p.ovenTemp === v.ovenTemp) && (!c.ovenTemp || !v.ovenTemp || c.ovenTemp === v.ovenTemp));
     const v = (okVegs.length ? okVegs : data.vegetables)[Math.floor(Math.random() * (okVegs.length || data.vegetables.length))];
     const hints = p.pairHints || [];
-    const paired = sauces.filter((s) => hints.some((h) => `${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv").includes(h)));
+    const paired = sauces.filter((s) => hints.some((h) => `${s.title} ${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv").includes(h)));
     const s = (paired.length ? paired : sauces)[Math.floor(Math.random() * (paired.length || sauces.length))];
     setProteinId(p.id);
     setCarbId(c.id);
@@ -152,7 +152,7 @@ export default function AtelierView({
     const hints = protein?.pairHints || [];
     const hasQ = sauceQuery.trim().length > 0;
     const isMatch = (s: HandbookEntry) => {
-      const pair = `${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv");
+      const pair = `${s.title} ${s.meta.pair} ${s.category}`.toLocaleLowerCase("sv");
       return hints.some((h) => pair.includes(h));
     };
     return sauces
