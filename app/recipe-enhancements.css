@@ -953,15 +953,15 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbFacts>div:last-child,.hbStorage>div:last-child{border-right:0}
 .hbStorage b{font-weight:400;font-size:13.5px;line-height:1.4}
 .hbRecipe{padding:22px 0;border-bottom:1px solid var(--line)}
-.hbRecipeHead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:16px}
+.hbRecipeHead{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:16px}
 .hbRecipeHead h3{margin:4px 0 0;text-transform:none;font-size:24px;color:var(--forest);font-weight:400}
 .hbRecipeMeta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.hbRecipeMeta span{padding:6px 9px;border:1px solid var(--line);background:#f2ece0}
-.hbScale{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#f2ece0;padding:2px 6px}
+.hbRecipeMeta span{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--line);background:#f2ece0;box-sizing:border-box}
+.hbScale{display:inline-flex;align-items:center;gap:6px;min-height:32px;border:1px solid var(--line);background:#f2ece0;padding:0 6px;box-sizing:border-box}
 .hbScale button{width:26px;height:26px;border:0;background:transparent;cursor:pointer;font-size:16px;color:var(--forest)}
 .hbScale button:disabled{opacity:.35;cursor:default}
 .hbScale b{color:var(--forest);font-size:11px;min-width:44px;text-align:center}
-.hbTimerBtn{padding:6px 10px;min-height:32px;border:1px solid var(--forest);background:var(--forest);color:#faf6eb;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.hbTimerBtn{display:inline-flex;align-items:center;padding:0 10px;min-height:32px;border:1px solid var(--forest);background:var(--forest);color:#faf6eb;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;box-sizing:border-box}
 .hbMethodTag{background:var(--forest)!important;border-color:var(--forest)!important;color:#e6c677!important}
 .hbRecipeCols{display:grid;grid-template-columns:1fr 1.45fr;gap:22px}
 .hbRecipeIng h4,.hbRecipeSteps h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}

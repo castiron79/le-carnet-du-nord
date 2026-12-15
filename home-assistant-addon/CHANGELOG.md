@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.17.2 – 2026-12-15
+
+- **Fågel tillagd i *Styckningsguiden (La Boucherie)***: lägger till en egen sektion och tabell för kyckling och anka (*kycklingbröst*, *kycklinglårfilé/klubba*, *kycklingvingar*, *hel kyckling*, *ankbröst* och *anklår*) med bästa tillagningsmetod och måltemperaturer.
+- **Enhetlig höjd & placering i *Les Sauces*-receptraden**: portionsväljaren, tidsrutan och timerknappen har nu exakt samma höjd och ligger alltid samlade direkt under såsens namn.
+
 ## 1.17.1 – 2026-12-15
 
 - **Ny interaktiv Substitutguide (”Vad kan jag byta ut mot?”) i *Le Savoir-Faire***: sök direkt på en råvara som är slut hemma (*crème fraîche*, *vitt vin*, *fisksås*, *färsk timjan*, *bakpulver*, *worcestershiresås* m.fl.) och filtrera per kategori för exakta proportioner och tekniktips.

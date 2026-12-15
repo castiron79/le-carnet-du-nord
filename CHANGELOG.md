@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.17.2 – 2026-12-15
+
+- **Fågel tillagd i *Styckningsguiden (La Boucherie)*** ([`handbook-data.json`](public/handbook-data.json), [`handbook.test.mjs`](tests/handbook.test.mjs)): utökar styckningsguiden med en egen tabell för fågel (*kycklingbröst/innerfilé*, *kycklinglårfilé/klubba*, *kycklingvingar*, *hel kyckling*, *ankbröst* och *anklår*) med karaktär, bästa metod och måltemperaturer.
+- **Enhetlig höjd & placering på metarutor i *Les Sauces*** ([`recipe-enhancements.css`](app/recipe-enhancements.css)): portionsväljaren (`.hbScale`), tidsrutan (`.hbRecipeMeta span`) och timerknappen (`.hbTimerBtn`) har nu exakt samma höjd (`32px`) och ligger alltid samlade direkt under såsens rubrik (`.hbRecipeHead`).
+
 ## 1.17.1 – 2026-12-15
 
 - **Fyra nya guider i *Le Savoir-Faire* (nu 75 guider) + interaktiv substitutguide** ([`handbook-data.json`](public/handbook-data.json), [`HandbookView.tsx`](app/HandbookView.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`cut-against-grain.webp`](public/handbook-illustrations/cut-against-grain.webp), [`handbook.test.mjs`](tests/handbook.test.mjs)):

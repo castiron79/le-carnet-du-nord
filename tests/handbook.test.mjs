@@ -99,7 +99,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
 
   for (const [id, expectedCat, minTables] of [
     ["substitutguiden", "Guider, Tabeller & Köksakuten", 0],
-    ["styckningsguiden-la-boucherie", "Råvaruhantering & Bakning", 3],
+    ["styckningsguiden-la-boucherie", "Råvaruhantering & Bakning", 4],
     ["kryddskapet-och-kryddblandningar", "Kökets fysik & Smaksättning", 2],
     ["ostbrickan-le-plateau-de-fromages", "Smakkompassen & Dryck", 2],
   ]) {

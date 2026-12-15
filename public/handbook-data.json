@@ -942,7 +942,7 @@
       "id": "styckningsguiden-la-boucherie",
       "category": "Råvaruhantering & Bakning",
       "kicker": "RÅVARA · LA BOUCHERIE",
-      "title": "Styckningsguiden (La Boucherie) – nöt, fläsk, lamm & vilt",
+      "title": "Styckningsguiden (La Boucherie) – nöt, fläsk, fågel, lamm & vilt",
       "subtitle": "Rätt detalj till rätt värme: vad som ska stekas snabbt, bräseras länge och hur du skär mot fibrerna.",
       "intro": "Hemligheten bakom mört kött börjar redan i köttdisken. Muskler som jobbat lite (rygg, filé) har tunna fibrer och trivs med kort, hög värme och rosa kärna. Muskler som burit vikt (bog, högrev, lägg) är fulla av kollagen som kräver låg värme och tid för att smälta till silkeslen gelatin.",
       "points": [
@@ -1044,6 +1044,53 @@
               "Mycket bindväv och smak",
               "Sjuda med rotfrukter eller bräsera i öl/cider",
               "92–95 °C (3–4 tim)"
+            ]
+          ]
+        },
+        {
+          "title": "Fågel – bröst, lår & hel fågel (kyckling, anka & kalkon)",
+          "columns": [
+            "Detalj",
+            "Karaktär",
+            "Bäst metod",
+            "Måltemp / Tid"
+          ],
+          "rows": [
+            [
+              "Kycklingbröst / Innerfilé",
+              "Mycket magert, torkar snabbt över 70 °C",
+              "Stek med skinn eller pochera/ugn – ta av i tid",
+              "68–70 °C (saftigt)"
+            ],
+            [
+              "Kycklinglårfilé / Klubba",
+              "Mörkt kött, mer fett och bindväv – förlåtande",
+              "Bryn hårt + bräsera i gryta, grilla eller ugnsrosta",
+              "78–82 °C (mört & saftigt)"
+            ],
+            [
+              "Kycklingvingar",
+              "Rik på skinn och kollagen",
+              "Hård ugnsrostning (220 °C), grill eller fritering",
+              "82–85 °C (krispigt skinn)"
+            ],
+            [
+              "Hel kyckling",
+              "Både magert bröst och fettrikt lår i samma fågel",
+              "Ugnsrosta (gärna fjärilsklippt/spatchcock) med smör under skinnet",
+              "68 °C i bröst / 80 °C i lår"
+            ],
+            [
+              "Ankbröst",
+              "Mörkt kött under tjock fettkappa",
+              "Rispa skinnet, starta i kall panna, ös och vila",
+              "54–58 °C (rosa) + 8 min vila"
+            ],
+            [
+              "Anklår",
+              "Mustigt och rikt på bindväv",
+              "Confitera i fett eller bräsera långsamt i vin/apelsin",
+              "90–94 °C (2–3 tim)"
             ]
           ]
         },
