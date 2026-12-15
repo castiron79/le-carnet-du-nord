@@ -1,5 +1,14 @@
 # Ändringslogg
 
+## 1.17.1 – 2026-12-15
+
+- **Fyra nya guider i *Le Savoir-Faire* (nu 75 guider) + interaktiv substitutguide** ([`handbook-data.json`](public/handbook-data.json), [`HandbookView.tsx`](app/HandbookView.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`cut-against-grain.webp`](public/handbook-illustrations/cut-against-grain.webp), [`handbook.test.mjs`](tests/handbook.test.mjs)):
+  - **Vad kan jag byta ut mot? – Substitutguiden** (*Guider, Tabeller & Köksakuten*): interaktiv, sökbar uppslagstabell (`SubstitutionTool`) med kategorifilter (*Mejeri*, *Syra & Vin*, *Örter & Kryddor*, *Bakning*, *Skafferi & Umami*) och 28 exakta köksbyten med förhållanden och smak-/tekniktips.
+  - **Styckningsguiden (*La Boucherie* – nöt, fläsk, lamm & vilt)** (*Råvaruhantering & Bakning*): tre tydliga tabeller för snabbstekning vs. långkok och måltemperaturer, samt ny gravyr-illustration (`cut-against-grain.webp`) som visar hur man skär mot fibrerna.
+  - **Kryddskåpet & egna kryddblandningar (*Les Épices*)** (*Kökets fysik & Smaksättning*): 8 egna saltfria kryddblandningar att blanda själv (*Herbes de Provence*, *Quatre-épices*, *Taco-krydda*, *Garam Masala*, *Ras el Hanout*, *Cajun*, *Dukkah*, *Za’atar*) samt hållbarhetstabell för hela vs. malda kryddor.
+  - **Ostbrickan (*Le Plateau de Fromages*)** (*Smakkompassen & Dryck*): de fem ostfamiljerna i serveringsordning från mild till kraftig, temperering, mängd per person samt tabell för bästa tillbehör och dryck.
+  - Lägger till 13 nya korslänkar i receptvyn mot de nya guiderna (bl.a. *högrev*, *entrecôte*, *flankstek*, *oxfilé*, *garam masala*, *spiskummin*, *gruyère*, *comté*, *chèvre*).
+
 ## 1.17.0 – 2026-12-15
 
 - **Kraftigt utökad *L’Atelier* (128 byggblock i kategorierna 1–3)** ([`atelier-data.json`](public/atelier-data.json), [`AtelierView.tsx`](app/AtelierView.tsx), [`SuggestionBox.tsx`](app/SuggestionBox.tsx), [`atelier.test.mjs`](tests/atelier.test.mjs)):

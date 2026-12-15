@@ -1,5 +1,13 @@
 # Ändringslogg
 
+## 1.17.1 – 2026-12-15
+
+- **Ny interaktiv Substitutguide (”Vad kan jag byta ut mot?”) i *Le Savoir-Faire***: sök direkt på en råvara som är slut hemma (*crème fraîche*, *vitt vin*, *fisksås*, *färsk timjan*, *bakpulver*, *worcestershiresås* m.fl.) och filtrera per kategori för exakta proportioner och tekniktips.
+- **Tre nya klassiska kapitel i *Le Savoir-Faire* (nu 75 guider)**:
+  - **Styckningsguiden (*La Boucherie*)** för nöt, fläsk, lamm & vilt med tabeller för snabbstekning vs. långkok samt ny gravyr-illustration för att skära mot fibrerna.
+  - **Kryddskåpet & egna kryddblandningar (*Les Épices*)** med 8 kryddblandningar att blanda själv (*Herbes de Provence*, *Quatre-épices*, *Taco-krydda*, *Garam Masala*, *Ras el Hanout*, *Cajun*, *Dukkah*, *Za’atar*) och hållbarhetsguide.
+  - **Ostbrickan (*Le Plateau de Fromages*)** med ostfamiljernas ordning från mild till kraftig, temperering, tillbehör och dryckesmatchning.
+
 ## 1.17.0 – 2026-12-15
 
 - **Stor påfyllning i *L’Atelier* (nu 128 byggblock i kategorierna 1–3)**:

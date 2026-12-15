@@ -939,6 +939,167 @@
       }
     },
     {
+      "id": "styckningsguiden-la-boucherie",
+      "category": "Råvaruhantering & Bakning",
+      "kicker": "RÅVARA · LA BOUCHERIE",
+      "title": "Styckningsguiden (La Boucherie) – nöt, fläsk, lamm & vilt",
+      "subtitle": "Rätt detalj till rätt värme: vad som ska stekas snabbt, bräseras länge och hur du skär mot fibrerna.",
+      "intro": "Hemligheten bakom mört kött börjar redan i köttdisken. Muskler som jobbat lite (rygg, filé) har tunna fibrer och trivs med kort, hög värme och rosa kärna. Muskler som burit vikt (bog, högrev, lägg) är fulla av kollagen som kräver låg värme och tid för att smälta till silkeslen gelatin.",
+      "points": [
+        "Tumregeln: ju längre bort från klövar och horn muskeln sitter, desto mörare är den – och desto kortare tid ska den lagas.",
+        "Fettmarmorering (insprängt fett i entrecôte, karré och lammracks) skyddar mot uttorkning och bär smak; magra detaljer som oxfilé, fläskfilé och vilt kräver exakt innertemperatur.",
+        "Skär alltid tvärs över muskelfibrerna (mot fibrerna) vid servering – särskilt på grovfibriga detaljer som flankstek, bavette, njurtapp och högrev. Det halverar tuggmotståndet direkt.",
+        "Låt köttet vila 5–10 minuter efter stekning (15–20 minuter för större stekar) så att köttsaften hinner stabilisera sig i fibrerna innan första snittet."
+      ],
+      "illustrations": [
+        {
+          "file": "handbook-illustrations/cut-against-grain.webp",
+          "alt": "Gravyrillustration som visar hur en kockkniv skär en vilad flankstek tvärs över muskelfibrerna i jämna skivor",
+          "caption": "Skär alltid tvärs över muskelfibrerna (mot fibrerna) – det gör även grovfibriga detaljer som flankstek och bavette mjälla."
+        }
+      ],
+      "tables": [
+        {
+          "title": "Nötkött – snabbstekning vs. långkok",
+          "columns": [
+            "Detalj",
+            "Karaktär",
+            "Bäst metod",
+            "Måltemp / Tid"
+          ],
+          "rows": [
+            [
+              "Oxfilé",
+              "Mycket mör, mager, mild",
+              "Hård stekyta + kort eftervärme i ugn",
+              "52–55 °C (medium rare)"
+            ],
+            [
+              "Entrecôte / Ryggbiff",
+              "Marmorerad, kraftig köttsmak",
+              "Hög värme i gjutjärn eller grill + smörösning",
+              "53–56 °C + 7 min vila"
+            ],
+            [
+              "Flankstek / Bavette / Njurtapp",
+              "Grovfibrig, extremt smakrik",
+              "Hög värme kort tid, skär tunt mot fibrerna",
+              "52–55 °C, alltid mot fibrerna"
+            ],
+            [
+              "Rostbiff / Fransyska / Innanlår",
+              "Mager bakdelsdetalj",
+              "Lågtemp i ugn (110–125 °C) eller tunna skivor",
+              "55–58 °C (rosa stek)"
+            ],
+            [
+              "Högrev / Bog / Bringa",
+              "Rik på bindväv och insprängt fett",
+              "Bräsera i gryta med vin/fond under lock",
+              "92–95 °C (2,5–4 tim)"
+            ],
+            [
+              "Oxkind / Oxlägg",
+              "Maximal kollagenhalt, ger tjock sky",
+              "Långsam bräsering på låg värme (140 °C ugn)",
+              "93–96 °C (3,5–5 tim)"
+            ]
+          ]
+        },
+        {
+          "title": "Fläskkött – saftiga detaljer & långkok",
+          "columns": [
+            "Detalj",
+            "Karaktär",
+            "Bäst metod",
+            "Måltemp / Tid"
+          ],
+          "rows": [
+            [
+              "Fläskfilé / Ytterfilé",
+              "Mager och mör, blir lätt torr",
+              "Snabb bryning + låg ugn, ta ut i tid",
+              "63–65 °C"
+            ],
+            [
+              "Fläskkotlett (gärna med ben)",
+              "Fast, saftig nära benet",
+              "Dry brining + medelhög panna, ös med smör",
+              "64–66 °C"
+            ],
+            [
+              "Fläskkarré",
+              "Välmarmorerad, förlåtande",
+              "Grilla i skivor, helstek eller långkoka (pulled pork)",
+              "70–72 °C (skiva) / 94 °C (trådig)"
+            ],
+            [
+              "Sidfläsk / Fläsksida",
+              "Fettrikt med svål och bindväv",
+              "Långsam bräsering eller låg ugn + hård grill på svålen",
+              "88–92 °C (2–3 tim)"
+            ],
+            [
+              "Fläsklägg / Bog",
+              "Mycket bindväv och smak",
+              "Sjuda med rotfrukter eller bräsera i öl/cider",
+              "92–95 °C (3–4 tim)"
+            ]
+          ]
+        },
+        {
+          "title": "Lamm & Vilt – magert, aromatiskt & exakt",
+          "columns": [
+            "Detalj",
+            "Karaktär",
+            "Bäst metod",
+            "Måltemp / Tid"
+          ],
+          "rows": [
+            [
+              "Lammracks / Lammytterfilé",
+              "Mör, mild lammsmak, fin fettkappa",
+              "Bryn fettkappan först + ugn 150 °C",
+              "54–57 °C (rosa)"
+            ],
+            [
+              "Lammstek (med ben)",
+              "Fast och smakrik",
+              "Lågtemp i ugn (125 °C) med vitlök & rosmarin",
+              "58–62 °C (rosa) / 90 °C (långbakad)"
+            ],
+            [
+              "Lammlägg / Lammbog",
+              "Kollagenrik, smälter i munnen",
+              "Bräsera i rödvin, tomat och örter",
+              "92–95 °C (2,5–3,5 tim)"
+            ],
+            [
+              "Hjort / Rådjur – sadel & ytterfilé",
+              "Mycket mager och finfibrig",
+              "Snabb hård yta i smör + ugn, aldrig överstekt",
+              "52–55 °C"
+            ],
+            [
+              "Älg / Vildsvin – bog & ytterlår",
+              "Mustig viltkaraktär",
+              "Gryta/bräsering med enbär, svamp och grädde",
+              "90–94 °C (2–3 tim)"
+            ]
+          ]
+        }
+      ],
+      "maison": "Be charken eller välj detaljer med synlig vit marmorering när du ska steka snabbt – en marmorerad entrecôte eller fläskkarré ger betydligt större felmarginal än mager filé. Till söndagsgrytan slår högrev, lammlägg eller vildsvinsbog alltid dyrare styckningsdetaljer.",
+      "restaurant": "Krogar putsar fram jämna block, binder oregelbundna detaljer med bindgarn för jämn tillagning och låter stora stycken vila på galler vid 50–55 °C innan en blixtsnabb slutbryning i skummande smör och färska örter.",
+      "watchout": "Blanda inte ihop snabbsteksdetaljer med långkoksdetaljer: mager oxfilé eller älgytterfilé som kokas i tre timmar blir torr och smulig, medan högrev som steks medium rare blir seg som gummi.",
+      "rescue": "Blev en snabbstekt biff lite seg? Skiva den lövtunt (2–3 mm) strikt mot fibrerna, ringla över lite varm steksky eller brynt smör och toppa med flingsalt – tunn skivning mot fibrerna räddar tuggkänslan.",
+      "meta": {
+        "temp": "52–65 °C (snabb) · 92–95 °C (långkok)",
+        "tool": "Gjutjärnspanna, cocotte, instickstermometer & vass filé-/kockkniv",
+        "pair": "Rödvinssås, bearnaise, pepparsås & rotfrukter"
+      }
+    },
+    {
       "id": "raberedning-tartar-ceviche-gravning",
       "category": "Råvaruhantering & Bakning",
       "kicker": "RÅVARA · CRUDO / TARTARE / CEVICHE",
@@ -1457,6 +1618,111 @@
       }
     },
     {
+      "id": "kryddskapet-och-kryddblandningar",
+      "category": "Kökets fysik & Smaksättning",
+      "kicker": "SMAKSÄTTNING · LES ÉPICES",
+      "title": "Kryddskåpet & egna kryddblandningar (Les Épices)",
+      "subtitle": "Blanda egna klassiker utan onödigt socker och utfyllnad – och håll kryddorna levande längre.",
+      "intro": "Färdiga kryddpåsar består ofta till stor del av salt, socker och trötta, gamla malda kryddor. Med ett dussin baser i skåpet blandar du på två minuter egna kryddblandningar som doftar mer, kostar mindre och låter dig styra sältan själv.",
+      "points": [
+        "Köp hela kryddor när det går (svartpeppar, spiskummin, korianderfrö, kardemumma, fänkålsfrö, muskotnöt) – de håller aromen i 2–4 år medan färdigmalda tappar stuns efter 6–12 månader.",
+        "Torrosta hela frön i torr stekpanna på medelvärme i 1–2 minuter tills de doftar tydligt, låt svalna helt och mortla eller mal – skillnaden mot orostat pulver är enorm.",
+        "Förvara aldrig kryddburkar direkt ovanför spisen: ånga, värme och direkt solljus bryter ner de eteriska oljorna på några månader. Ett mörkt, svalt skåp är bäst.",
+        "Gör alltid dina egna kryddblandningar utan salt (eller med väldigt lite salt) så kan du salta själva råvaran exakt efter vikt utan att råka översalta."
+      ],
+      "tables": [
+        {
+          "title": "8 klassiska kryddblandningar att blanda själv (utan salt)",
+          "columns": [
+            "Blandning",
+            "Proportioner (ca 0,5 dl)",
+            "Passar bäst till"
+          ],
+          "rows": [
+            [
+              "Herbes de Provence",
+              "2 msk timjan, 2 msk rosmarin, 1 msk oregano, 1 msk mejram, 1 tsk kyndel (ev. 0,5 tsk lavendel)",
+              "Ugnskyckling, lamm, ratatouille & rostade rotfrukter"
+            ],
+            [
+              "Quatre-épices (fransk)",
+              "2 msk vitpeppar, 1 msk riven muskotnöt, 1 msk kryddnejlika, 1 msk malen ingefära",
+              "Paté, fläskgryta, anka, chark & pepparkakstoner"
+            ],
+            [
+              "Egen taco-krydda",
+              "2 msk spiskummin, 2 msk paprikapulver, 1 msk oregano, 1 msk vitlökspulver, 1 tsk lökpulver, 0,5–1 tsk cayennepeppar",
+              "Köttfärs, bönor, kyckling & ugnsrostade grönsaker"
+            ],
+            [
+              "Garam Masala",
+              "2 msk korianderfrö, 1 msk spiskummin, 1 msk kardemummakärnor, 1 tsk svartpeppar, 1 tsk kanel, 0,5 tsk kryddnejlika",
+              "Indiska grytor, linser & rostad blomkål (rör i mot slutet)"
+            ],
+            [
+              "Ras el Hanout",
+              "2 tsk spiskummin, 2 tsk koriander, 2 tsk ingefära, 1 tsk kanel, 1 tsk gurkmeja, 1 tsk paprika, 0,5 tsk kardemumma, 0,5 tsk kryddpeppar",
+              "Lamm, kikärtor, couscous & ugnsrostad morot/pumpa"
+            ],
+            [
+              "Cajun-krydda",
+              "2 msk paprikapulver, 1 msk vitlökspulver, 1 msk lökpulver, 2 tsk torkad timjan, 2 tsk oregano, 1 tsk svartpeppar, 0,5–1 tsk cayennepeppar",
+              "Halstrad fisk, räkor, kyckling & rostad potatis"
+            ],
+            [
+              "Dukkah (egyptisk)",
+              "1 dl rostade hasselnötter/mandel, 2 msk sesamfrön, 1 msk korianderfrö, 2 tsk spiskummin, 1 tsk flingsalt (mortlas grovt)",
+              "Doppa bröd i olivolja, strö över soppa, ägg & rostade grönsaker"
+            ],
+            [
+              "Za’atar",
+              "2 msk torkad timjan/oregano, 2 msk rostade sesamfrön, 1 msk sumak, 0,5 tsk flingsalt",
+              "Kyckling, yoghurt, grillat bröd, fetaost & ägg"
+            ]
+          ]
+        },
+        {
+          "title": "Hållbarhet & förvaring i kryddskåpet",
+          "columns": [
+            "Kryddtyp",
+            "Full arom",
+            "Tecken på att den är för gammal"
+          ],
+          "rows": [
+            [
+              "Hela frön & bär (peppar, spiskummin, kardemumma)",
+              "2–4 år",
+              "Doftar dammigt även när du krossar ett frö mellan fingrarna"
+            ],
+            [
+              "Hela barkar & rötter (kanelstång, hel muskot)",
+              "3–4 år",
+              "Knappt någon doft när du river eller bryter biten"
+            ],
+            [
+              "Malda kryddor (paprika, curry, kanel, ingefära)",
+              "6–12 månader",
+              "Blek färg (särskilt paprika/chili) och platt smak"
+            ],
+            [
+              "Torkade bladörter (timjan, oregano, dragon, lagerblad)",
+              "6–12 månader",
+              "Gråbrun färg och luktar mer hö än ört när du smular dem"
+            ]
+          ]
+        }
+      ],
+      "maison": "Gör dofttestet en gång per halvår: gnugga en nypa av kryddan i handflatan. Känner du ingen tydlig doft gör den inget för maten heller. Börja med att byta ut din mest använda trio – svartpeppar, spiskummin och paprikapulver – till färska burkar.",
+      "restaurant": "Krogar rostar och maler kryddblandningar i små satser varje vecka i kaffekvarn avsedd enbart för kryddor, och blommar ofta malda kryddor 20–30 sekunder i varm olja eller brynt smör så att de fettlösliga aromerna sprider sig i hela rätten.",
+      "watchout": "Häll aldrig kryddor ur burken direkt över en ångande kastrull – ångan kryper in i burken, får pulvret att klumpa sig och dödar aromen på några veckor. Mät upp i handen eller på en sked vid sidan av.",
+      "rescue": "Har du bara äldre malda kryddor hemma när du lagar mat? Värm dem försiktigt 20 sekunder i 1 msk olja på medellåg värme tillsammans med lök eller vitlök – fettet väcker de sista aromämnena (men akta så att paprikapulver inte bränns och blir beskt).",
+      "meta": {
+        "temp": "Torrosta medelvärme 1–2 min",
+        "tool": "Torr stekpanna, tung mortel & täta glasburkar",
+        "pair": "Grytor, ugnsrostade grönsaker, grillat & fisk"
+      }
+    },
+    {
       "id": "modern-textur-skum-och-tuiles",
       "category": "Kökets fysik & Smaksättning",
       "kicker": "FYSIK · TEXTURES, ESPUMA & TUILES",
@@ -1568,6 +1834,107 @@
         "temp": "Krispigt vitt 8–10 °C · Fylligt vitt 11–13 °C · Lätt rött 14 °C · Kraftigt rött 16–18 °C",
         "tool": "Rätt glaskupa (större kupa till röda & ekade vita)",
         "pair": "All middagsplanering, *Les Sauces* & *L’Atelier*"
+      }
+    },
+    {
+      "id": "ostbrickan-le-plateau-de-fromages",
+      "category": "Smakkompassen & Dryck",
+      "kicker": "SERVERING · LE PLATEAU DE FROMAGES",
+      "title": "Ostbrickan (Le Plateau de Fromages)",
+      "subtitle": "Konsten att välja, temperera och bygga en oförglömlig ostbricka i rätt smakordning.",
+      "intro": "En bra ostbricka handlar aldrig om att ha flest ostar – utan om kontrast i textur, mjölksort och styrka, och framför allt om rätt temperatur. Kall ost direkt ur kylen smakar knappt hälften av vad den kan.",
+      "points": [
+        "Temperera alltid i god tid: ta ut ostarna ur kylskåpet 45–60 minuter före servering (30 minuter för mjuk getost på sommaren) och låt dem ligga under ett lätt fuktat papper eller ostkupa så de inte torkar.",
+        "Udda antal ser bäst ut och är lättast att balansera: 3 ostar till en vanlig middag eller 5 ostar till fest. Räkna 75–100 g ost totalt per person efter middag, eller 150–180 g om ostbrickan är huvudnummer.",
+        "Lägg upp medurs från mildast till kraftigast (färsk/getost → vitmögel → kittost → lagrad hårdost → blåmögel) så att gästerna inte bränner smaklökarna på roquefort före en mild brie.",
+        "Ge varje ost en egen kniv så att blåmöglet inte smittar av sig på getosten, och skär aldrig av ”spetsen” på en trekantig brie – skär längs långsidan så att alla får lika mycket krämig kärna och kant."
+      ],
+      "tables": [
+        {
+          "title": "De 5 ostfamiljerna – i serveringsordning från mild till kraftig",
+          "columns": [
+            "Ordning & Familj",
+            "Klassiska exempel",
+            "Textur & Smak",
+            "Mjölksort"
+          ],
+          "rows": [
+            [
+              "1. Färsk- & mjuk getost",
+              "Chèvre (Sainte-Maure, Crottin), burrata, färskost",
+              "Frisk, syrlig, lätt nötig och krämig",
+              "Get eller ko"
+            ],
+            [
+              "2. Vitmögelost",
+              "Brie de Meaux, Camembert, Brillat-Savarin",
+              "Smörig, mild svampton, rinnande vid rumstemp",
+              "Ko"
+            ],
+            [
+              "3. Kittost (tvättad skorpa)",
+              "Taleggio, Époisses, Munster, Reblochon",
+              "Fyllig, kryddig doft, len och smakrik kärna",
+              "Ko"
+            ],
+            [
+              "4. Lagrad hårdost",
+              "Comté (18–24 mån), Gruyère, Västerbottensost, Manchego",
+              "Fast, nötiga kristaller, djup umami och sälta",
+              "Ko eller får"
+            ],
+            [
+              "5. Blåmögelost",
+              "Roquefort, Gorgonzola Dolce, Stilton, Saint Agur",
+              "Salt, kryddig, kraftig med tydlig syra/sötma-kontrast",
+              "Får eller ko"
+            ]
+          ]
+        },
+        {
+          "title": "Tillbehör & dryck som lyfter varje ostfamilj",
+          "columns": [
+            "Ostfamilj",
+            "Bästa tillbehören",
+            "Dryckesmatchning"
+          ],
+          "rows": [
+            [
+              "Getost (Chèvre)",
+              "Flytande honung, valnötter, färska fikon, rostat surdegsbröd",
+              "Torrt friskt vitt vin (Sauvignon Blanc / Sancerre) eller äppelmust"
+            ],
+            [
+              "Vitmögel (Brie / Camembert)",
+              "Päron, färska bär, baguette, milt fröknäcke",
+              "Champagne/crémant, torr äppelcider eller lätt Pinot Noir"
+            ],
+            [
+              "Kittost (Taleggio / Époisses)",
+              "Rostade hasselnötter, aprikosmarmelad, valnötsbröd",
+              "Fylligt vitt vin (Chardonnay / Pinot Gris) eller belgisk ale"
+            ],
+            [
+              "Lagrad hårdost (Comté / Gruyère)",
+              "Äppelklyftor, fikonmarmelad, cornichons, gott lantbröd",
+              "Vitt vin från Jura/Bourgogne, torr sherry eller frisk lager"
+            ],
+            [
+              "Blåmögel (Roquefort / Stilton)",
+              "Pepparkakor, päron, mörk choklad, fikon- eller hjortronmarmelad",
+              "Sött vin (Sauternes, portvin, tokaji) eller alkoholfri mustig bärmust"
+            ]
+          ]
+        }
+      ],
+      "maison": "Ska du bygga en bombsäker trio på fem minuter i vanlig mataffär: ta 1 krämig brie eller chèvre, 1 vällagrad hårdost (Comté, Gruyère eller Västerbottensost) och 1 snällare blåmögel (t.ex. Saint Agur eller Gorgonzola Dolce). Lägg till gott surdegsbröd, skivat päron, valnötter och en klick fikonmarmelad.",
+      "restaurant": "På fransk krog serveras osten ofta med ett enda riktigt gott, lätt rostat levain- eller valnötsbröd istället för söta kex, och många sommelierer väljer hellre torrt vitt vin, champagne eller torr cider än strävt rött vin – tanniner och mjölkfett krockar lätt metalliskt.",
+      "watchout": "Undvik för söta kex och för många marmelader på en gång – de tar över milda ostar. Och servera aldrig ost direkt från kylskåpet; kallt smörfett låser inne nästan alla doftämnen.",
+      "rescue": "Glömde du ta fram osten i tid? Lägg ostarna (fortfarande inslagna i smörpapper) på en ljummen tallrik eller nära en varm ugnslucka i 10–15 minuter – men aldrig i mikrovågsugn, då skär sig fettet.",
+      "meta": {
+        "temp": "Rumstemperatur (ta fram 45–60 min före)",
+        "tool": "Trä- eller skifferbricka & 1 kniv per ost",
+        "pair": "Torrt vitt vin, champagne, cider, portvin & surdegsbröd"
       }
     },
     {
@@ -1861,6 +2228,199 @@
         "tool": "Digital köksvåg + ugnstermometer",
         "pair": "Bakning, såser, internationella recept"
       }
+    },
+    {
+      "id": "substitutguiden",
+      "category": "Guider, Tabeller & Köksakuten",
+      "kicker": "KÖKSAKUTEN · SUBSTITUTGUIDEN",
+      "title": "Vad kan jag byta ut mot? – Substitutguiden",
+      "subtitle": "Slut på crème fraîche, vitt vin, fisksås eller färsk timjan mitt i matlagningen? Här är exakta byten som verkligen fungerar.",
+      "intro": "Man behöver sällan springa till affären bara för att en enskild ingrediens är slut. Tricket är att förstå vilken roll råvaran spelar i rätten – fett, syra, umami, bindning eller örtighet – och välja en ersättare som gör samma jobb.",
+      "points": [
+        "Tänk i funktion, inte bara namn: i en varm sås ersätter du grädde med fett + vätska (t.ex. crème fraîche eller mjölk + smör), medan du i en kall dressing byter syra mot syra (citronsaft mot vinäger).",
+        "Färska kontra torkade örter följer 3:1-regeln: 1 msk finhackad färsk ört motsvarar cirka 1 tsk torkad. Torkade örter tål värme och ska i tidigt; färska späda örter (basilika, dill, persilja) har ingen bra torkad ersättare.",
+        "När du byter ut vin i matlagning ska du aldrig ta bara vatten – kombinera alltid buljong (kropp) med en liten skvätt vinäger eller citronsaft (syra) för att få samma spänst i såsen.",
+        "Vid bakning är kemin striktare än vid matlagning: byt aldrig bakpulver mot enbart bikarbonat utan syra i smeten, och smaka alltid av sältan om du byter parmesan mot saltare pecorino eller soja."
+      ],
+      "maison": "Sök direkt i tabellen ovan så snart du märker att något saknas i kylen. För vardagslagning är de tre mest användbara nödbytena att kunna utantill: 1 dl mjölk + 1 tsk citronsaft = filmjölk, 1 dl buljong + 1,5 tsk vitvinsvinäger = vitt vin, och 3 delar färsk ört = 1 del torkad.",
+      "restaurant": "Kockar bygger sällan en rätt på en enda oersättlig produkt – saknas sherryvinäger blandar man rödvins- och balsamvinäger, och saknas ansjovis i en dressing ger några droppar fisksås eller finhackad kapris exakt samma sälta och umami.",
+      "watchout": "Ersätt aldrig vispgrädde som ska vispas med lättgrädde eller mjölk, och koka aldrig gräddfil eller yoghurt hårt – de koagulerar vid hög värme och måste röras ner sist på låg värme.",
+      "rescue": "Gjorde ett byte att rätten smakade lite annorlunda än vanligt? Justera med balansens fyra hörn: en nypa salt lyfter smak, en droppe citron/vinäger piggar upp tungt mejeri, en klick smör rundar av vass syra och en nypa socker mjukar upp beskhet.",
+      "meta": {
+        "temp": "Akut uppslag under matlagning",
+        "tool": "Sökfältet ovan + smakprovning med sked",
+        "pair": "Hela receptarkivet, Les Sauces & bakning"
+      },
+      "substitutions": [
+        [
+          "Mejeri",
+          "Crème fraîche (1 dl)",
+          "1 dl gräddfil (kalla såser) eller 1 dl vispgrädde + 0,5 tsk citronsaft (varma såser)",
+          "Gräddfil skär sig lätt vid kokning – rör i sist utanför värmen."
+        ],
+        [
+          "Mejeri",
+          "Gräddfil (1 dl)",
+          "1 dl turkisk/grekisk yoghurt (10 %) eller 1 dl crème fraîche",
+          "Yoghurt ger något friskare syra och lägre fetthalt."
+        ],
+        [
+          "Mejeri",
+          "Vispgrädde i sås/gryta (1 dl)",
+          "1 dl crème fraîche eller 0,75 dl mjölk + 20 g smör",
+          "Mjölk + smör fungerar i kokta såser och puréer, men kan inte vispas."
+        ],
+        [
+          "Mejeri",
+          "Mascarpone (100 g)",
+          "100 g philadelphiaost + 1 msk vispgrädde",
+          "Något syrligare än mascarpone – runda av med en nypa socker i desserter."
+        ],
+        [
+          "Mejeri",
+          "Filmjölk / kärnmjölk (1 dl)",
+          "1 dl mjölk + 1 tsk citronsaft eller vitvinsvinäger",
+          "Låt stå 5 minuter tills mjölken tjocknar lätt; perfekt i scones och pannkakor."
+        ],
+        [
+          "Mejeri",
+          "Smör vid stekning (15 g)",
+          "1 msk rapsolja + en liten klick smör på slutet, eller 1 msk ghee",
+          "Olja tål högre temperatur utan att brännas."
+        ],
+        [
+          "Mejeri",
+          "Parmesan (30 g)",
+          "30 g pecorino, grana padano eller vällagrad Västerbottensost",
+          "Pecorino är saltare – håll igen på extra salt i rätten."
+        ],
+        [
+          "Syra & Vin",
+          "Torrt vitt vin i matlagning (1 dl)",
+          "1 dl kyckling-/grönsaksbuljong + 1–2 tsk vitvinsvinäger eller citronsaft",
+          "Ger samma friskhet och deglasering utan alkohol; använd aldrig sött vin."
+        ],
+        [
+          "Syra & Vin",
+          "Rött vin i gryta/sås (1 dl)",
+          "1 dl mörk nötbuljong + 1 tsk rödvins- eller balsamvinäger + 0,5 tsk svartvinbärsgelé",
+          "Buljong ger djup, vinäger ger syra och gelén ersätter vinets fruktighet."
+        ],
+        [
+          "Syra & Vin",
+          "Citronsaft (1 msk)",
+          "1 msk limesaft eller 2 tsk vitvinsvinäger / äppelcidervinäger",
+          "Vinäger är skarpare – börja med 2 tsk och smaka av."
+        ],
+        [
+          "Syra & Vin",
+          "Vitvinsvinäger (1 msk)",
+          "1 msk äppelcidervinäger, champagnevinäger eller 1,5 msk citronsaft",
+          "Äppelcidervinäger ger en mjuk, lätt fruktig syra."
+        ],
+        [
+          "Syra & Vin",
+          "Sherryvinäger (1 msk)",
+          "2 tsk rödvinsvinäger + 1 tsk balsamvinäger",
+          "Fångar den nötiga, rundade karaktären i vinägretter och skysåser."
+        ],
+        [
+          "Syra & Vin",
+          "Risvinäger (1 msk)",
+          "2 tsk vitvins- eller äppelcidervinäger + 1 krm strösocker + 1 tsk vatten",
+          "Risvinäger är mildare och lätt sötare än europeisk vinäger."
+        ],
+        [
+          "Örter & Kryddor",
+          "Färska örter – timjan, rosmarin, oregano (1 msk)",
+          "1 tsk torkad ört (förhållande 3:1)",
+          "Smula torkade örter mellan fingrarna och lägg i tidigare så smaken hinner blomma ut."
+        ],
+        [
+          "Örter & Kryddor",
+          "Schalottenlök (1 st)",
+          "0,5 liten gul eller röd lök + en liten nypa finhackad vitlök",
+          "Skölj finhackad gul lök snabbt i kallt vatten om den ska användas rå."
+        ],
+        [
+          "Örter & Kryddor",
+          "Färsk vitlök (1 klyfta)",
+          "0,25 tsk vitlökspulver (i rub/marinad) eller 0,5 msk finhackad schalottenlök",
+          "Vitlökspulver ger rundare, mildare smak utan rå skärpa."
+        ],
+        [
+          "Örter & Kryddor",
+          "Färsk ingefära (1 msk riven)",
+          "0,25–0,5 tsk malen torkad ingefära",
+          "Torkad ingefära är varmare och pepprigare, men saknar den friska citrustonen."
+        ],
+        [
+          "Örter & Kryddor",
+          "Cayennepeppar (1 krm)",
+          "1 krm chiliflakes, 0,5 tsk stark paprikapulver eller några droppar tabasco",
+          "Smaka av försiktigt – hettan sitter i oljan och växer under kokning."
+        ],
+        [
+          "Örter & Kryddor",
+          "Dijonsenap (1 msk)",
+          "1 msk skånsk/grov senap eller 2 tsk svensk stark senap + 0,5 tsk vinäger",
+          "Svensk senap är sötare – balansera med en droppe syra i vinägretter."
+        ],
+        [
+          "Bakning",
+          "Bakpulver (1 tsk)",
+          "0,25 tsk bikarbonat + 0,5 tsk citronsaft eller 1 dl filmjölk/yoghurt i smeten",
+          "Bikarbonat kräver alltid syra för att jäsa och inte smaka metalliskt."
+        ],
+        [
+          "Bakning",
+          "Maizena / majsstärkelse (1 msk)",
+          "1 msk potatismjöl eller 2 msk vetemjöl",
+          "Potatismjöl får inte koka (blir segt); vetemjöl måste sjuda minst 3–5 minuter."
+        ],
+        [
+          "Bakning",
+          "Farinsocker / muscovado (1 dl)",
+          "1 dl strösocker + 1 tsk mörk sirap",
+          "Ger samma kolaton och fuktighet i kakor, glazer och marinader."
+        ],
+        [
+          "Bakning",
+          "Ägg som bindemedel (1 st)",
+          "0,5 dl mjölk + 1 msk maizena (i biffar/gratäng) eller 1 msk chia-/linfrö + 3 msk vatten",
+          "Fungerar för att binda smet, men inte för luftiga sockerkakor eller emulsioner."
+        ],
+        [
+          "Skafferi & Umami",
+          "Fisksås (1 msk)",
+          "1 msk ljus soja + 0,5 tsk risvinäger (eller 1 finhackad ansjovisfilé)",
+          "Soja ger sälta och umami; en nypa syra eller ansjovis ger djupet tillbaka."
+        ],
+        [
+          "Skafferi & Umami",
+          "Worcestershiresås (1 msk)",
+          "2 tsk ljus soja + 1 tsk äppelcidervinäger + 0,5 tsk farinsocker + 1 krm dijonsenap",
+          "Riktigt nära originalet i grytor, shepherd’s pie och dressingar."
+        ],
+        [
+          "Skafferi & Umami",
+          "Ansjovis / sardell i sås (1 filé)",
+          "0,5 tsk fisksås eller 1 tsk finhackad kapris + 0,5 tsk soja",
+          "Ger samma dolda umamikick i caesardressing, putanesca och rödvinssky."
+        ],
+        [
+          "Skafferi & Umami",
+          "Tomatpuré (1 msk)",
+          "2–3 msk krossade tomater (koka in hårdare) eller 1 msk ketchup (i nödfall)",
+          "Ketchup är sötare – minska socker och syra i övriga receptet."
+        ],
+        [
+          "Skafferi & Umami",
+          "Ströbröd / panko (1 dl)",
+          "1 dl mixat torrt vitt bröd, krossade cornflakes eller havregryn (i köttbullar)",
+          "Rostat dagsgammalt bröd som mixas grovt ger frasigast panering."
+        ]
+      ]
     },
     {
       "id": "potatisguide",
@@ -7232,6 +7792,84 @@
       "sauces",
       "fransk-vinagrett",
       "Fransk vinägrett"
+    ],
+    [
+      "högrev",
+      "savoir",
+      "styckningsguiden-la-boucherie",
+      "Styckningsguiden (La Boucherie)"
+    ],
+    [
+      "entrecôte",
+      "savoir",
+      "styckningsguiden-la-boucherie",
+      "Styckningsguiden (La Boucherie)"
+    ],
+    [
+      "flankstek",
+      "savoir",
+      "styckningsguiden-la-boucherie",
+      "Styckningsguiden (La Boucherie)"
+    ],
+    [
+      "oxfilé",
+      "savoir",
+      "styckningsguiden-la-boucherie",
+      "Styckningsguiden (La Boucherie)"
+    ],
+    [
+      "lammracks",
+      "savoir",
+      "styckningsguiden-la-boucherie",
+      "Styckningsguiden (La Boucherie)"
+    ],
+    [
+      "fläskkarré",
+      "savoir",
+      "styckningsguiden-la-boucherie",
+      "Styckningsguiden (La Boucherie)"
+    ],
+    [
+      "garam masala",
+      "savoir",
+      "kryddskapet-och-kryddblandningar",
+      "Kryddskåpet & kryddblandningar"
+    ],
+    [
+      "herbes de provence",
+      "savoir",
+      "kryddskapet-och-kryddblandningar",
+      "Kryddskåpet & kryddblandningar"
+    ],
+    [
+      "spiskummin",
+      "savoir",
+      "kryddskapet-och-kryddblandningar",
+      "Kryddskåpet & kryddblandningar"
+    ],
+    [
+      "ostbricka",
+      "savoir",
+      "ostbrickan-le-plateau-de-fromages",
+      "Ostbrickan (Le Plateau de Fromages)"
+    ],
+    [
+      "gruyère",
+      "savoir",
+      "ostbrickan-le-plateau-de-fromages",
+      "Ostbrickan (Le Plateau de Fromages)"
+    ],
+    [
+      "comté",
+      "savoir",
+      "ostbrickan-le-plateau-de-fromages",
+      "Ostbrickan (Le Plateau de Fromages)"
+    ],
+    [
+      "chèvre",
+      "savoir",
+      "ostbrickan-le-plateau-de-fromages",
+      "Ostbrickan (Le Plateau de Fromages)"
     ]
   ]
 }

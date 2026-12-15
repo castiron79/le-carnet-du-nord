@@ -1019,6 +1019,10 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbTempHead{background:#eee8db;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 .hbTempRow{border-top:1px solid var(--line)}
 .hbTempRow b{font-weight:600}
+.hbSubSearch input{width:100%;padding:9px 12px;border:1px solid var(--line);background:#fff;font:14px Arial,sans-serif;color:var(--ink)}
+.hbSubHead,.hbSubRow{grid-template-columns:1.05fr 1.35fr 1.15fr;gap:10px}
+.hbSubNote{color:var(--muted);font-size:12.5px}
+@media (max-width:720px){.hbSubHead{display:none}.hbSubRow{grid-template-columns:1fr;gap:4px;padding:10px 12px}}
 .hbTables{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:20px}
 .hbTableBlock{display:grid;gap:8px}
 .hbTableBlock h4{margin:0;font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
@@ -1140,7 +1144,7 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
   .suggestBox{margin:0 14px;padding:14px}
 }
 [data-theme="dark"] .sectionBar,[data-theme="dark"] .hbDrawerBar,[data-theme="dark"] .kitchenMobileTabs{background:#141a17;border-color:var(--line)}
-[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.hbScale,.hbToolGrid>div,.hbToolRow select,.hbToolRow input,.hbToolIngLabel select,.hbSwapBtn,.hbToolChips button,.hbTempHead,.hbTable thead th,.hbDrawerBar button,.quickPresets button,.quickForm button,.quickForm input,.atList button,.atStepCard,.atSauceSearch,.hbCompassCard>div,.suggestBox,.suggestRow button,.suggestItem,.kitchenMobileTabs button){background:#1b211e;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] :is(.sectionBar button,.hbWatch,.hbRescue,.hbFig,.hbRecipeMeta span,.hbScale,.hbToolGrid>div,.hbToolRow select,.hbToolRow input,.hbToolIngLabel select,.hbSwapBtn,.hbToolChips button,.hbTempHead,.hbSubSearch input,.hbTable thead th,.hbDrawerBar button,.quickPresets button,.quickForm button,.quickForm input,.atList button,.atStepCard,.atSauceSearch,.hbCompassCard>div,.suggestBox,.suggestRow button,.suggestItem,.kitchenMobileTabs button){background:#1b211e;border-color:var(--line);color:var(--ink)}
 [data-theme="dark"] .hbTable tbody tr:nth-child(even){background:rgba(255,255,255,.03)}
 [data-theme="dark"] :is(.sectionBar button.active,.atList button.active,.hbToolChips button.active,.atModeBtn.active,.suggestToggle.active,.suggestRow button.active,.kitchenMobileTabs button.active){background:var(--forest);border-color:var(--forest);color:#faf6eb}
 [data-theme="dark"] :is(.hbCard h3,.hbCardLink,.hbHead h2,.hbRecipeHead h3,.hbLinks button,.hbScale button,.hbScale b,.hbToolOut b,.atGanttMeta b,.atStepCardHead h3,.atOpenSauce,.atModeBtn,.timerOverview .quickTimerBtn,.suggestHead h2,.suggestToggle,.suggestItem b){color:var(--ink)}

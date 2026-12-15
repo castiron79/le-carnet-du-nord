@@ -31,6 +31,7 @@ export type HandbookEntry = {
   recipe?: SauceRecipe;
   illustrations?: { file: string; verdict?: "right" | "wrong"; alt: string; caption: string }[];
   tables?: { title: string; columns: string[]; rows: string[][] }[];
+  substitutions?: [string, string, string, string][];
   meta: { temp: string; tool: string; pair: string };
 };
 
@@ -386,6 +387,55 @@ function FlavorCompassTool() {
   );
 }
 
+function SubstitutionTool({ items }: { items: [string, string, string, string][] }) {
+  const [group, setGroup] = useState("Alla");
+  const [search, setSearch] = useState("");
+  const groups = useMemo(() => ["Alla", ...new Set(items.map((r) => r[0]))], [items]);
+  const rows = items.filter(([cat, missing, replace, note]) => {
+    if (group !== "Alla" && cat !== group) return false;
+    if (!search.trim()) return true;
+    return matchesSearchQuery(`${cat} ${missing} ${replace} ${note}`, search);
+  });
+
+  return (
+    <section className="hbTool" aria-label="Sökbar substitutguide">
+      <p className="kicker">SÖKBAR SUBSTITUTGUIDE · SLUT HEMMA?</p>
+      <div className="hbSubSearch">
+        <span className="searchInputWrap">
+          <input
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Sök råvara, t.ex. crème fraîche, vitt vin, fisksås, timjan…"
+            aria-label="Sök råvara att byta ut"
+          />
+          {search && (
+            <button type="button" className="searchClearBtn" onClick={() => setSearch("")} aria-label="Rensa sökning">×</button>
+          )}
+        </span>
+      </div>
+      <div className="hbToolChips">
+        {groups.map((g) => (
+          <button key={g} type="button" className={group === g ? "active" : ""} onClick={() => setGroup(g)}>{g}</button>
+        ))}
+      </div>
+      {rows.length === 0 ? (
+        <div className="noResults"><b>Ingen direkt träff på ”{search}”</b><span>Prova en annan råvara eller byt kategori ovan.</span></div>
+      ) : (
+        <div className="hbTempTable hbSubTable">
+          <div className="hbTempHead hbSubHead"><span>Slut på</span><span>Byt ut mot</span><span>Tänk på</span></div>
+          {rows.map(([, missing, replace, note]) => (
+            <div key={missing} className="hbTempRow hbSubRow">
+              <b>{missing}</b>
+              <span>{replace}</span>
+              <span className="hbSubNote">{note}</span>
+            </div>
+          ))}
+        </div>
+      )}
+    </section>
+  );
+}
+
 function HandbookEntryBody({
   entry,
   checked,
@@ -424,6 +474,7 @@ function HandbookEntryBody({
       {entry.id === "matt-ugn-omvandlingar" && <OvenMeasureTool />}
       {entry.id === "innertemperaturer" && <CoreTempTool />}
       {entry.id === "smakkompassen-lharmonie" && <FlavorCompassTool />}
+      {entry.substitutions?.length ? <SubstitutionTool items={entry.substitutions} /> : null}
 
       {entry.tables?.length ? (
         <section className="hbTables" aria-label="Referenstabeller">
@@ -652,7 +703,8 @@ export default function HandbookView({
         if (category !== "Alla" && (category === "★ Favoriter" ? !pins[i.id] : i.category !== category)) return false;
         if (!hasQuery) return true;
         const tableText = (i.tables || []).map((t) => `${t.title} ${t.columns.join(" ")} ${t.rows.flat().join(" ")}`).join(" ");
-        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${tableText} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`;
+        const subText = (i.substitutions || []).flat().join(" ");
+        const hay = `${i.title} ${i.subtitle} ${i.kicker} ${i.category} ${i.intro} ${i.points.join(" ")} ${tableText} ${subText} ${i.maison} ${i.restaurant} ${i.watchout} ${i.rescue || ""} ${i.meta.pair} ${(i.recipe?.ingredients || []).join(" ")}`;
         return matchesSearchQuery(hay, query);
       })
       .sort((a, b) => Number(Boolean(pins[b.id])) - Number(Boolean(pins[a.id])));

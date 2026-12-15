@@ -97,6 +97,29 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     }
   }
 
+  for (const [id, expectedCat, minTables] of [
+    ["substitutguiden", "Guider, Tabeller & Köksakuten", 0],
+    ["styckningsguiden-la-boucherie", "Råvaruhantering & Bakning", 3],
+    ["kryddskapet-och-kryddblandningar", "Kökets fysik & Smaksättning", 2],
+    ["ostbrickan-le-plateau-de-fromages", "Smakkompassen & Dryck", 2],
+  ]) {
+    const g = data.savoir.find((e) => e.id === id);
+    assert.ok(g, `Saknar ny guide: ${id}`);
+    assert.equal(g.category, expectedCat, `${id} ska ligga i ${expectedCat}`);
+    if (minTables > 0) {
+      assert.ok(Array.isArray(g.tables) && g.tables.length >= minTables, `${id} ska ha minst ${minTables} tabeller`);
+      for (const tbl of g.tables) {
+        assert.ok(tbl.title && Array.isArray(tbl.columns) && tbl.columns.length >= 3);
+        assert.ok(Array.isArray(tbl.rows) && tbl.rows.length >= 4);
+        for (const row of tbl.rows) {
+          assert.equal(row.length, tbl.columns.length, `Tabellrad matchar inte kolumnantal i ${tbl.title}`);
+        }
+      }
+    }
+  }
+  const boucherie = data.savoir.find((e) => e.id === "styckningsguiden-la-boucherie");
+  assert.ok(boucherie?.illustrations?.some((p) => p.file === "handbook-illustrations/cut-against-grain.webp"), "Styckningsguiden ska ha gravyrillustration för att skära mot fibrerna");
+
   const maillard = data.savoir.find((e) => e.id === "maillard-och-vila");
   assert.ok(maillard?.illustrations?.every((p) => !p.file.includes("pan-crowd")), "Maillard & vila ska inte duplicera stekpanns-bilderna");
 
@@ -282,7 +305,7 @@ test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställni
   assert.match(page, /scrollRestoration/);
   assert.match(page, /favoriteRecipes=useMemo\(\(\)=>filtered\.filter/);
   assert.equal((page.match(/className="searchClearBtn"/g) || []).length, 2, "Startsidan och Alla recept ska ha rensa-knapp i sökrutan");
-  assert.equal((handbook.match(/className="searchClearBtn"/g) || []).length, 1, "Handbokssökningen ska ha rensa-knapp");
+  assert.equal((handbook.match(/className="searchClearBtn"/g) || []).length, 2, "Handbokssökningen och Substitutguiden ska ha rensa-knapp");
   assert.equal((atelier.match(/className="searchClearBtn"/g) || []).length, 4, "Alla fyra L’Atelier-sökrutor ska ha rensa-knapp");
   assert.match(handbook, /À la maison/);
   assert.match(handbook, /Au restaurant/);
@@ -291,6 +314,7 @@ test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställni
   assert.match(handbook, /convertMeasure/);
   assert.match(handbook, /useState\("1"\)/);
   assert.match(handbook, /CoreTempTool/);
+  assert.match(handbook, /SubstitutionTool/);
   assert.match(handbook, /hbTables/);
   assert.match(handbook, /useLayoutEffect/);
   assert.match(handbook, /behavior:\s*"instant"/);
