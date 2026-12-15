@@ -5,7 +5,7 @@ import { validateTimerCoverage } from './timer-coverage.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { validateIllustrations } from './validate-illustrations.mjs';
-import { validateQuantityReferences } from './quantity-references.mjs';
+import { renderQuantityText, validateQuantityReferences } from './quantity-references.mjs';
 
 const dir = path.resolve(process.argv[2] || '.');
 const packageErrors = validateRecipeFiles(dir);
@@ -43,8 +43,12 @@ if (slug && path.basename(dir) !== slug) fail('Katalognamnet måste matcha slug'
 if (scalar('id') && scalar('id') !== slug) fail('id och slug måste matcha för nya recept');
 if (scalar('schema_version') !== '1') fail('schema_version måste vara 1');
 if (!['draft','review','published','archived'].includes(scalar('status'))) fail('Ogiltig status');
+const allowedProteins = ['nötkött','fläskkött','lamm','kyckling','fågel','vilt','fisk','skaldjur','ägg','ost och mejeri','baljväxter','tofu','vegetariskt','övrigt'];
+if (scalar('protein_group') && !allowedProteins.includes(scalar('protein_group').toLowerCase())) fail(`Ogiltig protein_group. Använd en av: ${allowedProteins.join(', ')}`);
 const allowedCarbs = ['pasta','ris','potatis','bröd','nudlar','gryn','baljväxter','lågkolhydrat','övrigt'];
 if (scalar('carb_group') && !allowedCarbs.includes(scalar('carb_group').toLowerCase())) fail(`Ogiltig carb_group. Använd en grov grupp: ${allowedCarbs.join(', ')}`);
+const allowedMealTypes = ['frukost','förrätt','lunch','middag','tillbehör','dessert','fika'];
+if (scalar('meal_type') && !allowedMealTypes.includes(scalar('meal_type').toLowerCase())) fail(`Ogiltig meal_type. Använd en av: ${allowedMealTypes.join(', ')}`);
 
 for (const key of ['servings','prep_minutes','cook_minutes','total_minutes']) {
   const value = Number(scalar(key));
@@ -134,8 +138,9 @@ if (fs.existsSync(timerFile)) {
 }
 for (const error of validateTimerCoverage(instructionLines, timerManifest)) fail(error);
 
-// Skill v16: Smör ska alltid anges i gram (g), och Variant A + decimaltal ska användas konsekvent.
+// Skill v16–v17: Smör i gram, böjliga enheter, Variant A, decimaltal och redaktionell hygien.
 const butterExclude = /jordnötssmör|mandelsmör|messmör|smörgås|smördeg|smörstekt/i;
+const inflectableUnits = /^(?:kvist(?:ar)?|skiv(?:a|or)|burk(?:ar)?|klyft(?:a|or)|stjälk(?:ar)?|näv(?:e|ar)|knipp(?:e|en)|förpackning(?:ar)?|pås(?:e|ar)|flask(?:a|or)|bit(?:ar)?|nyp(?:a|or)|kruk(?:a|or)|ask(?:ar)?|portion(?:er)?|paket)$/i;
 if (quantities && Array.isArray(quantities.quantities)) {
   for (const item of quantities.quantities) {
     const name = typeof item.name === 'string' ? item.name : `${item.name?.one || ''} ${item.name?.other || ''}`;
@@ -143,12 +148,34 @@ if (quantities && Array.isArray(quantities.quantities)) {
     if (/\bsmör\b/i.test(name) && !butterExclude.test(name) && /\b(msk|tsk|dl)\b/i.test(unit)) {
       fail(`Smör ska anges i gram (g), inte volymmått (${unit.trim()}): ${item.id}`);
     }
+    if (typeof item.unit === 'string' && inflectableUnits.test(item.unit.trim())) {
+      fail(`Böjlig enhet "${item.unit}" i quantities.json (${item.id}) måste anges som {"one": "...", "other": "..."} för korrekt portionsskalning`);
+    }
   }
 }
 const editorialText = `${ingredientText}\n${sectionText('Gör så här')}\n${sectionText('Serveringstips')}\n${sectionText('Varför det blir så gott')}\n${quantities ? JSON.stringify(quantities) : ''}`;
 const butterVolInText = editorialText.match(/\b\d+(?:[.,–-]\d+)?\s*(?:msk|tsk|dl)\s+(?:kallt\s+|rumsvarmt\s+|smält\s+|osaltat\s+|brynt\s+)?smör\b/i);
 if (butterVolInText && !butterExclude.test(butterVolInText[0])) {
   fail(`Smör ska anges i gram (g), inte volymmått ("${butterVolInText[0]}")`);
+}
+for (const line of ingredientText.split(/\r?\n/)) {
+  if (!line.trim().startsWith('- ') || !line.includes('{{q:')) continue;
+  const stripped = line
+    .replace(/\{\{q:[^}]+\}\}/g, '')
+    .replace(/à\s+(?:cirka\s+|ca\s+)?\d+(?:[.,–-]\d+)?\s*(?:g|ml|dl|kg)\b/gi, '')
+    .replace(/\d+(?:[.,–-]\d+)?\s*%/g, '');
+  if (/\b(?:cirka|ca)\s+\d+/i.test(stripped)) {
+    warnings.push(`Ingrediensraden "${line.trim()}" innehåller ett hårdkodat cirkatal bredvid en mängdreferens – gör antalet skalbart i quantities.json eller ta bort siffran`);
+  }
+}
+if (/^##\s+Allergener\s*$/m.test(text)) {
+  warnings.push('Extra sektion "## Allergener" visas inte på sajten (allergener läses enbart från frontmatter-fältet allergens)');
+}
+const renderedIngredients = quantities && Array.isArray(quantities.quantities)
+  ? renderQuantityText(ingredientText, quantities, 1)
+  : ingredientText;
+if (/ägg[^\n]{0,30}utan skal/i.test(renderedIngredients)) {
+  warnings.push('Ange inte "utan skal" för ägg i ingredienslistan');
 }
 const styleChecks = [
   [/\bcitronjuice\b/i, 'Använd "citronsaft" istället för "citronjuice" (Variant A)'],

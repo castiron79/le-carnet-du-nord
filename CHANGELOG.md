@@ -1,5 +1,13 @@
 # Ändringslogg
 
+## 1.16.4 – 2026-12-15
+
+- **Receptskillpaket v17 & skärpt receptvalidator** ([`SKILL.md`](skills/create-le-carnet-recipe/SKILL.md), [`validate-recipe.mjs`](skills/create-le-carnet-recipe/scripts/validate-recipe.mjs), [`create-le-carnet-recipe-v17.zip`](skill-packages/create-le-carnet-recipe-v17.zip), [`RECIPE-SPEC.md`](docs/RECIPE-SPEC.md), [`recipe-validator.test.mjs`](tests/recipe-validator.test.mjs)):
+  - Låser tillåtna filtervärden för både `protein_group` (14 fasta grupper, bl.a. `ost och mejeri`, `lamm`, `nötkött`, `fläskkött`) och `meal_type` (`frukost`, `förrätt`, `lunch`, `middag`, `tillbehör`, `dessert`, `fika`) i validatorn så att synonymer som `mejeri` eller `varmrätt` aldrig splittrar filterlistorna.
+  - Stoppar böjliga pluralenheter i `quantities.json` (t.ex. `kvistar`, `skivor`, `burkar`, `klyftor`) om de skrivs som vanlig sträng utan `{"one": "...", "other": "..."}`.
+  - Varnar vid hårdkodade cirkatal bredvid `{{q:...}}`-referenser på ingrediensrader, vid onödig `## Allergener`-sektion längst ner i `recipe.md` (appen visar enbart frontmatter-fältet `allergens`) samt vid *"utan skal"* på ägg.
+  - Förtydligar i skillinstruktionerna att stegillustrationer ska visa exakt det kokkärl som anges i steget (t.ex. gryta istället för stekpanna) och att utbytesförslag hör hemma i ingressen/serveringstips snarare än som avbockningsbara ingrediensrader.
+
 ## 1.16.3 – 2026-12-14
 
 - **Filtrerade favoriter vid sökning** ([`page.tsx`](app/page.tsx)): *Mina favoriter* på startsidan filtreras nu tillsammans med sökningen samt protein- och kolhydratfiltren, och visar en tydlig text när inga favoriter matchar den aktiva sökningen.

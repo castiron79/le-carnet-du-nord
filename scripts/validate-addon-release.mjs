@@ -51,3 +51,6 @@ if (coverage !== readFileSync("skill-packages/create-le-carnet-recipe/scripts/ti
 
 const recipeFiles = readFileSync("skills/create-le-carnet-recipe/scripts/recipe-files.mjs", "utf8");
 if (recipeFiles !== readFileSync("skill-packages/create-le-carnet-recipe/scripts/recipe-files.mjs", "utf8")) throw new Error("Receptfilkontrollen är inte synkroniserad");
+
+const recipeValidator = readFileSync("skills/create-le-carnet-recipe/scripts/validate-recipe.mjs", "utf8");
+if (recipeValidator !== readFileSync("skill-packages/create-le-carnet-recipe/scripts/validate-recipe.mjs", "utf8")) throw new Error("Receptvalidatorn är inte synkroniserad");

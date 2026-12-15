@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.16.4 – 2026-12-15
+
+- **Receptskill v17 & skärpt receptvalidator**: låser fasta filterlistor för `protein_group` och `meal_type` (stoppar synonymer som `mejeri` och `varmrätt`), stoppar böjliga enheter utan singular/plural i `quantities.json` (t.ex. *"1 kvistar"* / *"1 skivor"*), samt varnar vid hårdkodade cirkatal på ingrediensrader, extra `## Allergener`-sektioner och *"utan skal"* på ägg.
+
 ## 1.16.3 – 2026-12-14
 
 - **Filtrerade favoriter vid sökning**: *Mina favoriter* på startsidan filtreras nu direkt när du skriver i sökrutan eller väljer protein/kolhydrat.

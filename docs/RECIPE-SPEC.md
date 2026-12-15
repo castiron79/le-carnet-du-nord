@@ -34,9 +34,9 @@ servings: 2
 prep_minutes: 15
 cook_minutes: 15
 total_minutes: 30
-protein_group: fläsk
+protein_group: fläskkött
 carb_group: bröd
-meal_type: snabb middag
+meal_type: middag
 tags: [grekiskt, vardag]
 allergens: [gluten, mjölk]
 sommelier: "Ett krispigt, kallt mineralvatten med citron eller en torr lager."
@@ -53,7 +53,10 @@ nutrition:
 ---
 ```
 
-Tillåtna `status`: `draft`, `review`, `published`, `archived`. `protein_group` och `carb_group` ska vara en dominant, sökbar råvarugrupp, inte kryddor eller små tillbehör. Använd exempelvis `kyckling`, `nöt`, `fläsk`, `fisk`, `skaldjur`, `ägg`, `baljväxter`, `tofu`, `vilt` respektive `pasta`, `ris`, `potatis`, `bröd`, `nudlar`, `gryn`, `baljväxter`, `lågkolhydrat`.
+Tillåtna `status`: `draft`, `review`, `published`, `archived`. `protein_group`, `carb_group` och `meal_type` ska följa de fasta filtergrupperna:
+- `protein_group`: `nötkött`, `fläskkött`, `lamm`, `kyckling`, `fågel`, `vilt`, `fisk`, `skaldjur`, `ägg`, `ost och mejeri`, `baljväxter`, `tofu`, `vegetariskt`, `övrigt`
+- `carb_group`: `pasta`, `ris`, `potatis`, `bröd`, `nudlar`, `gryn`, `baljväxter`, `lågkolhydrat`, `övrigt`
+- `meal_type`: `frukost`, `förrätt`, `lunch`, `middag`, `tillbehör`, `dessert`, `fika`
 
 Tider är heltal i minuter och `total_minutes >= prep_minutes + cook_minutes`. Passiv vila kan göra totalen större. Datum är ISO 8601. Alla näringsvärden är numeriska per portion.
 

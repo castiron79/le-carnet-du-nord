@@ -47,8 +47,14 @@ Alla nya eller uppdaterade receptpaket ska innehålla `timers.json`, även om `t
 
 Skillpaket v12 och senare kräver en platt receptmapp med enbart tillåtna datafiler och refererade bilder. Se `recipe-files.md`; ingen ändring av schema_version eller befintliga recept krävs.
 
-## Mått, decimaler och språkbruk (skill v16)
+## Mått, decimaler, metadata och språkbruk (skill v16–v17)
 
 - **Smör anges alltid i gram (`g`)** – aldrig i volymmått (`msk`, `tsk` eller `dl`), varken i `quantities.json`, ingredienslistan eller stegen. Validatorn stoppar recept som anger smör i volymmått.
 - **Svenska decimaltal istället för bråktecken:** använd alltid decimalkomma (`3,5`, `0,5`, `0,25`, `0,75`) i både recepttext och renderade mängdreferenser – inte bråktecken (`3 ½`, `½`, `¼`, `¾`).
 - **Enhetligt språkbruk (Variant A):** använd konsekvent `citronsaft` (inte `citronjuice`), `limesaft` (inte `limejuice`), `cayennepeppar` (inte `kajennpeppar`), `nymalen` (inte `nymald`), `worcestershiresås` (inte `worcestersås`), `yuzu kosho` (inte `yuzu-kosho`) och `vinägrett` i svensk löptext. Validatorn varnar vid avvikande former.
+- **Fasta filtergrupper i frontmatter (skill v17):**
+  - `protein_group`: `nötkött`, `fläskkött`, `lamm`, `kyckling`, `fågel`, `vilt`, `fisk`, `skaldjur`, `ägg`, `ost och mejeri`, `baljväxter`, `tofu`, `vegetariskt`, `övrigt` (använd aldrig `mejeri`, `nöt` eller `fläsk`).
+  - `carb_group`: `pasta`, `ris`, `potatis`, `bröd`, `nudlar`, `gryn`, `baljväxter`, `lågkolhydrat`, `övrigt`.
+  - `meal_type`: `frukost`, `förrätt`, `lunch`, `middag`, `tillbehör`, `dessert`, `fika` (använd aldrig `varmrätt`, `huvudrätt` eller `snabb middag`).
+- **Böjliga enheter och skalbara antal (skill v17):** i `quantities.json` ska böjliga enheter som `kvist`/`kvistar`, `skiva`/`skivor`, `burk`/`burkar`, `klyfta`/`klyftor`, `stjälk`/`stjälkar`, `näve`/`nävar`, `nypa`/`nypor`, `kruka`/`krukor` alltid anges som `{"one": "...", "other": "..."}` (aldrig som enkel sträng). Lägg inte hårdkodade cirkatal (t.ex. *"cirka 6 medelstora lökar"*) i fri text på en ingrediensrad med `{{q:...}}` – ge antalet ett eget skalbart ID. Skriv aldrig *"utan skal"* på ägg.
+- **Ingen extra `## Allergener`-sektion:** allergener anges endast i frontmatter (`allergens: [...]`). En separat `## Allergener`-rubrik längst ner i `recipe.md` ignoreras av appen och ger varning i validatorn.

@@ -91,5 +91,5 @@ piloterna. Övriga recept behöver ingen massmigration. Vid återgång ska pilot
 tidigare revision återställas före nedgradering av appen. SQLite berörs inte.
 
 Skillpaketet byggs med `python3 scripts/package-recipe-skill.py`; det synkroniserar
-validatorns fristående modul med appens kontrakt och skapar v16. Den installerade
-skillen uppdateras med `skill-packages/create-le-carnet-recipe-v16.zip`.
+validatorns fristående modul med appens kontrakt och skapar v17. Den installerade
+skillen uppdateras med `skill-packages/create-le-carnet-recipe-v17.zip`.

@@ -22,12 +22,12 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 1. Läs `references/recipe-schema.md` innan du skapar eller ändrar recept.
    Om användaren vill uppdatera ett befintligt recept ska du även läsa och följa `references/uppdatera-befintligt-recept.md` innan något utkast skapas.
 2. Samla receptets råvaror, råvikter, portioner, tider och separata bilder. Fråga endast efter uppgifter som blockerar en rimlig beräkning eller säker instruktion.
-3. Välj dominant `protein_group` och `carb_group` på grov råvarunivå. Använd inte kryddor eller små tillbehör.
+3. Välj dominant `protein_group`, `carb_group` och `meal_type` från de fasta listorna (`protein_group`: `nötkött`, `fläskkött`, `lamm`, `kyckling`, `fågel`, `vilt`, `fisk`, `skaldjur`, `ägg`, `ost och mejeri`, `baljväxter`, `tofu`, `vegetariskt`, `övrigt`; `carb_group`: `pasta`, `ris`, `potatis`, `bröd`, `nudlar`, `gryn`, `baljväxter`, `lågkolhydrat`, `övrigt`; `meal_type`: `frukost`, `förrätt`, `lunch`, `middag`, `tillbehör`, `dessert`, `fika`). Använd aldrig kryddor, små tillbehör eller egna synonymer som `mejeri` eller `varmrätt`.
 4. Skriv en tydlig svensk titel och en återhållsamt elegant, idiomatisk fransk `restaurant_title`. Bevara rättens identitet.
 5. Beräkna näring från generiska råvaruvärden och råvikter. Summera hela receptet, dividera med portioner och rimlighetskontrollera energin. Hitta inte på precision; sätt `draft` om underlaget inte räcker.
 6. Skapa `<slug>/recipe.md`. Kopiera/optimera en bifogad huvudbild som `hero.webp`, eller generera automatiskt huvudbilden när ingen bild har bifogats och bildgenerering finns tillgänglig. Använd `illustrations.json` och `step-NN-kind-XX.webp` för stegillustrationerna enligt illustrationsstandarden. Ändra aldrig källbilder destruktivt.
 7. Säkerställ att de fem automatiska faktarikonerna kan visas: total tid, aktiv tid, portioner, kcal per portion och måltidstyp. De skapas av sajten från receptets metadata och ska inte levereras som separata bildfiler.
-8. Planera och generera alltid minst en stegillustration (och gärna flera) för de moment, resultat eller detaljer som blir tydligare med en bild. Visa Hero och samtliga föreslagna stegillustrationer i chatten med stegnummer, bildtyp och caption. Låt användaren fritt lägga till, ta bort och göra om; visa en ny komplett översikt tills hela uppsättningen är godkänd. Ingen gräns på antal bilder.
+8. Planera och generera alltid minst en stegillustration (och gärna flera) för de moment, resultat eller detaljer som blir tydligare med en bild. Säkerställ att kokkärl och redskap i bilden matchar exakt vad stegtexten anger (t.ex. gryta om steget säger gryta, inte stekpanna) och håll stegbilder som WebP under 300 KB. Visa Hero och samtliga föreslagna stegillustrationer i chatten med stegnummer, bildtyp och caption. Låt användaren fritt lägga till, ta bort och göra om; visa en ny komplett översikt tills hela uppsättningen är godkänd. Ingen gräns på antal bilder.
 9. Läs `references/recipe-files.md` för tillåtna paketfiler och `references/timers.md`, granska varje stegtid och skapa `timers.json`. Filen krävs även när listan är tom. Täck alla uttryckliga tider och separata faser; hitta inte på tider för vaga formuleringar. Kör `node scripts/validate-recipe.mjs <receptmapp>`. Åtgärda alla fel. Varningar kräver redaktionellt ställningstagande.
 10. Sätt `published` först efter uttryckligt godkännande av recepttext, Hero och samtliga bilder. Paketera endast receptmappen, utan temporära filer.
 11. När användaren uttryckligen ber att publicera till Le Carnet, läs `references/github-publicering.md`. I ChatGPT Work ska den aktiva GitHub-pluginen användas direkt; kräv inte lokal klon. Publicera till det privata recept-repot först efter lyckad validering. Ett vanligt önskemål om att skapa eller granska ett recept innebär inte tillstånd att skicka något externt.
@@ -38,7 +38,10 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 - Använd svenska mått, °C och ISO-datum. **Smör anges alltid i gram (`g`)** – aldrig i `msk`, `tsk` eller `dl`.
 - Skriv **svenska decimaltal** (t.ex. `3,5`, `0,5`, `0,25`, `0,75`) istället för bråktecken (`3 ½`, `½`, `¼`, `¾`) i både recepttext och mått.
 - Följ enhetligt **Variant A-språkbruk**: använd `citronsaft` (inte `citronjuice`), `limesaft` (inte `limejuice`), `cayennepeppar` (inte `kajennpeppar`), `nymalen` (inte `nymald`), `worcestershiresås` (inte `worcestersås`), `yuzu kosho` (inte `yuzu-kosho`) och `vinägrett` i svensk löptext.
-- Ange allergener efter aktiv kontroll.
+- **Böjliga enheter i `quantities.json`** (`kvist`/`kvistar`, `skiva`/`skivor`, `burk`/`burkar`, `klyfta`/`klyftor`, `stjälk`/`stjälkar`, `näve`/`nävar`, `nypa`/`nypor`, `kruka`/`krukor`, m.fl.) måste alltid skrivas som `{"one": "...", "other": "..."}` – aldrig som enkel sträng – så att portionsskalningen aldrig ger *"1 kvistar"* eller *"1 skivor"*.
+- **Inga hårdkodade antal på ingrediensrader:** skriv inte fria cirkatal (som *"cirka 6 medelstora lökar"*) bredvid en `{{q:...}}`-referens – gör även antalet skalbart med ett eget ID i `quantities.json` (eller utelämna antalet). Skriv aldrig *"utan skal"* på ägg.
+- Ange allergener efter aktiv kontroll i frontmatter-fältet `allergens`. **Skapa inte** någon extra `## Allergener`-sektion längst ner i `recipe.md` (appen läser enbart frontmatter och visar inte den sektionen).
+- Lägg bara faktiska ingredienser under `## Ingredienser` (lägg utbytesförslag som *Cottage Pie* i ingressen eller `## Serveringstips` istället för som avbockningsbara ingrediensrader).
 - Ange en kort, passande dryckesrekommendation i frontmatter-fältet `sommelier` (1–2 meningar – t.ex. vin, öl, cider, must, kaffe, te eller alkoholfritt, anpassat efter rätt och måltidstyp). Lägg **inte** dryckesförslag i `Serveringstips` så att det inte dubbleras på receptsidan.
 - Bevara `id` efter första publicering och uppdatera `updated_at` vid innehållsändring.
 - När ett befintligt recept uppdateras måste originalet först hämtas från receptarkivet. Skapa aldrig ett nytt recept eller nytt ID som reserv om originalet inte kan hittas.
@@ -47,7 +50,7 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 - Efter lyckad validering är hela paketet låst. Publicera exakt de validerade filbytesen och ändra eller räkna aldrig om innehåll, mängder, bilder eller näringsvärden i publiceringssteget.
 - Varje steg under `Gör så här` ska ligga på exakt en egen rad och ha exakt en yttre numrering. Lämna aldrig kvar en extra `2.`, `5.` eller annan listmarkör i stegets rubrik eller brödtext.
 
-*(Skillpaket v16 – 2026-12-14)*
+*(Skillpaket v17 – 2026-12-15)*
 
 
 ## Normerande illustrationsstandard
