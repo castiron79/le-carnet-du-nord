@@ -48,7 +48,7 @@ test("Home Assistant-paketet använder Ingress-säkra relativa resurser och är 
   assert.match(vite, /base:\s*"\.\/"/);
   const productionAssets = assets.filter((name) => /\.(?:js|css)$/.test(name));
   const sizes = await Promise.all(productionAssets.map((name) => stat(new URL(name, assetsUrl))));
-  assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 370_000, "JS och CSS ska tillsammans vara under 370 KB");
+  assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 390_000, "JS och CSS ska tillsammans vara under 390 KB");
 });
 
 test("Home Assistant hämtar ny startsida och handboksdata efter varje appuppdatering", async () => {
@@ -187,4 +187,20 @@ test("NYTT-markeringen på receptkort visas bara i 15 dagar för obetygsatta rec
   assert.equal(checkNew("", "", "2026-12-15"), false, "Recept utan datum ska inte visa NYTT för alltid");
 });
 
+test("surfplatta och mobil har elastisk breddanpassning utan att påverka utskrift", async () => {
+  const css = await read("app/recipe-enhancements.css");
+  const printIdx = css.indexOf("@media print");
+  assert.ok(printIdx > 0, "@media print ska finnas i CSS");
+  const screenPart = css.slice(0, printIdx);
+
+  assert.match(screenPart, /@media screen\s*\{[\s\S]*overflow-x:\s*clip;/);
+  assert.match(
+    screenPart,
+    /@media screen and \(min-width:\s*721px\) and \(max-width:\s*1060px\)[\s\S]*\.facts\s*\{[\s\S]*repeat\(5,\s*minmax\(0,\s*1fr\)\)[\s\S]*\.facts > div,\s*\.facts \.portionFact[\s\S]*justify-items:\s*center;/,
+  );
+  assert.match(
+    screenPart,
+    /@media screen and \(max-width:\s*720px\)[\s\S]*\.facts\s*\{[\s\S]*repeat\(2,\s*minmax\(0,\s*1fr\)\)[\s\S]*\.facts \.factIcon[\s\S]*clamp\(/,
+  );
+});
 

@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.17.3 – 2026-12-17
+
+- **Elastisk bredd- och surfplatteanpassning utan sidledsskroll** ([`recipe-enhancements.css`](app/recipe-enhancements.css), [`rendered-html.test.mjs`](tests/rendered-html.test.mjs)):
+  - **Surfplattor i stående läge (721–1060 px, t.ex. Galaxy Tab S7+):** faktaraden (`.facts`) centrerar nu ikonerna ovanför varje värde och använder `minmax(0, 1fr)` med elastiska `clamp()`-avstånd och typsnitt så att alla fem faktafälten (*Total tid*, *Aktiv tid*, *Portioner*, *Kcal* och *Passar som*) ryms helt inom skärmbredden utan att klippa högerkanten eller bryta upp tider på flera rader. Samtidigt får receptets sidokort (`.recipeBody aside`) 2 luftiga spalter upp till 900 px och hjälten (`.homeHero`/`.recipeTitle`) skalar följsamt.
+  - **Smart upplösningsmarginal för mobil & skärmzoom (ner till 320 px):** lägger till `minmax(0, ...)` i sidans grids, `min-width: 0` på grid-/flexbarn, flödesanpassat toppfält, mjuk `clamp()`-skalning för faktarutor, stegtimers, rubriker och snabb-timerns flytande panel samt `overflow-x: clip` under `@media screen` (helt isolerat från `@media print`) så att mindre avvikelser i upplösning, webview-zoom eller teckenstorlek aldrig ger sidledsskroll.
+
 ## 1.17.2 – 2026-12-15
 
 - **Fågel tillagd i *Styckningsguiden (La Boucherie)*** ([`handbook-data.json`](public/handbook-data.json), [`handbook.test.mjs`](tests/handbook.test.mjs)): utökar styckningsguiden med en egen tabell för fågel (*kycklingbröst/innerfilé*, *kycklinglårfilé/klubba*, *kycklingvingar*, *hel kyckling*, *ankbröst* och *anklår*) med karaktär, bästa metod och måltemperaturer.

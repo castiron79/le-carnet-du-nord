@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.17.3 – 2026-12-17
+
+- **Anpassad bredd för surfplattor & smart upplösningsmarginal**:
+  - **Surfplattor (t.ex. Galaxy Tab S7+ i stående läge):** faktaraden över recepten lägger nu ikonerna centrerat ovanför tid, portioner, kalorier och kategori så att hela sidan ryms i sidled utan att klippa högerkanten eller trycka ihop texterna, samtidigt som sidopanelen under receptet får två rymligare spalter.
+  - **Följsam bredd vid varierande skärmupplösning och textzoom:** toppfält, rubriker, faktarutor, stegtimers, tabeller och snabb-timerns ruta skalar nu mjukt med skärmbredden så att både mobil och surfplatta slipper sidledsskroll även när skärmupplösning, skalning eller textstorlek varierar.
+
 ## 1.17.2 – 2026-12-15
 
 - **Fågel tillagd i *Styckningsguiden (La Boucherie)***: lägger till en egen sektion och tabell för kyckling och anka (*kycklingbröst*, *kycklinglårfilé/klubba*, *kycklingvingar*, *hel kyckling*, *ankbröst* och *anklår*) med bästa tillagningsmetod och måltemperaturer.

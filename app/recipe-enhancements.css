@@ -1163,6 +1163,158 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 @media (max-width:1100px){.hbGrid,.atPickers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:720px){.sectionBar{padding:8px 12px;gap:6px}.sectionBar button{padding:7px 10px;font-size:9px;letter-spacing:.08em}.sectionBar .sectionWake{margin-left:0}.archiveSort .favoritesFilter{margin-left:0}.facts>div{padding:12px 10px;column-gap:8px}.facts .portionValue{min-width:8.5ch;font-size:15px}.hbGrid,.hbCompare,.hbFacts,.hbStorage,.hbGallery,.hbRecipeCols,.hbToolGrid,.atPickers{grid-template-columns:1fr}.hbToolConvertRow{grid-template-columns:64px 1fr;gap:8px}.atList{max-height:220px}.hbFacts>div,.hbStorage>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.hbFacts>div:last-child,.hbStorage>div:last-child{border-bottom:0}.hbDrawerBody{padding:16px}}
 
+/* Elastisk breddsäkring och smart anpassning för surfplatta och varierande upplösning */
+@media screen {
+  html, body, main { max-width: 100%; overflow-x: clip; }
+  .homeHero > div, .searchPanel, .selects, .selects label, .recipeBody > *, .recipeBody aside > *,
+  .community > *, .paper, .why, .hbDetail, .hbTables, .hbTableBlock, .hbTableWrap,
+  .hbFacts > div, .hbStorage > div, .hbRecipeCols > div, .hbToolGrid > div,
+  .hbTempHead > *, .hbTempRow > *, .atWrap, .atWrap > *, .atCol, .atList, .atList button,
+  .atStepGroups, .atStepCard, .suggestBody, .suggestCols > div, .suggestList, .suggestItem {
+    min-width: 0;
+  }
+  .selects { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  .homeHero h1, .recipeTitle h1, .recipeTitle h2, .hbHead h2 { overflow-wrap: break-word; }
+  .hbToolGrid input[type="range"] { width: 100%; min-width: 0; }
+  .hbTempHead, .hbTempRow { grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) minmax(0, .9fr); }
+  .timerOverview.isCompact { max-width: calc(100% - 24px); }
+  .timerOverview.isFloatingQuick {
+    right: clamp(10px, 2.5vw, 16px);
+    width: min(370px, calc(100% - 2 * clamp(10px, 2.5vw, 16px)));
+  }
+}
+
+@media screen and (min-width: 1101px) {
+  .recipeBody { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr) minmax(0, .92fr); }
+}
+
+@media screen and (min-width: 1061px) {
+  .facts { grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 18px clamp(14px, 2.6vw, 48px); }
+  .facts > div {
+    min-width: 0;
+    grid-template-columns: auto minmax(0, 1fr);
+    padding: 5px clamp(10px, 1.25vw, 20px);
+    column-gap: clamp(8px, .9vw, 12px);
+  }
+  .facts .portionValue, .facts .portionControls { width: min(10.5ch, 100%); min-width: 0; }
+}
+
+@media screen and (min-width: 901px) {
+  .archiveLabels { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.7fr) minmax(88px, auto); }
+  .archiveRow { grid-template-columns: 26px 52px minmax(0, 1.1fr) minmax(0, 1.7fr) minmax(88px, auto) 42px; }
+}
+
+@media screen and (min-width: 801px) {
+  .suggestCols { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+  .recipeBody.kitchenSplit { grid-template-columns: clamp(260px, 34vw, 360px) minmax(0, 1fr) !important; }
+  .atBody.kitchenSplit { grid-template-columns: clamp(240px, 32vw, 340px) minmax(0, 1fr) !important; }
+}
+
+@media screen and (min-width: 721px) {
+  .homeHero { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+  .hbFacts, .hbStorage { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hbRecipeCols { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); }
+  .hbToolGrid { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); }
+  .hbSubHead, .hbSubRow { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.35fr) minmax(0, 1.15fr); }
+}
+
+@media screen and (min-width: 721px) and (max-width: 1100px) {
+  .recipeBody { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+  .recipeBody aside { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media screen and (min-width: 721px) and (max-width: 1060px) {
+  .homeHero { padding-inline: clamp(22px, 4.2vw, 64px); gap: clamp(20px, 4vw, 56px); }
+  .homeHero h1 { font-size: clamp(38px, 5.4vw, 64px); }
+  .recipeHero { min-height: 450px; }
+  .recipeTitle {
+    width: 86%;
+    min-height: 450px;
+    padding: 46px clamp(170px, 26vw, 310px) 38px clamp(22px, 4vw, 44px);
+  }
+  .recipeTitle h1 { font-size: clamp(36px, 5.4vw, 60px); }
+  .recipeTitle h2 { font-size: clamp(20px, 2.7vw, 32px); }
+  .facts {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 14px clamp(10px, 2vw, 24px);
+  }
+  .facts > div, .facts .portionFact {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    justify-items: center;
+    text-align: center;
+    row-gap: 3px;
+    column-gap: 0;
+    padding: 4px clamp(6px, 1vw, 14px);
+    min-height: 0;
+  }
+  .facts .factIcon {
+    grid-row: auto;
+    width: clamp(40px, 4.8vw, 46px);
+    height: clamp(40px, 4.8vw, 46px);
+    margin-bottom: 3px;
+  }
+  .facts .factIcon svg { width: 21px; height: 21px; }
+  .facts b { font-size: clamp(12.5px, 1.55vw, 14px); line-height: 1.2; }
+  .facts .portionValue { min-width: 0; width: auto; }
+  .facts .portionControls { grid-column: 1; grid-row: auto; width: auto; margin-top: 2px; }
+}
+
+@media screen and (min-width: 721px) and (max-width: 900px) {
+  .recipeBody aside { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .archiveLabels {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(78px, auto);
+    padding: 13px 56px 10px 98px;
+  }
+  .archiveRow {
+    grid-template-columns: 24px 48px minmax(0, 1fr) minmax(0, 1.35fr) minmax(78px, auto) 38px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .masthead { height: auto; min-height: 66px; padding: 8px clamp(10px, 3.4vw, 16px); gap: 8px; flex-wrap: wrap; }
+  .wordmark { min-width: 0; }
+  .homeHero { grid-template-columns: minmax(0, 1fr); padding-inline: clamp(14px, 5vw, 22px); }
+  .homeHero h1 { font-size: clamp(34px, 10.5vw, 52px); }
+  .searchPanel { padding: clamp(16px, 5vw, 25px); }
+  .recipeTitle { padding: clamp(32px, 9vw, 45px) clamp(16px, 5vw, 22px); }
+  .recipeTitle h1 { font-size: clamp(32px, 10.5vw, 48px); }
+  .recipeTitle h2 { font-size: clamp(19px, 5.6vw, 26px); }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0 clamp(8px, 2.6vw, 20px); }
+  .facts > div {
+    min-width: 0;
+    grid-template-columns: clamp(36px, 11vw, 51px) minmax(0, 1fr);
+    padding: 12px clamp(7px, 2.4vw, 14px);
+    column-gap: clamp(6px, 2vw, 10px);
+  }
+  .facts > div:nth-child(2n) { border-right: 0; }
+  .facts > div:last-child { border-right: 0; border-bottom: 0; }
+  .facts .factIcon { width: clamp(36px, 11vw, 51px); height: clamp(36px, 11vw, 51px); }
+  .facts .factIcon svg { width: clamp(18px, 5.4vw, 24px); height: clamp(18px, 5.4vw, 24px); }
+  .facts b, .facts .portionValue { min-width: 0; font-size: clamp(12px, 3.4vw, 14.5px); overflow-wrap: break-word; }
+  .facts .portionValue, .facts .portionControls { width: 100%; max-width: 10.5ch; }
+  .recipeBody { grid-template-columns: minmax(0, 1fr); padding: clamp(12px, 3.8vw, 18px); }
+  .recipeBody aside, .hbGrid, .hbCompare, .hbFacts, .hbStorage, .hbGallery,
+  .hbRecipeCols, .hbToolGrid, .atPickers, .hbSubRow { grid-template-columns: minmax(0, 1fr); }
+  .paper, .why { padding: clamp(15px, 4.4vw, 22px); }
+  .community { margin: 0 clamp(12px, 3.8vw, 18px) 25px; padding: clamp(16px, 4.8vw, 28px); grid-template-columns: minmax(0, 1fr); }
+  .hbToolConvertRow { grid-template-columns: 64px minmax(0, 1fr); }
+}
+
+@media screen and (max-width: 430px) {
+  .wordmark b { font-size: clamp(11px, 3.4vw, 13.5px); }
+  .wordmark small { font-size: clamp(6.5px, 1.8vw, 7.5px); letter-spacing: .14em; }
+  .syncArea button, .syncIconBtn { padding: 7px clamp(6px, 2vw, 9px); font-size: clamp(7.5px, 2.2vw, 8.5px); }
+  .stepTimer button { min-width: clamp(36px, 10.5vw, 44px); padding-inline: clamp(4px, 1.3vw, 6px); }
+  .timerDigits { min-width: clamp(44px, 13vw, 52px); font-size: clamp(13.5px, 3.7vw, 15px); }
+}
+
+@media screen and (max-width: 310px) {
+  .facts { grid-template-columns: minmax(0, 1fr); }
+  .facts > div { border-right: 0; }
+}
+
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }
   .masthead, .sectionBar, .recipeUtilityBar, .timerOverview, footer, .community, .back, .illustrationBulkActions, .stepControls, .ingredientHint, .portionControls, .nutritionMethod { display: none !important; }
