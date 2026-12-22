@@ -82,6 +82,8 @@ test("receptets faktarad och bildtoning följer den stabila layouten", async () 
   assert.match(css, /\.facts > div[\s\S]*align-content: center;/);
   assert.match(css, /@media \(max-width: 720px\)[\s\S]*\.facts \{ padding: 0 3vw; \}[\s\S]*\.facts > div \{ padding: 14px 14px; align-content: center; \}/);
   assert.match(css, /\.sommelier p, \.storage p, \.allergenNone \{[^}]*padding-left: 18px;/);
+  assert.match(css, /\.hbLinks > div \{[^}]*padding-left: 18px;/);
+  assert.match(css, /\.macros > :not\(h3\) \{[^}]*margin-left: 18px;/);
   assert.match(css, /\.recipeTitle[\s\S]*linear-gradient\(90deg[\s\S]*rgba\(248,244,235,0\) 100%/);
   assert.match(css, /\.recipeTitle[\s\S]*grid-column: 1 \/ -1;[\s\S]*width: 82%;/);
   assert.match(css, /\.heroDish[\s\S]*inset: 0 0 0 28%;/);
@@ -137,6 +139,9 @@ test("receptets tillagningssteg har samma indrag på mobil oavsett timers eller 
   const css = await read("app/recipe-enhancements.css");
   assert.doesNotMatch(css, /\.step:has\(/);
   assert.match(css, /@media \(max-width:520px\)[\s\S]*\.step \.stepContents\s*\{\s*grid-column:1\/-1;\s*\}/);
+  assert.match(css, /@media \(max-width:520px\)[\s\S]*\.step > \.stepCheckBtn\s*\{[^}]*position:absolute;/);
+  assert.match(css, /\.step,\.hbRecipeSteps li\{align-items:start\}/);
+  assert.match(css, /\.stepCheckBtn\{[^}]*align-self:start;/);
 });
 
 test("receptvyn och arkivet har utökade funktioner och utskrifts-/PDF-stöd i HA-paketet", async () => {

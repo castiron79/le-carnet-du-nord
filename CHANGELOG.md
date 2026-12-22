@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.17.4 – 2026-12-22
+
+- **Rättad vertikal placering av stegnumreringen i recept och *L’Atelier*** ([`recipe-enhancements.css`](app/recipe-enhancements.css), [`rendered-html.test.mjs`](tests/rendered-html.test.mjs)):
+  - När stegsiffrorna blev klickbara (`.stepCheckBtn`) sträcktes knappen över hela stegets höjd på desktop och surfplatta, så att numret hamnade vertikalt centrerat mitt i steget (t.ex. nere vid timers) istället för uppe i linje med stegrubriken (`<h4>`) respektive första textraden i *L’Atelier*. Lägger till `align-items: start` på `.step` och `.hbRecipeSteps li` samt `align-self: start; justify-self: start` och `margin-top: 1px` på `.stepCheckBtn` (`margin-top: 0` i *L’Atelier*).
+  - Kompletterar mobilregeln (`@media (max-width:520px)`) så att `.step > .stepCheckBtn` även positioneras absolut uppe till vänster bredvid rubriken (tidigare matchades bara `.step > i`).
+- **Enhetligt 18 px indrag för *Ur handboken* och *Näringsvärde*** ([`recipe-enhancements.css`](app/recipe-enhancements.css), [`rendered-html.test.mjs`](tests/rendered-html.test.mjs)): ger `.hbLinks > div` (`padding-left: 18px`) och `.macros > :not(h3)` (`margin-left: 18px`, med `display: block` på `.macros > small`) samma vänsterindrag som *Serveringstips*, *L’accord du sommelier*, *Förvaring* och *Allergener*. *Varför det blir så gott* (`.why`) lämnas oförändrad.
+
 ## 1.17.3 – 2026-12-17
 
 - **Elastisk bredd- och surfplatteanpassning utan sidledsskroll** ([`recipe-enhancements.css`](app/recipe-enhancements.css), [`rendered-html.test.mjs`](tests/rendered-html.test.mjs)):

@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.17.4 – 2026-12-22
+
+- **Rättad placering av stegnumreringen i recept och *L’Atelier***: numreringscirklarna sitter nu högst upp i linje med varje stegs rubrik på både dator, surfplatta och mobil (istället för att hamna vertikalt mitt i steget intill timers eller brödtext).
+- **Enhetligt indrag i sidospalten**: *Ur handboken* och *Näringsvärde* har nu samma vänsterindrag som *Serveringstips*, *L’accord du sommelier*, *Förvaring* och *Allergener*, medan *Varför det blir så gott* behåller sin egen stil.
+
 ## 1.17.3 – 2026-12-17
 
 - **Anpassad bredd för surfplattor & smart upplösningsmarginal**:
