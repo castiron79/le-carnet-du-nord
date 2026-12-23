@@ -220,6 +220,85 @@ Förvara kallt i 3 dagar.
         )
         self.assertEqual(missing_status, 404)
 
+    def test_config_and_editor_mode_gating_for_change_notes(self):
+        port = self.serve()
+        headers = {"Content-Type": "application/json", "X-Carnet-Request": "1"}
+        status, cfg = self.request(port, "GET", "/api/config")
+        self.assertEqual((status, cfg), (200, {"editorMode": False, "spotifyEnabled": False}))
+
+        # Comment is allowed in standard mode; change is rejected
+        status, _ = self.request(port, "POST", "/api/notes", headers, json.dumps({"recipe_id": "tarte-tatin", "kind": "comment", "text": "Gott!"}))
+        self.assertEqual(status, 201)
+        status, _ = self.request(port, "POST", "/api/notes", headers, json.dumps({"recipe_id": "tarte-tatin", "kind": "change", "text": "Mer salt"}))
+        self.assertEqual(status, 400)
+
+        # Enabling editor_mode exposes editorMode=True and allows change notes
+        self.app.OPTIONS.write_text(json.dumps({"editor_mode": True}), encoding="utf-8")
+        status, cfg = self.request(port, "GET", "/api/config")
+        self.assertEqual((status, cfg), (200, {"editorMode": True, "spotifyEnabled": False}))
+        status, _ = self.request(port, "POST", "/api/notes", headers, json.dumps({"recipe_id": "tarte-tatin", "kind": "change", "text": "Mer salt"}))
+        self.assertEqual(status, 201)
+
+    def test_install_synced_recipes_removes_stray_folders(self):
+        incoming = self.root / "incoming"
+        folder = incoming / "appelpaj"
+        folder.mkdir(parents=True)
+        shutil.copyfile(self.fixtures / "pixel.webp", folder / "hero.webp")
+        text = (self.fixtures / "recipe-template.md").read_text(encoding="utf-8")
+        text = text.replace("status: draft", "status: published").replace("id: poulet-du-nord-med-pasta", "id: appelpaj").replace("slug: poulet-du-nord-med-pasta", "slug: appelpaj")
+        (folder / "recipe.md").write_text(text, encoding="utf-8")
+
+        stray = self.app.RECIPES / "unmanaged-local-recipe"
+        stray.mkdir(parents=True)
+        (stray / "recipe.md").write_text("stray", encoding="utf-8")
+
+        count = self.app.install_synced_recipes(incoming, "c" * 40)
+        self.assertEqual(count, 1)
+        self.assertTrue((self.app.RECIPES / "appelpaj" / "recipe.md").is_file())
+        self.assertFalse(stray.exists())
+
+    def test_sync_from_github_resyncs_when_managed_recipe_missing(self):
+        import io
+        import zipfile
+        from unittest.mock import patch
+
+        sha = "d" * 40
+        self.app.OPTIONS.write_text(json.dumps({
+            "github_owner": "castiron79",
+            "github_repository": "le-carnet-recipes",
+            "github_branch": "main",
+            "github_token": "ghp_test",
+        }), encoding="utf-8")
+        self.app.SYNC_STATE.write_text(json.dumps({"revision": sha, "managed": ["appelpaj"]}), encoding="utf-8")
+
+        buf = io.BytesIO()
+        text = (self.fixtures / "recipe-template.md").read_text(encoding="utf-8")
+        text = text.replace("status: draft", "status: published").replace("id: poulet-du-nord-med-pasta", "id: appelpaj").replace("slug: poulet-du-nord-med-pasta", "slug: appelpaj")
+        with zipfile.ZipFile(buf, "w") as zf:
+            zf.writestr("repo-main/recipes/appelpaj/recipe.md", text)
+            zf.writestr("repo-main/recipes/appelpaj/hero.webp", (self.fixtures / "pixel.webp").read_bytes())
+        zip_bytes = buf.getvalue()
+
+        class FakeResp:
+            def __init__(self, payload): self._payload = payload
+            def read(self, _n=-1): return self._payload
+            def __enter__(self): return self
+            def __exit__(self, *args): pass
+
+        calls = []
+
+        def fake_urlopen(req, timeout=20):
+            calls.append(req.full_url)
+            if "/commits/" in req.full_url:
+                return FakeResp(json.dumps({"sha": sha}).encode())
+            return FakeResp(zip_bytes)
+
+        with patch.object(self.app.urllib.request, "urlopen", side_effect=fake_urlopen):
+            res = self.app.sync_from_github(force=False)
+        self.assertEqual(res["state"], "current")
+        self.assertTrue(any("/zipball/" in url for url in calls))
+        self.assertTrue((self.app.RECIPES / "appelpaj" / "recipe.md").is_file())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -32,7 +32,9 @@ test("receptvyn erbjuder betyg, kommentarer, portionsskalning och uppdateringsun
   assert.doesNotMatch(page, /Anpassa mängder/);
   assert.match(page, /aria-label="Minska antal portioner"/);
   assert.match(page, /aria-label="Öka antal portioner"/);
-  assert.match(page, /Kopiera för uppdatering/);
+  assert.match(page, /editorMode&&<button className="copyUpdate"[^>]*>\{copyState==="copied"\?"Kopierat ✓":"Kopiera för uppdatering"\}<\/button>/);
+  assert.match(page, /AudioSettingsModal/);
+  assert.match(page, /🔊 Ljud/);
   assert.doesNotMatch(page, /Föreslå ändring/);
   assert.match(page, /X-Carnet-Request/);
 });
@@ -49,6 +51,8 @@ test("Home Assistant-paketet använder Ingress-säkra relativa resurser och är 
   const productionAssets = assets.filter((name) => /\.(?:js|css)$/.test(name));
   const sizes = await Promise.all(productionAssets.map((name) => stat(new URL(name, assetsUrl))));
   assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 390_000, "JS och CSS ska tillsammans vara under 390 KB");
+  const scripts = (await Promise.all(assets.filter((name) => name.endsWith(".js")).map((name) => read("home-assistant-addon/rootfs/app/www/assets/" + name)))).join("\n");
+  assert.ok(scripts.includes("Ljud & högtalare"), "HA-paketet saknar ljudväljaren");
 });
 
 test("Home Assistant hämtar ny startsida och handboksdata efter varje appuppdatering", async () => {

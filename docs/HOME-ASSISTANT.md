@@ -183,3 +183,11 @@ När receptschemat ändras ska styrdokument, migrering och receptagentens format
 Från version 1.4.0 har nya recept valfria `illustrations.json` och komprimerade WebP/AVIF-bilder i respektive receptkatalog. De hämtas genom samma privata GitHub-synk som Hero-bilder och serveras lokalt via `/recipe-assets/`. Webbklienten monterar bildfiler först vid användarens aktiva utfällning; detta minskar skärmens nätverks- och minnesbelastning. Inga externa CDN:er eller tillägg behöver installeras. Se `ILLUSTRATIONS.md`.
 
 Vid införande av mängdreferenser ska app 1.5.0 installeras före konverterade recept. Verifiera lista, steg, 1/grundantal/dubbelt, notis och återställning via Ingress. För nedgradering återställ först pilotreceptens tidigare revisioner. Se PORTION-SCALING.md.
+
+## Delning till flera Home Assistant Green (1.18.0)
+
+- Recepten lagras internt i `/data/recipes` (mappningen `addon_config:rw` är borttagen) och speglar strikt det synkroniserade GitHub-arkivet.
+- Endast `media:rw` mappas för den lokalt installerade larmsignalen `/media/le-carnet/timer-alarm-v1.mp3`.
+- Högtalare och larmvolym väljs per installation inne på sajten via **🔊 Ljud** (`/api/audio`) och sparas i `/data/le-carnet.db`. Inga hårdkodade högtalare eller manuella HA-skript används.
+- Spotify-knappen i sidfoten och redaktörsverktyget **Kopiera för uppdatering** är avstängda som standard och kan aktiveras valfritt per installation i tilläggets konfiguration (`editor_mode`, `spotify_entity`, `spotify_target_entity`, `spotify_device_name`).
+

@@ -21,54 +21,38 @@ Klienterna delar en statusförfrågan varannan sekund. Historik sparas i 30 daga
 Färdiga timers visas tills återställning; annan pågående timer påverkas inte av
 att det gemensamma larmet kvitteras.
 
-## Ljud och HA-konfiguration
+## Ljud och HA-konfiguration (från 1.18.0)
 
-`home-assistant-addon/ha/timer-alarm.json` innehåller versionslåsta definitioner
-för tre hjälpare, två skript och säkerhetsautomation. De skapas via HA:s API;
-de får inte skrivas direkt till `.storage`. Vid skapande av hjälpare används
-namnet för ID-bildning; `helper_id` i filen anger förväntat ID för kontroll,
-inte ett argument tillsammans med API-operationen create.
+Från version 1.18.0 behövs inga manuellt skapade HA-skript, hjälpare eller
+säkerhetsautomationer. Användaren väljer i stället själv en eller flera
+`media_player`-enheter samt larmvolym (`5–100 %`, standard `45 %`) direkt inne
+på sajten via knappen **🔊 Ljud** (`/api/audio`). Valet lagras lokalt i
+SQLite-tabellen `audio_settings` i `/data/le-carnet.db` på respektive Green.
 
-Enda mål är Nest Audio `media_player.big_speaker` och kökets Mini
-`media_player.kitchen_speaker`. Sonos och SpotifyPlus anropas aldrig.
-Larmvolym är 45 procent och medieuppspelningen avmutas. Volymen återställs inte.
-Annat ljud på dessa Google-enheter kan avbrytas och återupptas inte.
+- Lämnas högtalarlistan tom fungerar alla timers fullt ut visuellt på skärmen
+  utan felnotiser i Home Assistant.
+- Vid larmstart sätter servern vald volym, avmutar och anropar
+  `media_player.play_media` direkt via `SUPERVISOR_TOKEN` med den lokalt
+  installerade filen `media-source://media_source/local/le-carnet/timer-alarm-v1.mp3`.
+  Eventuella SpotifyPlus-källentiteter filtreras automatiskt bort från valbara
+  larmhögtalare.
+- Appens `media:rw`-mappning installerar enbart den medföljande MP3-filen i
+  `/media/le-carnet/` med SHA-256-verifiering och atomiskt namnbyte.
+- Flera timeravslut under ett accepterat larm delar ett 30-sekundersfönster utan
+  förlängning eller ljudkö. **Stäng av larm** (och automatiskt stopp efter
+  30 sekunder eller vid omstart) skickar `media_player.media_stop` **endast**
+  till högtalare som spelar Le Carnets eget timerlarm; annan musik avbryts inte.
+  MP3-filens egen längd under 30 sekunder ger ett extra säkerhetsstopp.
+- I ljudmodalen finns **Provspela larm** / **Stoppa provljud** för direkt
+  lyssningstest (stoppas automatiskt efter 10 sekunder och blockeras om ett
+  riktigt timerlarm pågår).
 
-Appens `media:rw`-mappning installerar bara den medföljande MP3-filen i
-`/media/le-carnet/`. Kopieringen verifierar SHA-256 och gör atomiskt namnbyte;
-oväntat gammalt innehåll säkerhetskopieras. Samma checksumma lämnas orörd.
-Manifestet i rootfs anger licens CC0-1.0, källa, encoder och uppmätt signalnivå.
-Filen är en originalsyntes utan externa ljudsamplingar. Den avkodas som MPEG-1
-Layer III, 128 kbps, mono 44,1 kHz; samtliga bildrutor valideras i testsviten.
+## Installation och verifiering
 
-Flera timeravslut under ett accepterat larm delar ett 30-sekundersfönster utan
-förlängning eller ljudkö. **Stäng av larm** stoppar hela den aktuella omgången.
-Stoppskriptet kontrollerar larm-ID och ljudets identitet, inte bara spelartillstånd.
-Stoppen upprepas kort för att fånga påbörjade Cast-anrop; nya larm accepteras
-inte medan det stoppskriptet fortfarande körs.
+1. Installera eller uppdatera tillägget med `media:rw`-mappning.
+2. Öppna **Le Carnet du Nord** via Ingress och klicka på **🔊 Ljud**.
+3. Välj en eller flera `media_player`-enheter, ställ in volym, testa med
+   **Provspela larm** och klicka **Spara**.
+4. Starta en riktig timer och verifiera att larmet spelas upp och kan stoppas
+   med **Stäng av larm**.
 
-Absolut HA-stopptid fungerar utan appservern. MP3-filens egen längd under
-30 sekunder är extra skydd om HA stannar. Vid HA-start stängs tidigare aktiv
-omgång. Varken HA:s mottagande eller `playing` bevisar att ljud hördes.
-
-## Installation och återställning
-
-1. Kontrollera att inga gamla lokala recepttimers används.
-2. Spara appdata och kontrollera aktuell main och HA-version.
-3. Skapa/läs tillbaka HA-objekten och låt gamla piloten förbli avstängd.
-4. Installera appversionen med media-mappning och kontrollera `/health` och
-   `/api/timers`, samt att mediefilen kan lösas via HA.
-5. Genomför verkligt lyssningsprov på båda högtalarna, gemensamt stopp och
-   automatiskt stopp. Starta riktig timer och stäng av den startande telefonen.
-6. Verifiera Spotify på Sonos samt recept, bilder, favoriter och anteckningar.
-
-Återställning: stoppa först aktuellt larm och informera om/avbryt centrala timers,
-stäng av säkerhetsautomationen och återgå till 1.6.7. Nya tabeller kan behållas
-för felsökning. Ingen full HA-återställning krävs för att ändra de nya objekten.
-En appbackup återställs bara efter separat användargodkännande.
-
-## Verifieringsstatus vid utveckling
-
-Timerkärnans automatiska avbrotts-/samtidighetstester, API-test och ljudfilstest
-ska kompletteras med verkliga högtalar- och telefonprov. Läs arbetsrapporten
-för faktiskt utförda prov; installation och hörbart ljud får inte antas från bygget.

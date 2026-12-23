@@ -1320,9 +1320,45 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
   .facts > div { border-right: 0; }
 }
 
+.audioSettingsBtn{border:1px solid var(--line);background:transparent;color:var(--muted);padding:6px 10px;min-height:34px;cursor:pointer;font:700 9px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.audioSettingsBtn:hover{border-color:var(--forest);color:var(--forest)}
+.audioModalBackdrop{position:fixed;inset:0;z-index:90;background:rgba(11,23,18,.6);display:grid;place-items:center;padding:16px}
+.audioModal{width:min(540px,100%);max-height:88vh;overflow-y:auto;display:grid;gap:14px;box-shadow:0 16px 42px rgba(0,0,0,.3)}
+.audioModalHead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.audioModalHead h2{margin:4px 0 0;font-size:24px;font-weight:400;color:var(--forest)}
+.audioCloseBtn,.audioClearBtn,.audioTestBtn,.audioSaveBtn{border:1px solid var(--line);background:#f8f5ee;color:var(--forest);padding:8px 12px;min-height:36px;cursor:pointer;font:700 10px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.audioSaveBtn{background:var(--forest);border-color:var(--forest);color:#faf6eb}
+.audioModalHead button:hover,.audioModalFoot button:hover:not(:disabled),.audioClearBtn:hover{border-color:var(--forest)}
+.audioModalFoot button:disabled{opacity:.45;cursor:default}
+.audioModalIntro,.audioNotice,.audioEmpty,.audioFeedback{margin:0;font:13px/1.45 Arial,sans-serif;color:var(--muted)}
+.audioNotice{padding:9px 11px;border:1px solid var(--line);background:#f2ece0}
+.audioFilter{width:100%;padding:8px 10px;border:1px solid var(--line);background:#fff;font:13px Arial,sans-serif}
+.audioListHead{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.audioClearBtn{min-height:28px;padding:4px 8px;font-size:9px}
+.audioDeviceList{display:grid;gap:6px;max-height:240px;overflow-y:auto}
+.audioDeviceRow{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:9px 11px;border:1px solid var(--line);background:#fbf8f1;cursor:pointer}
+.audioDeviceRow.active{border-color:var(--forest);background:#eef4ef}
+.audioDeviceRow input{width:17px;height:17px;accent-color:var(--forest)}
+.audioDeviceInfo{display:grid;gap:2px;min-width:0}
+.audioDeviceInfo b{font:600 14px Georgia,serif;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.audioDeviceInfo small{font:11px Arial,sans-serif;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.audioAvail{font:700 9px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.audioAvail.on{color:var(--forest)}
+.audioVolRow{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding-top:4px;font:700 10px Arial,sans-serif;letter-spacing:.1em}
+.audioVolRow input{width:100%;accent-color:var(--forest)}
+.audioVolRow b{min-width:38px;text-align:right;font-size:13px;color:var(--forest)}
+.audioFeedback.ok{color:var(--forest);font-weight:700}
+.audioFeedback.err{color:#a2463d;font-weight:700}
+.audioModalFoot{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;padding-top:6px;border-top:1px solid var(--line)}
+[data-theme="dark"] .audioSettingsBtn{color:var(--ink);border-color:var(--line)}
+[data-theme="dark"] .audioModalHead h2,[data-theme="dark"] .audioVolRow b,[data-theme="dark"] .audioAvail.on,[data-theme="dark"] .audioFeedback.ok{color:#9ecbb2}
+[data-theme="dark"] :is(.audioCloseBtn,.audioClearBtn,.audioTestBtn,.audioNotice,.audioFilter,.audioDeviceRow){background:#1b211e;border-color:var(--line);color:var(--ink)}
+[data-theme="dark"] .audioDeviceRow.active{border-color:var(--gold);background:#202b24}
+@media (max-width:720px){.syncArea{flex-wrap:wrap;justify-content:flex-end}.audioSettingsBtn{padding:6px 8px;font-size:8px}}
+
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }
-  .masthead, .sectionBar, .recipeUtilityBar, .timerOverview, footer, .community, .back, .illustrationBulkActions, .stepControls, .ingredientHint, .portionControls, .nutritionMethod { display: none !important; }
+  .masthead, .sectionBar, .recipeUtilityBar, .timerOverview, .audioModalBackdrop, footer, .community, .back, .illustrationBulkActions, .stepControls, .ingredientHint, .portionControls, .nutritionMethod { display: none !important; }
   .recipeHero { min-height: auto; grid-template-columns: 1.2fr .8fr; border-bottom: 1px solid #ccc; }
   .recipeTitle { width: 100%; min-height: auto; padding: 18px 16px; background: #fff !important; }
   .heroDish { position: relative; inset: auto; min-height: 200px; max-height: 260px; }

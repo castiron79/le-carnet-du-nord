@@ -85,21 +85,20 @@ Kontrollera särskilt:
 
 Använd `status: review` under granskning. Byt till `status: published` när receptet är godkänt. `draft` visas inte på sajten.
 
-## 7. Lägg in receptet
+## 7. Synkronisera recept och välj högtalare (från 1.18.0)
 
-1. Öppna Home Assistants `addon_configs/le_carnet_du_nord` via Samba share eller Studio Code Server.
-2. Skapa undermappen `recipes` om den saknas.
-3. Kopiera hela receptmappen till `recipes`.
-4. Kontrollera att sökvägen blir `addon_configs/le_carnet_du_nord/recipes/<slug>/recipe.md`.
-5. Ladda om sidan. Starta om tillägget om receptet inte syns direkt.
-6. Sök efter receptets namn, protein eller kolhydrat.
-7. Kontrollera bild, tider, ikoner, portioner och makron.
+Recepten hämtas automatiskt från GitHub till tilläggets skyddade `/data/recipes` (ingen manuell filkopiering via Samba behövs):
 
-Recept med status `review` eller `published` läses in automatiskt.
+1. Lägg till `https://github.com/castiron79/le-carnet-du-nord` som tilläggsrepository i Home Assistant och installera **Le Carnet du Nord**.
+2. Klistra in en skrivskyddad GitHub-token (**Contents: Read-only** för `castiron79/le-carnet-recipes`) under fliken **Konfiguration** och spara.
+3. Starta tillägget och öppna det i sidopanelen. Recepten hämtas automatiskt (eller direkt via **↻ Uppdatera**).
+4. Klicka på **🔊 Ljud** i sidhuvudet för att välja vilken eller vilka Home Assistant-högtalare (`media_player`) som ska spela upp timerlarmet, testa volymen med **Provspela larm** och spara.
 
-## 8. Uppdatera ett recept
+Recept med status `review` eller `published` läses in automatiskt. Alla kommentarer, betyg, favoriter och ljudval lagras privat på din egen Green och delas aldrig.
 
-På receptsidan kan du trycka **Kopiera för uppdatering** och klistra in texten i en chatt där `create-le-carnet-recipe` finns. Lägg därefter till den önskade ändringen. Den kopierade texten innehåller receptets unika ID och aktiverar skillens uppdateringsläge.
+## 8. Uppdatera ett recept (Redaktörsläge)
+
+Aktivera **Redaktörsläge (`editor_mode: true`)** i tilläggets konfiguration om du äger receptarkivet. Då visas knappen **Kopiera för uppdatering** på receptsidan, så att du kan kopiera receptets ID och klistra in i en chatt där `create-le-carnet-recipe` finns. Lägg därefter till den önskade ändringen. Den kopierade texten innehåller receptets unika ID och aktiverar skillens uppdateringsläge.
 
 1. Skillen hämtar den senast publicerade versionen från receptarkivet. Om receptet inte kan hittas stoppas arbetet; ett nytt recept skapas aldrig som reserv.
 2. Samma `id`, `slug`, mappnamn och ursprungliga publiceringsdatum behålls.

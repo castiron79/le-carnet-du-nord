@@ -1,0 +1,28 @@
+configuration:
+  github_owner:
+    name: GitHub owner
+    description: GitHub user or organization owning the recipe repository.
+  github_repository:
+    name: Recipe repository
+    description: Name of the GitHub repository containing the recipe folders.
+  github_branch:
+    name: Branch
+    description: GitHub branch to synchronize recipes from (usually main).
+  github_token:
+    name: GitHub token (read-only)
+    description: Fine-grained personal access token with Contents Read-only access to the recipe repository.
+  sync_minutes:
+    name: Sync interval (minutes)
+    description: How often the add-on checks for new or updated recipes (5–1440 minutes).
+  editor_mode:
+    name: Editor mode
+    description: Show recipe owner tools such as the "Kopiera för uppdatering" button. Keep disabled for regular use.
+  spotify_entity:
+    name: SpotifyPlus entity (optional)
+    description: Optional entity_id for your SpotifyPlus player (e.g. media_player.spotifyplus_user). Leave empty to hide the Spotify button.
+  spotify_target_entity:
+    name: Spotify target speaker (optional)
+    description: Optional entity_id of the target media_player in Home Assistant (e.g. media_player.living_room).
+  spotify_device_name:
+    name: Spotify Connect device name (optional)
+    description: Exact Spotify Connect device name for the target speaker (e.g. Living room).

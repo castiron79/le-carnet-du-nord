@@ -20,7 +20,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from timer_engine import TimerEngine, TimerError
-from timer_alarm import AlarmBridge, install_sound
+from timer_alarm import AlarmBridge, ENTITY_ID, install_sound, is_selectable_speaker
 
 TIMER_ENGINE = None
 
@@ -29,20 +29,92 @@ DATA = Path(os.environ.get("CARNET_DATA_DIR", "/data"))
 DATA.mkdir(parents=True, exist_ok=True)
 DB = DATA / "le-carnet.db"
 RECIPE_ID = re.compile(r"[a-z0-9][a-z0-9-]{0,119}")
-RECIPES = Path(os.environ.get("CARNET_RECIPES_DIR", "/config/recipes"))
+RECIPES = Path(os.environ.get("CARNET_RECIPES_DIR", str(DATA / "recipes")))
 RECIPES.mkdir(parents=True, exist_ok=True)
 OPTIONS = DATA / "options.json"
 SYNC_STATE = DATA / "github-sync.json"
 SYNC_LOCK = threading.Lock()
 sync_status = {"state": "idle", "message": "Inte synkroniserad ännu", "last_sync": None, "revision": None}
-
-
-# Fixed-target Spotify bridge. Credentials never leave the server.
-
-ENTITY = "media_player.spotifyplus_bo_thysell"
-KITCHEN = "media_player.kitchen"
-DEVICE = "Kitchen"
 LOCK = threading.Lock()
+
+
+def read_options():
+    try:
+        data = json.loads(OPTIONS.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError, json.JSONDecodeError):
+        return {}
+
+
+def is_editor_mode():
+    return read_options().get("editor_mode") is True
+
+
+def spotify_settings():
+    opts = read_options()
+    entity = str(opts.get("spotify_entity") or "").strip()
+    target = str(opts.get("spotify_target_entity") or "").strip()
+    device = str(opts.get("spotify_device_name") or "").strip()
+    if (
+        not entity
+        or not target
+        or not device
+        or not ENTITY_ID.fullmatch(entity)
+        or not ENTITY_ID.fullmatch(target)
+        or not (1 <= len(device) <= 120)
+    ):
+        return None
+    return {"entity": entity, "target": target, "device": device}
+
+
+def excluded_audio_entities():
+    cfg = spotify_settings()
+    return {cfg["entity"]} if cfg else set()
+
+
+def load_audio_settings():
+    excluded = excluded_audio_entities()
+    try:
+        with connect() as db:
+            row = db.execute("SELECT speakers, volume FROM audio_settings WHERE id=1").fetchone()
+    except sqlite3.Error:
+        return {"speakers": [], "volume": 45}
+    if not row:
+        return {"speakers": [], "volume": 45}
+    try:
+        raw_speakers = json.loads(row["speakers"])
+    except (TypeError, ValueError, json.JSONDecodeError):
+        raw_speakers = []
+    speakers = []
+    if isinstance(raw_speakers, list):
+        for item in raw_speakers:
+            if is_selectable_speaker(item, excluded) and item not in speakers:
+                speakers.append(item)
+    volume = row["volume"] if type(row["volume"]) is int and 5 <= row["volume"] <= 100 else 45
+    return {"speakers": speakers, "volume": volume}
+
+
+def save_audio_settings(speakers, volume):
+    if not isinstance(speakers, list) or len(speakers) > 16:
+        raise ValueError("Ogiltig högtalarlista")
+    excluded = excluded_audio_entities()
+    clean = []
+    for item in speakers:
+        if not is_selectable_speaker(item, excluded):
+            raise ValueError("Ogiltig högtalarentitet")
+        if item not in clean:
+            clean.append(item)
+    if type(volume) is not int or not (5 <= volume <= 100):
+        raise ValueError("Larmvolym måste vara mellan 5 och 100")
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    with connect() as db:
+        db.execute(
+            "INSERT INTO audio_settings(id, speakers, volume, updated_at) VALUES(1, ?, ?, ?) "
+            "ON CONFLICT(id) DO UPDATE SET speakers=excluded.speakers, volume=excluded.volume, updated_at=excluded.updated_at",
+            (json.dumps(clean, ensure_ascii=False), volume, now),
+        )
+        db.commit()
+    return {"speakers": clean, "volume": volume}
 
 
 def ha_request(path, data=None, timeout=15):
@@ -58,58 +130,68 @@ def ha_request(path, data=None, timeout=15):
         return json.load(response)
 
 
+ALARM_BRIDGE = AlarmBridge(lambda *a, **kw: ha_request(*a, **kw), lambda: load_audio_settings())
+
+
 def snapshot():
-    player = ha_request("states/" + ENTITY)
-    kitchen = ha_request("states/" + KITCHEN)
+    cfg = spotify_settings()
+    if cfg is None:
+        return {"enabled": False, "state": "disabled"}
+    player = ha_request("states/" + cfg["entity"])
+    target = ha_request("states/" + cfg["target"])
     attrs = player.get("attributes", {})
-    available = (player.get("state") not in (None, "unknown", "unavailable")
-                 and kitchen.get("state") not in (None, "unknown", "unavailable"))
-    on_kitchen = attrs.get("source") == DEVICE
-    return {"state": ("playing" if on_kitchen and player.get("state") == "playing"
-                      else "paused") if available else "unavailable"}
+    available = (
+        player.get("state") not in (None, "unknown", "unavailable")
+        and target.get("state") not in (None, "unknown", "unavailable")
+    )
+    on_target = attrs.get("source") == cfg["device"]
+    return {
+        "enabled": True,
+        "state": ("playing" if on_target and player.get("state") == "playing" else "paused") if available else "unavailable",
+    }
 
 
 def status():
+    if spotify_settings() is None:
+        return {"enabled": False, "state": "disabled"}
     try:
         return snapshot()
     except (OSError, ValueError, RuntimeError):
-        return {"state": "unavailable"}
+        return {"enabled": True, "state": "unavailable"}
 
 
 def command(action):
     # Explicit desired action avoids double toggles from stale pages or retries.
     if action not in ("play", "pause"):
         return {"error": "Ogiltig åtgärd"}, 400
+    cfg = spotify_settings()
+    if cfg is None:
+        return {"enabled": False, "state": "disabled", "error": "Spotify är inte aktiverat"}, 404
     if not LOCK.acquire(blocking=False):
         return {"error": "Vänta tills föregående tryck är klart"}, 409
     try:
         if snapshot()["state"] == "unavailable":
-            return {"state": "unavailable", "error": "Starta Spotify manuellt och försök igen"}, 503
-        player = ha_request("states/" + ENTITY)
-        on_kitchen = player.get("attributes", {}).get("source") == DEVICE
-        data = {"entity_id": ENTITY, "device_id": DEVICE}
+            return {"enabled": True, "state": "unavailable", "error": "Starta Spotify manuellt och försök igen"}, 503
+        player = ha_request("states/" + cfg["entity"])
+        on_target = player.get("attributes", {}).get("source") == cfg["device"]
+        data = {"entity_id": cfg["entity"], "device_id": cfg["device"]}
         if action == "pause":
             # Never pause playback in another room.
-            if on_kitchen and player.get("state") == "playing":
+            if on_target and player.get("state") == "playing":
                 ha_request("services/spotifyplus/player_media_pause", data)
-        elif on_kitchen and player.get("state") == "paused":
+        elif on_target and player.get("state") == "paused":
             ha_request("services/spotifyplus/player_media_resume", data)
-        elif not (on_kitchen and player.get("state") == "playing"):
-            ha_request("services/spotifyplus/player_transfer_playback",
-                       {**data, "play": True, "force_activate_device": True, "delay": 2},
-                       timeout=20)
+        elif not (on_target and player.get("state") == "playing"):
+            ha_request(
+                "services/spotifyplus/player_transfer_playback",
+                {**data, "play": True, "force_activate_device": True, "delay": 2},
+                timeout=20,
+            )
         return {"ok": True}, 200
     except (OSError, ValueError, RuntimeError):
-        return {"state": "unavailable", "error": "Kunde inte styra Spotify. Starta manuellt och försök igen"}, 502
+        return {"enabled": True, "state": "unavailable", "error": "Kunde inte styra Spotify. Starta manuellt och försök igen"}, 502
     finally:
         LOCK.release()
-
-
-def read_options():
-    try:
-        return json.loads(OPTIONS.read_text(encoding="utf-8"))
-    except (OSError, ValueError, json.JSONDecodeError):
-        return {}
 
 
 def synced_revision():
@@ -468,6 +550,31 @@ def validate_recipe_files(folder):
     return images
 
 
+def migrate_legacy_recipes(legacy=Path("/config/recipes")):
+    try:
+        if any(RECIPES.iterdir()):
+            return 0
+        if not legacy.is_dir() or legacy.resolve() == RECIPES.resolve():
+            return 0
+    except OSError:
+        return 0
+    copied = 0
+    for folder in sorted((x for x in legacy.iterdir() if x.is_dir()), key=lambda x: x.name):
+        if not RECIPE_ID.fullmatch(folder.name):
+            continue
+        try:
+            validate_recipe_files(folder)
+            if parse_recipe(folder) is None:
+                continue
+            target = RECIPES / folder.name
+            if not target.exists():
+                shutil.copytree(folder, target)
+                copied += 1
+        except (OSError, UnicodeError, ValueError):
+            continue
+    return copied
+
+
 def install_synced_recipes(source_root, revision):
     incoming = recipe_folders(source_root)
     if not incoming:
@@ -478,11 +585,6 @@ def install_synced_recipes(source_root, revision):
         if not RECIPE_ID.fullmatch(folder.name) or parse_recipe(folder) is None:
             raise ValueError(f"Ogiltigt receptpaket: {folder.name}")
         names.append(folder.name)
-    old = {}
-    try:
-        old = json.loads(SYNC_STATE.read_text(encoding="utf-8"))
-    except (OSError, ValueError, json.JSONDecodeError):
-        pass
     with tempfile.TemporaryDirectory(dir=RECIPES, prefix=".sync-") as stage_name:
         stage = Path(stage_name)
         for folder in incoming:
@@ -503,10 +605,13 @@ def install_synced_recipes(source_root, revision):
                 if backup.exists():
                     backup.rename(target)
                 raise
-        for stale in set(old.get("managed", [])) - set(names):
-            target = RECIPES / stale
-            if target.exists() and RECIPE_ID.fullmatch(stale):
-                shutil.rmtree(target)
+    allowed = set(names)
+    for entry in list(RECIPES.iterdir()):
+        if entry.name not in allowed:
+            if entry.is_symlink() or entry.is_file():
+                entry.unlink()
+            elif entry.is_dir():
+                shutil.rmtree(entry)
     SYNC_STATE.write_text(json.dumps({"revision": revision, "managed": names}, ensure_ascii=False), encoding="utf-8")
     return len(names)
 
@@ -528,11 +633,19 @@ def sync_from_github(force=False):
         with urllib.request.urlopen(github_request(commit_url, token), timeout=20) as response:
             revision = json.loads(response.read(2_000_000))["sha"]
         previous = None
+        managed = []
         try:
-            previous = json.loads(SYNC_STATE.read_text(encoding="utf-8")).get("revision")
+            state_doc = json.loads(SYNC_STATE.read_text(encoding="utf-8"))
+            if isinstance(state_doc, dict):
+                previous = state_doc.get("revision")
+                if isinstance(state_doc.get("managed"), list):
+                    managed = state_doc["managed"]
         except (OSError, ValueError, json.JSONDecodeError):
             pass
-        if previous == revision and not force:
+        files_intact = bool(managed) and all(
+            isinstance(name, str) and (RECIPES / name / "recipe.md").is_file() for name in managed
+        )
+        if previous == revision and files_intact and not force:
             sync_status = {"state": "current", "message": "Alla recept är aktuella", "last_sync": datetime.now(timezone.utc).isoformat(timespec="seconds"), "revision": revision[:7]}
             return sync_status
         archive_url = f"https://api.github.com/repos/{owner}/{repo}/zipball/{revision}"
@@ -566,7 +679,7 @@ def sync_from_github(force=False):
 
 
 def sync_loop():
-    time.sleep(8)
+    time.sleep(2 if not any(RECIPES.iterdir()) else 8)
     while True:
         sync_from_github()
         minutes = max(5, min(1440, int(read_options().get("sync_minutes", 15))))
@@ -585,6 +698,7 @@ def connect():
     db.execute("CREATE TABLE IF NOT EXISTS notes (id INTEGER PRIMARY KEY AUTOINCREMENT, recipe_id TEXT NOT NULL, kind TEXT NOT NULL CHECK(kind IN ('comment','change')), text TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'open', created_at TEXT NOT NULL)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_notes_recipe_id ON notes(recipe_id, created_at)")
     db.execute("CREATE TABLE IF NOT EXISTS handbook_pins (entry_id TEXT PRIMARY KEY, updated_at TEXT NOT NULL)")
+    db.execute("CREATE TABLE IF NOT EXISTS audio_settings (id INTEGER PRIMARY KEY CHECK (id = 1), speakers TEXT NOT NULL DEFAULT '[]', volume INTEGER NOT NULL DEFAULT 45 CHECK (volume BETWEEN 5 AND 100), updated_at TEXT NOT NULL)")
     db.commit()
     return db
 
@@ -650,6 +764,36 @@ class Handler(SimpleHTTPRequestHandler):
             if TIMER_ENGINE is None:
                 return self.send_json({'error': 'Timerdriften är inte startad'}, 503)
             return self.send_json(TIMER_ENGINE.view())
+        if path == "/api/config":
+            return self.send_json({"editorMode": is_editor_mode(), "spotifyEnabled": spotify_settings() is not None})
+        if path == "/api/audio":
+            saved = load_audio_settings()
+            excluded = excluded_audio_entities()
+            try:
+                states = ha_request("states", timeout=8)
+                if not isinstance(states, list):
+                    raise ValueError("Ogiltigt HA-svar")
+                devices = []
+                seen = set()
+                for entry in states:
+                    if not isinstance(entry, dict):
+                        continue
+                    eid = entry.get("entity_id")
+                    if not is_selectable_speaker(eid, excluded) or eid in seen:
+                        continue
+                    seen.add(eid)
+                    attrs = entry.get("attributes") if isinstance(entry.get("attributes"), dict) else {}
+                    name = str(attrs.get("friendly_name") or eid).strip() or eid
+                    available = entry.get("state") not in (None, "unavailable", "unknown")
+                    devices.append({"entity_id": eid, "name": name, "available": available})
+                devices.sort(key=lambda item: item["name"].casefold())
+                for eid in saved["speakers"]:
+                    if eid not in seen:
+                        devices.append({"entity_id": eid, "name": eid, "available": False})
+                return self.send_json({"haAvailable": True, "devices": devices, "speakers": saved["speakers"], "volume": saved["volume"]})
+            except (OSError, ValueError, RuntimeError):
+                fallback = [{"entity_id": eid, "name": eid, "available": False} for eid in saved["speakers"]]
+                return self.send_json({"haAvailable": False, "devices": fallback, "speakers": saved["speakers"], "volume": saved["volume"]})
         if path == "/api/spotify":
             return self.send_json(status())
         if path == "/api/recipes":
@@ -733,6 +877,36 @@ class Handler(SimpleHTTPRequestHandler):
                     return self.send_json(TIMER_ENGINE.change(data))
                 except TimerError as exc:
                     return self.send_json({'error': str(exc)}, exc.status)
+            if self.path == "/api/audio":
+                action = data.get("action", "save")
+                if action == "save":
+                    saved = save_audio_settings(data.get("speakers"), data.get("volume", 45))
+                    return self.send_json({"ok": True, **saved}, 200)
+                if action == "test":
+                    raw_speakers = data.get("speakers")
+                    volume = data.get("volume", 45)
+                    if not isinstance(raw_speakers, list) or not (1 <= len(raw_speakers) <= 16):
+                        raise ValueError("Välj minst en högtalare för att provspela")
+                    excluded = excluded_audio_entities()
+                    clean = []
+                    for item in raw_speakers:
+                        if not is_selectable_speaker(item, excluded):
+                            raise ValueError("Ogiltig högtalarentitet")
+                        if item not in clean:
+                            clean.append(item)
+                    if type(volume) is not int or not (5 <= volume <= 100):
+                        raise ValueError("Larmvolym måste vara mellan 5 och 100")
+                    try:
+                        res = ALARM_BRIDGE.preview_start(clean, volume)
+                        return self.send_json({"ok": True, "result": res}, 200)
+                    except RuntimeError as exc:
+                        code = 409 if "pågår redan" in str(exc) else 502
+                        return self.send_json({"error": str(exc)}, code)
+                    except OSError:
+                        return self.send_json({"error": "Kunde inte nå Home Assistant"}, 502)
+                if action == "stop_test":
+                    return self.send_json({"ok": True, **ALARM_BRIDGE.preview_stop()}, 200)
+                raise ValueError("Ogiltig ljudåtgärd")
             if self.path == "/api/spotify":
                 result, code = command(data.get("action"))
                 return self.send_json(result, code)
@@ -775,7 +949,8 @@ class Handler(SimpleHTTPRequestHandler):
                 elif self.path == "/api/notes":
                     kind = str(data.get("kind", ""))
                     text = str(data.get("text", "")).strip()
-                    if kind not in ("comment", "change") or not text or len(text) > 8000:
+                    allowed_kinds = ("comment", "change") if is_editor_mode() else ("comment",)
+                    if kind not in allowed_kinds or not text or len(text) > 8000:
                         raise ValueError("Ogiltig anteckning")
                     count = db.execute("SELECT COUNT(*) FROM notes WHERE recipe_id=? AND status!='deleted'", (recipe_id,)).fetchone()[0]
                     if count >= 1000:
@@ -811,9 +986,10 @@ class Handler(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     connect().close()
+    migrate_legacy_recipes()
     install_sound()
     TIMER_ENGINE = TimerEngine(DB, timer_definition)
-    TIMER_ENGINE.start(AlarmBridge(ha_request))
+    TIMER_ENGINE.start(ALARM_BRIDGE)
     threading.Thread(target=sync_loop, daemon=True).start()
     ThreadingHTTPServer(("0.0.0.0", 8099), Handler).serve_forever()
 

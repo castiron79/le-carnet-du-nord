@@ -1,0 +1,28 @@
+configuration:
+  github_owner:
+    name: GitHub-ägare
+    description: GitHub-användare eller organisation som äger receptarkivet.
+  github_repository:
+    name: Receptarkiv (repository)
+    description: Namnet på GitHub-arkivet som innehåller receptmapparna.
+  github_branch:
+    name: Gren (branch)
+    description: GitHub-grenen som recepten synkroniseras från (vanligtvis main).
+  github_token:
+    name: GitHub-token (skrivskyddad)
+    description: Fine-grained personal access token med endast Contents Read-only för receptarkivet.
+  sync_minutes:
+    name: Synkintervall (minuter)
+    description: Hur ofta tillägget kontrollerar nya eller uppdaterade recept (5–1440 minuter).
+  editor_mode:
+    name: Redaktörsläge
+    description: Visa verktyg för receptägare, exempelvis knappen "Kopiera för uppdatering". Lämna avstängt för vanlig användning.
+  spotify_entity:
+    name: SpotifyPlus-entitet (valfritt)
+    description: Valfritt entity_id för din SpotifyPlus-spelare (t.ex. media_player.spotifyplus_anvandare). Lämna tomt för att dölja Spotify-knappen.
+  spotify_target_entity:
+    name: Spotify målhögtalare (valfritt)
+    description: Valfritt entity_id för målhögtalaren i Home Assistant (t.ex. media_player.vardagsrum).
+  spotify_device_name:
+    name: Spotify Connect-namn (valfritt)
+    description: Exakt enhetsnamn i Spotify Connect för målhögtalaren (t.ex. Vardagsrum).

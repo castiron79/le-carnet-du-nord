@@ -1,5 +1,13 @@
 # Ändringslogg
 
+## 1.18.0 – 2026-12-23
+
+- **Redo att delas med andra Home Assistant Green-användare** ([`config.yaml`](home-assistant-addon/config.yaml), [`server.py`](home-assistant-addon/rootfs/app/server.py), [`page.tsx`](app/page.tsx), [`DOCS.md`](home-assistant-addon/DOCS.md), [`sv.yaml`](home-assistant-addon/translations/sv.yaml), [`en.yaml`](home-assistant-addon/translations/en.yaml)):
+  - **Skrivskyddad receptlagring i `/data/recipes`:** tar bort `addon_config:rw` ur tilläggets manifest så lokala användare inte kan ändra eller ladda upp receptmappar via Samba/Studio Code Server; synken rensar eventuella främmande mappar och återhämtar automatiskt vid uppgradering från tidigare versioner.
+  - **Valbara Home Assistant-högtalare direkt på sajten (`🔊 Ljud`):** tar bort hårdkodade högtalare och `home-assistant-addon/ha/timer-alarm.json` ([`timer_alarm.py`](home-assistant-addon/rootfs/app/timer_alarm.py), [`AudioSettingsModal.tsx`](app/AudioSettingsModal.tsx)). Användaren väljer själv en eller flera `media_player`-enheter (som spelas och stoppas parallellt) och larmvolym i sajten (sparas lokalt i SQLite `audio_settings`), med inbyggd **Provspela larm**-knapp och tyst visuellt läge om inga högtalare valts. Inga manuella HA-skript eller hjälpare krävs längre.
+  - **Valfri Spotify-knapp utan hårdkodade namn:** tar bort hårdkodat Spotify-konto och målhögtalare ur [`server.py`](home-assistant-addon/rootfs/app/server.py) och döljer [`SpotifyButton.tsx`](app/SpotifyButton.tsx) som standard tills `spotify_entity`, `spotify_target_entity` och `spotify_device_name` fyllts i per installation.
+  - **Redaktörsläge (`editor_mode`):** döljer knappen *Kopiera för uppdatering* och spärrar `change`-anteckningar som standard (`editor_mode: false`), medan lokala kommentarer, betyg, favoriter, *Lagad idag*, utskrift och PDF fungerar fritt per Green-installation.
+
 ## 1.17.4 – 2026-12-22
 
 - **Rättad vertikal placering av stegnumreringen i recept och *L’Atelier*** ([`recipe-enhancements.css`](app/recipe-enhancements.css), [`rendered-html.test.mjs`](tests/rendered-html.test.mjs)):

@@ -1,5 +1,5 @@
 name: "Le Carnet du Nord"
-version: "1.17.4"
+version: "1.18.0"
 slug: "le_carnet_du_nord"
 description: "Privat receptarkiv med kommentarer, betyg och portionsanpassning"
 arch:
@@ -17,7 +17,6 @@ ports_description: {}
 backup: cold
 watchdog: "http://[HOST]:[PORT:8099]/health"
 map:
-  - addon_config:rw
   - media:rw
 options:
   github_owner: "castiron79"
@@ -25,9 +24,17 @@ options:
   github_branch: "main"
   github_token: ""
   sync_minutes: 15
+  editor_mode: false
+  spotify_entity: ""
+  spotify_target_entity: ""
+  spotify_device_name: ""
 schema:
   github_owner: str
   github_repository: str
   github_branch: str
   github_token: password
   sync_minutes: int(5,1440)
+  editor_mode: bool?
+  spotify_entity: str?
+  spotify_target_entity: str?
+  spotify_device_name: str?

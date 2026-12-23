@@ -43,12 +43,22 @@ frontend-cache. Versionsmärkta resurser cachelagras separat och säkert.
 4. Skillen ändrar status först efter ditt godkännande, validerar receptet och skickar endast dess egen mapp till det privata recept-repot.
 5. Green hämtar ändringen inom 15 minuter, eller direkt när du trycker **Uppdatera recept** från mobilen.
 
+## Dela sajten med andra Home Assistant Green-användare (1.18.0)
+
+Andra personer med egen Home Assistant Green kan installera samma publika tillägg (`https://github.com/castiron79/le-carnet-du-nord`) och få skrivskyddad tillgång till alla recept, flikar, utskrift/PDF samt lokala kommentarer, betyg och favoriter:
+
+1. Skapa en separat fine-grained personal access token per mottagare med **enbart** `Contents: Read-only` för `castiron79/le-carnet-recipes`.
+2. Mottagaren klistrar in sin läs-token under tilläggets **Konfiguration** (lämnar `editor_mode: false` och Spotify-fälten tomma).
+3. Recepten lagras i tilläggets skyddade `/data/recipes` (utan `addon_config:rw`) och speglar strikt GitHub.
+4. Varje installation har sin egen isolerade `/data/le-carnet.db`, så kommentarer och betyg delas aldrig mellan installationer och skickas aldrig till GitHub.
+5. Mottagaren väljer själv sina egna Home Assistant-högtalare för timerlarm via **🔊 Ljud** direkt på sajten.
+
 ## Säkerhet och återställning
 
 - Sajten exponeras inte på internet; endast Green gör utgående HTTPS-anrop till GitHub.
 - Token är skrivskyddad för receptarkivet och kan inte ändra eller radera GitHub-innehåll.
 - Kommentarer och betyg skickas aldrig till GitHub.
-- För att uppdatera ett befintligt recept använder du **Kopiera för uppdatering** på receptsidan. Skillen hämtar den aktuella katalogen, bevarar ID och slug, visar en diff och inväntar frasen **Godkänn och publicera denna diff**. Om `main` har ändrats sedan basen hämtades stoppas publiceringen.
+- För att uppdatera ett befintligt recept (när `editor_mode: true` är aktiverat i tilläggets konfiguration) använder du **Kopiera för uppdatering** på receptsidan. Skillen hämtar den aktuella katalogen, bevarar ID och slug, visar en diff och inväntar frasen **Godkänn och publicera denna diff**. Om `main` har ändrats sedan basen hämtades stoppas publiceringen.
 - Recept installeras först efter kontroll av struktur, status, bild, storlek och säkra filsökvägar.
 - Vid fel behålls den tidigare fungerande receptversionen.
 - Återställ ett recept genom att återställa en tidigare commit i GitHub och synkronisera igen.

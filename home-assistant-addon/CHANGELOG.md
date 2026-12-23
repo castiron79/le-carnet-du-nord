@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.18.0 – 2026-12-23
+
+- **Valbara Home Assistant-högtalare direkt på sajten (`🔊 Ljud`)**: välj fritt en eller flera `media_player`-enheter (t.ex. kök och vardagsrum, som spelas och stoppas samtidigt) samt larmvolym för timerlarmet direkt i sidhuvudet, med **Provspela larm** – inga hårdkodade högtalare eller manuella HA-skript krävs längre. Utan valda högtalare fungerar timers tyst och visuellt på skärmen.
+- **Klar att delas till andra Home Assistant Green**: alla personliga/hårdkodade namn har rensats bort. Recepten lagras internt i `/data/recipes` (utan `addon_config:rw`) som ren skrivskyddad spegel av GitHub, medan varje Green behåller sina egna helt privata kommentarer, betyg, favoriter och ljudval.
+- **Valfri Spotify-knapp och Redaktörsläge**: Spotify-knappen i sidfoten och knappen *Kopiera för uppdatering* är dolda som standard och kan valfritt aktiveras under tilläggets flik **Konfiguration** (nu med svenska fältnamn och hjälptexter).
+
 ## 1.17.4 – 2026-12-22
 
 - **Rättad placering av stegnumreringen i recept och *L’Atelier***: numreringscirklarna sitter nu högst upp i linje med varje stegs rubrik på både dator, surfplatta och mobil (istället för att hamna vertikalt mitt i steget intill timers eller brödtext).
