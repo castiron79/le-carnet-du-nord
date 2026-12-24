@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.18.4 – 2026-12-24
+
+- **Rensa-kryss (`×`) i valrutorna på startsidan** ([`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`handbook.test.mjs`](tests/handbook.test.mjs)):
+  - *Protein*- och *Kolhydrat*-rullgardinsmenyerna i sökrutan på förstasidan visar nu samma lilla `×` direkt i rutan så snart ett val är aktivt, så att filtret enkelt kan rensas med ett klick utan att behöva rulla tillbaka till *"Alla"* eller klicka utanför.
+
 ## 1.18.3 – 2026-12-24
 
 - **Dynamiskt korsfiltrerade filterlistor** ([`recipe-filters.mjs`](app/recipe-filters.mjs), [`page.tsx`](app/page.tsx), [`recipe-filters.test.mjs`](tests/recipe-filters.test.mjs)):

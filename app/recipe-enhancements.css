@@ -1163,8 +1163,8 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .searchClearBtn,.selectClearBtn{position:absolute;top:50%;right:6px;transform:translateY(-50%);width:24px;height:24px;border:0!important;border-radius:50%;background:transparent!important;color:var(--muted);font:400 17px/1 Arial,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0!important;letter-spacing:0!important;text-transform:none!important;transition:background-color .15s,color .15s}
 .selectClearBtn{right:24px;z-index:1}
 .searchClearBtn:hover,.searchClearBtn:focus-visible,.selectClearBtn:hover,.selectClearBtn:focus-visible{background:rgba(18,61,43,.12)!important;color:var(--forest)}
-.searchPanel .searchClearBtn{color:rgba(255,255,255,.78)}
-.searchPanel .searchClearBtn:hover,.searchPanel .searchClearBtn:focus-visible{background:rgba(255,255,255,.16)!important;color:#fff}
+.searchPanel .searchClearBtn,.searchPanel .selectClearBtn{color:rgba(255,255,255,.78)}
+.searchPanel .searchClearBtn:hover,.searchPanel .searchClearBtn:focus-visible,.searchPanel .selectClearBtn:hover,.searchPanel .selectClearBtn:focus-visible{background:rgba(255,255,255,.16)!important;color:#fff}
 [data-theme="dark"] .searchClearBtn,[data-theme="dark"] .selectClearBtn{color:#b6bcb3}
 [data-theme="dark"] .searchClearBtn:hover,[data-theme="dark"] .searchClearBtn:focus-visible,[data-theme="dark"] .selectClearBtn:hover,[data-theme="dark"] .selectClearBtn:focus-visible{background:rgba(255,255,255,.12)!important;color:var(--ink)}
 [data-theme="dark"] .atGanttTrack{background:#242c27}

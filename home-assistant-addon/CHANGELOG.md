@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.18.4 – 2026-12-24
+
+- **Rensa-kryss (`×`) även på förstasidan**: valrutorna för *Protein* och *Kolhydrat* på startsidan har nu samma lilla `×` direkt i rutan när ett filter är valt, precis som i *Alla recept*.
+
 ## 1.18.3 – 2026-12-24
 
 - **Dynamiska filterlistor**: när du väljer ett filter (t.ex. *Brunch* eller *Fika* under *Måltidstyp*, en tagg eller ett protein) visar övriga filterrutor nu bara de alternativ som faktiskt finns kvar att filtrera på, både i *Alla recept* och på startsidan.
