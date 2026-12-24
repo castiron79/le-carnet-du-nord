@@ -1,5 +1,15 @@
 # Ändringslogg
 
+## 1.18.2 – 2026-12-24
+
+- **Rensa-knapp (`×`) i alla filterrutor i *Alla recept*** ([`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`handbook.test.mjs`](tests/handbook.test.mjs)):
+  - Varje rullgardinsmeny i *Alla recept* (*Protein*, *Kolhydrat*, *Taggar*, *Måltidstyp* och *Tid*) visar nu ett litet `×` till vänster om nedåtpilen så snart ett filtervärde är valt, så att man direkt kan nollställa filtret utan att behöva skrolla tillbaka till *"Alla"*.
+- **Måltidstypen `brunch`, taggregler och Hero-bildskvalitet (skillpaket `v19`)** ([`RECIPE-SPEC.md`](docs/RECIPE-SPEC.md), [`ILLUSTRATIONS.md`](docs/ILLUSTRATIONS.md), [`SKILL.md`](skills/create-le-carnet-recipe/SKILL.md), [`validate-recipe.mjs`](skills/create-le-carnet-recipe/scripts/validate-recipe.mjs), [`recipe-validator.test.mjs`](tests/recipe-validator.test.mjs)):
+  - Lägger till `brunch` som giltig `meal_type` (dyker upp direkt under *Måltidstyp* i appen).
+  - Inför tydliga, öppna taggregler (gemener, neutrumform för adjektiv, inga dubbletter mot *Måltidstyp*/*Protein*/*Kolhydrat*, inga rättnamn, personnamn eller negationer) samt automatiska taggvarningar i validatorn.
+  - Inför krav på högupplöst liggande Hero-bild (rekommenderat 1536×1024 / 1600×1000 px, minst 1200×800 px, WebP kvalitet ~82–88) och automatisk kontroll av WebP-dimensioner i `validate-recipe.mjs` (varning under 1200×800 px, stopp under 900×600 px).
+  - Bygger om både ägar- och gästskillen synkroniserat till `v19`.
+
 ## 1.18.1 – 2026-12-24
 
 - **Säker gästrecept-inkorg & automatisk sluss (`castiron79/le-carnet-inbox`)** ([`import-inbox-recipes.mjs`](scripts/import-inbox-recipes.mjs), [`import-inbox-recipes.yml`](.github/workflows/import-inbox-recipes.yml), [`inbox-and-guest-skill.test.mjs`](tests/inbox-and-guest-skill.test.mjs)):

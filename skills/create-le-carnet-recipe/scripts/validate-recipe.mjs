@@ -47,7 +47,7 @@ const allowedProteins = ['nötkött','fläskkött','lamm','kyckling','fågel','v
 if (scalar('protein_group') && !allowedProteins.includes(scalar('protein_group').toLowerCase())) fail(`Ogiltig protein_group. Använd en av: ${allowedProteins.join(', ')}`);
 const allowedCarbs = ['pasta','ris','potatis','bröd','nudlar','gryn','baljväxter','lågkolhydrat','övrigt'];
 if (scalar('carb_group') && !allowedCarbs.includes(scalar('carb_group').toLowerCase())) fail(`Ogiltig carb_group. Använd en grov grupp: ${allowedCarbs.join(', ')}`);
-const allowedMealTypes = ['frukost','förrätt','lunch','middag','tillbehör','dessert','fika'];
+const allowedMealTypes = ['frukost','brunch','förrätt','lunch','middag','tillbehör','dessert','fika'];
 if (scalar('meal_type') && !allowedMealTypes.includes(scalar('meal_type').toLowerCase())) fail(`Ogiltig meal_type. Använd en av: ${allowedMealTypes.join(', ')}`);
 
 for (const key of ['servings','prep_minutes','cook_minutes','total_minutes']) {
@@ -114,12 +114,40 @@ instructionLines.forEach((line, index) => {
   if (/(?:^|\s)\d+\.\s+[A-ZÅÄÖ]/.test(step[2])) fail(`Steg ${step[1]} innehåller en extra numreringsrest`);
 });
 
+function readWebpDimensions(filePath) {
+  const buf = fs.readFileSync(filePath);
+  if (buf.length < 30 || buf.toString('ascii', 0, 4) !== 'RIFF' || buf.toString('ascii', 8, 12) !== 'WEBP') return null;
+  const chunk = buf.toString('ascii', 12, 16);
+  if (chunk === 'VP8X') {
+    const width = 1 + (buf[24] | (buf[25] << 8) | (buf[26] << 16));
+    const height = 1 + (buf[27] | (buf[28] << 8) | (buf[29] << 16));
+    return { width, height };
+  }
+  if (chunk === 'VP8 ' && buf[23] === 0x9d && buf[24] === 0x01 && buf[25] === 0x2a) {
+    return { width: buf.readUInt16LE(26) & 0x3fff, height: buf.readUInt16LE(28) & 0x3fff };
+  }
+  if (chunk === 'VP8L' && buf[20] === 0x2f) {
+    const bits = buf.readUInt32LE(21);
+    return { width: (bits & 0x3fff) + 1, height: ((bits >> 14) & 0x3fff) + 1 };
+  }
+  return null;
+}
+
 const image = scalar('hero_image');
 if (image) {
   if (!/\.(webp|avif)$/i.test(image)) fail('hero_image måste vara WebP eller AVIF');
   const imagePath = path.resolve(dir, image);
   if (!imagePath.startsWith(dir + path.sep) || !fs.existsSync(imagePath)) fail('hero_image saknas eller pekar utanför receptmappen');
-  else if (fs.statSync(imagePath).size > 500 * 1024) warnings.push('Hero-bilden är större än 500 KB');
+  else {
+    if (fs.statSync(imagePath).size > 500 * 1024) warnings.push('Hero-bilden är större än 500 KB');
+    if (/\.webp$/i.test(image)) {
+      const dims = readWebpDimensions(imagePath);
+      if (dims && (dims.width > 2 || dims.height > 2)) {
+        if (dims.width < 900 || dims.height < 600) fail(`Hero-bilden har för låg upplösning (${dims.width}×${dims.height} px); minst 1200×800 px rekommenderas och under 900×600 px stoppas`);
+        else if (dims.width < 1200 || dims.height < 800) warnings.push(`Hero-bilden har låg upplösning (${dims.width}×${dims.height} px); rekommenderat minst 1200×800 px`);
+      }
+    }
+  }
 }
 
 for (const d of ['published_at','updated_at']) if (scalar(d) && !/^\d{4}-\d{2}-\d{2}$/.test(scalar(d))) fail(`${d} måste vara YYYY-MM-DD`);
@@ -188,6 +216,41 @@ const styleChecks = [
 ];
 for (const [re, msg] of styleChecks) {
   if (re.test(editorialText)) warnings.push(msg);
+}
+
+// Skill v19: Tagghygien (gemener, inga filtergruppsdubbletter, konsekvent neutrumform).
+function parseFrontmatterList(key) {
+  const inline = yaml.match(new RegExp(`^${key}:\\s*\\[(.*?)\\]\\s*$`, 'm'));
+  if (inline) return inline[1].trim() ? inline[1].split(',').map(v => v.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean) : [];
+  const block = yaml.match(new RegExp(`^${key}:\\s*\\n((?:\\s*-\\s*.+\\n?)*)`, 'm'));
+  if (block) return block[1].split(/\r?\n/).map(l => l.match(/^\s*-\s*(.+)$/)?.[1]?.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean);
+  return [];
+}
+const tagFilterDuplicates = new Set([
+  ...allowedMealTypes,
+  ...allowedProteins.filter(p => p !== 'vegetariskt' && p !== 'övrigt'),
+  ...allowedCarbs.filter(c => c !== 'övrigt'),
+]);
+const tagReplacements = {
+  vegetarisk: 'vegetariskt',
+  vegansk: 'veganskt',
+  glutenfri: 'glutenfritt',
+  vardagsmiddag: 'vardagsmat',
+  klassiker: 'klassiskt',
+  ugnsbakat: 'ugnsrätt',
+  'snabb middag': 'snabbt',
+  'asiatiskt inspirerat': 'asiatiskt',
+  medelhavsinspirerat: 'medelhav',
+};
+const seenTags = new Set();
+for (const tag of parseFrontmatterList('tags')) {
+  const lower = tag.toLowerCase();
+  if (tag !== lower) warnings.push(`Taggen "${tag}" bör skrivas med enbart gemener ("${lower}")`);
+  if (seenTags.has(lower)) warnings.push(`Duplicerad tagg: "${tag}"`);
+  seenTags.add(lower);
+  if (tagFilterDuplicates.has(lower)) warnings.push(`Taggen "${tag}" dubblerar redan befintlig filtergrupp (Måltidstyp/Protein/Kolhydrat)`);
+  if (tagReplacements[lower]) warnings.push(`Använd taggen "${tagReplacements[lower]}" istället för "${tag}"`);
+  if (lower === 'utan ugn') warnings.push('Undvik negerande taggar som "utan ugn"');
 }
 
 for (const warning of warnings) console.warn(`VARNING: ${warning}`);

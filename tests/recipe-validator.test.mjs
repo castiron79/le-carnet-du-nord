@@ -155,3 +155,67 @@ test('validator v17 warns on hardcoded ingredient counts, extra Allergener secti
   assert.match(result.stderr, /Extra sektion "## Allergener"/);
   assert.match(result.stderr, /utan skal/);
 });
+
+test('validator v19 accepts brunch meal_type and warns on tag issues', () => {
+  const recipe = makeBaseRecipe({ mealType: 'brunch' })
+    .replace('tags: [test]', 'tags: [brunch, vegetarisk, utan ugn, Julia Child]');
+  const result = runValidator(recipe, {
+    version: 1,
+    quantities: [
+      { id: 'smor', amount: 30, unit: 'g', name: 'smör' },
+      { id: 'timjan', amount: 2, unit: { one: 'kvist', other: 'kvistar' }, name: 'färsk timjan' },
+    ],
+  });
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stderr, /dubblerar redan befintlig filtergrupp/);
+  assert.match(result.stderr, /Använd taggen "vegetariskt" istället för "vegetarisk"/);
+  assert.match(result.stderr, /Undvik negerande taggar som "utan ugn"/);
+  assert.match(result.stderr, /bör skrivas med enbart gemener/);
+});
+
+test('validator v19 rejects low-res Hero WebP under 900x600 and warns under 1200x800', () => {
+  function makeVp8xWebp(width, height) {
+    const buf = Buffer.alloc(30);
+    buf.write('RIFF', 0, 'ascii');
+    buf.writeUInt32LE(22, 4);
+    buf.write('WEBPVP8X', 8, 'ascii');
+    buf.writeUInt32LE(10, 16);
+    const w = width - 1;
+    const h = height - 1;
+    buf[24] = w & 0xff; buf[25] = (w >> 8) & 0xff; buf[26] = (w >> 16) & 0xff;
+    buf[27] = h & 0xff; buf[28] = (h >> 8) & 0xff; buf[29] = (h >> 16) & 0xff;
+    return buf;
+  }
+  function runWithHero(width, height) {
+    const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'carnet-hero-'));
+    const dir = path.join(tempRoot, 'test-recept');
+    fs.mkdirSync(dir);
+    try {
+      fs.writeFileSync(path.join(dir, 'recipe.md'), makeBaseRecipe());
+      fs.writeFileSync(path.join(dir, 'hero.webp'), makeVp8xWebp(width, height));
+      fs.writeFileSync(path.join(dir, 'timers.json'), JSON.stringify({ version: 1, timers: [] }));
+      fs.writeFileSync(path.join(dir, 'quantities.json'), JSON.stringify({
+        version: 1,
+        quantities: [
+          { id: 'smor', amount: 30, unit: 'g', name: 'smör' },
+          { id: 'timjan', amount: 2, unit: { one: 'kvist', other: 'kvistar' }, name: 'färsk timjan' },
+        ],
+      }));
+      return spawnSync(process.execPath, [validatorScript, dir], { encoding: 'utf8', timeout: 5000 });
+    } finally {
+      fs.rmSync(tempRoot, { recursive: true, force: true });
+    }
+  }
+  const tooSmall = runWithHero(640, 427);
+  assert.notEqual(tooSmall.status, 0);
+  assert.match(tooSmall.stderr, /för låg upplösning \(640×427 px\)/);
+
+  const borderline = runWithHero(1024, 683);
+  assert.equal(borderline.status, 0, borderline.stderr);
+  assert.match(borderline.stderr, /låg upplösning \(1024×683 px\)/);
+
+  const good = runWithHero(1536, 1024);
+  assert.equal(good.status, 0, good.stderr);
+  assert.doesNotMatch(good.stderr, /upplösning/);
+});
+

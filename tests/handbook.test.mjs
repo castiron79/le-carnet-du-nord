@@ -305,6 +305,7 @@ test("appen och HA-paketet har navigering, drawer, omedelbar skrollåterställni
   assert.match(page, /scrollRestoration/);
   assert.match(page, /favoriteRecipes=useMemo\(\(\)=>filtered\.filter/);
   assert.equal((page.match(/className="searchClearBtn"/g) || []).length, 2, "Startsidan och Alla recept ska ha rensa-knapp i sökrutan");
+  assert.equal((page.match(/className="selectClearBtn"/g) || []).length, 5, "Alla fem filterrutor i Alla recept ska ha rensa-knapp");
   assert.equal((handbook.match(/className="searchClearBtn"/g) || []).length, 2, "Handbokssökningen och Substitutguiden ska ha rensa-knapp");
   assert.equal((atelier.match(/className="searchClearBtn"/g) || []).length, 4, "Alla fyra L’Atelier-sökrutor ska ha rensa-knapp");
   assert.match(handbook, /À la maison/);

@@ -56,7 +56,9 @@ nutrition:
 Tillåtna `status`: `draft`, `review`, `published`, `archived`. `protein_group`, `carb_group` och `meal_type` ska följa de fasta filtergrupperna:
 - `protein_group`: `nötkött`, `fläskkött`, `lamm`, `kyckling`, `fågel`, `vilt`, `fisk`, `skaldjur`, `ägg`, `ost och mejeri`, `baljväxter`, `tofu`, `vegetariskt`, `övrigt`
 - `carb_group`: `pasta`, `ris`, `potatis`, `bröd`, `nudlar`, `gryn`, `baljväxter`, `lågkolhydrat`, `övrigt`
-- `meal_type`: `frukost`, `förrätt`, `lunch`, `middag`, `tillbehör`, `dessert`, `fika`
+- `meal_type`: `frukost`, `brunch`, `förrätt`, `lunch`, `middag`, `tillbehör`, `dessert`, `fika`
+
+**Taggar (`tags`):** Skriv taggar i gemener och neutrum-form för adjektiv (t.ex. `vegetariskt`, `veganskt`, `glutenfritt`, `klassiskt`, `franskt`, `nordiskt`, `snabbt`). Modellen är öppen så att nya recept kan lägga till nya taggar för kök/matkultur, rättyp (`soppa`, `gryta`, `paj`, `sallad`, `ugnsrätt`, `bakning`, `bowl`, `dipp`, `snacks`), tillfälle/metod (`vardagsmat`, `helg`, `långkok`, `rester`), kost/näring, säsong (`höst`, `vinter`, `vår`, `sommar`) och karaktärsgivande råvaror. Upprepa **inte** värden från `meal_type`, `protein_group` (undantaget `vegetariskt`) eller `carb_group`, och använd inte exakta rättnamn, personnamn eller negationer (som `chokladbollar`, `Julia Child` eller `utan ugn`).
 
 Tider är heltal i minuter och `total_minutes >= prep_minutes + cook_minutes`. Passiv vila kan göra totalen större. Datum är ISO 8601. Alla näringsvärden är numeriska per portion.
 

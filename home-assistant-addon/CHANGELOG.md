@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.18.2 – 2026-12-24
+
+- **Rensa-knapp (`×`) i filterväljarna under *Alla recept***: när ett val är aktivt i *Protein*, *Kolhydrat*, *Taggar*, *Måltidstyp* eller *Tid* visas nu ett litet `×` direkt i valrutan så att du kan rensa filtret med ett klick utan att behöva skrolla tillbaka till *"Alla"*.
+- **Stöd för måltidstypen `Brunch` samt skärpt receptskill (`v19`)**: `brunch` är nu en egen måltidstyp, och både ägar- och gästskillen har uppdaterats med enhetliga taggregler och krav på högupplöst Hero-bild (minst 1200×800 px).
+
 ## 1.18.1 – 2026-12-24
 
 - **Gästrecept via säker privat inkorg (`castiron79/le-carnet-inbox`)**: inbjudna användare kan nu skapa och skicka in helt nya recept med gästskillen (`create-le-carnet-recipe-guest-latest.zip`) som automatiskt valideras, slussas in i receptarkivet och synkas till alla Home Assistant Green-enheter — utan att någonsin kunna ändra eller radera befintliga recept.

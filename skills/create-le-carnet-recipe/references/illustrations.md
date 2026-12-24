@@ -29,7 +29,8 @@ Beslutad 2026-10-17. Gäller nya och ändrade recept. För detaljer i receptets 
 - `kind`: action, result, detail. `file`: `step-NN-kind-XX.webp` eller `.avif`.
 - `alt`: meningsfull bildbeskrivning. `caption`: separat text under bilden; får vara tom sträng.
 - Filer måste ligga i samma receptmapp. Inga URL:er, absoluta sökvägar, traversal eller duplicerade filnamn.
-- Rekommenderat format 1200×750 px, WebP under 300 KB om möjligt. Över 500 KB varning; över 2 MB publiceringsstopp. Hero är separat.
+- Rekommenderat format för stegillustrationer: 1200×750 px, WebP under 300 KB om möjligt. Över 500 KB varning; över 2 MB publiceringsstopp.
+- **Hero-bild (`hero.webp`):** liggande format (3:2 eller 16:10) i hög upplösning – rekommenderat 1536×1024 eller 1600×1000 px, **minst 1200×800 px** (under 1200×800 px ger varning; under 900×600 px ger publiceringsstopp). Spara som WebP med kvalitet ~82–88 (under 500 KB). Skala aldrig ner under 1200 px bredd och skala inte upp en lågupplöst bild.
 - Legacy-recept utan manifest ska fortsätta fungera.
 
 ## Interaktion
