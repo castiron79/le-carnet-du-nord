@@ -39,7 +39,7 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 - Skriv **svenska decimaltal** (t.ex. `3,5`, `0,5`, `0,25`, `0,75`) istället för bråktecken (`3 ½`, `½`, `¼`, `¾`) i både recepttext och mått.
 - Följ enhetligt **Variant A-språkbruk**: använd `citronsaft` (inte `citronjuice`), `limesaft` (inte `limejuice`), `cayennepeppar` (inte `kajennpeppar`), `nymalen` (inte `nymald`), `worcestershiresås` (inte `worcestersås`), `yuzu kosho` (inte `yuzu-kosho`) och `vinägrett` i svensk löptext.
 - **Taggar (`tags`):** skriv alltid i gemener och neutrum-form för adjektiv (`vegetariskt`, `veganskt`, `glutenfritt`, `klassiskt`, `snabbt`, `franskt`, `nordiskt`). Använd gärna taggar för kök/matkultur, rättyp, tillfälle/metod, kost/näring, säsong och karaktärsgivande råvaror (öppen lista för nya recept). Upprepa aldrig `meal_type`, `protein_group` (undantaget `vegetariskt`) eller `carb_group` i `tags`, och använd inte exakta rättnamn, personnamn eller negationer (t.ex. `chokladbollar`, `Julia Child`, `utan ugn`).
-- **Hero-bild i hög upplösning:** `hero.webp` ska vara liggande (3:2 eller 16:10), **minst 1200×800 px** (rekommenderat 1536×1024 eller 1600×1000 px), WebP kvalitet ~82–88, max 500 KB.
+- **Hero-bild i hög upplösning och enhetligt utsnitt:** `hero.webp` ska vara liggande (3:2 eller 16:10), **minst 1200×800 px** (rekommenderat 1536×1024 eller 1600×1000 px), WebP kvalitet ~82–88, max 500 KB. Följ Hero-mallen i `references/illustrations.md`: låg vinkel (~30–40°), tajt utsnitt där tallrik/skål/gryta fyller ~85–95 % av bildbredden och mjukt oskarpa bordsdetaljer i överkant/hörn (undvik utzoomade helbilder).
 - **Böjliga enheter i `quantities.json`** (`kvist`/`kvistar`, `skiva`/`skivor`, `burk`/`burkar`, `klyfta`/`klyftor`, `stjälk`/`stjälkar`, `näve`/`nävar`, `nypa`/`nypor`, `kruka`/`krukor`, m.fl.) måste alltid skrivas som `{"one": "...", "other": "..."}` – aldrig som enkel sträng – så att portionsskalningen aldrig ger *"1 kvistar"* eller *"1 skivor"*.
 - **Inga hårdkodade antal på ingrediensrader:** skriv inte fria cirkatal (som *"cirka 6 medelstora lökar"*) bredvid en `{{q:...}}`-referens – gör även antalet skalbart med ett eget ID i `quantities.json` (eller utelämna antalet). Skriv aldrig *"utan skal"* på ägg.
 - Ange allergener efter aktiv kontroll i frontmatter-fältet `allergens`. **Skapa inte** någon extra `## Allergener`-sektion längst ner i `recipe.md` (appen läser enbart frontmatter och visar inte den sektionen).
@@ -52,12 +52,12 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 - Efter lyckad validering är hela paketet låst. Publicera exakt de validerade filbytesen och ändra eller räkna aldrig om innehåll, mängder, bilder eller näringsvärden i publiceringssteget.
 - Varje steg under `Gör så här` ska ligga på exakt en egen rad och ha exakt en yttre numrering. Lämna aldrig kvar en extra `2.`, `5.` eller annan listmarkör i stegets rubrik eller brödtext.
 
-*(Skillpaket v19 – 2026-12-24)*
+*(Skillpaket v20 – 2026-12-24)*
 
 
 ## Normerande illustrationsstandard
 
-Läs `references/illustrations.md` och `references/recipe-schema.md`. När projektets `docs/ILLUSTRATIONS.md` finns är den normerande för projektet. Svartvit tunn tuschteckning i fransk kokboks-/modern instruktionsstil; **endast råvaror och mat** har diskreta dova färger. **Ingen text i bilden**; vid behov separat caption. `action`, `result`, `detail`; 0..N illustrationer per steg. Bildpaketet får inte publiceras innan det har visats i sin helhet och användaren separat har godkänt slutversionen. Ändringar efter granskning kräver en ny granskning. Inga nya bilder får skapas efter publiceringsgodkännande.
+Läs `references/illustrations.md` och `references/recipe-schema.md`. När projektets `docs/ILLUSTRATIONS.md` finns är den normerande för projektet. Svartvit tunn tuschteckning i fransk kokboks-/modern instruktionsstil, alltid inramad av en tunn svart tuschram med diskreta franska hörnornament; **endast råvaror och mat** har diskreta dova färger. **Ingen text i bilden**; vid behov separat caption. `action`, `result`, `detail`; 0..N illustrationer per steg. Bildpaketet får inte publiceras innan det har visats i sin helhet och användaren separat har godkänt slutversionen. Ändringar efter granskning kräver en ny granskning. Inga nya bilder får skapas efter publiceringsgodkännande.
 
 ## Visuella steg-timers
 

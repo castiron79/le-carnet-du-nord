@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.18.5 – 2026-12-24
+
+- **Fast Hero-komposition och enhetlig kokboksram på stegillustrationer i receptskillen (`v20`)** ([`ILLUSTRATIONS.md`](docs/ILLUSTRATIONS.md), [`SKILL.md`](skills/create-le-carnet-recipe/SKILL.md), [`references/illustrations.md`](skills/create-le-carnet-recipe/references/illustrations.md)):
+  - Lägger till en fast kompositions- och genereringsprompt för `hero.webp` (låg 30–40° kameravinkel, tajt utsnitt där tallrik/skål/gryta fyller ~85–95 % av bildbredden, mjukt kort skärpedjup med ombonade bordsdetaljer i överkant och hörn) så att Hero-bilder får en enhetlig närbildskänsla i kortvyn oavsett bildmodell.
+  - Låser att stegillustrationer alltid inramas av en tunn svart tuschram med diskreta franska kokboksornament i hörnen i både riktlinjerna och den fasta genereringsprompten.
+  - Bygger om både ägar- och gästskillen synkroniserat till `v20` (`create-le-carnet-recipe-v20.zip`, `create-le-carnet-recipe-guest-v20.zip` och `create-le-carnet-recipe-guest-latest.zip`).
+
 ## 1.18.4 – 2026-12-24
 
 - **Rensa-kryss (`×`) i valrutorna på startsidan** ([`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`handbook.test.mjs`](tests/handbook.test.mjs)):

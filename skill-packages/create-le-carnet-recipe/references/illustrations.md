@@ -5,6 +5,7 @@ Beslutad 2026-10-17. Gäller nya och ändrade recept. För detaljer i receptets 
 ## Kreativt uttryck
 - En blandning av klassisk fransk kokboksgravyr och moderna enkla instruktionsbilder.
 - Tunna svarta tuschlinjer, lätt skraffering och rent utsnitt på ljus neutral bakgrund.
+- Inramas alltid av en tunn, klassisk svart tuschram med diskreta franska kokboksornament i hörnen.
 - Endast ingredienserna och maten får återhållsamma, naturliga, dämpade kulörer. Redskap, händer, kastruller, ytor och miljö är svartvita.
 - Ingen inbakad text, etikett, siffra eller handskriven notering. All text ligger i separat caption i HTML.
 - Korrekt anatomi och teknik. Inget fotorealistiskt eller serietidningsaktigt bildspråk. Minimera rekvisita.
@@ -52,5 +53,14 @@ Beslutad 2026-10-17. Gäller nya och ändrade recept. För detaljer i receptets 
 
 Automatisk kontroll kan verifiera struktur och bildfiler; att illustrationerna saknar text och visar rätt teknik verifieras manuellt.
 
-## Fast genereringsprompt
-”Le Carnet du Nord culinary instruction illustration. Vintage French cookbook engraving blended with modern clean instructional line art. Fine black ink strokes, light hatching, elegant minimal warm-neutral background. Only ingredients and cooked food use realistic muted low-saturation colours; hands, implements, cookware and surroundings stay monochrome. Show exactly [step action or correct result], anatomically and culinarily accurate. No words, numerals, labels, lettering or text anywhere in the image. Avoid photorealism, cartoon exaggeration, high saturation and clutter.”
+## Hero-bild (`hero.webp`) – komposition och uttryck
+- **Kameravinkel:** Låg till halvlåg vinkel (cirka 30–40°), aldrig en hög utzoomad översiktsbild.
+- **Utsnitt och zoom:** Tallriken, skålen eller grytan fyller cirka **85–95 % av bildbredden** och ligger lågt och stadigt i rutan så att själva maträtten dominerar kortvyn. Undvik breda tomma bordsytor, fönster eller utzoomade helbilder där maten blir liten.
+- **Miljö och rekvisita:** Kort skärpedjup med diskreta, mjukt oskarpa bordsdetaljer i överkant och hörn (t.ex. vikt linneservett under tallriken, glas, liten salt- eller örtskål, bestick i nederhörnet) – ombonad nordisk-fransk bistrokänsla utan rörighet.
+- **Ljus och färg:** Naturligt sidoljus, tydlig textur på maten, varma och realistiska färger utan övermättnad, vattenstämplar eller text.
+
+## Fast genereringsprompt – Hero (`hero.webp`)
+”Editorial Nordic-French restaurant food photography, landscape 3:2 framing. Low 30–35 degree camera angle, tight close-up composition where the plate, bowl or pot spans about 85–95% of the image width and sits low in the frame so the food is large and hero-sized in recipe cards. Show [exact finished dish, key visible ingredients, garnish and sauce]. Warm shallow depth-of-field background in the upper 20% and corners with subtle out-of-focus table styling (weathered wood or stone surface, folded natural linen napkin tucked under the plate, a glass or small ceramic dish, vintage cutlery peeking into a bottom corner). Natural soft directional side lighting, rich authentic food textures, understated Nordic-French bistro aesthetic. Avoid zoomed-out wide tabletop views, empty margins, harsh overhead flash, oversaturation, clutter, text or watermarks.”
+
+## Fast genereringsprompt – stegillustrationer
+”Le Carnet du Nord culinary instruction illustration. Vintage French cookbook engraving blended with modern clean instructional line art. Fine black ink strokes, light hatching, elegant minimal warm-neutral background. Framed by a delicate thin black ink rectangular border with subtle vintage French cookbook corner flourishes. Only ingredients and cooked food use realistic muted low-saturation colours; hands, implements, cookware and surroundings stay monochrome. Show exactly [step action or correct result], anatomically and culinarily accurate. No words, numerals, labels, lettering or text anywhere in the image. Avoid photorealism, cartoon exaggeration, high saturation and clutter.”

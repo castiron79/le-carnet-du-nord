@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.18.5 – 2026-12-24
+
+- **Enhetlig Hero-komposition och klassisk kokboksram i receptskillen (`v20`)**: både ägar- och gästskillen har uppdaterats med en fast kompositionsmall för huvudbilder (låg kameravinkel, tajt utsnitt där tallriken fyller kortet och mjukt oskarpa bordsdetaljer) samt krav på en tunn svart fransk kokboksram med diskreta hörnornament på stegillustrationer.
+
 ## 1.18.4 – 2026-12-24
 
 - **Rensa-kryss (`×`) även på förstasidan**: valrutorna för *Protein* och *Kolhydrat* på startsidan har nu samma lilla `×` direkt i rutan när ett filter är valt, precis som i *Alla recept*.
