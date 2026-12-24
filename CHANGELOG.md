@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.18.3 – 2026-12-24
+
+- **Dynamiskt korsfiltrerade filterlistor** ([`recipe-filters.mjs`](app/recipe-filters.mjs), [`page.tsx`](app/page.tsx), [`recipe-filters.test.mjs`](tests/recipe-filters.test.mjs)):
+  - Samtliga filtermenyer i *Alla recept* (*Protein*, *Kolhydrat*, *Taggar*, *Måltidstyp* och *Tid*) samt *Protein*/*Kolhydrat* på startsidan anpassar nu sina valbara alternativ dynamiskt utifrån övriga aktiva filter, söktext och *Favoriter* så att inga återvändsgränder med 0 träffar visas.
+  - Den egna rutan förblir alltid direkt bytbar utan att behöva rensas först, och ett aktivt val som hamnar utanför en ny sökning ligger kvar synligt tills man klickar på `×`.
+
 ## 1.18.2 – 2026-12-24
 
 - **Rensa-knapp (`×`) i alla filterrutor i *Alla recept*** ([`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`handbook.test.mjs`](tests/handbook.test.mjs)):

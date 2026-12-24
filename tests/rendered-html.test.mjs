@@ -18,8 +18,8 @@ test("startsidan har svepbara karuseller med 6/4/2-regeln och kombinerbar råvar
   assert.match(page, /recipes\.slice\(0,12\)/);
   assert.match(page, /label="De senaste recepten"/);
   assert.match(page, /label="Mina favoriter"/);
-  assert.match(page, /protein==="Alla"\|\|r\.protein===protein/);
-  assert.match(page, /carb==="Alla"\|\|r\.carb===carb/);
+  assert.match(page, /computeHomeFacets\(recipes,\{query,protein,carb\}/);
+  assert.match(page, /computeArchiveFacets\(recipes,/);
   assert.match(css, /grid-auto-columns: calc\(\(100% - 70px\) \/ 6\)/);
   assert.match(css, /max-width: 1100px[\s\S]*grid-auto-columns: calc\(\(100% - 42px\) \/ 4\)/);
   assert.match(css, /max-width: 720px[\s\S]*grid-auto-columns: calc\(\(100% - 14px\) \/ 2\)/);

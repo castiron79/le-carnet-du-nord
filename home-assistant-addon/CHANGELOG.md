@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.18.3 – 2026-12-24
+
+- **Dynamiska filterlistor**: när du väljer ett filter (t.ex. *Brunch* eller *Fika* under *Måltidstyp*, en tagg eller ett protein) visar övriga filterrutor nu bara de alternativ som faktiskt finns kvar att filtrera på, både i *Alla recept* och på startsidan.
+
 ## 1.18.2 – 2026-12-24
 
 - **Rensa-knapp (`×`) i filterväljarna under *Alla recept***: när ett val är aktivt i *Protein*, *Kolhydrat*, *Taggar*, *Måltidstyp* eller *Tid* visas nu ett litet `×` direkt i valrutan så att du kan rensa filtret med ett klick utan att behöva skrolla tillbaka till *"Alla"*.
