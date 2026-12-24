@@ -1,5 +1,14 @@
 # Ändringslogg
 
+## 1.18.1 – 2026-12-24
+
+- **Säker gästrecept-inkorg & automatisk sluss (`castiron79/le-carnet-inbox`)** ([`import-inbox-recipes.mjs`](scripts/import-inbox-recipes.mjs), [`import-inbox-recipes.yml`](.github/workflows/import-inbox-recipes.yml), [`inbox-and-guest-skill.test.mjs`](tests/inbox-and-guest-skill.test.mjs)):
+  - Inbjudna användare får enbart åtkomst till det privata inkorgsarkivet `castiron79/le-carnet-inbox` (aldrig till `castiron79/le-carnet-recipes`), så befintliga recept i huvudarkivet kan aldrig ändras, skrivas över eller raderas.
+  - Automatisk GitHub Action kontrollerar inkorgen var 10:e minut, kör hela receptvalidatorn, blockerar både befintliga och historiskt raderade recept-ID:n, kopierar godkända helt nya recept till `castiron79/le-carnet-recipes` (varifrån de synkas ut till alla Home Assistant Green) och loggar kvitto i `PROCESSED.md`.
+- **Synkroniserad ägar- och gästskill (`v18`) från enda källan** ([`package-recipe-skill.py`](scripts/package-recipe-skill.py), [`validate-addon-release.mjs`](scripts/validate-addon-release.mjs), [`SKILL.md`](skills/create-le-carnet-recipe/SKILL.md), [`AGENTS.md`](AGENTS.md)):
+  - `npm run package:skill` bygger både `create-le-carnet-recipe-v18.zip` (ägare) och `create-le-carnet-recipe-guest-v18.zip` / `create-le-carnet-recipe-guest-latest.zip` (gäst, låst till nya recept i `le-carnet-inbox`) från `skills/create-le-carnet-recipe/`.
+  - `npm run validate:release` kör `package-recipe-skill.py --check` och stoppar om ägar- och gästskill någonsin hamnar ur synk.
+
 ## 1.18.0 – 2026-12-23
 
 - **Redo att delas med andra Home Assistant Green-användare** ([`config.yaml`](home-assistant-addon/config.yaml), [`server.py`](home-assistant-addon/rootfs/app/server.py), [`page.tsx`](app/page.tsx), [`DOCS.md`](home-assistant-addon/DOCS.md), [`sv.yaml`](home-assistant-addon/translations/sv.yaml), [`en.yaml`](home-assistant-addon/translations/en.yaml)):

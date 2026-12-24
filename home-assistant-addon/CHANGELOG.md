@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.18.1 – 2026-12-24
+
+- **Gästrecept via säker privat inkorg (`castiron79/le-carnet-inbox`)**: inbjudna användare kan nu skapa och skicka in helt nya recept med gästskillen (`create-le-carnet-recipe-guest-latest.zip`) som automatiskt valideras, slussas in i receptarkivet och synkas till alla Home Assistant Green-enheter — utan att någonsin kunna ändra eller radera befintliga recept.
+- **Automatisk synkronisering av ägar- och gästskill (v18)**: båda receptskillsen byggs nu från samma källa och verifieras automatiskt i releasekontrollen så att alla alltid följer samma recept- och bildstandard.
+
 ## 1.18.0 – 2026-12-23
 
 - **Valbara Home Assistant-högtalare direkt på sajten (`🔊 Ljud`)**: välj fritt en eller flera `media_player`-enheter (t.ex. kök och vardagsrum, som spelas och stoppas samtidigt) samt larmvolym för timerlarmet direkt i sidhuvudet, med **Provspela larm** – inga hårdkodade högtalare eller manuella HA-skript krävs längre. Utan valda högtalare fungerar timers tyst och visuellt på skärmen.

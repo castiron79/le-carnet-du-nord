@@ -12,6 +12,7 @@
     "test": "node --test tests/*.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "validate:release": "node scripts/validate-addon-release.mjs",
+    "package:skill": "python3 scripts/package-recipe-skill.py",
     "db:generate": "drizzle-kit generate",
     "build:addon": "vite build --config static/vite.config.ts"
   },

@@ -22,3 +22,13 @@ inte blandas in i kodrepot.
 ## Krav på bildgranskning
 
 Om ett nytt eller uppdaterat recept har bilder ska agenten generera och visa **samtliga** Hero- och stegillustrationer med captions innan publicering kan godkännas. Användaren får behålla, ta bort, lägga till och göra om dem. Efter slutgodkännande får inga bilder ändras före commit. Alla refererade bilder valideras; se `docs/ILLUSTRATIONS.md`. Ändringar i kod och instruktioner måste även uppdatera relevanta tester och changelog enligt ovan.
+
+
+## Synkronisering av ägar- och gästskill
+
+`skills/create-le-carnet-recipe/` är enda källan för både ägarskillen (`create-le-carnet-recipe`) och gästskillen (`create-le-carnet-recipe-guest`). Vid varje ändring i receptskillen, dess referenser eller dess validatorer ska agenten i samma arbetsflöde:
+
+1. göra ändringen i `skills/create-le-carnet-recipe/` och höja versionsnumret `*(Skillpaket vN – YYYY-MM-DD)*` i `SKILL.md`;
+2. köra `npm run package:skill` (`python3 scripts/package-recipe-skill.py`) så att både ägar- och gästskillen (uppackade kataloger + `-vN.zip` + `create-le-carnet-recipe-guest-latest.zip`) genereras synkroniserat;
+3. uppdatera den installerade Antigravity-skillen `create-le-carnet-recipe` från `skills/create-le-carnet-recipe/`;
+4. verifiera med `npm run validate:release`, som stoppar om ägar- och gästskill inte är i exakt synk.

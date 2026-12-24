@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skapa Le Carnet-gästrecept"
+  short_description: "Skapa ett nytt granskat recept för Le Carnet du Nord"
+  default_prompt: "Använd $create-le-carnet-recipe-guest för att skapa ett komplett granskningsutkast av ett nytt recept och skicka det till castiron79/le-carnet-inbox först efter mitt uttryckliga godkännande."
+policy:
+  allow_implicit_invocation: true

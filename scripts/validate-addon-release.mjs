@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 
 const config = readFileSync("home-assistant-addon/config.yaml", "utf8");
@@ -44,8 +45,6 @@ if (icon.subarray(0, 8).toString("hex") !== pngSignature || width !== 128 || hei
   process.exit(1);
 }
 
-console.log(`Releasekontroll godkänd för Le Carnet du Nord ${version}.`);
-
 const coverage = readFileSync("skills/create-le-carnet-recipe/scripts/timer-coverage.mjs", "utf8");
 if (coverage !== readFileSync("skill-packages/create-le-carnet-recipe/scripts/timer-coverage.mjs", "utf8")) throw new Error("Timertäckningskontrollen är inte synkroniserad");
 
@@ -54,3 +53,7 @@ if (recipeFiles !== readFileSync("skill-packages/create-le-carnet-recipe/scripts
 
 const recipeValidator = readFileSync("skills/create-le-carnet-recipe/scripts/validate-recipe.mjs", "utf8");
 if (recipeValidator !== readFileSync("skill-packages/create-le-carnet-recipe/scripts/validate-recipe.mjs", "utf8")) throw new Error("Receptvalidatorn är inte synkroniserad");
+
+execFileSync("python3", ["scripts/package-recipe-skill.py", "--check"], { stdio: "inherit" });
+
+console.log(`Releasekontroll godkänd för Le Carnet du Nord ${version}.`);

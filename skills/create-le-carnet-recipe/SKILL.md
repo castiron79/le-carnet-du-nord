@@ -46,11 +46,11 @@ Vid hämtning eller validering av ett befintligt paket via GitHub, läs hämtnin
 - Bevara `id` efter första publicering och uppdatera `updated_at` vid innehållsändring.
 - När ett befintligt recept uppdateras måste originalet först hämtas från receptarkivet. Skapa aldrig ett nytt recept eller nytt ID som reserv om originalet inte kan hittas.
 - Generera aldrig egna ikonbilder för faktafält. Använd alltid sajtens gemensamma, lokala ikonsystem så att uttryck, tillgänglighet och filstorlek förblir konsekventa.
-- Ändra styrande dokument och validator tillsammans när schemaformatet ändras.
+- Ändra styrande dokument och validator tillsammans när schemaformatet ändras. Vid varje ändring av denna skill (instruktioner, referenser eller validatorer) ska källan i `skills/create-le-carnet-recipe/` uppdateras och `npm run package:skill` (`python3 scripts/package-recipe-skill.py`) köras så att **både** ägarskillen (`create-le-carnet-recipe-v<N>.zip`) och gästskillen (`create-le-carnet-recipe-guest-v<N>.zip` samt `create-le-carnet-recipe-guest-latest.zip`) byggs om till exakt samma version, följt av uppdatering av den lokalt installerade skillen.
 - Efter lyckad validering är hela paketet låst. Publicera exakt de validerade filbytesen och ändra eller räkna aldrig om innehåll, mängder, bilder eller näringsvärden i publiceringssteget.
 - Varje steg under `Gör så här` ska ligga på exakt en egen rad och ha exakt en yttre numrering. Lämna aldrig kvar en extra `2.`, `5.` eller annan listmarkör i stegets rubrik eller brödtext.
 
-*(Skillpaket v17 – 2026-12-15)*
+*(Skillpaket v18 – 2026-12-24)*
 
 
 ## Normerande illustrationsstandard

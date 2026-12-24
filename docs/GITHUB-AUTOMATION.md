@@ -53,6 +53,18 @@ Andra personer med egen Home Assistant Green kan installera samma publika tillä
 4. Varje installation har sin egen isolerade `/data/le-carnet.db`, så kommentarer och betyg delas aldrig mellan installationer och skickas aldrig till GitHub.
 5. Mottagaren väljer själv sina egna Home Assistant-högtalare för timerlarm via **🔊 Ljud** direkt på sajten.
 
+## Låta inbjudna skicka in nya gästrecept utan att kunna ändra befintliga (1.18.1)
+
+För att andra ska kunna skicka in helt nya recept som automatiskt synkas till alla Home Assistant Green — samtidigt som dina befintliga recept i `castiron79/le-carnet-recipes` är 100 % skyddade — används en separat privat inkorg:
+
+1. **Privat inkorg (`castiron79/le-carnet-inbox`):** Bjud in personen som Collaborator på `le-carnet-inbox` (aldrig på `le-carnet-recipes`).
+2. **Gästskill (`create-le-carnet-recipe-guest-latest.zip`):** Personen installerar gästskillen i sin AI-klient (med sitt eget GitHub-konto). Den har exakt samma regler, makron, timers och bildstandard som ägarskillen men skickar endast nya recept till `castiron79/le-carnet-inbox`.
+3. **Automatisk sluss (`.github/workflows/import-inbox-recipes.yml`):** Körs var 10:e minut i `le-carnet-du-nord` med secret `RECIPE_INBOX_SYNC_TOKEN` (Fine-grained token med `Contents: Read and write` för `le-carnet-inbox` och `le-carnet-recipes`). Slussen:
+   - avvisar alla recept-ID:n som redan finns — eller någonsin har funnits i Git-historiken — i `le-carnet-recipes`;
+   - validerar paketet med fullständiga `validate-recipe.mjs` och `recipe-files.mjs`;
+   - kopierar och committar godkända nya recept till `le-carnet-recipes`, städar inkorgen och skriver kvitto i `PROCESSED.md`.
+4. **Synkroniserad skilluppdatering:** `skills/create-le-carnet-recipe/` är enda källan för båda skillsen. Kör `npm run package:skill` vid varje skilländring så uppdateras ägarskillen, gästskillen och `create-le-carnet-recipe-guest-latest.zip` samtidigt. `npm run validate:release` kontrollerar automatiskt att båda är i exakt synk.
+
 ## Säkerhet och återställning
 
 - Sajten exponeras inte på internet; endast Green gör utgående HTTPS-anrop till GitHub.
