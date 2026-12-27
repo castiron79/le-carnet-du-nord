@@ -732,7 +732,7 @@ class Handler(SimpleHTTPRequestHandler):
             self.send_header("Cache-Control", "no-store, max-age=0")
             self.send_header("Pragma", "no-cache")
             self.send_header("Expires", "0")
-        elif path.startswith("/handbook-illustrations/"):
+        elif path.startswith("/handbook-illustrations/") or path.startswith("/soup-images/"):
             self.send_header("Cache-Control", "no-cache")
         elif path.startswith("/assets/"):
             self.send_header("Cache-Control", "public, max-age=31536000, immutable")

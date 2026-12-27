@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.0 – 2026-12-27
+
+- **Ny flik: *Les Soupes* – 33 standardsoppor med varianter, näringsvärden & bistrofoton**: en helt ny sektion bredvid *Les Sauces* med 33 klassiska vardags- och bistrosoppor i fyra kategorier (*Krämiga grönsakssoppor*, *Svensk husman & matiga klassiker*, *Fisk & skaldjur* med både klara och krämiga soppor på torsk och lax, samt *Världens klassiker & buljongbaserade*). Varje soppa har portionsskalare, klickbara steg, snabbtimer, 3 konkreta varianter, beräknat näringsvärde, allergener, serveringstips, förvaring och favoriter. De första 12 sopporna har redan Hero-foton i bistrostil och övriga får sina bilder i nästa bildomgång.
+
 ## 1.18.5 – 2026-12-24
 
 - **Enhetlig Hero-komposition och klassisk kokboksram i receptskillen (`v20`)**: både ägar- och gästskillen har uppdaterats med en fast kompositionsmall för huvudbilder (låg kameravinkel, tajt utsnitt där tallriken fyller kortet och mjukt oskarpa bordsdetaljer) samt krav på en tunn svart fransk kokboksram med diskreta hörnornament på stegillustrationer.

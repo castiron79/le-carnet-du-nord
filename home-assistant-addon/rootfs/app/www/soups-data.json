@@ -1,0 +1,3088 @@
+{
+  "meta": {
+    "kicker": "SOPPKÖKET · KLASSIKER & VARIANTER",
+    "titlePrefix": "Les ",
+    "titleAccent": "Soupes",
+    "subtitle": "Vardagens och bistrons 33 bästa standardsoppor – från krämiga grönsakssoppor och svensk husman till klara och krämiga fisksoppor med konkreta varianter, tider och näringsvärden.",
+    "placeholder": "Sök soppa, råvara, variant eller stil (t.ex. torsk, lax, klar, curry)…",
+    "listTitle": "Standardsoppor från grunden"
+  },
+  "soups": [
+    {
+      "id": "klassisk-tomatsoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · SOUPE AUX TOMATES",
+      "title": "Klassisk tomatsoppa",
+      "frenchTitle": "Velouté de tomates au basilic",
+      "subtitle": "Sötma från långsamt fräst lök, fylliga krossade tomater och frisk basilika",
+      "intro": "En riktigt bra vardagstomatsoppa bygger på balansen mellan mogen sötma, syra och en rund fettbas. Genom att fräsa tomatpurén ordentligt innan vätskan går i försvinner den råa metallsmaken och soppan får djupt rostad karaktär på bara en halvtimme.",
+      "image": "soup-images/klassisk-tomatsoppa.webp",
+      "imageAlt": "Skål med varm sammetslen röd tomatsoppa toppad med crème fraîche-virvel, färska basilikablad och knapriga krutonger",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "12 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "1 stor gul lök, finhackad",
+          "2 vitlöksklyftor, tunt skivade",
+          "2 msk olivolja",
+          "15 g osaltat smör",
+          "2 msk tomatpuré",
+          "800 g krossade tomater av hög kvalitet (gärna San Marzano)",
+          "5 dl grönsaks- eller kycklingbuljong",
+          "1 dl vispgrädde",
+          "1 tsk strösocker eller honung",
+          "1 msk rödvins- eller balsamvinäger",
+          "1 kruka färsk basilika (spara toppblad till garnering)",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Värm olivolja och 15 g smör i en tjockbottnad kastrull på medellåg värme. Svetta gul lök med en nypa salt i 5–6 minuter tills den är helt mjuk och glansig utan att ta färg.",
+          "Tillsätt vitlök och tomatpuré. Fräs under omrörning i 2 minuter tills purén mörknar lätt och doftar sött och rostat.",
+          "Häll i krossade tomater, buljong och socker. Koka upp och låt sjuda under lock på låg värme i 15 minuter så att syran rundas av.",
+          "Lyft kastrullen av värmen, tillsätt större delen av basilikabladen och vispgrädden och mixa helt slätt med stavmixer.",
+          "Smaka av med vinäger, salt och nymalen svartpeppar. Värm försiktigt upp igen utan att koka och toppa med färsk basilika och en ringel god olivolja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Rostad tomat & vitlök",
+          "tag": "Djup smak",
+          "summary": "Karamelliserad ugnsrostad sötma för sensommartomater eller när du har 20 minuter extra.",
+          "how": "Byt krossade tomater mot 1 kg halverade mogna tomater och 1 hel oskalad vitlöksklyftad i skal. Rosta med 3 msk olivolja, timjan och flingsalt i 225 °C i 25 min, kläm ur vitlöken och mixa med buljongen."
+        },
+        {
+          "title": "Mascarpone & chili",
+          "tag": "Extra krämig",
+          "summary": "Italiensk bistrokänsla med sammetslen färskost och mild värme.",
+          "how": "Byt vispgrädden mot 100 g mascarpone som vispas ner efter mixning, och fräs 0,5 tsk chiliflakes tillsammans med vitlöken."
+        },
+        {
+          "title": "Kokosmjölk & ingefära",
+          "tag": "Mjölkfri",
+          "summary": "Len och aromatisk vardagsvariant helt utan mejeri.",
+          "how": "Ersätt smör och vispgrädde med olivolja och 2 dl krämig kokosmjölk. Fräs 1 msk finriven färsk ingefära med löken och avsluta med pressad limesaft och koriander."
+        }
+      ],
+      "macros": {
+        "kcal": 235,
+        "protein": 4,
+        "carbs": 16,
+        "fat": 16,
+        "fiber": 4
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera med varm grillad ostmacka (grilled cheese på surdegsbröd med lagrad prästost eller gruyère).",
+        "Toppa med en klick crème fraîche, spröda vitlökskrutonger och några droppar basilikolja.",
+        "L’accord: en lätt, fruktig Chianti eller krispig alkoholfri äppelmust."
+      ],
+      "storage": {
+        "fridge": "4 dagar i tätslutande burk",
+        "freeze": "Utmärkt upp till 3 månader (frys gärna före grädden)",
+        "reheat": "Sjud försiktigt på låg värme under omrörning"
+      },
+      "points": [
+        "Fräs alltid tomatpurén 1–2 minuter i fettet – det karamelliserar fruktsockret och tar bort den råa syran.",
+        "En liten nypa socker och några droppar vinäger på slutet väcker tomatsmaken utan att soppan blir söt eller sur.",
+        "Mixa länge med stavmixern (eller i kannmixer) för en ljus, nästan emulgerad restaurangkonsistens."
+      ],
+      "maison": "Burktomater av bra märke (Mutti eller San Marzano) slår nästan alltid bleka vintertomater. En sked smör och 1 dl grädde rundar av syran blixtsnabbt.",
+      "restaurant": "Färska kvisttomater bakas långsamt på 150 °C med schalottenlök, fänkålsfrön och olivolja i 45 minuter, mixas i höghastighetsmixer och passeras genom finmaskig chinoise innan soppan monteras med kallt smör.",
+      "watchout": "Mixa inte färsk basilika på hög värme för länge – då oxiderar bladen och soppan tappar sin pigga färg och smak.",
+      "rescue": "Känns soppan för syrlig? Rör i 15 g kallt smör eller 0,5 tsk honung och en skvätt grädde. För tjock? Späd med lite varm buljong eller vatten.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Tjockbottnad kastrull & stavmixer",
+        "pair": "Osttoast, surdegsbröd, krutonger"
+      }
+    },
+    {
+      "id": "potatis-och-purjolokssoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · POTAGE PARMENTIER",
+      "title": "Potatis- och purjolökssoppa",
+      "frenchTitle": "Potage Parmentier",
+      "subtitle": "Fransk klassiker på mjölig potatis, smörsvettad purjolök och len grädde",
+      "intro": "Potage Parmentier är sinnebilden av fransk vardagslyx: få och enkla råvaror som med rätt teknik förvandlas till en silkeslen, djupt tröstande soppa. Hemligheten ligger i att svetta purjolöken helt utan bryning och välja mjölig potatis.",
+      "image": "soup-images/potatis-och-purjolokssoppa.webp",
+      "imageAlt": "Skål med ljusgräddig potatis- och purjolökssoppa garnerad med finskuren gräslök, gräddvirvel och nymalen svartpeppar",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "500 g mjölig potatis, skalad och tärnad i 2 cm bitar",
+          "2 medelstora purjolökar (vita och ljusgröna delen), sköljda och tunt skivade",
+          "1 liten gul lök eller 2 schalottenlökar, finhackade",
+          "1 vitlöksklyfta, skivad",
+          "35 g osaltat smör",
+          "9 dl kyckling- eller grönsaksbuljong",
+          "1,5 dl vispgrädde",
+          "1 lagerblad & 2 kvistar färsk timjan",
+          "1 tsk fint havssalt & nymalen vitpeppar",
+          "2 msk finskuren gräslök till servering"
+        ],
+        "steps": [
+          "Smält 35 g smör i en tjockbottnad kastrull på medellåg värme. Lägg i purjolök, gul lök och en nypa salt och svetta under lock i 8–10 minuter tills löken är helt mjuk och söt utan att ta någon färg.",
+          "Rör ner vitlök, potatistärningar, lagerblad och timjan och låt fräsa 1 minut. Häll på buljongen så att potatisen täcks ordentligt.",
+          "Koka upp och sjud på medellåg värme i 15–18 minuter tills potatisen faller isär när du trycker den mot kastrullkanten.",
+          "Plocka ur lagerblad och timjankvistar. Mixa soppan slät med stavmixer – kör bara tills den är len så att stärkelsen inte blir klistrig.",
+          "Rör ner vispgrädden, värm upp försiktigt och smaka av noga med salt och nymalen vitpeppar. Toppa med rikligt med färsk gräslök."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Knaperstekt bacon & gräslök",
+          "tag": "Matig",
+          "summary": "Rökig sälta och krisp som förvandlar soppan till en rejäl middag.",
+          "how": "Stek 140 g tärnat bacon eller rimmat sidfläsk knaprigt i torr panna. Strö över soppan vid servering tillsammans med 1 tsk av det goda fettet och extra gräslök."
+        },
+        {
+          "title": "Vichyssoise (iskall)",
+          "tag": "Sommar",
+          "summary": "Den berömda kalla bistrosoppan som är oslagbar en varm dag.",
+          "how": "Passera soppan genom fin sil efter mixning, kyl ner helt i kylen i minst 4 timmar och rör i ytterligare 0,5 dl kall grädde. Smaka av igen – kall soppa kräver lite mer salt."
+        },
+        {
+          "title": "Västerbottensost & timjan",
+          "tag": "Nordisk",
+          "summary": "Kraftig, nötig ostsmak med tydlig umami.",
+          "how": "Vispa ner 100 g finriven lagrad västerbottensost på låg värme precis före servering (låt inte koka) och toppa med smörstekt svamp eller krutonger."
+        }
+      ],
+      "macros": {
+        "kcal": 305,
+        "protein": 5,
+        "carbs": 28,
+        "fat": 19,
+        "fiber": 4
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera med ljummet knaprigt surdegsbröd och vispat saltat smör.",
+        "Ett par droppar citron eller några varv nymalen vitpeppar lyfter potatissötman.",
+        "Perfekt som både vardagsmiddag och elegant förrätt i små koppar."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp (tjocknar något – späd med lite vatten eller mjölk)",
+        "freeze": "Fungerar i 2 månader, men potatis kan bli lätt grynig – mixa slät vid uppvärmning",
+        "reheat": "Värm långsamt på medellåg värme och vispa slät"
+      },
+      "points": [
+        "Skölj skivad purjolök i en stor bunke vatten och lyft upp den – jorden sjunker till botten.",
+        "Mixa inte potatissoppa för länge på maxhastighet; överarbetad potatisstärkelse blir seg och klistrig.",
+        "Svetta löken på låg värme med lock så behåller soppan sin vackra, bleka elfenbensfärg."
+      ],
+      "maison": "Mjölig potatis (t.ex. King Edward eller Mandelpotatis) reder soppan naturligt utan något mjöl.",
+      "restaurant": "Soppan passeras genom fin passe-vite (passervagga) istället för mixer för att aldrig krossa stärkelsecellerna, monteras sedan med iskallt smör och toppas med gräslöksolja.",
+      "watchout": "Undvik fast potatis eller för hård stavmixning på hög effekt – det ger en klisterliknande textur.",
+      "rescue": "Blev soppan för tjock eller lite seg? Späd med varm buljong och en skvätt grädde och värm försiktigt under lätt vispning.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Tjockbottnad kastrull & stavmixer",
+        "pair": "Surdegsbröd, bacon, oststänger"
+      }
+    },
+    {
+      "id": "blomkalssoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ DE CHOU-FLEUR",
+      "title": "Blomkålssoppa",
+      "frenchTitle": "Velouté Dubarry",
+      "subtitle": "Sammetslen, nötig blomkålssoppa med brynt smör-karaktär och mjuk gräddighet",
+      "intro": "I det klassiska franska köket heter blomkålssoppa Velouté Dubarry – en hyllning till hur löjligt lyxig en enda råvara kan bli. Blomkål mixas naturligt krämigare än nästan någon annan grönsak, helt utan potatis eller mjöl.",
+      "image": "soup-images/blomkalssoppa.webp",
+      "imageAlt": "Skål med kritvit sammetslen blomkålssoppa toppad med gyllenrostade blomkålsbuketter, brynt smör och hackade hasselnötter",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "12 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "1 stort blomkålshuvud (ca 800 g), skuret i buketter och skivad stock",
+          "1 gul lök, finhackad",
+          "2 vitlöksklyftor, skivade",
+          "35 g osaltat smör",
+          "8 dl grönsaks- eller kycklingbuljong",
+          "1,5 dl vispgrädde",
+          "1 dl standardmjölk",
+          "1 msk färskpressad citronsaft",
+          "1 krm nyriven muskotnöt",
+          "1 tsk fint havssalt & nymalen vitpeppar"
+        ],
+        "steps": [
+          "Spara en handfull små fina blomkålsbuketter till garnering om du vill steka dem gyllene i smör på slutet. Skär resten inklusive den skalade stocken i jämna bitar.",
+          "Smält 35 g smör i en stor kastrull på medellåg värme. Svetta lök och vitlök mjuka i 5 minuter utan att de tar färg.",
+          "Lägg i blomkålen, häll på buljong och mjölk, koka upp och sjud under lock i 15 minuter tills blomkålen är helt mjuk.",
+          "Mixa soppan helt slät och luftig med stavmixer (kör gärna 1–2 minuter – blomkål tål att mixas länge och blir bara lenare).",
+          "Rör ner vispgrädde, riven muskot och citronsaft. Smaka av med salt och vitpeppar. Stek eventuella sparade minibuketter i lite extra smör tills de får gyllene kanter och toppa skålarna."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Brynt smör & hasselnötter",
+          "tag": "Finkrog",
+          "summary": "Nötig drömkombination som lyfter blomkålens naturliga sötma till skyarna.",
+          "how": "Bryn 40 g smör tills det doftar kola och skummar nötbrunt, blanda ner 40 g grovhackade rostade hasselnötter och skeda direkt över varje skål."
+        },
+        {
+          "title": "Lagrad cheddar & knaperstekt sidfläsk",
+          "tag": "Matig",
+          "summary": "Mustig pubklassiker som mättar länge.",
+          "how": "Vispa ner 120 g riven lagrad cheddar på låg värme efter mixning och toppa med 120 g knaperstekt rimmat sidfläsk och gräslök."
+        },
+        {
+          "title": "Mild curry & syrligt äpple",
+          "tag": "Kryddig",
+          "summary": "Värmande och fruktig vardagsvariant med vacker gyllengul färg.",
+          "how": "Fräs 2 tsk mild curry och 1 tärnat syrligt äpple (t.ex. Granny Smith) tillsammans med löken innan buljongen hälls på."
+        }
+      ],
+      "macros": {
+        "kcal": 270,
+        "protein": 7,
+        "carbs": 13,
+        "fat": 21,
+        "fiber": 4
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Toppa alltid med något krispigt – stekta blomkålsbuketter, krutonger eller rostade nötter bryter av den helt släta texturen.",
+        "Servera med ljummet lantbröd eller spröda oststänger.",
+        "L’accord: en lätt ekfatslagrad Chardonnay eller ofiltrerad äppelcider."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp",
+        "freeze": "Utmärkt upp till 3 månader",
+        "reheat": "Värm långsamt och vispa upp så den återfår sin fluffighet"
+      },
+      "points": [
+        "Använd även den skalade blomkålsstocken – den innehåller massor av smak och bidrar till krämigheten.",
+        "Blomkål saknar potatisens långa stärkelsekedjor och kan mixas länge på hög hastighet tills soppan blir helt sammetslen.",
+        "Syra (citronsaft) på slutet är avgörande för att soppan inte ska smaka platt eller tungt av grädde."
+      ],
+      "maison": "Koka blomkålen i en blandning av buljong och mjölk så blir både smaken rundare och färgen rent snövit.",
+      "restaurant": "Halva blomkålen rostas hårt i ugn på 230 °C för djup nötig sötma, andra halvan sjuds i ljus hönsbuljong; soppan monteras med beurre noisette och garneras med råhyvlad blomkål.",
+      "watchout": "Överkokt blomkål (över 25 minuter) utvecklar en skarp svaveldoft – ta av kastrullen så fort buketterna lätt går att mosa med en gaffel.",
+      "rescue": "Smakar soppan lite tamt? Tillsätt 1 nypa salt, 0,5 msk citronsaft och gärna lite riven parmesan eller en sked brynt smör.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Stor kastrull & stavmixer",
+        "pair": "Brynt smör, krutonger, lantbröd"
+      }
+    },
+    {
+      "id": "broccolisoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ DE BROCOLI",
+      "title": "Broccolisoppa",
+      "frenchTitle": "Velouté de brocoli",
+      "subtitle": "Smaragdgrön, fräsch och sammetslen broccolisoppa klar på 20 minuter",
+      "intro": "En riktigt välgjord broccolisoppa ska vara intensivt smaragdgrön och smaka piggt av grönsaken – aldrig grågrön och överkokt. Tricket är kort koktid för buketterna, medan stammen får puttra med lite längre.",
+      "image": "soup-images/broccolisoppa.webp",
+      "imageAlt": "Skål med intensivt grön krämig broccolisoppa med crème fraîche-klick, rostade pumpakärnor och smulad ost",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "25 min",
+        "activeTime": "10 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "600 g färsk broccoli (både buketter och skalad, tärnad stam)",
+          "1 medelstor mjölig potatis (ca 150 g), skalad och fint tärnad",
+          "1 gul lök, finhackad",
+          "2 vitlöksklyftor, skivade",
+          "25 g osaltat smör",
+          "8 dl grönsaks- eller kycklingbuljong",
+          "1 dl vispgrädde eller crème fraîche",
+          "1 msk färskpressad citronsaft",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Skär loss broccolibuketterna och skala den grövre yttre hinnan av stammen. Tärna stammen fint i 1 cm bitar.",
+          "Smält 25 g smör i en kastrull på medellåg värme och svetta lök och vitlök mjuka i 4 minuter utan färg.",
+          "Tillsätt potatistärningar, broccolistam och buljong. Koka upp och sjud i 8 minuter tills potatis och stam börjar mjukna.",
+          "Lägg i broccolibuketterna och sjud utan lock i exakt 5–6 minuter tills buketterna precis är mjuka och klargröna.",
+          "Ta av från värmen, tillsätt grädde eller crème fraîche och mixa genast slätt med stavmixer. Smaka av med citronsaft, salt och svartpeppar."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Ädelost (Broccoli & Stilton)",
+          "tag": "Klassiker",
+          "summary": "Brittisk pubfavorit med krämig, salt sälta från grönmögelost.",
+          "how": "Smula ner 100 g Stilton eller Kvibille Ädel i den varma soppan (spara lite till topping) och rör tills den smält. Hoppa över extra salt tills du smakat av."
+        },
+        {
+          "title": "Lagrad cheddar & vitlökskrutonger",
+          "tag": "Familjefavorit",
+          "summary": "Rund, fyllig och barnvänlig broccoli-cheddarsoppa.",
+          "how": "Vispa ner 120 g riven lagrad cheddar på låg värme tillsammans med 1 krm dijonsenap och toppa med frasiga vitlökskrutonger."
+        },
+        {
+          "title": "Grön spenatboost & pumpakärnor",
+          "tag": "Fräsch",
+          "summary": "Extra lysande grön färg och lättare, piggare känsla.",
+          "how": "Vänd ner 70 g färsk babyspenat precis före mixning och byt grädden mot 1 dl havregrädde eller lätt crème fraîche. Toppa med rostade pumpakärnor och citronzest."
+        }
+      ],
+      "macros": {
+        "kcal": 215,
+        "protein": 7,
+        "carbs": 14,
+        "fat": 14,
+        "fiber": 5
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "En klick syrlig crème fraîche och rostade pumpakärnor eller valnötter ger perfekt kontrast.",
+        "Servera med grovt surdegsbröd eller varma ostscones.",
+        "Lite finrivet citronskal direkt över skålen lyfter broccolismaken rejält."
+      ],
+      "storage": {
+        "fridge": "3 dagar i kylskåp",
+        "freeze": "Går bra upp till 2 månader (färgen dämpas något)",
+        "reheat": "Värm snabbt till serveringstemperatur – koka inte om"
+      },
+      "points": [
+        "Koka broccolibuketterna kort och utan lock – syrorna förångas och klorofyllet förblir klargrönt.",
+        "Skalad broccolistam är söt, mör och full av smak – släng den aldrig.",
+        "Tillsätt citronsaften precis före servering så att syran inte gör den gröna färgen olivgrön i kastrullen."
+      ],
+      "maison": "En enda liten potatis ger exakt lagom fyllighet utan att ta över broccolismaken. Fryst broccoli fungerar också utmärkt – lägg i den frysta broccolin de sista 5 minuterna.",
+      "restaurant": "Broccolibuketterna blancheras i kraftigt saltat vatten, chockkyls i isvatten och mixas kallt ner i en het velouté på stammen precis à la minute för maximalt neon-smaragdgrön lyster.",
+      "watchout": "Låt aldrig broccolisoppan stå och småkoka efter att buketterna är klara – efter 10 minuter slår färgen om till olivgrönt och smaken blir kålig.",
+      "rescue": "Tappade soppan sin gröna färg? Mixa ner en näve färsk babyspenat eller persilja precis före servering så blir den klargrön igen.",
+      "meta": {
+        "temp": "Snabb sjudning",
+        "tool": "Kastrull & stavmixer",
+        "pair": "Ädelost, ostmacka, pumpakärnor"
+      }
+    },
+    {
+      "id": "morotssoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ DE CAROTTES",
+      "title": "Morotssoppa med ingefära",
+      "frenchTitle": "Velouté de carottes au gingembre",
+      "subtitle": "Solgul, söt och värmande morotssoppa med frisk riven ingefära och citron",
+      "intro": "Få soppor är lika tacksamma, billiga och upplyftande som en riktigt len morotssoppa. Morötternas naturliga sötma älskar den pigga hettan från färsk ingefära och en ljus skvätt citrus på slutet.",
+      "image": "soup-images/morotssoppa.webp",
+      "imageAlt": "Skål med lysande orange sammetslen morotssoppa toppad med crème fraîche-virvel, rostade frön och färsk koriander",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "12 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "700 g morötter, skalade och skivade i 1 cm slantar",
+          "1 stor gul lök, grovhackad",
+          "2 vitlöksklyftor, grovhackade",
+          "2 msk finriven färsk ingefära (ca 30 g)",
+          "25 g osaltat smör + 1 msk rapsolja",
+          "9 dl grönsaks- eller kycklingbuljong",
+          "1 dl vispgrädde eller crème fraîche",
+          "1 msk färskpressad citronsaft",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Värm 25 g smör och olja i en kastrull på medellåg värme. Fräs lök, vitlök och hälften av ingefäran i 4–5 minuter tills löken är mjuk.",
+          "Lägg i morotsslantarna och låt fräsa med i 3 minuter så deras naturliga sötma vaknar.",
+          "Häll på buljongen, koka upp och sjud under lock i 15–18 minuter tills morötterna är helt mjuka.",
+          "Mixa soppan helt slät och luftig med stavmixer.",
+          "Rör ner resten av den rivna ingefäran (ger frisk toppnot), grädde och citronsaft. Smaka av med salt och svartpeppar."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Apelsin & färsk koriander",
+          "tag": "Frisk",
+          "summary": "Klassisk, ljus bistrokombo med fruktig syra.",
+          "how": "Byt citronsaft mot färskpressad saft och finrivet skal från 1 ekologisk apelsin och toppa med rikligt med färsk koriander och en klick yoghurt."
+        },
+        {
+          "title": "Kokosmjölk & röd curry",
+          "tag": "Kryddig",
+          "summary": "Mjölkfri och värmande med thailändsk profil.",
+          "how": "Fräs 1,5 msk röd currypasta med löken, ersätt smör med olja och byt vispgrädden mot 2 dl krämig kokosmjölk. Avsluta med limesaft."
+        },
+        {
+          "title": "Röda linser (extra mättande)",
+          "tag": "Proteinrik",
+          "summary": "Gör morotssoppan till en ordentligt mättande vardagsmiddag.",
+          "how": "Koka med 1,5 dl sköljda röda linser och 1 tsk malen spiskummin tillsammans med morötterna samt 2 dl extra buljong."
+        }
+      ],
+      "macros": {
+        "kcal": 220,
+        "protein": 3,
+        "carbs": 21,
+        "fat": 13,
+        "fiber": 6
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Toppa med rostade solros- eller pumpakärnor och en klick naturell yoghurt eller crème fraîche.",
+        "Underbar med varmt naanbröd, focaccia eller frökex med färskost.",
+        "En gnutta dukkah eller rostade sesamfrön ger både krisp och kryddig doft."
+      ],
+      "storage": {
+        "fridge": "5 dagar i kylskåp – smaken mognar fint",
+        "freeze": "Utmärkt upp till 3 månader",
+        "reheat": "Värm på medelvärme och späd ev. med en skvätt vatten"
+      },
+      "points": [
+        "Dela upp ingefäran i två givor: den som fräses blir varm och djup, den som rivs i på slutet blir pigg och aromatisk.",
+        "Skär morötterna i tunna, jämna slantar så kokar de klara på 15 minuter.",
+        "Morotssoppa kräver tydlig syra på slutet – annars känns den lätt för söt."
+      ],
+      "maison": "Välj svenska knippmorötter på sensommaren eller fasta vintermorötter. Lite fett i soppan hjälper dessutom kroppen ta upp betakarotenet.",
+      "restaurant": "Morötterna glaseras först långsamt i smör och morotsjuice (Vichy-teknik) innan ljus fågelbuljong slås på, för intensivt koncentrerad morotssmak utan vattnighet.",
+      "watchout": "Glöm inte att smaka av med syra och salt på slutet – söta vintermorötter kan bli jolmiga utan en skarp skvätt citron eller apelsin.",
+      "rescue": "För söt? Rör i 1 msk pressad citron eller 1 tsk äppelcidervinäger och ett extra varv svartpeppar. För het av ingefära? Runda av med mer grädde eller en klick crème fraîche.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Kastrull & stavmixer",
+        "pair": "Focaccia, frökex, yoghurt"
+      }
+    },
+    {
+      "id": "pumpasoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ DE COURGE",
+      "title": "Pumpasoppa på butternut",
+      "frenchTitle": "Velouté de courge butternut",
+      "subtitle": "Gyllene, sammetslen höstsoppa med rostad sötma, timjan och len gräddighet",
+      "intro": "Butternutpumpa ger en otroligt len, nästan smörig soppa med toner av kastanj och karamell. Genom att rosta pumpan i ugnen först (eller bryna den varsamt i kastrullen) fördjupas smaken mångdubbelt.",
+      "image": "soup-images/pumpasoppa.webp",
+      "imageAlt": "Skål med gyllene orange butternutpumpasoppa toppad med brynt smör, krispiga salviablad och rostade pumpakärnor",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "45 min",
+        "activeTime": "15 min",
+        "method": "Ugn & kastrull",
+        "ingredients": [
+          "1 kg butternutpumpa (ca 1 medelstor), skalad, urkärnad och tärnad",
+          "1 stor gul lök, klyftad",
+          "3 vitlöksklyftor, oskalade (till rostning)",
+          "2 msk olivolja",
+          "20 g osaltat smör",
+          "8 dl grönsaks- eller kycklingbuljong",
+          "1 dl vispgrädde",
+          "2 kvistar färsk timjan eller 6 blad salvia",
+          "1 msk äppelcidervinäger eller färskpressad citronsaft",
+          "1 krm nyriven muskotnöt",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Värm ugnen till 220 °C. Blanda pumpatärningar, lökklyftor och oskalade vitlöksklyftor med olivolja, timjan och 0,5 tsk salt på en plåt. Rosta i 25 minuter tills pumpan är helt mjuk och fått lätt karamelliserade kanter.",
+          "Kläm ut den mjuka, rostade vitlöken ur skalen och lägg allt från plåten (utom hårda timjankvistar) i en stor kastrull.",
+          "Häll på varm buljong och koka upp. Låt sjuda 5 minuter så smakerna sätter sig.",
+          "Tillsätt 20 g smör och vispgrädde och mixa helt slätt och fluffigt med stavmixer.",
+          "Smaka av med muskot, äppelcidervinäger eller citronsaft, salt och nymalen svartpeppar. Späd med lite vatten om den är mycket tjock."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Brynt salviasmör & pumpakärnor",
+          "tag": "Höstfavorit",
+          "summary": "Den oslagbara restaurangtoppen med krispig salvia och saltade kärnor.",
+          "how": "Bryn 40 g smör med 10 färska salviablad tills bladen blir krispiga och smöret doftar hasselnöt. Skeda över soppan tillsammans med 3 msk rostade, lättsaltade pumpakärnor."
+        },
+        {
+          "title": "Kokosmjölk, lime & chili",
+          "tag": "Kryddig",
+          "summary": "Mjölkfri och frisk med tydlig värme.",
+          "how": "Hoppa över smör och grädde. Mixa soppan med 2 dl kokosmjölk, 1 msk riven färsk ingefära och 0,5 finhackad röd chili, och pressa över färsk lime vid servering."
+        },
+        {
+          "title": "Smulad chèvre & valnötter",
+          "tag": "Bistro",
+          "summary": "Syrlig fransk getost som bryter perfekt mot den söta pumpan.",
+          "how": "Smula 80 g färsk chèvre och 40 g grovhackade rostade valnötter direkt i skålarna och ringla över 1 tsk flytande honung."
+        }
+      ],
+      "macros": {
+        "kcal": 275,
+        "protein": 4,
+        "carbs": 26,
+        "fat": 17,
+        "fiber": 5
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Rostade pumpakärnor (gärna lätt saltade i torr stekpanna) är ett måste för textur.",
+        "Servera med grovt valnötsbröd eller rostad surdeg med färskost.",
+        "L’accord: en fyllig Pinot Gris från Alsace eller ett glas torrt ekfatsjäst vitt."
+      ],
+      "storage": {
+        "fridge": "4–5 dagar i kylskåp",
+        "freeze": "Utmärkt upp till 3 månader",
+        "reheat": "Värm försiktigt under omrörning, späd ev. med en skvätt buljong"
+      },
+      "points": [
+        "Ugnsrostning driver bort överflödigt vatten och koncentrerar pumpans sötma till djup karamell.",
+        "Hokkaido-pumpa (red kuri) fungerar lika bra och behöver inte ens skalas – skalet blir helt mjukt vid rostning.",
+        "Syra från äppelcidervinäger eller citron balanserar sötman så soppan aldrig blir tung."
+      ],
+      "maison": "Har du bråttom? Hoppa över ugnen och fräs små pumpatärningar direkt i kastrullen i smör och olja i 5 minuter, slå på buljong och sjud 15 minuter.",
+      "restaurant": "Pumpan bakas på saltbädd, soppan passeras genom fin sil och serveras med skummad brynt smör-emulsion, krispig salvia och några droppar steiermarkisk pumpakärnolja.",
+      "watchout": "Rosta inte vitlöken skalad i 220 °C – då bränns den och blir besk. Behåll skalet på så bakas den till söt puré.",
+      "rescue": "Känns soppan för tjock och puréartad? Späd med varm buljong 0,5 dl i taget tills den rinner lätt av skeden.",
+      "meta": {
+        "temp": "Ugn 220 °C · sjudning",
+        "tool": "Ugnsplåt, kastrull & stavmixer",
+        "pair": "Valnötsbröd, chèvre, salvia"
+      }
+    },
+    {
+      "id": "jordartskockssoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ DE TOPINAMBOURS",
+      "title": "Jordärtskockssoppa",
+      "frenchTitle": "Velouté de topinambours",
+      "subtitle": "Silkeslen, elegant och lätt nötig fest- och vardagssoppa",
+      "intro": "Jordärtskockssoppa är en av Nordens och Frankrikes finaste soppor – djupt nötig, sammetslen och lyxig nog för nyårsmenyn men ändå busenkel att laga en vanlig tisdag. Lite potatis och torrt vitt vin lyfter smaken perfekt.",
+      "image": "soup-images/jordartskockssoppa.webp",
+      "imageAlt": "Skål med elfenbensvit krämig jordärtskockssoppa toppad med gyllene krispiga jordärtskockschips, örtolja och färsk timjan",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "600 g jordärtskockor, skalade (lägg direkt i kallt vatten med lite citron)",
+          "150 g mjölig potatis, skalad och tärnad",
+          "2 schalottenlökar, finhackade",
+          "1 vitlöksklyfta, skivad",
+          "30 g osaltat smör",
+          "1 dl torrt vitt vin",
+          "7 dl kyckling- eller grönsaksbuljong",
+          "1,5 dl vispgrädde",
+          "1 msk färskpressad citronsaft",
+          "1 tsk fint havssalt & nymalen vitpeppar"
+        ],
+        "steps": [
+          "Skala jordärtskockorna och skär i jämna bitar (spara gärna 1 liten skocka att hyvla supertunt och fritera/rosta till chips). Lägg bitarna i kallt citronvatten tills de ska i kastrullen så mörknar de inte.",
+          "Smält 30 g smör i en kastrull på medellåg värme. Svetta schalottenlök och vitlök mjuka i 4 minuter utan färg.",
+          "Lägg i avrunna jordärtskockor och potatis och fräs försiktigt 2 minuter. Slå på det vita vinet och låt koka in till hälften.",
+          "Häll på buljongen och sjud under lock i 15–18 minuter tills allt är helt mjukt.",
+          "Mixa soppan helt slät med stavmixer, rör ner vispgrädde och smaka av med citronsaft, salt och vitpeppar. Värm varsamt upp före servering."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Tryffelolja & lagrad parmesan",
+          "tag": "Fest",
+          "summary": "Omedelbar finkrogskänsla på 10 sekunder.",
+          "how": "Droppa 0,5 tsk vit tryffelolja över varje skål vid servering och toppa med hyvlad 24-månaders parmesan och nymalen svartpeppar."
+        },
+        {
+          "title": "Halstrad pilgrimsmussla eller räkor",
+          "tag": "Förrätt",
+          "summary": "Perfekt bjudförrätt där söt skaldjur möter nötig skocka.",
+          "how": "Lägg 1–2 snabbt smörhalstrade pilgrimsmusslor eller en hög handskalade räkor med gräslök i mitten av varje varm skål."
+        },
+        {
+          "title": "Jordärtskockschips & knaperstekt bacon",
+          "tag": "Krispig",
+          "summary": "Dubbel skocksmak med rökig sälta.",
+          "how": "Hyvla 1 skocka tunt på mandolin, vänd i lite olja och rosta i 175 °C i 10–12 min tills chipsen är gyllene. Toppa soppan med chips, 100 g knaperstekt bacon och timjan."
+        }
+      ],
+      "macros": {
+        "kcal": 295,
+        "protein": 5,
+        "carbs": 26,
+        "fat": 18,
+        "fiber": 4
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera i förvärmda djupa tallrikar med spröda jordärtskockschips eller smörstekta krutonger.",
+        "Några droppar brynt smör eller gräslöksolja gör underverk både visuellt och smakmässigt.",
+        "L’accord: en torr, frisk Champagne, Crémant eller Chablis."
+      ],
+      "storage": {
+        "fridge": "3 dagar i kylskåp",
+        "freeze": "Fungerar i 2 månader – mixa snabbt slät efter upptining",
+        "reheat": "Värm försiktigt på låg värme, koka inte häftigt"
+      },
+      "points": [
+        "Skalade jordärtskockor mörknar snabbt i kontakt med luft – lägg dem direkt i kallt vatten med en skvätt citron.",
+        "Skåra inte för djupt vid skalning; skrubba gärna släta knölar ordentligt med borste om skalet är tunt.",
+        "Vitt vin och citron ger den ljusa syra som lyfter jordärtskockans runda, lätt jordiga sötma."
+      ],
+      "maison": "Välj stora, jämna knölar i butiken så går skalningen på ett kick – och skippa inte citronsaften på slutet.",
+      "restaurant": "Soppan silas genom fin chinoise, skummas lätt med stavmixer tillsammans med 20 g kallt smör precis vid passet och serveras med skockchips och färskriven vintertryffel.",
+      "watchout": "Jordärtskockor innehåller inulin som kan vara lite gasbildande – kombinera gärna med potatis och servera i lagom portioner.",
+      "rescue": "Blev soppan lätt gråaktig? En extra skvätt grädde, en rejäl mixning och grön örtolja på toppen gör den vacker och ljus igen.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Kastrull & stavmixer",
+        "pair": "Tryffelolja, pilgrimsmussla, Chablis"
+      }
+    },
+    {
+      "id": "gron-artsoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · CRÈME NINON",
+      "title": "Grön ärtsoppa (Crème Ninon)",
+      "frenchTitle": "Crème Ninon",
+      "subtitle": "Frisk, klargrön och sidenlen soppa på söta gröna ärter och schalottenlök",
+      "intro": "Snabbare än så här blir inte festmat: på frysta små gröna ärter svänger du ihop en lysande smaragdgrön soppa på under 20 minuter. Med en skvätt mousserande vin blir den den klassiska bistroförrätten Crème Ninon.",
+      "image": "soup-images/gron-artsoppa.webp",
+      "imageAlt": "Skål med klar smaragdgrön ärtsoppa toppad med vispad crème fraîche, färska ärtskott och nymalen svartpeppar",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "20 min",
+        "activeTime": "10 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "600 g frysta små gröna ärter (petits pois)",
+          "2 schalottenlökar, finhackade",
+          "1 vitlöksklyfta, finhackad",
+          "25 g osaltat smör",
+          "1 dl torrt vitt vin",
+          "7 dl kyckling- eller grönsaksbuljong",
+          "1 dl vispgrädde",
+          "1 msk färskpressad citronsaft",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Smält 25 g smör i en kastrull på medellåg värme och svetta schalottenlök och vitlök mjuka i 3–4 minuter utan färg.",
+          "Häll i vitt vin och låt koka ner till hälften i ca 2 minuter. Tillsätt buljongen och koka upp.",
+          "Häll i de frysta ärterna, låt koka upp igen och sjud utan lock i bara 3–4 minuter så att de precis blir varma och mjuka med full grön färg.",
+          "Lyft genast av värmen, tillsätt vispgrädden och mixa helt slätt med stavmixer (passera gärna genom sil om du vill ha helt utan ärtskal).",
+          "Smaka av med citronsaft, salt och svartpeppar. Servera genast medan färgen lyser klargrön."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Klassisk Crème Ninon med bubbel",
+          "tag": "Fest",
+          "summary": "Den ikoniska franska förrätten med mousserande vin.",
+          "how": "Vispa 1 dl vispgrädde lätt och toppa varje het skål med en sked grädde, och häll 2–3 msk torr champagne eller prosecco direkt i skålen vid bordet."
+        },
+        {
+          "title": "Färsk mynta & smulad fetaost",
+          "tag": "Fräsch",
+          "summary": "Ljus sommarvariant med sval örtighet och salt ost.",
+          "how": "Mixa med 0,5 kruka färska myntablad precis på slutet och toppa skålarna med 100 g smulad fetaost och rivet citronskal."
+        },
+        {
+          "title": "Knaperstekt pancetta & crème fraîche",
+          "tag": "Matig",
+          "summary": "Rökig sälta och fyllighet som lyfter soppan till huvudrätt.",
+          "how": "Toppa med 120 g knaperstekt tärnad pancetta eller bacon, en rejäl klick crème fraîche och krutonger."
+        }
+      ],
+      "macros": {
+        "kcal": 265,
+        "protein": 9,
+        "carbs": 21,
+        "fat": 14,
+        "fiber": 8
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Toppa med lättvispad crème fraîche eller grädde, färska ärtskott och ett par varv svartpeppar.",
+        "Servera med frasiga parmesanflarn eller rostat surdegsbröd.",
+        "L’accord: torr Crémant de Loire, Champagne eller en frisk Sauvignon Blanc."
+      ],
+      "storage": {
+        "fridge": "2–3 dagar i kylskåp (färgen mörknar något vid lagring)",
+        "freeze": "Går bra upp till 2 månader",
+        "reheat": "Värm snabbt till ångande hett, låt inte koka"
+      },
+      "points": [
+        "Frysta små ärter fryses in direkt efter skörd och är faktiskt sötare och grönare än många färska ärter i butik.",
+        "Kort koktid (3–4 minuter) och direkt mixning är nyckeln till en lysande grön färg.",
+        "Att passera soppan genom en vanlig kökssil tar 1 minut men förvandlar texturen från vardag till finkrog."
+      ],
+      "maison": "Ha alltid en påse små gröna ärter i frysen – du har en lyxig soppa på bordet på 15 minuter.",
+      "restaurant": "Ärterna mixas i höghastighetsmixer med isbit och het reducerad hönsbuljong, passeras genom finaste chinoise och toppas med lättvispad champagne-crème.",
+      "watchout": "Koka aldrig gröna ärter i 10–15 minuter – smaken blir mjölig och färgen tråkigt armégrön.",
+      "rescue": "Känns soppan lite kornig av ärtskalen? Pressa den genom en medelfin sil med baksidan av en slev så blir den sammetslen.",
+      "meta": {
+        "temp": "Kort sjudning 3–4 min",
+        "tool": "Kastrull, stavmixer & ev. sil",
+        "pair": "Bubbel, parmesanflarn, pancetta"
+      }
+    },
+    {
+      "id": "svampsoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ AUX CHAMPIGNONS",
+      "title": "Champinjon- & skogssvampsoppa",
+      "frenchTitle": "Velouté aux champignons des bois",
+      "subtitle": "Djupt umamirik, krämig svampsoppa med timjan, schalottenlök och skvätt vitt vin",
+      "intro": "En riktigt bra svampsoppa ska smaka koncentrerad höstskog – inte blaskig grädde. Hemligheten är att steka svampen rejält gyllene i omgångar tills allt vatten kokat bort, och gärna lägga till lite torkad karljohansvamp för extra djup.",
+      "image": "soup-images/svampsoppa.webp",
+      "imageAlt": "Skål med mustig sammetslen svampsoppa toppad med smörstekta gyllene svampskivor, färsk timjan och en ringel grädde",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "18 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "500 g blandad svamp (t.ex. skogschampinjoner och ostronskivling eller kantareller), skivade",
+          "15 g torkad karljohansvamp (valfritt, blötlagd i 2 dl hett vatten)",
+          "2 schalottenlökar, finhackade",
+          "2 vitlöksklyftor, finhackade",
+          "40 g osaltat smör",
+          "1 msk vetemjöl",
+          "1 dl torrt vitt vin eller torr sherry",
+          "8 dl svamp-, grönsaks- eller kycklingbuljong (inkl. silat blötläggningsvatten)",
+          "1,5 dl vispgrädde",
+          "1 msk färska timjanblad",
+          "1 tsk kinesisk soja eller svampsoja",
+          "1 tsk färskpressad citronsaft, fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Spara en fjärdedel av de finaste svampskivorna till garnering. Hetta upp en stor kastrull och torrfräs resten av svampen på medelhög värme i 4–5 minuter tills vätskan kokat bort.",
+          "Tillsätt 30 g smör och bryn svampen gyllene i 4–5 minuter. Rör ner schalottenlök, vitlök och timjan och fräs ytterligare 2 minuter.",
+          "Pudra över vetemjölet och rör om i 1 minut. Häll på vitt vin (eller sherry) och låt koka in nästan helt under omrörning.",
+          "Slå på buljongen (och silat svampvatten + finhackad blötlagd karljohan om du använder det) samt soja. Koka upp och sjud på medellåg värme i 12 minuter.",
+          "Tillsätt vispgrädden och mixa soppan slät (eller halvgrov om du gillar lite tuggmotstånd). Stek den sparade svampen knaprig i resterande 10 g smör. Smaka av soppan med citronsaft, salt och svartpeppar och toppa med stekt svamp och färsk timjan."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Sherry & färsk timjan",
+          "tag": "Klassiker",
+          "summary": "Nötig, varm bistrokaraktär som gifter sig magiskt med svamp.",
+          "how": "Använd 1 dl torr Oloroso- eller Amontillado-sherry istället för vitt vin och ringla 1 tsk extra sherry i varje skål vid servering."
+        },
+        {
+          "title": "Karljohan & tryffelolja",
+          "tag": "Lyxig",
+          "summary": "Intensiv italiensk porcini-profil för helgmiddagen.",
+          "how": "Öka mängden torkad karljohansvamp till 25 g, toppa varje skål med 0,5 tsk vit tryffelolja och hyvlad parmesan."
+        },
+        {
+          "title": "Kantarelltopping & västerbottenskrutonger",
+          "tag": "Nordisk",
+          "summary": "Höstens godaste förrätt med smörstekta kantareller på toppen.",
+          "how": "Toppa den släta svampsoppan med 150 g hårt smörstekta gula kantareller eller trattkantareller och frasiga krutonger gratinerade med västerbottensost."
+        }
+      ],
+      "macros": {
+        "kcal": 270,
+        "protein": 7,
+        "carbs": 10,
+        "fat": 21,
+        "fiber": 3
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten",
+        "Soja"
+      ],
+      "servingTips": [
+        "Toppa alltid med hårt smörstekta svampskivor för både smak och tuggmotstånd.",
+        "Servera med vitlöksgnidet rostat lantbröd eller smördegspinnar.",
+        "L’accord: en mjuk Pinot Noir eller en fyllig ekfatslagrad Chardonnay."
+      ],
+      "storage": {
+        "fridge": "3 dagar i kylskåp",
+        "freeze": "Går bra upp till 2 månader",
+        "reheat": "Värm långsamt på låg värme – koka ej kraftigt"
+      },
+      "points": [
+        "Stek alltid svampen hårt tills den släppt och kokat bort sitt vatten – först då sker Maillard-reaktionen som ger riktig svampsmak.",
+        "Några droppar soja (eller worcestershiresås) och en skvätt citron lyfter umamin utan att ta över.",
+        "Sila alltid blötläggningsvattnet från torkad svamp genom kaffefilter eller fin sil så att ingen sand följer med."
+      ],
+      "maison": "Skogschampinjoner (bruna champinjoner) ger betydligt mer smak och vackrare färg än vita champinjoner – kombinera gärna med en nypa torkad karljohan.",
+      "restaurant": "Svampavputs (fötter och skal) rostas hårt och kokas till en ren svampbuljong (consommé) som används som bas istället för vatten, och soppan avslutas med skummad grädde och sherryreduktion.",
+      "watchout": "Överfyll inte kastrullen så att svampen ligger och kokar i sin egen vätska – ta en stor gryta eller stek i två omgångar.",
+      "rescue": "Smakar soppan lite blekt? Koka ner den 5 minuter utan lock, rör i 0,5 tsk soja och 10 g brynt smör så djupnar smaken omedelbart.",
+      "meta": {
+        "temp": "Hög stekvärme, sen sjudning",
+        "tool": "Stor kastrull & stavmixer",
+        "pair": "Surdegsbröd, ostkrutonger, Pinot Noir"
+      }
+    },
+    {
+      "id": "sparrissoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · VELOUTÉ D’ASPERGES",
+      "title": "Sparrissoppa",
+      "frenchTitle": "Velouté d’asperges",
+      "subtitle": "Vårens lenaste soppa med späda sparrisknoppar, vitt vin och ljus citronfräschör",
+      "intro": "När vårens sparris dyker upp finns det få soppor som slår en klassisk velouté d’asperges. Knepet som gör hela skillnaden är att koka en snabb smakrik buljong på de bortskurna stjälkarna (och skalen vid vit sparris) medan knopparna skonas till allra sist.",
+      "image": "soup-images/sparrissoppa.webp",
+      "imageAlt": "Skål med ljusgrön sammetslen sparrissoppa garnerad med lättkokta gröna sparrisknoppar, citronzest och färsk körvel",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "500 g färsk grön (eller vit) sparris",
+          "2 schalottenlökar, finhackade",
+          "30 g osaltat smör",
+          "1,5 msk vetemjöl",
+          "1 dl torrt vitt vin",
+          "8 dl grönsaks- eller kycklingbuljong",
+          "1,5 dl vispgrädde",
+          "1 msk färskpressad citronsaft + lite finrivet citronskal",
+          "1 tsk fint havssalt & nymalen vitpeppar"
+        ],
+        "steps": [
+          "Bryt eller skär av den nedersta träiga änden (ca 2–3 cm) på sparrisen (skala vit sparris noggrant från knoppen och nedåt). Skär av de fina knopparna (ca 4 cm) och lägg åt sidan. Skär resten av stjälkarna i 2 cm bitar.",
+          "Lägg de bortskurna ändarna (och ev. skal) i buljongen och sjud i 10 minuter, sila sedan bort dem så du får en aromatisk sparrisbuljong.",
+          "Smält 30 g smör i en kastrull på medellåg värme. Svetta schalottenlöken mjuk i 3 minuter, pudra över vetemjölet och fräs 1 minut utan färg.",
+          "Vispa ner vitt vin och den varma silade sparrisbuljongen lite i taget. Lägg i sparrisbitarna (inte knopparna) och sjud i 8–10 minuter (12–15 min för vit sparris) tills de är helt mjuka.",
+          "Mixa soppan helt slät med stavmixer och sila gärna genom grovmaskig sil för helt trådfri textur. Rör ner vispgrädden och lägg i de sparade sparrisknopparna – sjud 3 minuter tills knopparna är spänstiga. Smaka av med citronsaft, salt och vitpeppar."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Vit sparris & pocherat ägg",
+          "tag": "Klassiker",
+          "summary": "Den kontinentala primördrömmen – len, ljus och elegant.",
+          "how": "Använd 600 g välskalad vit sparris (koka skalen i buljongen!), toppa varje skål med 1 varmt pocherat ägg, nyriven muskot och färsk körvel."
+        },
+        {
+          "title": "Parmesan & citronzest",
+          "tag": "Italiensk",
+          "summary": "Nötig sälta som ramar in grön sparris perfekt.",
+          "how": "Rör ner 50 g finriven parmesan precis före servering och toppa med extra hyvlad parmesan, rivet citronskal och några droppar god olivolja."
+        },
+        {
+          "title": "Handskalade räkor & dill",
+          "tag": "Nordisk",
+          "summary": "Festlig vår- och försommarförrätt med skaldjur.",
+          "how": "Toppa varje skål med 50 g handskalade räkor, färska dillvippor och en klick lättvispad crème fraîche."
+        }
+      ],
+      "macros": {
+        "kcal": 245,
+        "protein": 6,
+        "carbs": 10,
+        "fat": 18,
+        "fiber": 3
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ],
+      "servingTips": [
+        "Servera med varma parmesanflarn eller smörstekt brioche.",
+        "Spara alltid de hela sparrisknopparna till garnering – de är kronjuvelen på soppan.",
+        "L’accord: en torr Grüner Veltliner, Pinot Blanc eller Sauvignon Blanc."
+      ],
+      "storage": {
+        "fridge": "2–3 dagar i kylskåp",
+        "freeze": "Går bra utan knopparna i upp till 2 månader",
+        "reheat": "Värm varsamt utan att koka så knopparna behåller spänsten"
+      },
+      "points": [
+        "Koka alltid de avskurna sparrisändarna och skalen i buljongen i 10 minuter – där sitter hälften av sparrissmaken.",
+        "Spara knopparna till de sista 3 minuterna så förblir de spänstiga och dekorativa.",
+        "Passera gärna soppan genom en sil efter mixning för att få bort eventuella sega fibrer."
+      ],
+      "maison": "Grön sparris kräver ingen skalning och ger en frisk, örtig soppa; vit sparris ska alltid skalas noggrant men belönar med mild, smörig elegans.",
+      "restaurant": "Soppan reds som en klassisk liaison med 1 äggula utvispad i grädden (utan att koka efteråt) för oslagbar glans och kropp.",
+      "watchout": "Mixa aldrig oskalad vit sparris – det ger sega trådar som fastnar på tungan.",
+      "rescue": "Blev soppan lite trådig? Pressa den genom en fin sil. Känns den för tunn? Sjud utan lock några minuter eller vispa i 15 g kallt smör.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Kastrull, stavmixer & sil",
+        "pair": "Parmesanflarn, pocherat ägg, räkor"
+      }
+    },
+    {
+      "id": "majs-och-sotpotatissoppa",
+      "category": "Krämiga grönsakssoppor",
+      "kicker": "SOPPA · POTAGE DE MAÏS ET PATATE DOUCE",
+      "title": "Majs- och sötpotatissoppa",
+      "frenchTitle": "Velouté de maïs et patate douce",
+      "subtitle": "Solgul, fyllig och lätt kryddig soppa med rund sötma och frisk lime",
+      "intro": "Sötpotatis och sötmajs är en oemotståndlig kombination som ger naturlig sammetslen fyllighet även utan mycket grädde. En nypa rökt paprika, spiskummin och färskpressad lime lyfter sötman till perfekt balans.",
+      "image": "soup-images/majs-och-sotpotatissoppa.webp",
+      "imageAlt": "Skål med varm solgul majs- och sötpotatissoppa toppad med rostade majskorn, färsk koriander, skivad röd chili och limeklyfta",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "12 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "500 g sötpotatis, skalad och tärnad i 2 cm bitar",
+          "300 g majskorn (frysta eller avrunna på burk; spara 1 dl till topping)",
+          "1 gul lök, finhackad",
+          "2 vitlöksklyftor, finhackade",
+          "2 msk olivolja eller rapsolja",
+          "1 tsk rökt paprikapulver",
+          "0,5 tsk malen spiskummin",
+          "9 dl grönsaks- eller kycklingbuljong",
+          "1,5 dl kokosmjölk eller vispgrädde",
+          "1,5 msk färskpressad limesaft",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp oljan i en stor kastrull på medelvärme. Svetta lök och vitlök mjuka i 4 minuter.",
+          "Tillsätt rökt paprika och spiskummin och fräs i 30 sekunder tills kryddorna doftar varmt.",
+          "Lägg i sötpotatis och större delen av majskornen (spara 1 dl), slå på buljongen och koka upp. Sjud under lock i 15 minuter tills sötpotatisen är helt mjuk.",
+          "Rosta under tiden de sparade majskornen i en torr het stekpanna i 3–4 minuter tills de får lätt sotade gyllene fläckar.",
+          "Mixa soppan slät med stavmixer, rör ner kokosmjölk (eller grädde) och smaka av ordentligt med limesaft, salt och svartpeppar. Toppa med de rostade majskornen."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Knaperstekt chorizo",
+          "tag": "Matig",
+          "summary": "Rökig, paprikakryddad korv som möter sötpotatisen perfekt.",
+          "how": "Stek 120 g fint tärnad chorizo knaprig i torr panna och strö både korv och lite av den röda paprikaoljan över soppan vid servering."
+        },
+        {
+          "title": "Tex-mex med koriander & nachos",
+          "tag": "Fredag",
+          "summary": "Krispig, frisk och populär hos både stora och små.",
+          "how": "Fräs 0,5 finhackad jalapeño med löken och toppa skålarna med tärnad avokado, crème fraîche, färsk koriander och krossade tortillachips."
+        },
+        {
+          "title": "Västafrikansk jordnötstwist",
+          "tag": "Mustig",
+          "summary": "Otroligt fyllig och proteinrik med nötig rondör.",
+          "how": "Vispa ner 3 msk osötat krämigt jordnötssmör och 1 tsk riven färsk ingefära efter mixning och toppa med hackade salta jordnötter och lime."
+        }
+      ],
+      "macros": {
+        "kcal": 270,
+        "protein": 5,
+        "carbs": 37,
+        "fat": 11,
+        "fiber": 6
+      },
+      "allergens": [],
+      "servingTips": [
+        "Toppa med de torrrostade majskornen, en skvätt lime, skivad färsk chili och koriander.",
+        "Servera med varma ostquesadillas eller sprött majsbröd.",
+        "Helt mjölk- och glutenfri i grundutförande när du använder kokosmjölk."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp",
+        "freeze": "Utmärkt upp till 3 månader",
+        "reheat": "Värm på medelvärme och tillsätt gärna lite färsk lime efter uppvärmning"
+      },
+      "points": [
+        "Både sötpotatis och majs är naturligt söta – generöst med limesaft och lite rökig krydda är nyckeln till balans.",
+        "Torrrostad majs i het panna ger samma karamelliserade karaktär som grillad majskolv.",
+        "Sötpotatis tjocknar soppan ordentligt när den svalnar – späd gärna med en skvätt vatten vid uppvärmning."
+      ],
+      "maison": "Fryst sötmajs är alltid krispig och söt året runt. Använder du kokosmjölk blir soppan helt vegansk och allergenfri.",
+      "restaurant": "Färska majskolvar rostas hela över öppen låga, kornen skärs av och själva kolvarna får sjuda med i buljongen i 25 minuter för intensiv majssötma.",
+      "watchout": "Hoppa inte över syran (lime) på slutet – utan syra blir majs och sötpotatis lätt överdrivet sött.",
+      "rescue": "Smakar soppan för sött? Pressa i 1 msk extra limesaft, en nypa salt och ett par stänk het chilisås eller cayennepeppar.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Kastrull, stekpanna & stavmixer",
+        "pair": "Quesadillas, chorizo, lime"
+      }
+    },
+    {
+      "id": "gul-artsoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · SOUPE AUX POIS JAUNES",
+      "title": "Gul ärtsoppa",
+      "frenchTitle": "Soupe aux pois jaunes à la suédoise",
+      "subtitle": "Svensk torsdagsklassiker med timjan, mejram, gul lök och valfritt rimmat fläsk",
+      "intro": "Hemkokt gul ärtsoppa är i en helt annan liga än tubvarianten – varm, sammetslen och aromatisk av timjan och mejram. Med blötlagda torkade ärter sköter den sig nästan helt själv på spisen.",
+      "image": "soup-images/gul-artsoppa.webp",
+      "imageAlt": "Skål med gyllengul svensk ärtsoppa toppad med färsk timjan, en klick grovkornig senap bredvid och rimmat fläsk i soppan",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "1 tim 30 min (+ blötläggning)",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "350 g torkade gula ärter",
+          "1,5 l vatten (till kokning)",
+          "1 stor gul lök, hel skalad eller finhackad",
+          "1 morot, fint tärnad (valfritt för mild sötma)",
+          "250 g rimmat sidfläsk i bit (eller 1 grönsaksbuljongtärning för vegetarisk)",
+          "1 tsk torkad timjan",
+          "1 tsk torkad mejram",
+          "1 lagerblad",
+          "1 tsk fint havssalt (smaka av sent om du använder rimmat fläsk) & nymalen svartpeppar",
+          "2 msk sötstark eller grovkornig senap vid servering"
+        ],
+        "steps": [
+          "Skölj de gula ärterna noga och lägg dem i en stor bunke med rikligt med kallt vatten över natten (8–12 timmar). Häll av blötläggningsvattnet.",
+          "Lägg ärterna i en stor tjockbottnad gryta tillsammans med 1,5 l nytt vatten och koka upp. Skumma av skummet som samlas på ytan – och skumma gärna bort lösa ärtskal som flyter upp.",
+          "Lägg ner lök, ev. morot, rimmat sidfläsk i hel bit (eller buljong), lagerblad, timjan och mejram. Sänk till låg värme och låt sjuda lugnt under lock på glänt i 1 timme till 1 timme 15 minuter, tills ärterna spruckit och soppan tjocknat fint. Rör då och då mot slutet så inget bränner fast.",
+          "Lyft upp sidfläsket och skär i små tärningar (eller skivor att lägga bredvid). Plocka bort lagerbladet (och den hela löken om du inte hackade den).",
+          "Justera konsistensen med lite varmt vatten om soppan blivit för tjock, smaka av med salt, peppar och ev. mer mejram och servera rykande het med senap."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Vegetarisk med rökt paprika",
+          "tag": "Vegetarisk",
+          "summary": "Samma djupa fyllighet helt utan fläsk tack vare rostad umami.",
+          "how": "Skippa sidfläsket. Fräs 1 hackad gul lök, 1 morot, 1 bit rotselleri och 0,5 tsk rökt paprikapulver i 2 msk rapsolja i botten av grytan innan ärter, 1,5 l vatten och 2 grönsaksbuljongtärningar går i."
+        },
+        {
+          "title": "Festtorsdag med varm punsch",
+          "tag": "Tradition",
+          "summary": "Klassisk svensk gästabudsservering med djup sötma.",
+          "how": "Servera med 1 msk skånsk grov senap och ett litet glas lätt värmd arrakspunsch (ca 50 °C) bredvid – och tunna pannkakor med sylt till efterrätt."
+        },
+        {
+          "title": "Rimmad fläsklägg & rotfrukter",
+          "tag": "Extra matig",
+          "summary": "Gelatinrik, lyxig husmanssoppa med mört kött.",
+          "how": "Byt sidfläsket mot 600 g rimmad fläsklägg med ben som får sjuda med i 1,5–2 timmar tills köttet faller från benet; plocka och lägg tillbaka i soppan."
+        }
+      ],
+      "macros": {
+        "kcal": 465,
+        "protein": 30,
+        "carbs": 49,
+        "fat": 15,
+        "fiber": 14
+      },
+      "allergens": [
+        "Senap"
+      ],
+      "servingTips": [
+        "Servera med både stark söt senap och grovkornig skånsk senap vid bordet.",
+        "Knäckebröd med lagrad prästost eller västerbottensost är det klassiska tillbehöret.",
+        "L’accord: en mörk lageröl, julmust eller lätt värmd punsch."
+      ],
+      "storage": {
+        "fridge": "4–5 dagar i kylskåp – tjocknar mycket, späd med varmt vatten",
+        "freeze": "Utmärkt upp till 4 månader",
+        "reheat": "Värm på låg värme under omrörning med 0,5–1 dl extra vatten"
+      },
+      "points": [
+        "Salta aldrig vattnet före kokning – salt gör att torkade ärter tar mycket längre tid på sig att mjukna.",
+        "Skumma av de tomma skalen som flyter upp under de första 15 minuterna för en silkeslenare soppa.",
+        "Timjan och mejram är den klassiska kryddduon som gör att ärtsoppa doftar precis som den ska."
+      ],
+      "maison": "Koka gärna dubbel sats när du ändå blötlägger – ärtsoppa är nästan ännu godare dagen efter och perfekt att frysa i portionslådor.",
+      "restaurant": "Soppan kokas med rimmad fläsklägg, morot och selleri, passeras halvvägs för krämig bas med hela mjuka ärter kvar, och serveras med separat glaserad fläsksida och skånsk senapskräm.",
+      "watchout": "Rör om i botten sista halvtimmen – när ärterna reder soppan bränner den lätt fast på för hög värme.",
+      "rescue": "Blev soppan tjock som gröt? Vispa bara ner kokande vatten eller buljong lite i taget. För lös? Låt sjuda utan lock i 10–15 minuter.",
+      "meta": {
+        "temp": "Låg sjudning 1–1,25 tim",
+        "tool": "Stor tjockbottnad gryta",
+        "pair": "Senap, knäckebröd, pannkakor"
+      }
+    },
+    {
+      "id": "klassisk-kottsoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · POT-AU-FEU À LA SUÉDOISE",
+      "title": "Klassisk köttsoppa med rotfrukter",
+      "frenchTitle": "Pot-au-feu à la suédoise",
+      "subtitle": "Klar, kraftig svensk köttbuljong med mör högrev, söt kålrot, morot och purjolök",
+      "intro": "En äkta svensk köttsoppa är långkokt, klar, mustig och full av vinterns godaste rotfrukter. Det är i grunden vår egen version av fransk pot-au-feu: köttet sjuder sig mört och ger en gyllene buljong som bär hela måltiden.",
+      "image": "",
+      "imageAlt": "Skål med klar gyllene svensk köttsoppa med möra bitar av nötkött, tärnade morötter, kålrot, potatis, purjolök och färsk persilja",
+      "style": "Klar",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "1 tim 45 min",
+        "activeTime": "20 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "600 g högrev eller fransyska, skuren i 3 cm tärningar",
+          "1,5 l vatten",
+          "1 stor gul lök, klyftad",
+          "2 lagerblad",
+          "8 kryddpepparkorn & 6 svartpepparkorn",
+          "200 g morötter, skalade och skurna i grova slantar",
+          "200 g kålrot, skalad och tärnad",
+          "150 g rotselleri eller palsternacka, tärnad",
+          "250 g fast potatis, skalad och tärnad",
+          "1 purjolök, sköljd och skivad",
+          "1,5 tsk fint havssalt (eller 1 msk oxbuljong + salt efter smak)",
+          "0,5 dl finhackad färsk persilja"
+        ],
+        "steps": [
+          "Lägg köttbitarna i en stor gryta med 1,5 l kallt vatten och koka upp långsamt på medelvärme. Skumma noggrant bort allt grått skum som flyter upp under de första 5 minuterna – det ger en klar buljong.",
+          "Tillsätt gul lök, lagerblad, kryddpeppar, svartpeppar och 1 tsk salt. Sänk värmen så det bara sjuder stilla under lock i 1 timme tills köttet nästan är helt mört.",
+          "Lägg i morötter, kålrot, rotselleri och potatis. Sjud vidare i 20 minuter tills rotfrukterna och köttet är helt mjuka.",
+          "Rör ner skivad purjolök och låt sjuda 5 minuter till så purjolöken blir mjuk men fortfarande grön.",
+          "Plocka ur lagerbladen, smaka av buljongen noga med salt och nymalen svartpeppar och strö över rikligt med färsk persilja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Med hemmagjord klimp",
+          "tag": "Husman",
+          "summary": "Den älskade gammaldags varianten med mjuka smörklimpar.",
+          "how": "Vispa ihop 25 g smält smör, 1 dl mjölk, 1,5 dl vetemjöl, 1 ägg och 1 krm salt till en slät smet. Klicka ner med två skedar i den sjudande soppan de sista 5 minuterna tills klimparna flyter upp."
+        },
+        {
+          "title": "Färskriven pepparrot & senap",
+          "tag": "Skärpa",
+          "summary": "Klassisk pepparrotshetta som väcker hela buljongen.",
+          "how": "Servera rikligt med nyriven färsk pepparrot och grovkornig dijonsenap vid bordet att röra direkt i skålen."
+        },
+        {
+          "title": "Mustig rödvinssky-variant",
+          "tag": "Fransk",
+          "summary": "Lite djupare, bistroinspirerad köttsoppa.",
+          "how": "Bryn köttet lätt i 1 msk olja före kokning, tillsätt 1,5 dl rött vin och 1 msk tomatpuré tillsammans med vattnet och använd färsk timjan istället för kryddpeppar."
+        }
+      ],
+      "macros": {
+        "kcal": 390,
+        "protein": 35,
+        "carbs": 29,
+        "fat": 14,
+        "fiber": 5
+      },
+      "allergens": [
+        "Selleri"
+      ],
+      "servingTips": [
+        "Servera med grovt knäckebröd eller ljummet surdegsbröd med smör och stark ost.",
+        "Grovkornig senap, färsk persilja och ev. lite riven pepparrot passar strålande bredvid.",
+        "L’accord: en frisk pilsner, mörk lager eller lätt röd Beaujolais."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp – smakar ännu mustigare dag två",
+        "freeze": "Går bra upp till 3 månader (potatis kan bli något grynig efter frysning)",
+        "reheat": "Sjud upp långsamt på medelvärme"
+      },
+      "points": [
+        "Starta köttet i kallt vatten och koka upp långsamt – då dras smakerna ut i buljongen och äggviteämnena skummas enkelt bort.",
+        "Låt aldrig buljongen stormkoka; stilla sjudning håller den klar och köttet saftigt.",
+        "Lägg i purjolöken först de sista 5 minuterna så behåller den sin gröna färg och fräscha sötma."
+      ],
+      "maison": "Lägg kryddpeppar och svartpeppar i en tekula eller kryddpåse så slipper du fiska pepparkorn ur skålen.",
+      "restaurant": "Kött med ben (oxbringa eller lägg) kokas med bränd lökhalva för djup bärnstensfärg; rotfrukterna skärs i exakta tärningar och kokas separat i en del av buljongen för perfekt tuggmotstånd.",
+      "watchout": "Stormkokning gör buljongen grumlig och köttbitarna torra och trådiga – håll grytan på mild sjudning.",
+      "rescue": "Smakar buljongen lite tunn? Låt koka ner 10 minuter utan lock eller runda av med 1 tsk konc. kalvfond och en extra nypa salt.",
+      "meta": {
+        "temp": "Stilla sjudning 88–92 °C",
+        "tool": "Stor gryta & hålslev",
+        "pair": "Knäckebröd, ost, pepparrot"
+      }
+    },
+    {
+      "id": "nikkalouktasoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · SOUPE NIKKALOUKTA",
+      "title": "Nikkalouktasoppa",
+      "frenchTitle": "Soupe Nikkaloukta au chou et bœuf",
+      "subtitle": "Vardagsfavorit på nötfärs, strimlad vitkål, purjolök, senap och mustig buljong",
+      "intro": "Nikkalouktasoppa är svensk vardagsmat när den är som allra bäst – billig, värmande, redo på 30 minuter och full av söt fräst vitkål, brynt nötfärs och en diskret kick av senap.",
+      "image": "",
+      "imageAlt": "Skål med mustig svensk nikkalouktasoppa med brynt nötfärs, strimlad vitkål, purjolök och en klick crème fraîche med persilja",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "400 g nötfärs (eller blandfärs)",
+          "400 g färsk vitkål, tunt strimlad",
+          "1 purjolök, sköljd och tunt skivad",
+          "15 g osaltat smör + 1 msk rapsolja",
+          "2 msk tomatpuré",
+          "1,5 msk grovkornig eller sötstark svensk senap",
+          "1 l kött- eller oxbuljong",
+          "1 lagerblad",
+          "1 tsk kinesisk soja",
+          "1 tsk fint havssalt & nymalen svartpeppar",
+          "1 dl crème fraîche & 2 msk hackad persilja vid servering"
+        ],
+        "steps": [
+          "Hetta upp oljan i en stor gryta på hög värme och bryn färsen ordentligt smulig och gyllenbrun i 4–5 minuter. Salta och peppra lätt.",
+          "Sänk till medelvärme, klicka i 15 g smör och tillsätt strimlad vitkål och skivad purjolök. Fräs under omrörning i 5–6 minuter tills kålen sjunker ihop och får lätt sötma.",
+          "Rör ner tomatpuré och senap och låt fräsa 1 minut.",
+          "Häll på oxbuljong, soja och lagerblad. Koka upp och sjud under lock i 12–15 minuter tills vitkålen är mör men fortfarande har lite spänst.",
+          "Plocka ur lagerbladet, smaka av med salt, peppar och eventuellt lite mer senap. Servera med en rejäl klick crème fraîche och hackad persilja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Rökt sidfläsk för extra djup",
+          "tag": "Mustig",
+          "summary": "Ger en underbar fjällstugekänsla med subtil rökighet.",
+          "how": "Stek 100 g fint tärnat rökt sidfläsk eller bacon först i grytan och bryn sedan färsen och kålen i fettet."
+        },
+        {
+          "title": "Savojkål eller grönkål",
+          "tag": "Grönare",
+          "summary": "Finare kålsötma och mer färg i skålen.",
+          "how": "Byt hälften eller all vitkål mot strimlad savojkål eller repad grönkål och tillsätt 2 tärnade potatisar om du vill ha soppan extra matig."
+        },
+        {
+          "title": "Hetare dijonsenap & kummin",
+          "tag": "Kryddig",
+          "summary": "Mer vuxen sting och centraleuropeisk värme.",
+          "how": "Byt senapen mot 1,5 msk stark dijonsenap, tillsätt 0,5 tsk stött brödkummin med kålen och avsluta med 1 tsk äppelcidervinäger."
+        }
+      ],
+      "macros": {
+        "kcal": 365,
+        "protein": 25,
+        "carbs": 14,
+        "fat": 23,
+        "fiber": 4
+      },
+      "allergens": [
+        "Mjölk",
+        "Senap",
+        "Soja"
+      ],
+      "servingTips": [
+        "En kall klick crème fraîche som smälter ner i den heta soppan hör nästan till.",
+        "Servera med grovt rågbröd eller nygräddat tunnbröd med lagrad ost.",
+        "Passar utmärkt i matlåda – smaken blir bara rundare nästa dag."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp",
+        "freeze": "Utmärkt upp till 3 månader (frys utan crème fraîche)",
+        "reheat": "Värm upp på medelvärme i kastrull"
+      },
+      "points": [
+        "Bryn färsen riktigt hårt i början – det är där större delen av soppans fylliga köttsmak skapas.",
+        "Strimla vitkålen fint (gärna med osthyvel eller mandolin) så blir den mör och behaglig att äta med sked.",
+        "Senapen ger syra och rund värme utan att soppan smakar utpräglat av senap."
+      ],
+      "maison": "Den snabbaste räddningen när frysen har ett paket nötfärs och kylen en halv vitkål – allt i en enda gryta.",
+      "restaurant": "Vitkålen rostas hårt i smör med en nypa farinsocker för tydlig karamellisering och soppan serveras med skånsk senaps-crème fraîche och krispig friterad purjolök.",
+      "watchout": "Undvik för stora, tjocka vitkålsbitar – de blir klumpiga på skeden och kräver onödigt lång koktid.",
+      "rescue": "Smakar soppan lite tamt? Rör i 1 tsk extra senap, 1 tsk äppelcidervinäger och några rejäla varv nymalen svartpeppar.",
+      "meta": {
+        "temp": "Bryning, sen sjudning",
+        "tool": "Stor gryta",
+        "pair": "Crème fraîche, knäckebröd, tunnbröd"
+      }
+    },
+    {
+      "id": "kottfarssoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · SOUPE RUSTIQUE À LA VIANDE HACHÉE",
+      "title": "Köttfärssoppa med potatis & rotfrukter",
+      "frenchTitle": "Soupe paysanne au bœuf et légumes",
+      "subtitle": "Mustig, tomatrundad vardagssoppa full av potatis, morot och örtkryddad nötfärs",
+      "intro": "Den klassiska svenska köttfärssoppan är en pålitlig vardagshjälte som hela familjen gillar. Tärnad potatis och morot sjuder mjuka i en fyllig tomat- och oxbuljong som håller både värme och mättnad hela kvällen.",
+      "image": "",
+      "imageAlt": "Skål med mustig rödbrun köttfärssoppa fylld med nötfärs, tärnad potatis, morötter och hackad färsk persilja",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "400 g nötfärs",
+          "1 gul lök, finhackad",
+          "2 vitlöksklyftor, finhackade",
+          "1 msk rapsolja",
+          "2 msk tomatpuré",
+          "400 g krossade tomater",
+          "300 g fast potatis, skalad och tärnad i 1,5 cm bitar",
+          "200 g morötter, skalade och tärnade i 1 cm bitar",
+          "100 g rotselleri (valfritt), fint tärnad",
+          "9 dl ox- eller köttbuljong",
+          "1 tsk torkad timjan eller oregano",
+          "1 tsk paprikapulver",
+          "1 tsk fint havssalt & nymalen svartpeppar",
+          "2 msk hackad persilja vid servering"
+        ],
+        "steps": [
+          "Hetta upp oljan i en stor gryta på hög värme och bryn nötfärsen ordentligt tills all vätska kokat bort och den fått fin färg.",
+          "Sänk till medelvärme, lägg i lök och vitlök och fräs mjukt i 3 minuter. Rör ner tomatpuré, paprikapulver och timjan och låt fräsa 1 minut.",
+          "Lägg i potatis, morötter och rotselleri. Slå på krossade tomater och buljong.",
+          "Koka upp och sjud under lock på medellåg värme i 18–20 minuter tills potatis och rotfrukter är helt mjuka.",
+          "Smaka av med salt, nymalen svartpeppar och gärna en skvätt rödvinsvinäger. Strö över färsk persilja före servering."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Tex-mex med majs & spiskummin",
+          "tag": "Kryddig",
+          "summary": "Tacosmak i soppform med krämiga toppings.",
+          "how": "Tillsätt 1,5 tsk spiskummin, 1 tsk chilipulver och 1 burk svarta bönor + 1,5 dl majs de sista 5 minuterna. Toppa med crème fraîche, riven ost och nachos."
+        },
+        {
+          "title": "Grönkål & vita bönor",
+          "tag": "Rustik",
+          "summary": "Italiensk bondkänsla med extra fiber och grönt.",
+          "how": "Vänd ner 100 g strimlad grönkål och 1 burk sköljda cannellinibönor de sista 5 minuterna och avsluta med riven parmesan."
+        },
+        {
+          "title": "Mild & krämig med crème fraîche",
+          "tag": "Barnvänlig",
+          "summary": "Rundare, lenare tomatbas utan skarp syra.",
+          "how": "Rör ner 1,5 dl crème fraîche direkt i grytan precis före servering och tillsätt 0,5 tsk strösocker för att runda av tomaterna."
+        }
+      ],
+      "macros": {
+        "kcal": 385,
+        "protein": 27,
+        "carbs": 29,
+        "fat": 17,
+        "fiber": 5
+      },
+      "allergens": [
+        "Selleri"
+      ],
+      "servingTips": [
+        "Servera med en klick crème fraîche eller matyoghurt och nybakat bröd.",
+        "Riven lagrad prästost som smälter på toppen är fantastiskt gott.",
+        "Perfekt storkok till matlådor – håller formen fint även efter uppvärmning."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp",
+        "freeze": "Går bra upp till 3 månader (potatisen mjuknar något)",
+        "reheat": "Värm på medelvärme och späd med lite vatten vid behov"
+      },
+      "points": [
+        "Tärna morötterna lite mindre än potatisen så att båda blir mjuka exakt samtidigt.",
+        "Låt tomatpurén fräsa i grytan innan vätskan slås på för djupare, sötare tomatsmak.",
+        "Fast potatis behåller sina fina tärningar utan att koka sönder i soppan."
+      ],
+      "maison": "En perfekt kylskåpsrensare: byt eller komplettera rotfrukterna med palsternacka, paprika eller en skvätt rödvin som blivit över.",
+      "restaurant": "Färsen bryns separat i gjutjärnspanna för maximal stekyta, buljongen smaksätts med en bit parmesankant och soppan toppas med gremolata av persilja, citron och vitlök.",
+      "watchout": "Undvik för mycket vätska – köttfärssoppa ska vara rik och matig, inte tunn så allt sjunker till botten.",
+      "rescue": "Känns soppan syrlig av tomaterna? Rör i 15 g smör eller 0,5 tsk honung och en sked crème fraîche.",
+      "meta": {
+        "temp": "Bryning, sen sjudning",
+        "tool": "Stor gryta",
+        "pair": "Crème fraîche, ostmacka, rågbröd"
+      }
+    },
+    {
+      "id": "gulaschsoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · SOUPE GOULASCH",
+      "title": "Gulaschsoppa",
+      "frenchTitle": "Soupe goulasch hongroise",
+      "subtitle": "Värmande ungersk klassiker på mör högrev, söt paprika, kummin och potatis",
+      "intro": "Äkta ungersk gulaschsoppa (Gulyásleves) är inget annat än ren själavärme i en skål. Generöst med lök, äkta ungerskt edelsüss-paprikapulver och en aning kummin ger en rubinröd, sammetslen buljong runt smörigt mört nötkött.",
+      "image": "",
+      "imageAlt": "Skål med djupröd ungersk gulaschsoppa med möra nötköttsbitar, potatis, röd paprika och en klick syrad grädde med persilja",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "1 tim 45 min",
+        "activeTime": "20 min",
+        "method": "Tjockbottnad gryta",
+        "ingredients": [
+          "600 g högrev, skuren i 2 cm tärningar",
+          "2 stora gula lökar, finhackade",
+          "3 vitlöksklyftor, finhackade",
+          "2 msk rapsolja eller ister",
+          "2 msk ungerskt sött paprikapulver (edelsüss)",
+          "0,5 tsk rökt paprikapulver (valfritt)",
+          "1 tsk hel brödkummin, lätt stött i mortel",
+          "2 msk tomatpuré",
+          "1 stor röd paprika, tärnad",
+          "350 g fast potatis, skalad och tärnad",
+          "1 morot, skivad",
+          "1,2 l oxbuljong",
+          "1 lagerblad",
+          "1,5 tsk fint havssalt, nymalen svartpeppar & en nypa cayennepeppar"
+        ],
+        "steps": [
+          "Hetta upp oljan i en stor tjockbottnad gryta och bryn köttet i två omgångar på hög värme tills det får fin färg. Lyft åt sidan.",
+          "Sänk till medellåg värme och svetta all hackad lök långsamt i 8–10 minuter tills den är helt mjuk och gyllene. Lägg i vitlök, stött kummin och tomatpuré och fräs 1 minut.",
+          "Dra grytan från plattan (så paprikan inte bränns!), rör ner paprikapulver och cayennepeppar ordentligt i fettet och ställ tillbaka på värmen.",
+          "Lägg tillbaka köttet, slå på oxbuljong och lagerblad, koka upp och sjud stilla under lock i 1 timme tills köttet nästan är helt mört.",
+          "Lägg i potatis, morot och tärnad röd paprika. Sjud vidare i 20–25 minuter tills köttet faller isär och grönsakerna är mjuka. Smaka av med salt, peppar och ev. 1 tsk rödvinsvinäger."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Rökig paprika & syrad grädde",
+          "tag": "Klassiker",
+          "summary": "Den mest älskade skidstugeserveringen med sval, syrlig kontrast.",
+          "how": "Öka rökt paprika till 1 tsk och servera med en rejäl klick smetana eller fet crème fraîche, finhackad persilja och ljummet surdegsbröd."
+        },
+        {
+          "title": "Snabb vardagsgulasch på nötfärs",
+          "tag": "30 min",
+          "summary": "Samma ungerska smaker men klar på en halvtimme en vardagskväll.",
+          "how": "Byt högreven mot 450 g nötfärs som bryns hårt – då kan potatis, morot och paprika gå i direkt med buljongen och hela soppan är klar på 20 minuters sjudning."
+        },
+        {
+          "title": "Extra het med färsk chili & mejram",
+          "tag": "Kryddig",
+          "summary": "Mer ungersk hetta (Erős Pista-stil) och aromatisk örtighet.",
+          "how": "Fräs 1 finhackad röd chili (eller 1 tsk sambal oelek) och 1 tsk torkad mejram med vitlöken."
+        }
+      ],
+      "macros": {
+        "kcal": 445,
+        "protein": 35,
+        "carbs": 30,
+        "fat": 20,
+        "fiber": 5
+      },
+      "allergens": [],
+      "servingTips": [
+        "En klick tjock smetana eller crème fraîche och hackad bladpersilja lyfter varje skål.",
+        "Servera med varmt rustikt lantbröd eller surdegsbaguette att doppa i den röda skyn.",
+        "L’accord: en fruktig ungersk Kekfrankos, österrikisk Blaufränkisch eller en mörk lager."
+      ],
+      "storage": {
+        "fridge": "4–5 dagar i kylskåp – blir bara godare dag två",
+        "freeze": "Utmärkt upp till 3 månader",
+        "reheat": "Värm försiktigt i gryta, späd med en skvätt vatten vid behov"
+      },
+      "points": [
+        "Dra alltid grytan av värmen när du rör ner paprikapulvret – bränd paprika blir omedelbart bitter och förstör soppan.",
+        "Mycket lök (nästan lika mycket lök som kött i volym) ger naturlig sötma och lätt simmig konsistens utan mjöl.",
+        "Lätt stött kummin är den hemliga ungerska signaturen som gör att gulasch smakar just gulasch."
+      ],
+      "maison": "Använd färskt, klarrött paprikapulver (inte en tre år gammal burk längst in i skåpet) – paprikan är huvudingrediensen!",
+      "restaurant": "Grytan kokas på oxkind och lägg med ben, smakerna djupnas med ungersk paprikakräm (Piros Arany) och soppan serveras med små handnypta äggklimpar (csipetke).",
+      "watchout": "Häll aldrig i paprikapulver i rykande het panna – det bränns på 3 sekunder och ger en bränd, besk eftersmak.",
+      "rescue": "Blev soppan för stark? Rör ner en sked crème fraîche och lite extra potatis eller sjud in en skvätt buljong. För tunn? Mosa 3–4 av potatisbitarna mot grytkanten.",
+      "meta": {
+        "temp": "Stilla sjudning ca 90 °C",
+        "tool": "Tjockbottnad gryta",
+        "pair": "Smetana, surdegsbröd, rött vin"
+      }
+    },
+    {
+      "id": "spenatsoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · SOUPE AUX ÉPINARDS",
+      "title": "Spenatsoppa med ägghalva",
+      "frenchTitle": "Potage aux épinards et œuf mollet",
+      "subtitle": "Vardagsklassiker på mörkt grön spenat, mild muskot, len redning och krämiga ägghalvor",
+      "intro": "Klassisk svensk spenatsoppa är enkel, billig, näringsrik och klar på 20 minuter. Med en mjuk smör- och mjölredning, en aning riven muskotnöt och perfekta mjukkokta ägghalvor blir det ren nostalgi i modern tappning.",
+      "image": "",
+      "imageAlt": "Skål med djupgrön sammetslen spenatsoppa toppad med två mjukkokta ägghalvor med gyllene gula, en klick crème fraîche och svartpeppar",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "20 min",
+        "activeTime": "12 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "400 g fryst helbladig spenat (tinad och lätt urkramad) eller 350 g färsk spenat",
+          "1 stor schalottenlök eller 0,5 gul lök, finhackad",
+          "1 vitlöksklyfta, finhackad",
+          "30 g osaltat smör",
+          "2 msk vetemjöl",
+          "8 dl grönsaks- eller kycklingbuljong",
+          "1,5 dl vispgrädde eller standardmjölk",
+          "1 krm nyriven muskotnöt",
+          "1 tsk färskpressad citronsaft",
+          "1 tsk fint havssalt & nymalen vitpeppar",
+          "4 ägg (mjukkokta 7 min), skalade och halverade till servering"
+        ],
+        "steps": [
+          "Koka äggen i sjudande vatten i exakt 7 minuter (för krämig gula) eller 8 minuter (fastare). Spola genast i iskallt vatten och skala.",
+          "Smält 30 g smör i en kastrull på medellåg värme. Svetta lök och vitlök mjuka i 3 minuter utan färg.",
+          "Pudra över vetemjölet och vispa ihop till en ljus redning i 1 minut. Vispa ner den varma buljongen lite i taget så inga klumpar bildas och sjud i 5 minuter.",
+          "Lägg i spenaten och grädden (eller mjölken). Sjud i 3–4 minuter tills spenaten är genomvarm och mjuk.",
+          "Mixa soppan helt slät med stavmixer (eller lämna den lätt grov om du föredrar bladstruktur). Smaka av med muskot, citronsaft, salt och vitpeppar och servera direkt med varma ägghalvor."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Pocherat ägg & brynt smör",
+          "tag": "Bistro",
+          "summary": "Lyfter husmansklassikern till fransk bistroförrätt.",
+          "how": "Byt kokta ägghalvor mot 4 varmpocherade ägg och skeda 25 g brynt smör och några frasiga brödkrutonger över varje skål."
+        },
+        {
+          "title": "Fetaost & rostade pinjenötter",
+          "tag": "Medelhavet",
+          "summary": "Salt ost, knaprig nötighet och lite vitlök istället för ägg.",
+          "how": "Skippa äggen och toppa med 100 g smulad fetaost, 3 msk gyllenrostade pinjenötter och finrivet citronskal."
+        },
+        {
+          "title": "Vårens nässelsoppa",
+          "tag": "Säsong",
+          "summary": "Samma perfekta grundrecept för späda vårnässlor.",
+          "how": "Byt spenaten mot 1,5 l späda förvällda brännässlor (koka i lättsaltat vatten 2 min, skölj kallt, krama ur och finhacka) och toppa med gräslök."
+        }
+      ],
+      "macros": {
+        "kcal": 275,
+        "protein": 12,
+        "carbs": 9,
+        "fat": 21,
+        "fiber": 3
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten",
+        "Ägg"
+      ],
+      "servingTips": [
+        "Servera med nybakade scones, knäckebröd med ost eller smörstekt surdegsbröd.",
+        "Ett par drag på pepparkvarnen och några flingor flingsalt direkt på äggulan gör stor skillnad.",
+        "En klick crème fraîche i mitten gör soppan ännu rundare."
+      ],
+      "storage": {
+        "fridge": "2–3 dagar i kylskåp (utan äggen)",
+        "freeze": "Går bra upp till 2 månader utan ägg",
+        "reheat": "Värm snabbt till rykande hett – undvik upprepad omkokning av spenat"
+      },
+      "points": [
+        "Koka spenaten helt kort på slutet så behåller soppan sin friska, mörkgröna färg och smak.",
+        "En liten nypa muskotnöt och några droppar citronsaft tar bort spenatens sträva oxalsyrekänsla.",
+        "Fryst helbladig (eller hackad) spenat är superpraktisk och ger konsekvent resultat året om."
+      ],
+      "maison": "Lägg äggen på kokning samtidigt som du börjar hacka löken så blir allt klart exakt på samma minut.",
+      "restaurant": "Färsk babyspenat vänds i en varm, lätt velouté och mixas blixtsnabbt i blender för klargrön färg; serveras med 63-gradigt bakat ägg och krispig grönkål.",
+      "watchout": "Överdosera inte muskotnöten – bara en knivsudd räcker för att runda av smaken utan att ta över.",
+      "rescue": "Känns soppan lite sträv i munnen (oxalsyra)? Rör i 0,5 dl extra grädde eller 15 g smör så mjuknar den direkt.",
+      "meta": {
+        "temp": "Snabb sjudning",
+        "tool": "Kastrull, liten äggkastrull & stavmixer",
+        "pair": "Ägghalvor, knäckebröd, ostscones"
+      }
+    },
+    {
+      "id": "gronkalssoppa",
+      "category": "Svensk husman & matiga klassiker",
+      "kicker": "SOPPA · SOUPE AU CHOU FRISÉ",
+      "title": "Grönkålssoppa",
+      "frenchTitle": "Potage au chou frisé",
+      "subtitle": "Vinterklassiker med mustig grönkål, potatis, grädde och värmande kryddning",
+      "intro": "Grönkålssoppa hör hemma på hela vinterhalvåret – inte bara vid jul. Den krusiga kålen ger en djup, nötig och mustig karaktär som mjukas upp perfekt av lite mjölig potatis och en skvätt grädde.",
+      "image": "",
+      "imageAlt": "Skål med mörkgrön sammetslen grönkålssoppa toppad med knapriga ugnsrostade grönkålschips, crème fraîche och mjukkokt ägghalva",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "15 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "300 g färsk grönkål, repad från grova stjälkar och grovhackad (eller 350 g fryst hackad)",
+          "200 g mjölig potatis, skalad och tärnad",
+          "1 gul lök, finhackad",
+          "2 vitlöksklyftor, skivade",
+          "25 g osaltat smör",
+          "9 dl kyckling-, fläsk- eller grönsaksbuljong",
+          "1,5 dl vispgrädde",
+          "1 tsk äppelcidervinäger eller citronsaft",
+          "1 krm nyriven muskotnöt",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Skölj den repade grönkålen noga (spara några små fina blad om du vill rosta grönkålschips i ugnen på 175 °C i 8 min med lite olja och flingsalt).",
+          "Smält 25 g smör i en stor gryta på medellåg värme och svetta lök och vitlök mjuka i 4 minuter.",
+          "Lägg i potatistärningarna och buljongen, koka upp och sjud i 8 minuter.",
+          "Tillsätt grönkålen och sjud under lock i 10–12 minuter tills kålen och potatisen är riktigt mjuka.",
+          "Tillsätt vispgrädden och mixa soppan helt slät (eller lätt rustik med små kålbitar kvar). Smaka av med muskot, äppelcidervinäger, salt och nymalen svartpeppar."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Stekt chorizo & pocherat ägg",
+          "tag": "Vardagslyx",
+          "summary": "Kryddig spansk korv och rinnande äggula lyfter kålen rejält.",
+          "how": "Toppa varje skål med 100 g knaperstekt skivad chorizo, 1 pocherat eller mjukkokt ägg och några droppar av chorizooljan."
+        },
+        {
+          "title": "Klassisk julgrönkål med frikadeller",
+          "tag": "Tradition",
+          "summary": "Halländsk och skånsk julbordsklassiker med skinkspad.",
+          "how": "Byt hälften av buljongen mot julskinkespad (smaka av sältan!), sjud 300 g små fläsk- eller kalvfrikadeller direkt i soppan och servera med kokt ägghalva."
+        },
+        {
+          "title": "Portugisisk Caldo Verde-stil",
+          "tag": "Rustik",
+          "summary": "Potatisbaserad med supertunt strimlad omixad kål.",
+          "how": "Mixa enbart potatisen och löken med buljongen (skippa grädden), rör sedan ner supertunt strimlad grönkål och skivad chouriço och sjud bara 5 minuter."
+        }
+      ],
+      "macros": {
+        "kcal": 270,
+        "protein": 6,
+        "carbs": 17,
+        "fat": 19,
+        "fiber": 4
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Toppa med ugnsrostade, krispiga grönkålschips och en halverad ägghalva eller stekt korv.",
+        "Servera med varmt vörtbröd, rågbröd eller nygräddat surdegsbröd med lagrad ost.",
+        "L’accord: en maltig ale, julöl eller en frisk tysk Riesling."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp",
+        "freeze": "Utmärkt upp till 3 månader",
+        "reheat": "Värm på medelvärme och späd ev. med en skvätt buljong"
+      },
+      "points": [
+        "Repa alltid bort den tjocka mittnerven på färsk grönkål – den förblir seg även efter kokning.",
+        "Lite potatis i grunden rundar av kålens beska och ger en sammetslen kropp.",
+        "En gnutta äppelcidervinäger eller citron på slutet piggar upp hela vinterkänslan."
+      ],
+      "maison": "Fryst hackad grönkål är redan förvälld och repad – perfekt genväg som sparar 10 minuter i köket.",
+      "restaurant": "Kålen blancheras, chockkyls och mixas med reducerad skink- eller hönsbuljong; serveras med rökig sidfläsk-emulsion och krispig friterad kål.",
+      "watchout": "Mixa inte grönkålssoppa halvljummen med grova stjälkar kvar – då blir den grynig. Koka tills bladen verkligen är mjuka.",
+      "rescue": "Smakar soppan lite beskt? Rör i 1 nypa socker, 15 g smör och 0,5 dl extra grädde så försvinner beskan.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Stor gryta & stavmixer",
+        "pair": "Ägghalva, chorizo, vörtbröd"
+      }
+    },
+    {
+      "id": "klassisk-fisksoppa-saffran",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · SOUPE DE POISSON AU SAFRAN",
+      "title": "Klassisk fisksoppa med saffran & aioli",
+      "frenchTitle": "Soupe de poisson au safran et aïoli",
+      "subtitle": "Gyllene, aromatisk fisksoppa med torsk, lax, fänkål, saffran, vitt vin och krämig aioli",
+      "intro": "Den svenska bistroklassikern som känns som helgmiddag men ändå bara tar drygt 30 minuter. Saffran, fänkål, tomatpuré och vitt vin skapar en djupt aromatisk gryta där stora fina bitar av torsk och lax får sjuda sig precis saftiga.",
+      "image": "",
+      "imageAlt": "Skål med gyllene saffransfärgad fisksoppa med stora bitar torsk, lax och skalade räkor, toppad med krämig aioli och färsk dill",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "18 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "300 g torskfilé (eller kolja), skuren i 3 cm kuber",
+          "250 g laxfilé utan skinn, skuren i 3 cm kuber",
+          "150 g handskalade räkor (valfritt, till topping)",
+          "1 fänkål (ca 250 g), tunt skivad (spara dillvipporna)",
+          "1 purjolök, sköljd och tunt skivad",
+          "2 vitlöksklyftor, finhackade",
+          "1 morot, skuren i fina tändsticksstavar eller tunna slantar",
+          "25 g osaltat smör + 1 msk olivolja",
+          "0,5 g saffran (1 påse), mortlad med en nypa salt",
+          "2 msk tomatpuré",
+          "2 dl torrt vitt vin",
+          "7 dl fiskbuljong",
+          "2 dl vispgrädde",
+          "1 msk färskpressad citronsaft",
+          "1 tsk fint havssalt, nymalen vitpeppar & en nypa cayennepeppar"
+        ],
+        "steps": [
+          "Värm 25 g smör och olivolja i en stor gryta på medellåg värme. Svetta fänkål, purjolök och morot mjuka i 6–7 minuter utan att de tar färg.",
+          "Tillsätt vitlök, tomatpuré och saffran. Fräs under omrörning i 1 minut tills saffranet doftar varmt och intensivt.",
+          "Häll i vitt vin och låt koka ner till hälften i 2–3 minuter. Slå på fiskbuljong och vispgrädde, koka upp och sjud på medellåg värme i 10 minuter.",
+          "Smaka av basen ordentligt med citronsaft, salt, vitpeppar och en gnutta cayennepeppar – basen ska vara klar innan fisken går i.",
+          "Sänk värmen till absolut lägsta (det får inte koka), lägg i torsk- och laxkuberna och låt sjuda lugnt under lock i 4–5 minuter tills fisken precis skivar sig. Toppa med räkor, fänkålsdill och en klick aioli."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Med blåmusslor & räkor",
+          "tag": "Fest",
+          "summary": "Västkustlyx som tar soppan mot bouillabaisse.",
+          "how": "Lägg 500 g skrubbade färska blåmusslor i den sjudande basen 3 minuter innan fisken går i, täck med lock tills musslorna öppnat sig och avsluta med handskalade räkor."
+        },
+        {
+          "title": "Med en skvätt pastis (Pernod)",
+          "tag": "Fransk",
+          "summary": "Sydfransk aniston som förstärker fänkålen och saffranet.",
+          "how": "Tillsätt 2 msk pastis (t.ex. Pernod eller Ricard) tillsammans med det vita vinet och koka ur alkoholen 2 minuter innan buljongen slås på."
+        },
+        {
+          "title": "Vardagsvariant med bara torsk & potatis",
+          "tag": "Vardag",
+          "summary": "Lättare och snällare mot plånboken men med samma gyllene smak.",
+          "how": "Använd 500 g torsk (eller sej), skippa räkorna och låt 250 g tärnad fast potatis koka med i buljongen i 12 minuter innan fisken går i."
+        }
+      ],
+      "macros": {
+        "kcal": 465,
+        "protein": 35,
+        "carbs": 14,
+        "fat": 28,
+        "fiber": 3
+      },
+      "allergens": [
+        "Fisk",
+        "Skaldjur",
+        "Mjölk"
+      ],
+      "servingTips": [
+        "En rejäl klick hemmagjord aioli (se Les Sauces!) och en krispig vitlöksgniden surdegsbaguette är nästan obligatoriskt.",
+        "Servera gärna extra citronklyftor vid bordet.",
+        "L’accord: en torr, frisk Sancerre, Chablis eller en fruktig Provence-rosé."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp (fisken blir fastare vid lagring)",
+        "freeze": "Frys helst enbart soppbasen (upp till 3 månader) och pochera färsk fisk vid uppvärmning",
+        "reheat": "Värm försiktigt på låg värme – låt aldrig fisken koka"
+      },
+      "points": [
+        "Salta fiskkuberna lätt 10 minuter före tillagning så håller de ihop bättre och blir saftigare.",
+        "Sjud alltid fisken försiktigt under kokpunkten (ca 80–85 °C) – stormkokning slår sönder filéerna och gör dem torra.",
+        "Lägg alltid i räkorna allra sist, ovanpå skålen eller precis av värmen – kokta räkor blir gummiaktiga om de kokas igen."
+      ],
+      "maison": "Färsk eller helt upptinad torsk och lax ger lika fint resultat. Skär stora 3 cm kuber så de inte faller sönder.",
+      "restaurant": "Fiskbasen kokas på rostade fiskben och räkskal, silas och reduceras, och varje fiskbit pocheras separat till exakt 48 °C innertemperatur och placeras i förvärmd skål innan het saffransvelouté slås över vid bordet.",
+      "watchout": "Rör aldrig häftigt med slev efter att fisken lagts i – vicka istället försiktigt på grytan så kuberna förblir hela och vackra.",
+      "rescue": "Blev fisken lite överkokt eller soppan för tunn? Rör ut 1 msk aioli direkt i soppan för extra krämighet och fyllighet.",
+      "meta": {
+        "temp": "Sjudning 80–85 °C med fisk",
+        "tool": "Stor tjockbottnad gryta",
+        "pair": "Aioli, vitlöksbröd, Chablis"
+      }
+    },
+    {
+      "id": "kramig-lax-och-torsksoppa",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · SOUPE CRÉMEUSE AU SAUMON ET CABILLAUD",
+      "title": "Krämig lax- och torsksoppa med crème fraîche & dill",
+      "frenchTitle": "Velouté nordique au saumon, cabillaud et aneth",
+      "subtitle": "Nordisk drömsoppa med mjuk potatis, purjolök, syrlig crème fraîche och massor av färsk dill",
+      "intro": "Det här är den nordiska motsvarigheten till finska Lohikeitto – men med både len lax och mjäll torsk i en silkeslen buljong rundad av crème fraîche, vitt vin och en hel knippe färsk dill. Lika självklar en regnig onsdag som till söndagsmiddagen.",
+      "image": "",
+      "imageAlt": "Skål med vit krämig nordisk fisksoppa med stora bitar rosa lax och vit torsk, potatis, morotsslantar och rikligt med färsk dill",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "300 g laxfilé utan skinn, skuren i 3 cm kuber",
+          "250 g torskfilé, skuren i 3 cm kuber",
+          "350 g fast potatis, skalad och tärnad i 1,5 cm bitar",
+          "150 g morötter, skalade och skurna i tunna halvmånar",
+          "1 purjolök, sköljd och tunt skivad",
+          "25 g osaltat smör",
+          "1 dl torrt vitt vin",
+          "8 dl fiskbuljong",
+          "2 dl fet crème fraîche (34 %)",
+          "1 kruka färsk dill, grovhackad",
+          "1 msk färskpressad citronsaft + lite rivet citronskal",
+          "6 lätt krossade kryddpepparkorn (valfritt, nordisk ton)",
+          "1 tsk fint havssalt & nymalen vitpeppar"
+        ],
+        "steps": [
+          "Smält 25 g smör i en stor gryta på medellåg värme. Svetta purjolök och morötter mjuka i 5 minuter utan att de tar färg.",
+          "Häll på vitt vin och låt fräsa 2 minuter. Tillsätt potatistärningar, fiskbuljong och ev. kryddpepparkorn i tekula. Koka upp och sjud i 12 minuter tills potatis och morötter precis är mjuka.",
+          "Vispa ner crème fraîche i den sjudande buljongen (fet crème fraîche tål kokning utan att skära sig) och låt sjuda lugnt 2–3 minuter.",
+          "Smaka av buljongen med citronsaft, salt och vitpeppar så att syran och sältan sitter perfekt.",
+          "Sänk till lägsta värme, lägg varsamt ner lax- och torskkuberna samt hälften av dillen. Lägg på lock och låt dra i 4–5 minuter tills fisken precis faller i skivor. Toppa med resten av dillen och lite rivet citronskal."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Finsk Lohikeitto (enbart lax & kryddpeppar)",
+          "tag": "Nordisk",
+          "summary": "Den älskade finska nationalrätten med bara lax, grädde och kryddpeppar.",
+          "how": "Använd 550 g laxfilé (skippa torsken), byt hälften av crème fraîchen mot vispgrädde och koka alltid med 8 hela kryddpepparkorn och 1 lagerblad."
+        },
+        {
+          "title": "Pepparrot & citronzest",
+          "tag": "Frisk skärpa",
+          "summary": "Piggar upp den rika gräddigheten med klassisk nordisk pepparrotssting.",
+          "how": "Rör ner 2 msk finriven färsk pepparrot precis före servering och toppa med extra nyriven pepparrot och gräslök."
+        },
+        {
+          "title": "Gröna ärter, fänkål & räkor",
+          "tag": "Vårig",
+          "summary": "Ljus, söt och festlig version med extra grönsaker.",
+          "how": "Svetta 0,5 strimlad fänkål med purjolöken, vänd ner 1,5 dl frysta gröna ärter samtidigt som fisken och toppa med 100 g handskalade räkor."
+        }
+      ],
+      "macros": {
+        "kcal": 515,
+        "protein": 32,
+        "carbs": 24,
+        "fat": 31,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fisk",
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera med varmt rågbröd eller knäckebröd med rejält med saltat smör.",
+        "Snåla inte med färsk dill – en hel kruka ger soppan dess magiska nordiska signatur.",
+        "L’accord: en krispig Riesling, torr Pinot Gris eller en kall ljus pilsner."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp",
+        "freeze": "Ej idealiskt med potatis och färdig fisk – frys helst enbart basen utan potatis",
+        "reheat": "Värm långsamt på låg värme utan att koka"
+      },
+      "points": [
+        "Fet crème fraîche (34 %) ger både krämighet och en frisk, naturlig syra som passar perfekt till fet lax – och skär sig inte vid sjudning.",
+        "Koka potatisen färdig INNAN fisken läggs i, så blir potatisen mjuk utan att fisken överkokas.",
+        "Spara hälften av dillen till allra sist så behåller den sin klara gröna färg och fräscha arom."
+      ],
+      "maison": "Genom att använda crème fraîche istället för bara grädde blir soppan friskare och lättare i smaken trots att den är fyllig.",
+      "restaurant": "Fisken rimmas lätt i 30 minuter före pochering, potatisen svarvas i jämna bollar och soppan avslutas med några droppar klargrön dillolja och forellrom.",
+      "watchout": "Använd aldrig lätt-crème fraîche i kokande soppa – den grynig-skär sig lätt. Välj fullfet 34 % eller vispa ner lättvarianten först efter att grytan tagits av värmen.",
+      "rescue": "Känns soppan för tjock? Späd med en skvätt varm fiskbuljong eller mjölk. Saknas sting? En extra kläm citron och nymalen vitpeppar väcker hela grytan.",
+      "meta": {
+        "temp": "Sjudning 80–85 °C med fisk",
+        "tool": "Stor gryta",
+        "pair": "Rågbröd, dill, Riesling"
+      }
+    },
+    {
+      "id": "klar-fisksoppa-torsk-rotfrukter",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · BOUILLON DE CABILLAUD AUX LÉGUMES",
+      "title": "Klar fisksoppa med torsk, rotfrukter & dill",
+      "frenchTitle": "Nage claire de cabillaud aux légumes",
+      "subtitle": "Lätt, kristallklar och djupt aromatisk fiskbuljong med mjäll torsk, spröda rotfrukter och örter",
+      "intro": "När du vill ha en ren, lätt och uppfriskande fisksoppa utan grädde är en klar fiskbuljong (fransk nage) oslagbar. Vitvin, fänkål, morot, purjolök och färsk dill skapar en skimrande, mineralisk buljong där fin torsk verkligen får spela huvudrollen.",
+      "image": "",
+      "imageAlt": "Skål med klar gyllene fisksoppa med stora snövita bitar av torsk, tunna strimlor av morot, fänkål och purjolök samt färsk dill och citron",
+      "style": "Klar",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "30 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "550 g torskfilé eller torskrygg, skuren i 3–4 cm bitar",
+          "250 g fast potatis, skalad och tärnad i 1,5 cm bitar",
+          "150 g morötter, skurna i tunna slantar eller fina strimlor",
+          "100 g rotselleri eller fänkål, tunt skivad",
+          "1 purjolök, sköljd och tunt skivad",
+          "2 schalottenlökar, tunt skivade",
+          "15 g osaltat smör + 1 msk olivolja",
+          "1,5 dl torrt vitt vin",
+          "1 l god fiskbuljong",
+          "1 lagerblad & 4 vitpepparkorn",
+          "1,5 msk färskpressad citronsaft",
+          "0,5 dl grovhackad färsk dill & 2 msk bladpersilja",
+          "1 tsk fint havssalt & nymalen vitpeppar"
+        ],
+        "steps": [
+          "Salta torskbitarna lätt (0,5 tsk salt) på en tallrik medan du förbereder buljongen – det gör fisken fastare och extra saftig.",
+          "Värm 15 g smör och olivolja i en stor gryta på medellåg värme. Svetta schalottenlök, fänkål (eller rotselleri), morötter och purjolök i 4–5 minuter utan färg.",
+          "Häll på vitt vin och låt sjuda 2 minuter. Tillsätt potatistärningar, fiskbuljong, lagerblad och vitpepparkorn. Koka upp och sjud stilla i 12 minuter tills potatis och rotfrukter är mjuka men har lätt spänst.",
+          "Plocka ur lagerbladet och smaka av den klara buljongen noga med citronsaft, salt och vitpeppar.",
+          "Sänk värmen till absolut lägsta, lägg varsamt i torskbitarna och låt dem pochera stilla under lock i 4–5 minuter tills fisken precis faller isär i vita skivor. Toppa med rikligt med dill, persilja och några droppar god olivolja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Citron, kapris & brynt smör-droppar",
+          "tag": "Bistro",
+          "summary": "Skarp sälta och nötig värme som lyfter den klara buljongen.",
+          "how": "Tillsätt 2 msk små avrunna kapris och rivet citronskal direkt i soppan, bryn 30 g smör och skeda över tallrikarna vid servering."
+        },
+        {
+          "title": "Nordisk-asiatisk med ingefära & lime",
+          "tag": "Fräsch",
+          "summary": "Pigg, klar och superfräsch buljong med lätt värme.",
+          "how": "Byt vitt vin och dill mot 2 msk skivad färsk ingefära, 1 stjälk bankat citrongräs, 1 msk fisksås, pressad limesaft och färsk koriander."
+        },
+        {
+          "title": "Med blåmusslor & dragon",
+          "tag": "Fransk",
+          "summary": "Elegant fransk nage med havssälta och aniston.",
+          "how": "Ånga 400 g skrubbade blåmusslor direkt i soppbasen precis innan torsken går i och byt hälften av dillen mot färsk dragon och körvel."
+        }
+      ],
+      "macros": {
+        "kcal": 295,
+        "protein": 29,
+        "carbs": 20,
+        "fat": 8,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fisk",
+        "Selleri",
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera med en varm skiva surdegsbröd och en liten skål aioli eller örtcrème fraîche bredvid för den som vill doppa.",
+        "Den låga kalorihalten och höga proteinmängden gör soppan till en perfekt lätt vardagsmiddag.",
+        "L’accord: en mineralisk Muscadet, Chablis eller krispig Sauvignon Blanc."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp",
+        "freeze": "Frys gärna enbart grönsaks- och fiskbuljongen utan fisk och potatis",
+        "reheat": "Värm varsamt till sjudning, koka ej"
+      },
+      "points": [
+        "Lätt rimning av torsken (0,5 tsk salt 10 minuter före tillagning) gör att filéerna håller formen i den klara buljongen.",
+        "Skär grönsakerna i tunna, fina strimlor eller jämna skivor – i en klar soppa syns hantverket i varje sked.",
+        "En klar soppa står och faller med buljongens skärpa: smaka alltid av syra (citron) och sälta innan fisken går i."
+      ],
+      "maison": "Byt gärna hälften av torsken mot kolja eller sej – alla fasta vita fiskar blir magiska i en klar grönsaksbuljong.",
+      "restaurant": "Grönsakerna skärs i fin julienne, buljongen klaras med äggvita till en ren fiskconsommé och hälls ur tekanna över ångad torskrygg vid bordet.",
+      "watchout": "Koka aldrig buljongen häftigt efter att torsken lagts i – då blir både buljongen grumlig och fisken smulig.",
+      "rescue": "Smakar buljongen lite tunn? Tillsätt 0,5 tsk extra fiskfond (eller 0,5 tsk fisksås), 10 g kallt smör och några droppar färsk citron.",
+      "meta": {
+        "temp": "Pochering 80 °C",
+        "tool": "Stor gryta",
+        "pair": "Surdegsbröd, aioli, Muscadet"
+      }
+    },
+    {
+      "id": "klar-laxsoppa-fankal-citron",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · BOUILLON DE SAUMON AU FENOUIL",
+      "title": "Klar laxsoppa med fänkål, potatis & citron",
+      "frenchTitle": "Bouillon de saumon au fenouil et citron",
+      "subtitle": "Frisk, skimrande buljong med saftig lax, söt fänkål, spänstiga sockerärter och citron",
+      "intro": "Laxens naturliga rikedom kommer fram på ett helt annat, mycket lättare sätt i en klar buljong än i en tung gräddsoppa. Söt strimlad fänkål, små potatistärningar, vitt vin och färsk citron skapar en strålande fräsch soppa som känns som vår och hav.",
+      "image": "",
+      "imageAlt": "Skål med klar gyllene laxsoppa med rosa laxkuber, tunt skivad fänkål, potatis, gröna sockerärter, färsk dill och tunn citronskiva",
+      "style": "Klar",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "28 min",
+        "activeTime": "14 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "550 g laxfilé utan skinn, skuren i 3 cm kuber",
+          "1 stort fänkålsstånd (ca 300 g), tunt skivat (spara dillvipporna)",
+          "300 g fast potatis (gärna delikatesspotatis), skuren i skivor eller tärningar",
+          "100 g sockerärter eller späda gröna bönor, strimlade på snedden",
+          "2 schalottenlökar, tunt skivade",
+          "1 vitlöksklyfta, tunt skivad",
+          "1,5 msk olivolja",
+          "1,5 dl torrt vitt vin",
+          "1 l fisk- eller grönsaksbuljong",
+          "2 msk färskpressad citronsaft + finrivet skal av 0,5 ekologisk citron",
+          "0,5 dl hackad färsk dill eller gräslök",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp olivoljan i en stor gryta på medellåg värme. Svetta fänkål, schalottenlök och vitlök mjuka i 5 minuter utan att de tar färg.",
+          "Häll på vitt vin och låt koka in i 2 minuter. Tillsätt potatisen och buljongen, koka upp och sjud under lock i 10–12 minuter tills potatisen precis är mjuk.",
+          "Smaka av den klara buljongen med citronsaft, rivet citronskal, salt och svartpeppar.",
+          "Sänk värmen till lägsta, lägg varsamt i laxkuberna och de strimlade sockerärterna. Lägg på lock och låt dra i 4–5 minuter tills laxen precis är saftig och skivig (den får gärna ha en lätt mjuk rosa kärna).",
+          "Toppa med färsk dill, sparade fänkålsvippor och ett par droppar fruktig olivolja. Servera genast."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Örtcrème fraîche vid bordet",
+          "tag": "Krämig touch",
+          "summary": "Det bästa av två världar – klar soppa med en sval krämig klick som smälter ner.",
+          "how": "Rör ihop 1,5 dl crème fraîche med 2 msk hackad gräslök, 1 msk dill, rivet citronskal och en nypa flingsalt och servera en rejäl sked i mitten av varje skål."
+        },
+        {
+          "title": "Räkor, morot & färsk körvel",
+          "tag": "Festlig",
+          "summary": "Ännu mer färg och skaldjurssötma.",
+          "how": "Svetta 1 strimlad morot med fänkålen och toppa varje skål med 150 g handskalade räkor och färsk körvel."
+        },
+        {
+          "title": "Japansk-nordisk med miso & vårlök",
+          "tag": "Umami",
+          "summary": "Djupt umamirik klar buljong med lätt asiatisk prägel.",
+          "how": "Byt vitt vin och dill mot 1 msk riven färsk ingefära, rör ut 2 msk ljus vit misopasta i en skopa varm buljong (utan att koka efteråt) och toppa med strimlad vårlök och sesamfrön."
+        }
+      ],
+      "macros": {
+        "kcal": 410,
+        "protein": 30,
+        "carbs": 19,
+        "fat": 21,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fisk"
+      ],
+      "servingTips": [
+        "Servera med sprött surdegsbröd och gärna en klick citron- och örtcrème fraîche vid sidan.",
+        "Den här soppan är helt mjölk- och glutenfri i grundreceptet.",
+        "L’accord: en frisk Pinot Blanc, torr Riesling eller en kall ljus lager."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp",
+        "freeze": "Rekommenderas ej med färdig lax och potatis – bäst nygjord",
+        "reheat": "Värm mycket försiktigt till rykande varmt utan att koka"
+      },
+      "points": [
+        "Fänkål och lax är en tidlös parning – fänkålens milda lakritston lättar upp laxens fylliga omega-3-fett.",
+        "Lägg i sockerärterna samtidigt som laxen så behåller de krisp och klargrön färg.",
+        "Ta av grytan så fort laxen precis skivar sig (ca 46–48 °C i kärnan) – den fortsätter eftervärma i den heta buljongen."
+      ],
+      "maison": "Delikatesspotatis med tunt skal behöver inte ens skalas – bara tvätta och skiva tunt så kokar den klar på 10 minuter.",
+      "restaurant": "Laxen skärs i tjocka kuber, läggs rå i heta porslinsskålar med blancherad fänkål och sockerärter, och rykande het fänkåls- och citrongräsbuljong slås över så fisken tillagas varsamt på vägen till bordet.",
+      "watchout": "Överkokt lax släpper vita äggviteklumpar (albumin) som grumlar den klara buljongen – pochera alltid helt stilla på lägsta värme.",
+      "rescue": "Släppte laxen lite vitt skum? Skumma bara bort det med sked och toppa med rikligt med dill och en tunn citronskiva.",
+      "meta": {
+        "temp": "Pochering 78–82 °C",
+        "tool": "Stor gryta",
+        "pair": "Örtcrème fraîche, surdegsbröd, Riesling"
+      }
+    },
+    {
+      "id": "tomatbaserad-torsksoppa",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · SOUPE DE CABILLAUD À LA TOMATE",
+      "title": "Tomatbaserad torsksoppa med fänkål & örter",
+      "frenchTitle": "Soupe provençale de cabillaud à la tomate",
+      "subtitle": "Sydfransk, solig och lätt fisksoppa på krossade tomater, torsk, fänkål, vitlök och timjan",
+      "intro": "En lättare, medelhavsdoftande kusin till bouillabaisse – full av söta tomater, vitlök, fänkål, vitt vin och färska örter, men klar på under 35 minuter. Perfekt när du vill ha en kraftfull torsksoppa helt utan grädde.",
+      "image": "",
+      "imageAlt": "Skål med rustik röd tomatbaserad torsksoppa med stora snövita torskbitar, fänkål, timjan, olivolja och rostat vitlöksbröd vid kanten",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "550 g torskfilé (eller kolja/sej), skuren i 3–4 cm kuber",
+          "1 fänkål, tunt skivad",
+          "1 gul lök, finhackad",
+          "3 vitlöksklyftor, tunt skivade",
+          "2 msk olivolja",
+          "2 msk tomatpuré",
+          "0,5 tsk fänkålsfrön, lätt stötta",
+          "1 nypa chiliflakes",
+          "400 g krossade tomater av god kvalitet",
+          "1,5 dl torrt vitt vin",
+          "7 dl fiskbuljong",
+          "200 g fast potatis, skalad och tärnad i 1,5 cm bitar",
+          "2 kvistar färsk timjan + 1 liten strimla ekologiskt apelsinskal (ca 4 cm)",
+          "1 tsk fint havssalt, nymalen svartpeppar & färsk persilja/basilika"
+        ],
+        "steps": [
+          "Hetta upp olivoljan i en stor gryta på medelvärme. Svetta gul lök och fänkål i 6 minuter tills de mjuknat fint.",
+          "Tillsätt vitlök, tomatpuré, stötta fänkålsfrön och chiliflakes. Fräs under omrörning i 1–2 minuter.",
+          "Häll i vitt vin och låt koka in i 2 minuter. Tillsätt krossade tomater, fiskbuljong, potatistärningar, timjankvistar och apelsinskal. Koka upp och sjud under lock i 15 minuter tills potatisen är mjuk.",
+          "Plocka ur timjankvistar och apelsinskal. Smaka av den rika tomatbuljongen med salt, svartpeppar och ev. en gnutta socker eller pressad citron.",
+          "Sänk till lägsta värme, lägg varsamt i torskbitarna och låt sjuda lugnt under lock i 4–5 minuter tills fisken precis faller i skivor. Toppa med hackad persilja eller basilika och en ringel god olivolja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Medelhavet med oliver & kapris",
+          "tag": "Sydfransk",
+          "summary": "Salta, soliga smaker som ramar in torsken underbart.",
+          "how": "Lägg ner 1 dl urkärnade kalamataoliver och 2 msk avrunna kapris precis innan torsken går i, och toppa med färsk basilika."
+        },
+        {
+          "title": "Rökig chorizo & kikärter",
+          "tag": "Spansk",
+          "summary": "Iberisk surf-and-turf som mättar ordentligt.",
+          "how": "Fräs 100 g skivad chorizo i olivoljan allra först och tillsätt 1 burk sköljda kikärter istället för potatis."
+        },
+        {
+          "title": "Rouille & vitlökskrutonger",
+          "tag": "Bouillabaisse-stil",
+          "summary": "Klassisk Marseille-servering med saffrans- och chilimajonnäs.",
+          "how": "Tillsätt 1 kuvert saffran (0,5 g) i grytan och servera med rostade baguetteskivor bredda med rouille (aioli rörd med 0,5 tsk rökt paprika och en nypa cayennepeppar)."
+        }
+      ],
+      "macros": {
+        "kcal": 330,
+        "protein": 29,
+        "carbs": 23,
+        "fat": 10,
+        "fiber": 5
+      },
+      "allergens": [
+        "Fisk"
+      ],
+      "servingTips": [
+        "Servera med varmt vitlöksgnidet surdegsbröd och gärna en skål aioli eller rouille.",
+        "Den lilla strimlan apelsinskal under kokningen ger en subtil, äkta sydfransk bouillabaisse-ton.",
+        "L’accord: en torr Bandol- eller Provence-rosé eller en frisk Vermentino."
+      ],
+      "storage": {
+        "fridge": "2–3 dagar i kylskåp",
+        "freeze": "Tomatbasen (utan fisk och potatis) går utmärkt att frysa i 3 månader",
+        "reheat": "Värm försiktigt på låg värme så torsken inte kokar sönder"
+      },
+      "points": [
+        "En 4 cm strimla apelsinskal (bara det orangea, inte det vita beska) som sjuder med i 15 minuter är en klassisk sydfransk hemlighet.",
+        "Kombinationen krossade tomater, fänkål och fiskbuljong är helt mjölkfri men ändå fyllig och smakrik.",
+        "Skär torsken i generösa kuber – tunna bitar kokar sönder i en mustig tomatsoppa."
+      ],
+      "maison": "Fungerar precis lika bra med tinad fryst torskrygg eller kolja – klappa bara fisken torr och salta lätt innan den läggs i.",
+      "restaurant": "Färska plommontomater skållas, skalas och kokas ner med fiskskrov, saffran och pastis till en silad intensiv buljong, där torsk och havskräftstjärtar pocheras à la minute.",
+      "watchout": "Undvik att få med det vita under apelsinskalet – använd potatisskalare så får du bara de aromatiska oljorna.",
+      "rescue": "Känns tomatsmaken för skarp? Rör i 1 msk god olivolja och 0,5 tsk honung (eller en sked crème fraîche vid servering).",
+      "meta": {
+        "temp": "Sjudning 80–85 °C med fisk",
+        "tool": "Stor gryta",
+        "pair": "Rouille, vitlöksbröd, Provence-rosé"
+      }
+    },
+    {
+      "id": "kraft-och-raksoppa",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · BISQUE D’ÉCREVISSES ET CREVETTES",
+      "title": "Kräft- & räksoppa (Bisque)",
+      "frenchTitle": "Bisque d’écrevisses et crevettes",
+      "subtitle": "Intensiv, sammetslen skaldjursbisque på rostade skal, tomatpuré, vitt vin, grädde och dill",
+      "intro": "En äkta hemgjord skaldjurssoppa slår precis allt – och hemligheten är inte dyrare än skalen som annars åker i komposten. Genom att rosta räk- eller kräftskal hårt med morot, lök och tomatpuré får du en djupt korallröd, magiskt fyllig bisque.",
+      "image": "",
+      "imageAlt": "Skål med korallfärgad sammetslen skaldjursbisque toppad med handskalade räkor, kräftstjärtar, crème fraîche-virvel och färsk dill",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "45 min",
+        "activeTime": "20 min",
+        "method": "Kastrull & fin sil",
+        "ingredients": [
+          "500 g oskalade räkor (eller 300 g räk-/kräftskal + 200 g kräftstjärtar/skalade räkor till servering)",
+          "1 morot, grovt tärnad",
+          "1 gul lök (eller 2 schalottenlökar), grovhackad",
+          "0,5 fänkål, grovt skivad",
+          "2 vitlöksklyftor, krossade",
+          "2 msk rapsolja + 20 g osaltat smör",
+          "2 msk tomatpuré",
+          "2 msk cognac (valfritt)",
+          "2 dl torrt vitt vin",
+          "7 dl fiskbuljong eller vatten",
+          "2 dl vispgrädde",
+          "1 msk maizena utrört i 2 msk kallt vatten (eller 1 msk vetemjöl)",
+          "1 msk färskpressad citronsaft",
+          "1 krm cayennepeppar, fint havssalt & färsk dill"
+        ],
+        "steps": [
+          "Skala räkorna (om du använder hela räkor) och lägg köttet kallt i kylen till servering. Spara alla skal och huvuden – där sitter smaken!",
+          "Hetta upp oljan i en stor tjockbottnad gryta på hög värme. Fräs skaldjursskalen hårt i 3–4 minuter under omrörning tills de doftar intensivt rostat och ändrat färg.",
+          "Sänk till medelvärme, klicka i 20 g smör och tillsätt morot, lök, fänkål, vitlök och tomatpuré. Fräs 3 minuter. Häll på ev. cognac och vitt vin och låt koka in till hälften.",
+          "Häll på fiskbuljong (eller vatten), koka upp och sjud under lock i exakt 20 minuter (koka inte skaldjursskal längre än 25 min, då kan de bli beska). Sila soppan genom en fin sil och pressa ordentligt ur all vätska ur skalen med baksidan av en slev.",
+          "Häll tillbaka den silade skaldjursbuljongen i ren kastrull, tillsätt vispgrädden och red lätt med utrörd maizena till sammetslen konsistens. Sjud 3 minuter, smaka av med citronsaft, cayennepeppar och salt. Fördela räkor, kräftstjärtar och dill i varma skålar och slå den heta soppan över."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Flamberad cognac & cayenne",
+          "tag": "Fest",
+          "summary": "Klassisk fransk nyårsbisque med rund värme och djup.",
+          "how": "Häll 3 msk cognac över de heta rostade skalen (med köksfläkten avstängd!), låt alkoholen koka bort 1 minut och servera med ostgratinerade krutonger."
+        },
+        {
+          "title": "Halstrad torskrygg som mittpunkt",
+          "tag": "Huvudrätt",
+          "summary": "Gör förrättsbisquen till en imponerande varmrätt.",
+          "how": "Lägg en 100 g smörstekt bit torskrygg i mitten av varje skål tillsammans med räkorna och slå bisquen runt om."
+        },
+        {
+          "title": "Snabb vardagsbisque med kräftost",
+          "tag": "20 min",
+          "summary": "Räddningen när du saknar skal men är sugen på kräftsmak.",
+          "how": "Hoppa över skalrostningen; fräs morot, fänkål och tomatpuré, slå på 6 dl fiskbuljong + 1 dl vitt vin + 1,5 dl grädde, vispa ner 150 g mjuk kräftost, mixa slät och toppa med avrunna kräftstjärtar och dill."
+        }
+      ],
+      "macros": {
+        "kcal": 365,
+        "protein": 22,
+        "carbs": 10,
+        "fat": 24,
+        "fiber": 2
+      },
+      "allergens": [
+        "Skaldjur",
+        "Fisk",
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera i förvärmda skålar med en klick lättvispad crème fraîche, färsk dill och varma oststänger (västerbottensflarn).",
+        "Lägg alltid de kalla räkorna och kräftstjärtarna i botten av skålen och slå soppan över så de bara blir ljumna och saftiga.",
+        "L’accord: en torr Champagne, fyllig Chablis Premier Cru eller en fatlagrad Chardonnay."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp (utan räkorna/kräftstjärtarna i soppan)",
+        "freeze": "Utmärkt att frysa basen upp till 3 månader",
+        "reheat": "Värm försiktigt på låg värme och vispa luftig"
+      },
+      "points": [
+        "Koka aldrig skaldjursskal längre än 20–25 minuter – efter det börjar skalen släppa en besk, kalkig smak.",
+        "Pressa skalen hårt i silen med en slev – de sista två matskedarna ur skalen är rent smakguld.",
+        "Spara räkskal i frysen varje gång du äter räkmacka så har du alltid råvara till världens godaste soppa gratis."
+      ],
+      "maison": "500 g oskalade räkor räcker både till en kraftig fond på skalen och rikligt med skalade räkor till garnering.",
+      "restaurant": "Skalen rostas i 220 °C ugn tills de är helt torra, krossas fint, reds traditionellt med lite kokt jasminris istället för mjöl (som mixas med och silas bort) och monteras med skaldjurssmör.",
+      "watchout": "Koka aldrig räkorna eller kräftstjärtarna i soppan – de blir omedelbart hårda och gummiaktiga.",
+      "rescue": "Smakar bisquen lite för kraftig eller salt? Späd med 0,5 dl extra grädde och en skvätt vatten samt 1 tsk citronsaft.",
+      "meta": {
+        "temp": "Sjudning 20 min med skal",
+        "tool": "Stor gryta & finmaskig sil",
+        "pair": "Oststänger, Champagne, surdegsbröd"
+      }
+    },
+    {
+      "id": "fisk-och-potatischowder",
+      "category": "Fisk & skaldjur",
+      "kicker": "SOPPA · CHAUDRÉE DE POISSON",
+      "title": "Krämig fisk- & potatischowder",
+      "frenchTitle": "Chaudrée de poisson aux pommes de terre",
+      "subtitle": "Matig, rustik fisksoppa med torsk, lax, tärnad potatis, majs, rökigt fläsk och timjan",
+      "intro": "En äkta chowder är tjockare, matigare och mer ombonad än en vanlig fisksoppa – full av mjuk potatis, söt majs, en aning rökigt sidfläsk (eller bacon) och stora saftiga bitar av torsk och lax. En hel middag i en enda rykande skål.",
+      "image": "",
+      "imageAlt": "Skål med tjock krämig fisk- och potatischowder med bitar av vit torsk, lax, potatis, sötmajs, knaperstekt bacon och gräslök",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "300 g torskfilé (eller kolja), skuren i 3 cm bitar",
+          "200 g laxfilé utan skinn (eller varmrökt lax), skuren i 3 cm bitar",
+          "100 g tärnat bacon eller rimmat sidfläsk (valfritt, kan uteslutas för pescetarisk)",
+          "400 g mjölig eller fast potatis, skalad och tärnad i 1,5 cm bitar",
+          "1 gul lök, finhackad",
+          "2 stjälkar blekselleri, tunt skivade",
+          "150 g majskorn (frysta eller avrunna)",
+          "20 g osaltat smör",
+          "2 msk vetemjöl",
+          "7 dl fiskbuljong",
+          "2 dl vispgrädde (eller 1 dl grädde + 1 dl crème fraîche)",
+          "1 lagerblad & 1 tsk färsk timjan",
+          "1 msk färskpressad citronsaft, fint havssalt, svartpeppar & gräslök"
+        ],
+        "steps": [
+          "Stek det tärnade baconet knaprigt i en stor gryta på medelvärme. Lyft upp hälften på hushållspapper till topping (utesluter du bacon, börja direkt med smöret).",
+          "Klicka i 20 g smör i grytan och svetta lök och blekselleri mjuka i 5 minuter utan att de tar färg.",
+          "Pudra över vetemjölet och rör om i 1 minut. Vispa ner fiskbuljongen lite i taget, lägg i potatistärningar, lagerblad och timjan, koka upp och sjud i 12 minuter tills potatisen är mjuk.",
+          "Tillsätt majskorn och grädde (eller grädde + crème fraîche) och låt sjuda 3 minuter. Smaka av ordentligt med citronsaft, salt och svartpeppar.",
+          "Plocka ur lagerbladet, sänk till lägsta värme och lägg varsamt ner torsk- och laxbitarna. Låt dra under lock i 4–5 minuter tills fisken precis är klar. Toppa med det sparade knapriga baconet och rikligt med gräslök."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Varmrökt lax (Skotsk Cullen Skink-stil)",
+          "tag": "Rökig",
+          "summary": "Magisk rökig fiskkaraktär helt utan fläsk – perfekt för pescetarianer.",
+          "how": "Skippa baconet och byt ut all lax mot 250 g varmrökt (eller kallrökt) lax i flagor som vänds ner allra sist på låg värme."
+        },
+        {
+          "title": "Crème fraîche & purjolök",
+          "tag": "Nordisk",
+          "summary": "Friskare syra och lenare löksmak.",
+          "how": "Byt gul lök och selleri mot 1 stor purjolök och använd 2 dl fullfet crème fraîche istället för grädde."
+        },
+        {
+          "title": "Skaldjurschowder med musslor",
+          "tag": "New England",
+          "summary": "Östkustklassiker med havssälta och extra lyx.",
+          "how": "Tillsätt 1 burk avrunna hjärtmusslor (och häll gärna i spadet i buljongen!) eller 150 g handskalade räkor vid servering."
+        }
+      ],
+      "macros": {
+        "kcal": 525,
+        "protein": 32,
+        "carbs": 32,
+        "fat": 29,
+        "fiber": 4
+      },
+      "allergens": [
+        "Fisk",
+        "Mjölk",
+        "Gluten",
+        "Selleri"
+      ],
+      "servingTips": [
+        "Servera med spröda salta kex (oyster crackers), knäckebröd eller rostat surdegsbröd.",
+        "Ett par droppar Tabasco eller worcestershiresås på toppen är klassiskt i New England.",
+        "L’accord: en fyllig Chardonnay, mjuk pale ale eller torr äppelcider."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp",
+        "freeze": "Ej idealiskt med grädde, potatis och fisk – njut färsk eller nästa dag",
+        "reheat": "Värm försiktigt på låg värme under omrörning, späd ev. med en skvätt mjölk"
+      },
+      "points": [
+        "En lätt mjölredning plus potatisens egen stärkelse ger chowdern dess klassiska, skedstanna-fylliga konsistens.",
+        "Spara hälften av det knaperstekta baconet till topping så får du både rökig bas och krisp vid bordet.",
+        "Lägg i fisken sist och sjud aldrig häftigt – stora saftiga fiskbitar gör hela chowderkänslan."
+      ],
+      "maison": "Fiskchowder är det bästa sättet att göra 500 g fisk till en ordentligt mättande middag för 4 hungriga personer.",
+      "restaurant": "Buljongen kokas på rökta fiskben och rökigt sidfläsk, potatisen sjuds till exakt al dente och skålen toppas med krispigt fiskskinn och färsk gräslöksolja.",
+      "watchout": "Se upp för sältan om du använder både bacon, salt fiskbuljong och varmrökt fisk – smaka alltid av före extra saltning.",
+      "rescue": "Blev chowdern tjock som stuvning? Späd med 1 dl varm mjölk eller buljong och vispa försiktigt före fisken går i.",
+      "meta": {
+        "temp": "Sjudning 80–85 °C med fisk",
+        "tool": "Stor tjockbottnad gryta",
+        "pair": "Surdegsbröd, salta kex, Chardonnay"
+      }
+    },
+    {
+      "id": "minestrone",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · MINESTRONE ALLA CASALINGA",
+      "title": "Minestrone",
+      "frenchTitle": "Minestrone alla casalinga",
+      "subtitle": "Italiensk grönsakssoppa med soffritto, vita bönor, småpasta, tomat och lagrad parmesan",
+      "intro": "Minestrone betyder ordagrant ”den stora soppan” – en färgsprakande, matig italiensk klassiker full av säsongens grönsaker, krämiga bönor och småpasta i en smakrik tomatbuljong. Hemligheten i Italien är att låta en hård kant av parmesanost sjuda med i grytan.",
+      "image": "",
+      "imageAlt": "Skål med färgstark italiensk minestrone med småpasta, vita bönor, morötter, gröna bönor, tomatbuljong, riven parmesan och färsk basilika",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "40 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "1 gul lök, fint tärnad",
+          "2 morötter, tärnade i 1 cm bitar",
+          "2 stjälkar blekselleri, tunt skivade",
+          "2 vitlöksklyftor, finhackade",
+          "2 msk extra jungfruolivolja",
+          "2 msk tomatpuré",
+          "400 g krossade tomater",
+          "1 l grönsaks- eller kycklingbuljong",
+          "1 liten zucchini, tärnad (eller 100 g gröna bönor)",
+          "1 burk (ca 230 g avrunna) cannellinibönor eller borlottibönor, sköljda",
+          "1 dl småpasta (t.ex. risoni, ditalini eller makaroner)",
+          "100 g färsk spenat eller strimlad svartkål/grönkål",
+          "1 tsk torkad oregano, 1 lagerblad & ev. 1 bit parmesankant",
+          "40 g finriven parmesan, färsk basilika, havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Hetta upp olivoljan i en stor gryta på medellåg värme. Fräs lök, morötter och blekselleri (soffritto) lugnt i 6–7 minuter tills grönsakerna mjuknat och doftar sött.",
+          "Rör ner vitlök, tomatpuré och oregano och fräs i 1 minut.",
+          "Häll i krossade tomater, buljong, lagerblad och ev. en skrubbad parmesankant. Koka upp och sjud under lock i 12 minuter.",
+          "Lägg i zucchini (eller gröna bönor), sköljda vita bönor och småpastan. Sjud i 8–10 minuter tills pastan precis är al dente.",
+          "Vänd ner spenaten så den precis sjunker ihop, plocka ur lagerblad och parmesankant och smaka av med salt och svartpeppar. Toppa med rikligt med riven parmesan, färsk basilika och en ringel god olivolja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Minestrone alla Genovese med pesto",
+          "tag": "Italiensk",
+          "summary": "Ligurisk klassiker där grön basilika-pesto smälter ner i den heta buljongen.",
+          "how": "Rör ner 1 rejäl matsked grön pesto direkt i varje varm skål vid servering (se Les Sauces!)."
+        },
+        {
+          "title": "Knaperstekt pancetta i basen",
+          "tag": "Mustig",
+          "summary": "Extra djup sälta och umami i soffritton.",
+          "how": "Stek 80 g fint tärnad pancetta eller bacon i grytan innan lök, morot och selleri fräses i fettet."
+        },
+        {
+          "title": "Höst- och vinterminestrone med svartkål",
+          "tag": "Säsong",
+          "summary": "Mustigare vinterversion med rotfrukter och kål.",
+          "how": "Byt zucchini mot 150 g tärnad potatis och 100 g strimlad svartkål (cavolo nero) eller savojkål och koka med en kvist färsk rosmarin."
+        }
+      ],
+      "macros": {
+        "kcal": 335,
+        "protein": 14,
+        "carbs": 42,
+        "fat": 11,
+        "fiber": 9
+      },
+      "allergens": [
+        "Gluten",
+        "Selleri",
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Snåla inte med extra jungfruolivolja och nyriven parmesan direkt på tallriken.",
+        "Servera med varmt rostat lantbröd eller focaccia.",
+        "L’accord: en frisk italiensk Sangiovese (Chianti) eller en lätt Barbera."
+      ],
+      "storage": {
+        "fridge": "4 dagar i kylskåp (pastan suger upp vätska – späd med lite buljong vid uppvärmning)",
+        "freeze": "Utmärkt upp till 3 månader – frys helst innan pastan läggs i",
+        "reheat": "Värm med 1 dl extra vatten eller buljong på medelvärme"
+      },
+      "points": [
+        "En gammal parmesankant som får sjuda med i grytan ger ett otroligt umamidjup till buljongen helt gratis.",
+        "Koka småpastan direkt i soppan så reder stärkelsen buljongen lätt, men spara pastan separat om du gör storkok för flera dagar.",
+        "Skär alla grönsaker i ungefär lika stora, skedvänliga tärningar (ca 1 cm)."
+      ],
+      "maison": "Minestrone är världens bästa kylskåpsrensare: använd vad som finns hemma – bönor, kål, squash, potatis eller paprika passar alltid.",
+      "restaurant": "Varje grönsak blancheras och tärnas exakt lika stort, bönorna kokas från torkade med salvia, och soppan avslutas med pistasch- eller basilikapesto vid bordet.",
+      "watchout": "Överkoka inte pastan – den fortsätter svälla i den varma grytan även efter att du stängt av plattan.",
+      "rescue": "Har pastan sugit åt sig all buljong dag två? Späd med 1–2 dl het grönsaksbuljong och en sked god olivolja.",
+      "meta": {
+        "temp": "Sjudning ca 90 °C",
+        "tool": "Stor gryta",
+        "pair": "Parmesan, pesto, focaccia"
+      }
+    },
+    {
+      "id": "rod-linssoppa",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · SOUPE AUX LENTILLES CORAIL",
+      "title": "Röd linssoppa med citron & spiskummin",
+      "frenchTitle": "Velouté de lentilles corail au cumin",
+      "subtitle": "Värmande, proteinrik och sammetslen skafferihjälte med spiskummin, tomat och frisk citron",
+      "intro": "Röd linssoppa är kanske världens smartaste vardagssoppa: gjord på rena skafferivaror, full av växtprotein och fiber, naturligt krämig utan en droppe grädde och klar på 25 minuter. Rostad spiskummin och generöst med färsk citron gör den beroendeframkallande.",
+      "image": "",
+      "imageAlt": "Skål med varm terrakottafärgad röd linssoppa toppad med kryddig paprikaolja, naturell yoghurt, färsk persilja och en citronklyfta",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "25 min",
+        "activeTime": "10 min",
+        "method": "Kastrull & stavmixer",
+        "ingredients": [
+          "250 g torkade röda linser (ca 3 dl), väl sköljda i kallt vatten",
+          "1 stor gul lök, finhackad",
+          "1 morot, fint tärnad",
+          "3 vitlöksklyftor, finhackade",
+          "2 msk olivolja",
+          "2 msk tomatpuré",
+          "1,5 tsk malen spiskummin",
+          "1 tsk paprikapulver (gärna milt eller rökt)",
+          "0,5 tsk malen gurkmeja",
+          "1 nypa chiliflakes",
+          "1,1 l grönsaks- eller kycklingbuljong",
+          "2 msk färskpressad citronsaft (plus klyftor vid servering)",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Skölj de röda linserna noga i en fin sil tills vattnet är klart.",
+          "Hetta upp olivoljan i en stor kastrull på medelvärme. Fräs gul lök och morot mjuka i 4–5 minuter.",
+          "Tillsätt vitlök, tomatpuré, spiskummin, paprikapulver, gurkmeja och chiliflakes. Fräs under omrörning i 1 minut tills kryddorna doftar underbart.",
+          "Lägg i de sköljda linserna och häll på buljongen. Koka upp och sjud under lock på medellåg värme i 15 minuter tills linserna fallit sönder och soppan tjocknat fint. Rör då och då.",
+          "Mixa soppan helt slät eller bara några snabba pulser om du gillar lite rustik struktur. Smaka av rikligt med färskpressad citronsaft, salt och svartpeppar."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Turkisk Mercimek med myntasmör",
+          "tag": "Autentisk",
+          "summary": "Den berömda turkiska krogklassikern med fräsande kryddsmör på toppen.",
+          "how": "Skippa tomatpurén, mixa soppan helt silkeslen och smält 25 g smör med 1 tsk torkad mynta och 1 tsk pul biber (aleppopeppar) eller paprikapulver att ringla över varje skål."
+        },
+        {
+          "title": "Kokosmjölk, ingefära & lime",
+          "tag": "Indisk-inspirerad",
+          "summary": "Krämig dal-liknande variant med varm ingefära.",
+          "how": "Fräs 1 msk riven färsk ingefära och 1 tsk garam masala med löken, byt 2 dl av buljongen mot 2 dl kokosmjölk och avsluta med limesaft och färsk koriander."
+        },
+        {
+          "title": "Sötpotatis & harissa",
+          "tag": "Nordafrikansk",
+          "summary": "Sötare, fylligare och kryddig med rostad värme.",
+          "how": "Koka med 250 g tärnad sötpotatis tillsammans med linserna och rör ner 1–2 tsk harissapasta (samt en klick yoghurt vid servering)."
+        }
+      ],
+      "macros": {
+        "kcal": 320,
+        "protein": 17,
+        "carbs": 43,
+        "fat": 8,
+        "fiber": 10
+      },
+      "allergens": [],
+      "servingTips": [
+        "Servera med en sked tjock turkisk yoghurt, extra citronklyftor och varmt pitabröd, naan eller tunnbröd.",
+        "Helt vegansk, mjölkfri och glutenfri i sitt grundutförande.",
+        "Ringla lite god olivolja och chiliflakes över ytan precis vid servering."
+      ],
+      "storage": {
+        "fridge": "5 dagar i kylskåp – tjocknar rejält, späd med varmt vatten",
+        "freeze": "Utmärkt upp till 4 månader",
+        "reheat": "Värm med 0,5–1 dl extra vatten och färsk citronsaft"
+      },
+      "points": [
+        "Skölj alltid röda linser tills sköljvattnet klarnar – då skummar soppan mindre och får renare smak.",
+        "Röda linser behöver ingen blötläggning och faller sönder naturligt till krämig soppa på bara 15 minuter.",
+        "Citronsaften på slutet är magin: utan den är linssoppa jordig, med den blir den strålande frisk."
+      ],
+      "maison": "Ha alltid röda linser, tomatpuré, lök och spiskummin hemma – då har du en näringsrik festmiddag för en tjuga när som helst.",
+      "restaurant": "Hela spiskumminfrön torrostas och mortlas strax före fräsning, soppan passeras genom fin sil och avslutas med citronolja, krispiga lökringar och granatäppelkärnor.",
+      "watchout": "Rör om mot slutet av koktiden så att linserna inte sätter sig i botten när soppan tjocknar.",
+      "rescue": "Blev soppan tjock som linsgryta? Vispa bara ner hett vatten 1 dl i taget och balansera med extra citron och salt.",
+      "meta": {
+        "temp": "Sjudning 15 min",
+        "tool": "Kastrull & stavmixer",
+        "pair": "Yoghurt, citron, varmt pitabröd"
+      }
+    },
+    {
+      "id": "kycklingsoppa-nudlar",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · BOUILLON DE POULET AUX NOUILLES",
+      "title": "Kycklingsoppa med nudlar & grönsaker",
+      "frenchTitle": "Bouillon de poulet aux nouilles et légumes",
+      "subtitle": "Gyllene, tröstande hönsbuljong med saftig kyckling, morot, selleri, äggnudlar och örter",
+      "intro": "Världens äldsta och bästa huskur – en klar, skimrande gyllene kycklingsoppa full av mört kycklingkött, söta grönsaker och mjuka nudlar. Hemligheten till riktigt saftig kyckling är att pochera den stilla i den smaksatta buljongen och dra isär den i fina strimlor.",
+      "image": "",
+      "imageAlt": "Skål med klar gyllene kycklingsoppa med strimlad saftig kyckling, äggnudlar, morotsslantar, blekselleri och färsk persilja och dill",
+      "style": "Klar",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "35 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "450 g kycklinglårfilé (eller kycklingbröstfilé)",
+          "1 gul lök, finhackad",
+          "2 morötter, skurna i tunna slantar",
+          "2 stjälkar blekselleri, tunt skivade",
+          "2 vitlöksklyftor, finhackade",
+          "15 g osaltat smör + 1 msk olivolja",
+          "1,3 l god kycklingbuljong",
+          "1 lagerblad & 3 kvistar färsk timjan",
+          "120 g äggnudlar eller små soppnudlar (t.ex. vermicelli)",
+          "1 msk färskpressad citronsaft",
+          "0,5 dl hackad färsk persilja & dill",
+          "1 tsk fint havssalt & nymalen svartpeppar"
+        ],
+        "steps": [
+          "Värm 15 g smör och olivolja i en stor gryta på medellåg värme. Svetta lök, morötter och blekselleri mjuka i 5–6 minuter utan att de tar färg. Tillsätt vitlök och fräs 1 minut.",
+          "Häll på kycklingbuljongen och lägg i lagerblad och timjan. Koka upp och lägg ner hela kycklinglårfiléerna.",
+          "Sänk värmen till låg stilla sjudning och pochera kycklingen under lock i 12–15 minuter tills den är helt genomkokt (72 °C för bröst, ca 80 °C för lårfilé).",
+          "Lyft upp kycklingen på en skärbräda och dra isär den i munsbitar med två gafflar (eller skiva fint). Plocka ur lagerblad och timjankvistar.",
+          "Lägg nudlarna i den sjudande buljongen och koka dem mjuka enligt förpackningen (ca 3–5 min). Lägg tillbaka kycklingen, rör ner citronsaft, persilja och dill och smaka av med salt och svartpeppar."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Förkylningskur med ingefära, vitlök & chili",
+          "tag": "Värmande",
+          "summary": "Uppiggande och kraftfull med varm sting när snuvan slår till.",
+          "how": "Fräs 2 msk riven färsk ingefära, 2 extra vitlöksklyftor, 0,5 tsk gurkmeja och 0,5 skivad röd chili med grönsakerna och pressa extra citron vid servering."
+        },
+        {
+          "title": "Grekisk Avgolemono (citron & äggula)",
+          "tag": "Silkeslen",
+          "summary": "Greklands ikoniska sammetslena citronsoppa – krämig helt utan mejeri.",
+          "how": "Byt nudlarna mot 1 dl rundkornigt ris (koka 15 min). Vispa ihop 2 ägg + 0,5 dl citronsaft i en bunke, temperera långsamt med 2 slevar het buljong under vispning och rör ner i soppan på låg värme (koka ej efteråt!)."
+        },
+        {
+          "title": "Fransk med dragon & gröna ärter",
+          "tag": "Bistro",
+          "summary": "Vårig och elegant med mild aniston.",
+          "how": "Vänd ner 1,5 dl gröna ärter och 2 msk färsk hackad dragon de sista 2 minuterna och runda av med 0,5 dl vispgrädde."
+        }
+      ],
+      "macros": {
+        "kcal": 375,
+        "protein": 30,
+        "carbs": 29,
+        "fat": 15,
+        "fiber": 3
+      },
+      "allergens": [
+        "Gluten",
+        "Ägg",
+        "Selleri",
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Servera med en extra citronklyfta, nyknäckt svartpeppar och ljummet surdegsbröd med smör.",
+        "Om du lagar för flera dagar: koka nudlarna separat och lägg i skålen vid servering så de inte sväller sönder i kylen.",
+        "Kycklinglårfilé blir alltid saftigare och mer smakrik än bröstfilé i soppa."
+      ],
+      "storage": {
+        "fridge": "3–4 dagar i kylskåp (gärna utan nudlarna i grytan)",
+        "freeze": "Utmärkt upp till 3 månader (frys utan nudlar)",
+        "reheat": "Värm upp på medelvärme och lägg i nykokta nudlar vid servering"
+      },
+      "points": [
+        "Kycklinglårfilé tål sjudning mycket bättre än bröstfilé och ger dessutom fylligare buljong.",
+        "Sjud alltid kycklingen lugnt – stormkokning gör köttet torrt och trådigt.",
+        "En skvätt citronsaft och färsk dill på slutet är hemligheten som gör buljongen levande och frisk."
+      ],
+      "maison": "Har du rester av grillad kyckling? Koka grönsakerna i buljongen 10 minuter, lägg i nudlarna och vänd ner den strimlade kycklingen de sista 2 minuterna – klart på 15 minuter!",
+      "restaurant": "Soppan kokas från grunden på hel gårdskyckling med rostad lökhalva, buljongen skummas kristallklar och serveras med handskurna färska äggnudlar och fin brunoise av rotfrukter.",
+      "watchout": "Låt inte nudlarna ligga kvar i den heta grytan efter middagen – på en timme har de sugit upp hälften av buljongen.",
+      "rescue": "Smakar buljongen lite klen? Tillsätt 0,5 msk konc. kycklingfond, 10 g smör och 1 tsk extra citronsaft.",
+      "meta": {
+        "temp": "Stilla pochering 85–90 °C",
+        "tool": "Stor gryta",
+        "pair": "Surdegsbröd, citron, färsk dill"
+      }
+    },
+    {
+      "id": "gazpacho",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · GAZPACHO ANDALUZ",
+      "title": "Gazpacho (kall spansk tomatsoppa)",
+      "frenchTitle": "Gazpacho andaluz",
+      "subtitle": "Iskall, solmogen andalusisk sommarsoppa på färska tomater, gurka, paprika och olivolja",
+      "intro": "Äkta andalusisk gazpacho är flytande sommarsol i en skål – iskall, frisk, sammetslen och emulgerad med fin jungfruolivolja och sherryvinäger. Ingen spis behövs: allt mixas rått och får stå kallt så smakerna gifter sig.",
+      "image": "",
+      "imageAlt": "Skål med iskall klarröd andalusisk gazpacho toppad med fint tärnad gurka, röd paprika, gyllene krutonger och en ringel extra jungfruolivolja",
+      "style": "Kall",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "15 min (+ minst 1 tim kylning)",
+        "activeTime": "15 min",
+        "method": "Kannmixer eller stavmixer",
+        "ingredients": [
+          "1 kg riktigt solmogna röda tomater, grovt skurna",
+          "0,5 stor gurka (ca 150 g), skalad och grovt skuren (spara en liten bit till topping)",
+          "1 röd spetspaprika (eller vanlig röd paprika), urkärnad",
+          "0,5 liten schalottenlök eller 0,25 liten rödlök",
+          "1 liten vitlöksklyfta (ta bort eventuellt grönt skott i mitten)",
+          "50 g dagsgammalt vitt lantbröd utan kant, blötlagt i kallt vatten och lätt urkramat (valfritt för klassisk fyllighet)",
+          "0,75 dl fruktig extra jungfruolivolja",
+          "2 msk sherryvinäger (eller rödvinsvinäger)",
+          "1,5 tsk fint havssalt & nymalen svartpeppar",
+          "1 dl iskallt vatten (justera konsistensen efter tomaternas saftighet)"
+        ],
+        "steps": [
+          "Lägg tomater, gurka, paprika, lök, vitlök och ev. det urkramade brödet i en kraftfull kannmixer (eller djup bunke med stavmixer).",
+          "Tillsätt sherryvinäger och salt och mixa helt slätt på hög hastighet i 1–2 minuter.",
+          "Häll ner olivoljan i en tunn stråle medan mixern går på medelhastighet så att oljan emulgerar med tomatsaften och soppan blir len och lätt korallorange.",
+          "Passera gärna gazpachon genom en medelfin sil för silkeslen spansk textur (valfritt) och späd med lite iskallt vatten om den är tjock. Smaka av med salt, vinäger och peppar.",
+          "Kyl gazpachon i kylskåpet i minst 1 timme (gärna 3 timmar) så den blir iskall. Servera i kalla skålar med fint tärnad gurka, paprika, krutonger och några droppar god olivolja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Vattenmelon & färsk mynta",
+          "tag": "Sommar",
+          "summary": "Ljuvligt söt-syrlig och extra svalkande heta julidagar.",
+          "how": "Byt 350 g av tomaterna mot 350 g urkärnad söt vattenmelon, skippa brödet och toppa med smulad fetaost och färska myntablad."
+        },
+        {
+          "title": "Rökt paprika & grillad röd paprika",
+          "tag": "Djup smak",
+          "summary": "Rikare spansk tapasprofil med rökig sötma.",
+          "how": "Byt den råa paprikan mot 1 grillad inlagd röd paprika (avrunnen), tillsätt 0,5 tsk rökt paprikapulver och toppa med krispiga serranoskinkechips."
+        },
+        {
+          "title": "Extra matig med avokado & ägg",
+          "tag": "Lunch",
+          "summary": "Inspirerad av Salmorejo – mättar ordentligt som sommarlunch.",
+          "how": "Toppa varje skål med tärnad mogen avokado, 1 hackat hårdkokt ägg, handskalade räkor eller krutonger och extra jungfruolivolja."
+        }
+      ],
+      "macros": {
+        "kcal": 270,
+        "protein": 4,
+        "carbs": 19,
+        "fat": 20,
+        "fiber": 4
+      },
+      "allergens": [
+        "Gluten"
+      ],
+      "servingTips": [
+        "Servera alla toppings (fint tärnad gurka, paprika, rödlök, krutonger) i små skålar så var och en kan toppa sin egen gazpacho.",
+        "Skippar du brödet blir soppan helt glutenfri och ännu lättare – perfekt som sval drink i små glas till förrätt.",
+        "L’accord: en iskall torr Fino-sherry, spansk Albariño eller torr rosé."
+      ],
+      "storage": {
+        "fridge": "3 dagar i kylskåp – smakar fantastiskt dag två",
+        "freeze": "Rekommenderas ej (emulsionen och färska smakerna spricker)",
+        "reheat": "Serveras alltid iskall – vispa bara om före servering"
+      },
+      "points": [
+        "Råvarukvaliteten är allt i gazpacho: använd sommarens mogna kvist- eller plommontomater och din allra bästa olivolja.",
+        "Mixa olivoljan på slutet – den emulgerar med tomatsaften precis som en majonnäs och ger en silkeslen, sammetslen textur.",
+        "Kall mat dämpar både sälta och syra, så smaka alltid av en extra gång när soppan väl blivit riktigt kall."
+      ],
+      "maison": "Utanför tomatsäsongen: ta riktigt söta små körsbärs- eller datterinitomater – de har alltid mycket mer smak än stora vintertomater.",
+      "restaurant": "Grönsakerna saltas och får marinera i sherryvinäger och vitlök i 4 timmar innan de mixas i Thermomix med iskuber och passeras genom finaste chinoise till en helt blank emulsion.",
+      "watchout": "Överdosera inte rå vitlök eller rå lök – de växer i styrka medan gazpachon står i kylen och kan snabbt ta över helt.",
+      "rescue": "Blev gazpachon för vattnig? Mixa ner en liten skiva vitt bröd eller en extra matsked olivolja. Blev den för vass av vitlök? Tillsätt 2 extra mogna tomater.",
+      "meta": {
+        "temp": "Serveras iskall (6–8 °C)",
+        "tool": "Kannmixer eller stavmixer",
+        "pair": "Krutonger, tärnad gurka, Fino-sherry"
+      }
+    },
+    {
+      "id": "tom-kha-gai",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · TOM KHA GAI",
+      "title": "Tom Kha Gai",
+      "frenchTitle": "Soupe thaïe au poulet et lait de coco",
+      "subtitle": "Doftande thailändsk kokossoppa med kyckling, galangal, citrongräs, lime och svamp",
+      "intro": "Tom Kha Gai är en av världens mest balanserade soppor: len, rik kokosmjölk möter aromatiskt citrongräs, galangal (eller ingefära), syrlig färsk lime, umamirik fisksås och ett lagom sting av chili. På bara 25 minuter doftar hela köket Thailand.",
+      "image": "",
+      "imageAlt": "Skål med vit krämig thailändsk Tom Kha Gai med kyckling, ostronskivling, skivad röd chili, färsk koriander och droppar röd chiliolja",
+      "style": "Krämig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "25 min",
+        "activeTime": "15 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "450 g kycklinglårfilé (eller bröstfilé), tunt skivad i munsbitar",
+          "200 g ostronskivling eller skogschampinjoner, rivna eller skivade",
+          "2 stjälkar citrongräs, lätt bankade med knivskaftet och skurna i 4 cm bitar",
+          "30 g färsk galangal (eller färsk ingefära), skuren i 6 tunna slantar",
+          "4 färska eller frysta kaffirlimeblad, lätt rivna",
+          "1–2 röda thai-chilis (eller 1 mildare röd chili), snedskivade",
+          "100 g körsbärstomater, halverade",
+          "4 dl fyllig kokosmjölk (1 burk)",
+          "5 dl kycklingbuljong",
+          "2,5 msk fisksås",
+          "1 msk palmsocker eller farinsocker",
+          "3–4 msk färskpressad limesaft (från ca 2 lime)",
+          "0,5 kruka färsk koriander & 2 salladslökar till servering"
+        ],
+        "steps": [
+          "Koka upp kycklingbuljongen i en gryta med bankat citrongräs, galangalskivor (eller ingefära) och kaffirlimeblad. Låt sjuda under lock i 8 minuter så de aromatiska oljorna dras ut ordentligt.",
+          "Häll i kokosmjölken, rör ner socker och fisksås och koka försiktigt upp (undvik stormkokning så kokosmjölken förblir len och fin).",
+          "Lägg i den tunt skivade kycklingen, svampen och chilin. Sjud lugnt i 5–6 minuter tills kycklingen är genomkokt och mör.",
+          "Vänd ner de halverade körsbärstomaterna och sjud 1 minut till.",
+          "Ta grytan AV värmen och rör ner färskpressad limesaft. Smaka av balansen mellan syrligt (lime), salt (fisksås), sött (socker) och hett (chili). Toppa med rikligt med koriander och salladslök (ät inte de hårda citrongräs-, galangal- och limebladsbitarna)."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Vegetarisk med tofu & svamp",
+          "tag": "Vegansk",
+          "summary": "Helt växtbaserad men med samma djupa, aromatiska profil.",
+          "how": "Byt kycklingen mot 300 g fast tärnad tofu (gärna lätt stekt), använd grönsaksbuljong och byt fisksåsen mot 2 msk ljus soja + 1 nypa salt."
+        },
+        {
+          "title": "Tom Kha Goong (med stora räkor)",
+          "tag": "Skaldjur",
+          "summary": "Snabb, lyxig skaldjursversion klar på 15 minuter.",
+          "how": "Byt kycklingen mot 350 g skalade stora räkor (ASC/MSC-märkta) som läggs i de sista 2 minuterna tills de precis blir rosa."
+        },
+        {
+          "title": "Matigare med risnudlar",
+          "tag": "Middag",
+          "summary": "En komplett, mättande nudelskål utan att behöva koka ris bredvid.",
+          "how": "Lägg 150 g kokta breda risnudlar i botten av varma skålar och ös den rykande heta Tom Kha-soppan direkt över."
+        }
+      ],
+      "macros": {
+        "kcal": 390,
+        "protein": 27,
+        "carbs": 11,
+        "fat": 26,
+        "fiber": 2
+      },
+      "allergens": [
+        "Fisk"
+      ],
+      "servingTips": [
+        "Servera gärna med en liten skål ångande jasminris bredvid så den rika kokosbuljongen kan skedas över riset.",
+        "Tillsätt alltid limesaften EFTER att grytan tagits av värmen så förblir syran blommig och pigg.",
+        "L’accord: en halvtorr tysk Riesling, Gewürztraminer eller en kall ljus lager."
+      ],
+      "storage": {
+        "fridge": "3 dagar i kylskåp (plocka gärna ur citrongräs och limeblad)",
+        "freeze": "Fungerar i 2 månader, men kokosmjölk kan separera något – vispa ihop vid uppvärmning",
+        "reheat": "Värm försiktigt utan att stormkoka, tillsätt ev. en skvätt färsk lime"
+      },
+      "points": [
+        "De fyra smakpelarna i thailändsk mat är syra (lime), sälta (fisksås), sötma (socker) och hetta (chili) – smaka alltid av alla fyra på slutet.",
+        "Koka aldrig färskpressad limesaft – värmen förstör aromen och kan få kokosmjölken att spricka.",
+        "Banka citrongräset ordentligt med baksidan av en kniv så släpper det sina eteriska citrusoljor direkt i buljongen."
+      ],
+      "maison": "Hittar du inte färsk galangal fungerar färsk ingefära fint som vardagsersättning – och frysta kaffirlimeblad i asiatiska butiker håller sig ett år i frysen.",
+      "restaurant": "Färskpressad kokosgrädde delas i två givor – första skummas med färsk chiliolja (nam prik pao) och den andra rundar av buljongen precis före servering.",
+      "watchout": "Stormkoka inte kokosmjölken på maxvärme efter att den hällts i – då separerar kokosfettet och soppan ser grynig ut.",
+      "rescue": "Skar sig kokosmjölken lätt? Vispa ner 2 msk kallt vatten eller 0,5 dl kall kokosmjölk av värmen så går den ihop igen.",
+      "meta": {
+        "temp": "Mild sjudning 85–90 °C",
+        "tool": "Stor gryta",
+        "pair": "Jasminris, lime, Riesling"
+      }
+    },
+    {
+      "id": "snabb-vardagsramen",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · RAMEN MAISON RAPIDE",
+      "title": "Snabb vardagsramen",
+      "frenchTitle": "Ramen maison rapide",
+      "subtitle": "Umamirik snabbuljong med soja, miso, ingefära, ramen-nudlar, pak choi och krämigt 6-minutersägg",
+      "intro": "En riktig långkokt ramenbuljong tar 12 timmar – men med smarta umamibyggelement som ingefära, vitlök, sesamolja, japansk soja och en sked miso får du en förvånansvärt djup, rykande het vardagsramen på bara 20 minuter.",
+      "image": "",
+      "imageAlt": "Skål med ångande japansk ramen med krämiga ägghalvor, ramennudlar, grön pak choi, skivad svamp, vårlök, sesamfrön och chiliolja",
+      "style": "Klar",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "25 min",
+        "activeTime": "15 min",
+        "method": "Kastrull & äggkastrull",
+        "ingredients": [
+          "280 g ramennudlar (eller snabba ägg-/vetenudlar)",
+          "4 ägg (6,5-minuters mjukkokta), skalade och halverade",
+          "200 g skogschampinjoner eller shiitake, tunt skivade",
+          "200 g pak choi (eller babyspenat), halverad på längden",
+          "3 vitlöksklyftor, finhackade",
+          "2 msk finriven färsk ingefära",
+          "3 salladslökar (skilj vita delen från den gröna till topping)",
+          "1 msk rapsolja + 1 msk rostad sesamolja",
+          "1,2 l kyckling-, fläsk- eller kraftig grönsaksbuljong",
+          "3 msk japansk soja (t.ex. Kikkoman)",
+          "2 msk ljus eller röd misopasta",
+          "1 msk mirin eller risvinäger",
+          "1 msk rostade sesamfrön & chiliolja (valfritt) till servering"
+        ],
+        "steps": [
+          "Koka upp vatten i en liten kastrull och lägg varsamt ner 4 rumstempererade ägg. Koka exakt 6 minuter 30 sekunder, spola genast i iskallt vatten och skala.",
+          "Hetta upp rapsolja och hälften av sesamoljan i en stor gryta på medelhög värme. Fräs svampen gyllene i 3–4 minuter. Sänk värmen och tillsätt vitlök, ingefära och den vita delen av salladslöken; fräs 1 minut.",
+          "Häll på buljongen, japansk soja och mirin (eller risvinäger). Koka upp och låt sjuda under lock i 8 minuter så buljongen tar åt sig alla aromer.",
+          "Koka ramennudlarna separat i osaltat vatten enligt förpackningen (ca 3 min) och låt rinna av. Lägg pak choi i den sjudande ramenbuljongen de sista 2 minuterna så den precis mjuknar.",
+          "Ta grytan av värmen, vispa ut misopastan i en liten skopa het buljong och rör ner i grytan (koka ej efteråt) samt resterande sesamolja. Fördela nudlar i 4 varma djupa skålar, ös över buljong, svamp och pak choi och toppa med ägghalvor, grön salladslök, sesamfrön och ev. chiliolja."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Krämig Tantanmen (sesampasta & chili)",
+          "tag": "Krämig",
+          "summary": "Nötig, sammetslen och het ramen med tahini eller sesampasta.",
+          "how": "Vispa ner 3 msk ljus tahini (eller kinesisk sesampasta) och 1–2 tsk chiliolja (laoganma/rayu) tillsammans med misopastan i buljongen."
+        },
+        {
+          "title": "Kryddig stekt fläskfärs",
+          "tag": "Matig",
+          "summary": "Extra protein och rejält tuggmotstånd på 5 minuter.",
+          "how": "Stek 250 g fläskfärs (eller kycklingfärs) knaprig med 1 msk soja, 1 tsk riven ingefära och 1 tsk chiliolja och toppa varje ramenskål."
+        },
+        {
+          "title": "Rostad sötmajs & smörklick (Hokkaido-stil)",
+          "tag": "Smörig",
+          "summary": "Nordjapansk misoramen-klassiker som smälter på tungan.",
+          "how": "Öka misopastan till 3 msk och toppa varje rykande het skål med 3 msk sötmajs och en 10 g klick kallt smör som smälter ner i buljongen."
+        }
+      ],
+      "macros": {
+        "kcal": 445,
+        "protein": 20,
+        "carbs": 54,
+        "fat": 16,
+        "fiber": 4
+      },
+      "allergens": [
+        "Gluten",
+        "Ägg",
+        "Soja",
+        "Sesamfrön"
+      ],
+      "servingTips": [
+        "Servera i riktigt djupa, förvärmda skålar med både ätpinnar och en djup soppsked.",
+        "Ställ fram chiliolja, rostade noriblad och en limeklyfta på bordet så var och en kan justera sin skål.",
+        "Koka alltid nudlarna separat från ramenbuljongen så buljongen inte blir grumlig och tjock av stärkelse."
+      ],
+      "storage": {
+        "fridge": "Buljongen håller 4 dagar i kylskåp – förvara nudlar och ägg separat",
+        "freeze": "Buljongen (utan nudlar, pak choi och ägg) går utmärkt att frysa i 3 månader",
+        "reheat": "Värm buljongen utan att stormkoka och slå över nykokta nudlar"
+      },
+      "points": [
+        "Koka aldrig misopasta – hög kokning dödar dess fina, blommiga fermenterade aromer.",
+        "6,5 minuter i sjudande vatten följt av isvatten ger perfekta ramenägg med fast vita och rinnande, krämig gula.",
+        "Rostad sesamolja ska i på slutet som smakförstärkare, inte stekas hårt."
+      ],
+      "maison": "Byt gärna ut hälften av vattnet mot en kraftig svamp- eller kycklingbuljong, och använd färska eller torkade ramennudlar (även spagetti kokad med 0,5 tsk bikarbonat fungerar i nödfall!).",
+      "restaurant": "Äggen marineras över natten i soja, mirin och vatten (ajitsuke tamago), buljongen byggs med en separat salt tare i botten av varje skål och toppas med chashu-fläsk och svart vitlöksolja.",
+      "watchout": "Smaka av sältan försiktigt – både buljong, japansk soja och misopasta innehåller rejält med salt.",
+      "rescue": "Blev buljongen för salt? Späd med 1–2 dl hett vatten och en extra droppe mirin eller en nypa socker.",
+      "meta": {
+        "temp": "Sjudning, ej koka miso",
+        "tool": "Stor gryta & kastrull",
+        "pair": "6-minutersägg, chiliolja, noriblad"
+      }
+    },
+    {
+      "id": "borschtsch",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · BORTSCH TRADITIONNEL",
+      "title": "Borschtsch (rödbetssoppa)",
+      "frenchTitle": "Bortsch traditionnel aux betteraves",
+      "subtitle": "Rubinröd östeuropeisk klassiker på söta rödbetor, vitkål, rotfrukter, vinäger och smetana",
+      "intro": "Borschtsch är en av världens mest ikoniska soppor – intensivt rubinröd, sötsyrlig, rustik och fantastisk både mitt i vintern och under skördetid. Hemligheten till den djupröda färgen är en liten skvätt vinäger eller citronsaft som låser rödbetans pigment.",
+      "image": "",
+      "imageAlt": "Skål med intensivt rubinröd borschtsch med strimlade rödbetor och vitkål, toppad med en stor klick vit smetana och färsk dill",
+      "style": "Matig",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "50 min",
+        "activeTime": "20 min",
+        "method": "Stor gryta",
+        "ingredients": [
+          "450 g färska rödbetor, skalade och grovrivna eller fint strimlade",
+          "200 g färsk vitkål, tunt strimlad",
+          "200 g fast potatis, skalad och tärnad i 1,5 cm bitar",
+          "1 morot, grovriven",
+          "1 stor gul lök, finhackad",
+          "2 vitlöksklyftor, finhackade",
+          "2 msk rapsolja",
+          "2 msk tomatpuré",
+          "1,2 l kraftig grönsaks- eller oxbuljong",
+          "2 msk äppelcider- eller rödvinsvinäger",
+          "1 tsk strösocker",
+          "1 lagerblad",
+          "1 tsk fint havssalt & nymalen svartpeppar",
+          "1,5 dl smetana eller fet crème fraîche & 0,5 dl färsk dill till servering"
+        ],
+        "steps": [
+          "Hetta upp oljan i en stor gryta på medelvärme. Fräs gul lök och morot mjuka i 5 minuter.",
+          "Lägg i rödbetorna, tomatpuré, 1 msk av vinägern och socker. Fräs under omrörning i 4 minuter – vinägern hjälper rödbetorna behålla sin lysande röda färg.",
+          "Häll på buljongen och lägg i lagerblad och potatistärningar. Koka upp och sjud på medellåg värme i 15 minuter.",
+          "Tillsätt strimlad vitkål och vitlök och sjud vidare i 12–15 minuter tills alla grönsaker är möra men vitkålen fortfarande har lätt spänst.",
+          "Plocka ur lagerbladet och smaka av med resterande vinäger, salt och nymalen svartpeppar – balansen ska vara tydligt sötsyrlig. Servera rykande het med en generös klick smetana (eller crème fraîche) och massor av färsk dill."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Klassisk med mör högrev",
+          "tag": "Mustig",
+          "summary": "Den traditionella vinterversionen kokad på riktig köttbuljong.",
+          "how": "Sjud 450 g tärnad högrev i buljongen med lagerblad i 1 timme först (skumma av), och laga sedan borschtsch i köttbuljongen med köttet i."
+        },
+        {
+          "title": "Vegetarisk med vita bönor",
+          "tag": "Proteinrik",
+          "summary": "Extra matig och helt vegetarisk (eller vegansk med växtbaserad crème fraîche).",
+          "how": "Vänd ner 1 burk sköljda stora vita bönor eller kidneybönor de sista 5 minuterna och servera med rikligt med dill och grovt bröd."
+        },
+        {
+          "title": "Kall sommarborschtsch (Chłodnik)",
+          "tag": "Sommar",
+          "summary": "Knallrosa, svalkande polsk/litauisk sommarsoppa på kefir och gurka.",
+          "how": "Koka enbart de rivna rödbetorna mjuka i 4 dl vatten + 1 msk vinäger, kyl helt och blanda med 5 dl kall kefir eller filmjölk, 1 tärnad gurka, rädisor, dill, gräslök och kokta ägghalvor."
+        }
+      ],
+      "macros": {
+        "kcal": 275,
+        "protein": 5,
+        "carbs": 29,
+        "fat": 15,
+        "fiber": 7
+      },
+      "allergens": [
+        "Mjölk"
+      ],
+      "servingTips": [
+        "Smetana (eller 34 % crème fraîche) och färsk dill är hjärtat i serveringen – snåla inte!",
+        "Servera med varmt surdegsrågbröd eller pampushky (mjuka vitlöksbullar).",
+        "Borschtsch är berömd för att vara ännu godare dagen efter när smakerna har fått vila."
+      ],
+      "storage": {
+        "fridge": "5 dagar i kylskåp – blir djupare och godare för varje dag",
+        "freeze": "Utmärkt upp till 3 månader (utan smetana)",
+        "reheat": "Värm på medelvärme och tillsätt gärna 0,5 tsk extra vinäger för livlig färg"
+      },
+      "points": [
+        "Syra (vinäger eller citronsaft) stabiliserar rödbetans färgämne betanin – utan syra blir borschtsch brunaktig.",
+        "Låt inte soppan stormkoka länge efter att rödbetorna gått i; lugn sjudning bevarar den rubinröda lystern.",
+        "Vitlök på slutet (istället för i början) ger borschtsch sin klassiska aromatiska toppnot."
+      ],
+      "maison": "Riv rödbetorna grovt i matberedare eller på rivjärn (använd gärna engångshandskar!) så går koktiden på halva tiden.",
+      "restaurant": "Rödbetorna ugnsbakas hela i salt, en liten mängd rå rödbetsjuice pressas i precis före servering för lysande juvelröd färg, och soppan toppas med vispad pepparrotssmetana.",
+      "watchout": "Glöm inte att justera balansen mellan sött och syrligt på slutet – borschtsch utan tydlig syra smakar bara jordig rödbetssoppa.",
+      "rescue": "Tappade soppan lite färg eller sting? Rör i 1 msk riven färsk rödbeta som får dra 2 minuter plus 1 tsk extra vinäger.",
+      "meta": {
+        "temp": "Stilla sjudning ca 90 °C",
+        "tool": "Stor gryta & rivjärn",
+        "pair": "Smetana, dill, rågbröd"
+      }
+    },
+    {
+      "id": "misosoppa",
+      "category": "Världens klassiker & buljongbaserade",
+      "kicker": "SOPPA · SOUPE MISO TRADITIONNELLE",
+      "title": "Misosoppa med tofu, wakame & vårlök",
+      "frenchTitle": "Soupe miso au tofu et wakamé",
+      "subtitle": "Klar, djupt umamirik japansk vardagsbuljong färdig på 10 minuter",
+      "intro": "Misosoppa är Japans mest älskade vardagsritual – lätt, värmande, full av naturlig umami och färdig snabbare än det tar att koka tevatten. Nyckeln till äkta smak är en ren dashi-buljong och att aldrig låta misopastan koka.",
+      "image": "",
+      "imageAlt": "Skål med gyllene klar japansk misosoppa med mjuka vita tofukuber, mörkgrön wakame-sjögräs och fint skivad salladslök",
+      "style": "Klar",
+      "recipe": {
+        "yield": "4 portioner",
+        "time": "12 min",
+        "activeTime": "10 min",
+        "method": "Kastrull",
+        "ingredients": [
+          "1 l dashi-buljong (vatten + 2 tsk dashipulver, eller 10 g kombu-alg som dragit i varmt vatten)",
+          "4 msk ljus (shiro) eller medelmörk (awase) misopasta",
+          "200 g mjuk eller silkestofu, skuren i 1,5 cm tärningar",
+          "2 msk torkad wakame-sjögräs",
+          "3 salladslökar, supertunt skivade",
+          "100 g skivade shiitake- eller skogschampinjoner (valfritt)"
+        ],
+        "steps": [
+          "Blötlägg den torkade wakamen i en liten skål med kallt vatten i 5 minuter (den sväller kraftigt), häll sedan av vattnet.",
+          "Värm dashi-buljongen i en kastrull tills den precis börjar sjuda (om du använder svamp, låt svampen sjuda i dashin i 3–4 minuter).",
+          "Lägg försiktigt i tofutärningarna och den avrunna wakamen och låt bli genomvarmt i 1–2 minuter på låg värme.",
+          "Stäng AV värmen under kastrullen. Lägg misopastan i en liten fin sil som hålls nere i buljongen och rör ut den med en sked eller visp tills den löst sig helt utan klumpar.",
+          "Häll genast upp i förvärmda skålar och toppa med rikligt med tunt skivad salladslök."
+        ]
+      },
+      "variants": [
+        {
+          "title": "Med saftig lax & ingefära",
+          "tag": "Matig",
+          "summary": "Gör förrättssoppan till en lätt, näringsrik lunch eller middag.",
+          "how": "Pochera 300 g tärnad laxfilé och 1 msk strimlad färsk ingefära i dashin i 3–4 minuter innan värmen stängs av och misopastan rörs ut."
+        },
+        {
+          "title": "Svamp & udonnudlar",
+          "tag": "Vardagsmiddag",
+          "summary": "Rykande varm japansk nudelsoppa klar på 12 minuter.",
+          "how": "Tillsätt 150 g skivad shiitake, 100 g färsk spenat och 300 g förkokta tjocka udonnudlar i dashin innan mison löses upp."
+        },
+        {
+          "title": "Spenat, pocherat ägg & sesam",
+          "tag": "Proteinrik",
+          "summary": "Extra fyllig och mättande vardagsskål.",
+          "how": "Vänd ner 80 g färsk babyspenat, toppa varje skål med 1 mjukkokt eller pocherat ägg, 1 tsk rostad sesamolja och rostade sesamfrön."
+        }
+      ],
+      "macros": {
+        "kcal": 105,
+        "protein": 8,
+        "carbs": 8,
+        "fat": 4,
+        "fiber": 2
+      },
+      "allergens": [
+        "Soja",
+        "Fisk"
+      ],
+      "servingTips": [
+        "Servera som lätt förrätt före lax, sushi eller sesamstekt tonfisk – eller gör en matigare variant med udonnudlar.",
+        "Använd vegetarisk kombu- och shiitakedashi om du vill göra soppan helt vegansk och fiskfri.",
+        "Rör försiktigt i skålen innan du dricker – miso sjunker gärna lätt mot botten."
+      ],
+      "storage": {
+        "fridge": "2 dagar i kylskåp (utan salladslök)",
+        "freeze": "Rekommenderas ej (tofun blir svampig och mison tappar arom)",
+        "reheat": "Värm mycket varsamt till max 80 °C – koka aldrig om"
+      },
+      "points": [
+        "Stäng alltid av plattan innan du rör ut misopastan – över 85 °C försvinner både de fina aromerna och de nyttiga mjölksyrabakterierna.",
+        "Att lösa mison genom en liten sil direkt i buljongen ger en perfekt slät soppa utan salta klumpar.",
+        "Ljus (shiro) miso är mild och lätt söt; röd (aka) miso är djup, salt och mustig – att blanda hälften av varje (awase) är mångas favorit."
+      ],
+      "maison": "En burk misopasta i kylen och en påse torkad wakame i skafferiet håller nästan ett år – då är värmande umamisoppa alltid bara 10 minuter bort.",
+      "restaurant": "Färsk dashi bryggs från grunden på blötlagd Rishiri-kombu (60 °C) och nyhyvlade katsuobushi-flingor, och två sorter hantverksmiso blandas à la minute.",
+      "watchout": "Överdosera inte torkad wakame – 2 msk sväller upp till en hel näve sjögräs i kastrullen.",
+      "rescue": "Blev soppan för salt (olika misomärken har olika sälta)? Späd helt enkelt med 1–2 dl hett vatten.",
+      "meta": {
+        "temp": "Max 80 °C efter miso",
+        "tool": "Kastrull & liten fin sil",
+        "pair": "Lax, ris, udonnudlar"
+      }
+    }
+  ]
+}

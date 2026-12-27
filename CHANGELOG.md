@@ -1,5 +1,13 @@
 # Ändringslogg
 
+## 1.19.0 – 2026-12-27
+
+- **Ny huvudflik: *Les Soupes* – 33 standardsoppor med varianter, näringsvärden & Hero-bilder** ([`SoupsView.tsx`](app/SoupsView.tsx), [`soups-data.json`](public/soups-data.json), [`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`server.py`](home-assistant-addon/rootfs/app/server.py), [`soups.test.mjs`](tests/soups.test.mjs)):
+  - Inför den femte huvudfliken **Les Soupes** (`#soupes` / `#soupes=<id>`) med 33 klassiska standardsoppor i 4 sammanhängande kategorier: *Krämiga grönsakssoppor* (11 st), *Svensk husman & matiga klassiker* (7 st), *Fisk & skaldjur* (7 st – inkl. både klara och crème fraîche-krämiga soppor på torsk och lax) samt *Världens klassiker & buljongbaserade* (8 st).
+  - Varje soppa har skalbart grundrecept (4 portioner som bas, 1–12 port), avbockningsbara ingredienser och steg, snabbtimer, **3 konkreta varianter**, beräknat **näringsvärde** per portion (`kcal`, protein, kolhydrater, fett, fiber), **allergener**, **serveringstips**, förvaringsguide, *À la maison / Au restaurant*, *Se upp för / Räddning* samt automatiska korslänkar in i *Le Savoir-Faire* och *Les Sauces*.
+  - Sökbar med accent-okänslig lazy search, kategorifilter, stilfilter (*Krämig*, *Klar*, *Matig*, *Kall*) och pinnade favoriter synkade via `api/handbook-pins`.
+  - Inkluderar första omgången på 12 Hero-bilder i bistrostil (`public/soup-images/*.webp`, 1200×800 px) med stilren redaktionell reservvy för kvarvarande 21 soppor tills bildkvoten återställs och resten fylls på.
+
 ## 1.18.5 – 2026-12-24
 
 - **Fast Hero-komposition och enhetlig kokboksram på stegillustrationer i receptskillen (`v20`)** ([`ILLUSTRATIONS.md`](docs/ILLUSTRATIONS.md), [`SKILL.md`](skills/create-le-carnet-recipe/SKILL.md), [`references/illustrations.md`](skills/create-le-carnet-recipe/references/illustrations.md)):

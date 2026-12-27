@@ -50,9 +50,10 @@ test("Home Assistant-paketet använder Ingress-säkra relativa resurser och är 
   assert.match(vite, /base:\s*"\.\/"/);
   const productionAssets = assets.filter((name) => /\.(?:js|css)$/.test(name));
   const sizes = await Promise.all(productionAssets.map((name) => stat(new URL(name, assetsUrl))));
-  assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 390_000, "JS och CSS ska tillsammans vara under 390 KB");
+  assert.ok(sizes.reduce((sum, file) => sum + file.size, 0) < 430_000, "JS och CSS ska tillsammans vara under 430 KB");
   const scripts = (await Promise.all(assets.filter((name) => name.endsWith(".js")).map((name) => read("home-assistant-addon/rootfs/app/www/assets/" + name)))).join("\n");
   assert.ok(scripts.includes("Ljud & högtalare"), "HA-paketet saknar ljudväljaren");
+  assert.ok(scripts.includes("Les Soupes"), "HA-paketet saknar Les Soupes");
 });
 
 test("Home Assistant hämtar ny startsida och handboksdata efter varje appuppdatering", async () => {
