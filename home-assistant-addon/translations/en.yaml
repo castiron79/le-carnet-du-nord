@@ -17,6 +17,9 @@ configuration:
   editor_mode:
     name: Editor mode
     description: Show recipe owner tools such as the "Kopiera för uppdatering" button. Keep disabled for regular use.
+  default_servings:
+    name: Default servings (sauces & soups)
+    description: Starting number of servings (2 or 4) when opening recipes in Les Sauces and Les Soupes. Regular recipes keep their own base servings.
   spotify_entity:
     name: SpotifyPlus entity (optional)
     description: Optional entity_id for your SpotifyPlus player (e.g. media_player.spotifyplus_user). Leave empty to hide the Spotify button.

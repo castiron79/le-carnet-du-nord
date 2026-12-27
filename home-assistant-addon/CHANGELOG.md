@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.19.1 – 2026-12-27
+
+- **Enhetliga kort & visningslägen (*Lista*, *Kort*, *Breda kort*) över hela sajten**: *Alla recept*, *Les Soupes* och *Les Sauces* delar nu exakt samma tre visningslägen (`☰ Lista`, `▦ Kort`, `▭ Breda kort`) och samma kortutseende, med vanliga **`▦ Kort`** som standardvy i både *Les Soupes* och *Les Sauces*.
+- **Näringsvärden & allergener på alla 91 såser**: samtliga såser i *Les Sauces* visar nu beräknade kalorier direkt på korten samt fullständigt näringsvärde (`kcal`, protein, kolhydrater, fett, fiber) och allergener per portion inne i receptet.
+- **Valbara standardportioner (`2` eller `4`) för såser & soppor i HA-konfigurationen**: alla 33 standardsoppor har nu 2 portioner som ren grundbas (så att 4 portioner alltid skalar jämnt utan halva ägg), och under tilläggets flik **Konfiguration** väljer varje hushåll själv om *Les Sauces* och *Les Soupes* ska starta på **2** eller **4** portioner. Vanliga recept behåller sin egen portionsbas.
+
 ## 1.19.0 – 2026-12-27
 
 - **Ny flik: *Les Soupes* – 33 standardsoppor med varianter, näringsvärden & bistrofoton**: en helt ny sektion bredvid *Les Sauces* med 33 klassiska vardags- och bistrosoppor i fyra kategorier (*Krämiga grönsakssoppor*, *Svensk husman & matiga klassiker*, *Fisk & skaldjur* med både klara och krämiga soppor på torsk och lax, samt *Världens klassiker & buljongbaserade*). Varje soppa har portionsskalare, klickbara steg, snabbtimer, 3 konkreta varianter, beräknat näringsvärde, allergener, serveringstips, förvaring och favoriter. De första 12 sopporna har redan Hero-foton i bistrostil och övriga får sina bilder i nästa bildomgång.

@@ -15,6 +15,14 @@ export type SauceRecipe = {
   steps: string[];
 };
 
+export type HandbookMacros = {
+  kcal: number;
+  protein: number;
+  carbs: number;
+  fat: number;
+  fiber: number;
+};
+
 export type HandbookEntry = {
   id: string;
   category: string;
@@ -27,6 +35,8 @@ export type HandbookEntry = {
   restaurant: string;
   watchout: string;
   rescue?: string;
+  macros?: HandbookMacros;
+  allergens?: string[];
   storage?: { fridge: string; freeze: string; reheat: string };
   recipe?: SauceRecipe;
   illustrations?: { file: string; verdict?: "right" | "wrong"; alt: string; caption: string }[];
@@ -438,15 +448,17 @@ function SubstitutionTool({ items }: { items: [string, string, string, string][]
 
 function HandbookEntryBody({
   entry,
+  defaultServings,
   checked,
   onToggleCheck,
 }: {
   entry: HandbookEntry;
+  defaultServings?: number;
   checked: Record<string, boolean>;
   onToggleCheck: (key: string) => void;
 }) {
   const baseServings = parseBaseServings(entry.recipe?.yield);
-  const [servings, setServings] = useState(baseServings);
+  const [servings, setServings] = useState(defaultServings || baseServings);
   const timerStore = useTimers();
   const activeMins = entry.recipe ? parseActiveMinutes(entry.recipe.time) : 0;
 
@@ -555,6 +567,32 @@ function HandbookEntryBody({
         </section>
       )}
 
+      {entry.macros && (
+        <section className="soupInfoGrid sauceInfoGrid" aria-label="Näringsvärde och allergener">
+          <div className="soupInfoCard soupMacrosCard">
+            <h4>Näringsvärde</h4>
+            <small>PER PORTION · BERÄKNAT</small>
+            <div className="soupMacroRows">
+              <div><span>Kalorier</span><b>{entry.macros.kcal} kcal</b></div>
+              <div><span>Protein</span><b>{entry.macros.protein} g</b></div>
+              <div><span>Kolhydrater</span><b>{entry.macros.carbs} g</b></div>
+              <div><span>Fett</span><b>{entry.macros.fat} g</b></div>
+              <div><span>Fiber</span><b>{entry.macros.fiber} g</b></div>
+            </div>
+          </div>
+          <div className="soupInfoCard">
+            <h4>Allergener</h4>
+            {entry.allergens && entry.allergens.length > 0 ? (
+              <ul className="allergenList">
+                {entry.allergens.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+            ) : (
+              <p className="soupNoAllergens">Inga deklarerade allergener i grundreceptet.</p>
+            )}
+          </div>
+        </section>
+      )}
+
       {entry.storage && (
         <div className="hbStorage">
           <div><span className="kicker">Kylskåp</span><b>{entry.storage.fridge}</b></div>
@@ -594,11 +632,13 @@ function HandbookEntryBody({
 export function HandbookDrawer({
   section,
   entryId,
+  defaultServings = 2,
   onClose,
   onOpenFull,
 }: {
   section: HandbookSection;
   entryId: string;
+  defaultServings?: number;
   onClose: () => void;
   onOpenFull: (section: HandbookSection, id: string) => void;
 }) {
@@ -624,8 +664,9 @@ export function HandbookDrawer({
         <div className="hbDrawerBody">
           {entry ? (
             <HandbookEntryBody
-              key={entry.id}
+              key={`${entry.id}-${defaultServings}`}
               entry={entry}
+              defaultServings={defaultServings}
               checked={checked}
               onToggleCheck={(k) => setChecked((c) => ({ ...c, [k]: !c[k] }))}
             />
@@ -641,16 +682,29 @@ export function HandbookDrawer({
 export default function HandbookView({
   section,
   entryId,
+  defaultServings = 2,
   onSelectEntry,
 }: {
   section: HandbookSection;
   entryId: string | null;
+  defaultServings?: number;
   onSelectEntry: (id: string | null) => void;
 }) {
   const [data, setData] = useState<HandbookData | null>(cache);
   const [error, setError] = useState(false);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Alla");
+  const [sauceView, setSauceView] = useState<"list" | "grid" | "wide">(() => {
+    if (typeof window === "undefined") return "grid";
+    try {
+      const saved = localStorage.getItem("carnet-sauces-view");
+      return saved === "list" || saved === "wide" ? saved : "grid";
+    } catch { return "grid"; }
+  });
+  const changeSauceView = (mode: "list" | "grid" | "wide") => {
+    setSauceView(mode);
+    try { localStorage.setItem("carnet-sauces-view", mode); } catch { void 0; }
+  };
   const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [pins, setPins] = useState<Record<string, boolean>>(() => {
     if (typeof window === "undefined") return {};
@@ -776,8 +830,9 @@ export default function HandbookView({
           </div>
           <div className="paper hbPaper">
             <HandbookEntryBody
-              key={selected.id}
+              key={`${selected.id}-${defaultServings}`}
               entry={selected}
+              defaultServings={defaultServings}
               checked={checked}
               onToggleCheck={(k) => setChecked((c) => ({ ...c, [k]: !c[k] }))}
             />
@@ -787,10 +842,79 @@ export default function HandbookView({
         <>
           <div className="latestHead">
             <div><p className="kicker">KARTOTEK</p><h2>{listTitle}</h2></div>
-            <p>{filtered.length} {filtered.length === 1 ? "post" : "poster"}</p>
+            <p>{filtered.length} {section === "sauces" ? (filtered.length === 1 ? "sås" : "såser") : (filtered.length === 1 ? "post" : "poster")}</p>
           </div>
+          {section === "sauces" && (
+            <div className="archiveViewToggle" role="group" aria-label="Visa såserna som">
+              <button type="button" aria-pressed={sauceView === "list"} onClick={() => changeSauceView("list")}>☰ Lista</button>
+              <button type="button" aria-pressed={sauceView === "grid"} onClick={() => changeSauceView("grid")}>▦ Kort</button>
+              <button type="button" aria-pressed={sauceView === "wide"} onClick={() => changeSauceView("wide")}>▭ Breda kort</button>
+            </div>
+          )}
           {filtered.length === 0 ? (
             <div className="noResults"><b>Inga poster matchade din sökning</b><span>Prova ett annat ord eller rensa filtret.</span></div>
+          ) : section === "sauces" && sauceView === "list" ? (
+            <>
+              <div className="archiveLabels" aria-hidden="true"><span>Sås</span><span className="archiveIngredientsLabel">Viktigaste ingredienser</span><span>Tid · kcal</span></div>
+              <div className="archiveList">
+                {filtered.map((item, index) => (
+                  <div key={item.id} className="archiveRow">
+                    <button type="button" className="archiveOpen" onClick={() => openEntry(item.id)} aria-label={`Öppna ${item.title}`} />
+                    <span className="archiveNumber">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="archiveThumb"><span>♛</span></span>
+                    <span className="archiveName">
+                      <b>{item.title}{item.recipe?.method && <em className="baseBadge">{item.recipe.method}</em>}</b>
+                      <small>{item.category}</small>
+                    </span>
+                    <span className="archiveIngredients">{(item.recipe?.ingredients || []).slice(0, 3).join(" · ")}</span>
+                    <span className="archiveTime">◷ {(item.recipe?.time || "").split(" (")[0]}{item.macros ? ` · ${item.macros.kcal} kcal` : ""}</span>
+                    <button
+                      type="button"
+                      className={`favoriteButton archiveFavorite${pins[item.id] ? " active" : ""}`}
+                      aria-pressed={Boolean(pins[item.id])}
+                      aria-label={pins[item.id] ? "Avpinna favorit" : "Pinna favorit"}
+                      onClick={() => togglePin(item.id)}
+                    >
+                      <span aria-hidden="true">{pins[item.id] ? "♥" : "♡"}</span>
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </>
+          ) : section === "sauces" ? (
+            <div className={sauceView === "wide" ? "archiveCardGrid wideCards" : "archiveCardGrid"}>
+              {filtered.map((item) => (
+                <article className={sauceView === "wide" ? "archiveCard wideCard" : "archiveCard"} key={item.id}>
+                  <button type="button" className="cardOpen" onClick={() => openEntry(item.id)} aria-label={`Öppna ${item.title}`} />
+                  <div className="cardImage">
+                    <div className="cardPlate" aria-hidden="true">
+                      <span className="soupCrown">♛</span>
+                      <small>{item.category}</small>
+                      <b>{item.title}</b>
+                    </div>
+                    {item.recipe?.method && <span className="cardStylePill">{item.recipe.method}</span>}
+                  </div>
+                  <div className="cardCopy">
+                    <h3>{item.title}</h3>
+                    <p className="cardFrench">{item.subtitle}</p>
+                    <p className="cardDescription">{item.intro}</p>
+                  </div>
+                  <div className="cardMeta">
+                    {item.recipe?.time && <span><span aria-hidden="true">◷</span> {item.recipe.time.split(" (")[0]}</span>}
+                    {item.macros && <span title="Kalorier per portion">{item.macros.kcal} kcal</span>}
+                    <button
+                      type="button"
+                      className={`favoriteButton${pins[item.id] ? " active" : ""}`}
+                      aria-pressed={Boolean(pins[item.id])}
+                      aria-label={pins[item.id] ? "Avpinna favorit" : "Pinna favorit"}
+                      onClick={() => togglePin(item.id)}
+                    >
+                      <span aria-hidden="true">{pins[item.id] ? "♥" : "♡"}</span>
+                    </button>
+                  </div>
+                </article>
+              ))}
+            </div>
           ) : (
             <div className="hbGrid">
               {filtered.map((item) => (

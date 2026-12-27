@@ -1,5 +1,15 @@
 # Ändringslogg
 
+## 1.19.1 – 2026-12-27
+
+- **Enhetliga kort & visningslägen (*Lista*, *Kort*, *Breda kort*) i *Alla recept*, *Les Soupes* och *Les Sauces*** ([`page.tsx`](app/page.tsx), [`SoupsView.tsx`](app/SoupsView.tsx), [`HandbookView.tsx`](app/HandbookView.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`soups.test.mjs`](tests/soups.test.mjs)):
+  - Lägger till **`▭ Breda kort`** bredvid **`☰ Lista`** och **`▦ Kort`** i *Alla recept*, samt ger både *Les Soupes* och *Les Sauces* exakt samma tre visningslägen och samma rundade bistrokort- och listutseende (med **`▦ Kort`** som standardvy i både *Les Soupes* och *Les Sauces*).
+- **Näringsvärden & allergener på samtliga 91 såser i *Les Sauces*** ([`handbook-data.json`](public/handbook-data.json), [`HandbookView.tsx`](app/HandbookView.tsx), [`handbook.test.mjs`](tests/handbook.test.mjs)):
+  - Varje sås har nu beräknat näringsvärde per portion (`kcal`, protein, kolhydrater, fett, fiber) samt EU-allergener, med `kcal` direkt på såskorten och en tydlig näringsvärdes- och allergensektion inne i varje sås.
+- **2 portioner som grundbas i *Les Soupes* + valbara standardportioner (`2` eller `4`) i Home Assistant** ([`soups-data.json`](public/soups-data.json), [`config.yaml`](home-assistant-addon/config.yaml), [`server.py`](home-assistant-addon/rootfs/app/server.py), [`sv.yaml`](home-assistant-addon/translations/sv.yaml), [`en.yaml`](home-assistant-addon/translations/en.yaml), [`soups.test.mjs`](tests/soups.test.mjs)):
+  - Samtliga 33 standardsoppor har nu **2 portioner** som grundrecept (inkl. uppdaterade steg-, variant- och kaloriberäkningar) så att uppskalning till 4 portioner alltid ger jämna heltal utan bråkdelar av ägg.
+  - Ny inställning **Standardportioner (såser & soppor)** (`default_servings: 2 | 4`) direkt under tilläggets flik **Konfiguration** i Home Assistant styr vilken portionsstorlek *Les Sauces* och *Les Soupes* öppnar med per installation (vanliga recept behåller sin egen portionsbas).
+
 ## 1.19.0 – 2026-12-27
 
 - **Ny huvudflik: *Les Soupes* – 33 standardsoppor med varianter, näringsvärden & Hero-bilder** ([`SoupsView.tsx`](app/SoupsView.tsx), [`soups-data.json`](public/soups-data.json), [`page.tsx`](app/page.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`server.py`](home-assistant-addon/rootfs/app/server.py), [`soups.test.mjs`](tests/soups.test.mjs)):

@@ -2822,7 +2822,18 @@
         "fridge": "1–2 dagar i kyl (bäst nygjord)",
         "freeze": "Nej – spricker",
         "reheat": "Värm försiktigt över ljummet vattenbad (max 55 °C), koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 430,
+        "protein": 3,
+        "carbs": 3,
+        "fat": 45,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg"
+      ]
     },
     {
       "id": "sauce-choron",
@@ -2873,7 +2884,18 @@
         "freeze": "Nej – spricker",
         "reheat": "Värm försiktigt över ljummet vattenbad (max 55 °C), koka ej"
       },
-      "rescue": "Spricker såsen? Vispa 1 tsk iskallt vatten i en ren skål och droppa ner såsen långsamt under vispning. Känns tomatsmaken rå? Rör ner en pyttenypa socker och lite extra dragon."
+      "rescue": "Spricker såsen? Vispa 1 tsk iskallt vatten i en ren skål och droppa ner såsen långsamt under vispning. Känns tomatsmaken rå? Rör ner en pyttenypa socker och lite extra dragon.",
+      "macros": {
+        "kcal": 460,
+        "protein": 4,
+        "carbs": 5,
+        "fat": 47,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg"
+      ]
     },
     {
       "id": "sauce-mousseline",
@@ -2919,7 +2941,18 @@
         "freeze": "Nej – spricker",
         "reheat": "Bäst direkt – värm ej (eller vispa försiktigt över ljummet vattenbad)"
       },
-      "rescue": "Blev såsen för lös när grädden vändes i? Den går inte att koka ihop, men kyl bunken 3 minuter och vänd försiktigt i ytterligare 1 msk lite fastare vispad grädde."
+      "rescue": "Blev såsen för lös när grädden vändes i? Den går inte att koka ihop, men kyl bunken 3 minuter och vänd försiktigt i ytterligare 1 msk lite fastare vispad grädde.",
+      "macros": {
+        "kcal": 510,
+        "protein": 4,
+        "carbs": 2,
+        "fat": 55,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg"
+      ]
     },
     {
       "id": "beurre-blanc",
@@ -2965,7 +2998,17 @@
         "fridge": "1–2 dagar i kyl (stelnar i kyla)",
         "freeze": "Nej – spricker",
         "reheat": "Värm ytterst varsamt på lägsta värme under vispning, koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 330,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 35,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "beurre-rouge",
@@ -3010,7 +3053,17 @@
         "fridge": "1–2 dagar i kyl (stelnar i kyla)",
         "freeze": "Nej – spricker",
         "reheat": "Värm ytterst varsamt på lägsta värme under vispning, koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 310,
+        "protein": 1,
+        "carbs": 4,
+        "fat": 32,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "beurre-noisette",
@@ -3066,7 +3119,17 @@
         "freeze": "Ja – upp till 3 mån (gärna i iskubsform)",
         "reheat": "Smält försiktigt på låg värme och vispa upp bottensatsen"
       },
-      "rescue": "Råkade smöret brännas mörksvart och lukta stickande? Det går tyvärr inte att rädda – häll ut, torka pannan och börja om. Blev det bara aningen mörkt precis på gränsen? Häll genast över i en kall skål och pressa i lite citron."
+      "rescue": "Råkade smöret brännas mörksvart och lukta stickande? Det går tyvärr inte att rädda – häll ut, torka pannan och börja om. Blev det bara aningen mörkt precis på gränsen? Häll genast över i en kall skål och pressa i lite citron.",
+      "macros": {
+        "kcal": 325,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 36,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "beurre-monte",
@@ -3110,7 +3173,17 @@
         "fridge": "2–3 dagar i kyl (stelnar i kyla)",
         "freeze": "Nej – spricker",
         "reheat": "Värm sakta på lägsta värme med en skvätt vatten under vispning"
-      }
+      },
+      "macros": {
+        "kcal": 325,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 36,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "sandefjordsas",
@@ -3156,7 +3229,17 @@
         "fridge": "1–2 dagar i kyl",
         "freeze": "Nej – spricker",
         "reheat": "Värm varsamt på lägsta värme under vispning, koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 355,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 37,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "nage",
@@ -3210,7 +3293,17 @@
         "freeze": "Ja – upp till 2 mån (utan smörblankning)",
         "reheat": "Sjud upp varsamt och blanka med en klick kallt smör"
       },
-      "rescue": "Blev nagen för salt efter reduktion? Späd med 2–3 msk grädde eller vatten och balansera med ett par droppar citron."
+      "rescue": "Blev nagen för salt efter reduktion? Späd med 2–3 msk grädde eller vatten och balansera med ett par droppar citron.",
+      "macros": {
+        "kcal": 125,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 10,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "kryddsmor-cafe-de-paris",
@@ -3258,7 +3351,19 @@
           "Klicka ut kryddsmöret i en sträng på ett ark bakplåtspapper. Rulla ihop till en jämn cylinder (ca 3 cm i diameter) och vrid ihop ändarna som en smällkaramell.",
           "Lägg i kylen i minst 30 minuter (eller 10 minuter i frysen om du har bråttom). Skär i 1 cm tjocka mynt och lägg direkt på nygrillat eller nystekt kött vid servering."
         ]
-      }
+      },
+      "macros": {
+        "kcal": 185,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 20,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Senap",
+        "Fisk"
+      ]
     },
     {
       "id": "vitlokssmor",
@@ -3302,7 +3407,17 @@
         "temp": "Rumsvarmt / kyls före skärning",
         "tool": "Skål + gaffel/elvisp + bakplåtspapper",
         "pair": "Entrecôte, grillad majs, bakpotatis, vitlöksbröd, skaldjur"
-      }
+      },
+      "macros": {
+        "kcal": 180,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 20,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "misosmor",
@@ -3347,7 +3462,18 @@
         "temp": "<70 °C (koka aldrig mison)",
         "tool": "Liten kastrull + visp",
         "pair": "Stekt torsk, lax, ugnsrostad blomkål, spetskål, kyckling"
-      }
+      },
+      "macros": {
+        "kcal": 275,
+        "protein": 2,
+        "carbs": 6,
+        "fat": 28,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk",
+        "Soja"
+      ]
     },
     {
       "id": "bechamel",
@@ -3392,7 +3518,18 @@
         "fridge": "4 dagar i kyl (täck ytan med plastfilm mot skinn)",
         "freeze": "Nja – kan bli grynig (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under vispning, späd med lite mjölk"
-      }
+      },
+      "macros": {
+        "kcal": 155,
+        "protein": 5,
+        "carbs": 11,
+        "fat": 10,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "veloute",
@@ -3438,7 +3575,18 @@
         "fridge": "4 dagar i kyl (täck ytan med plastfilm)",
         "freeze": "Ja – upp till 2 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under vispning, späd ev. med buljong"
-      }
+      },
+      "macros": {
+        "kcal": 85,
+        "protein": 2,
+        "carbs": 5,
+        "fat": 7,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "sauce-tomate",
@@ -3488,7 +3636,17 @@
         "fridge": "5–7 dagar i kyl",
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm på medelvärme under omrörning"
-      }
+      },
+      "macros": {
+        "kcal": 150,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 14,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "espagnole-demi-glace",
@@ -3542,7 +3700,19 @@
         "fridge": "5–7 dagar i kyl",
         "freeze": "Ja – upp till 6 mån (gärna i iskubsform)",
         "reheat": "Sjud upp i kastrull och smaka av"
-      }
+      },
+      "macros": {
+        "kcal": 165,
+        "protein": 4,
+        "carbs": 11,
+        "fat": 11,
+        "fiber": 2
+      },
+      "allergens": [
+        "Mjölk",
+        "Selleri",
+        "Gluten"
+      ]
     },
     {
       "id": "hollandaise",
@@ -3587,7 +3757,18 @@
         "fridge": "1–2 dagar i kyl (bäst nygjord)",
         "freeze": "Nej – spricker",
         "reheat": "Värm försiktigt över ljummet vattenbad (max 55 °C), koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 420,
+        "protein": 3,
+        "carbs": 1,
+        "fat": 45,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg"
+      ]
     },
     {
       "id": "brunsas",
@@ -3634,7 +3815,18 @@
         "freeze": "Ja – upp till 3 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under omrörning, späd ev. med lite vatten"
       },
-      "rescue": "Blev brunsåsen för tunn? Låt sjuda öppet 3 minuter till eller red med 0,5 tsk maizena utrört i 1 msk kallt vatten. Blev den för salt? Späd med en skvätt vispgrädde eller vatten och balansera med 0,5 tsk gelé."
+      "rescue": "Blev brunsåsen för tunn? Låt sjuda öppet 3 minuter till eller red med 0,5 tsk maizena utrört i 1 msk kallt vatten. Blev den för salt? Späd med en skvätt vispgrädde eller vatten och balansera med 0,5 tsk gelé.",
+      "macros": {
+        "kcal": 190,
+        "protein": 3,
+        "carbs": 8,
+        "fat": 16,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "rodvinssas",
@@ -3685,7 +3877,17 @@
         "fridge": "5 dagar i kyl",
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Sjud upp på medelvärme och blanka gärna med en klick kallt smör"
-      }
+      },
+      "macros": {
+        "kcal": 145,
+        "protein": 1,
+        "carbs": 10,
+        "fat": 10,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "portvinssas",
@@ -3732,7 +3934,17 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Sjud upp på medelvärme och blanka med en klick kallt smör"
       },
-      "rescue": "Blev såsen för söt av portvinet? Skär igenom sötman med 0,5–1 tsk rödvinsvinäger eller några droppar citron. För tunn? Reducera längre före smörmonteringen."
+      "rescue": "Blev såsen för söt av portvinet? Skär igenom sötman med 0,5–1 tsk rödvinsvinäger eller några droppar citron. För tunn? Reducera längre före smörmonteringen.",
+      "macros": {
+        "kcal": 105,
+        "protein": 1,
+        "carbs": 2,
+        "fat": 10,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "pepparsas",
@@ -3779,7 +3991,17 @@
         "freeze": "Ja – upp till 3 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under omrörning, späd ev. med en skvätt grädde"
       },
-      "rescue": "Blev pepparhettan för kraftig? Runda av med 0,5 dl extra vispgrädde, en liten klick smör och 0,5 tsk svartvinbärsgelé."
+      "rescue": "Blev pepparhettan för kraftig? Runda av med 0,5 dl extra vispgrädde, en liten klick smör och 0,5 tsk svartvinbärsgelé.",
+      "macros": {
+        "kcal": 235,
+        "protein": 2,
+        "carbs": 3,
+        "fat": 24,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "gronpepparsas",
@@ -3827,7 +4049,19 @@
         "freeze": "Ja – upp till 3 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme, koka ej häftigt"
       },
-      "rescue": "Känns såsen för salt av grönpepparlagen eller fonden? Späd med 0,5 dl osaltad vispgrädde och balansera med 0,5 tsk dijonsenap eller några droppar citron."
+      "rescue": "Känns såsen för salt av grönpepparlagen eller fonden? Späd med 0,5 dl osaltad vispgrädde och balansera med 0,5 tsk dijonsenap eller några droppar citron.",
+      "macros": {
+        "kcal": 280,
+        "protein": 2,
+        "carbs": 3,
+        "fat": 29,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Senap",
+        "Soja"
+      ]
     },
     {
       "id": "cognacsgraddsas",
@@ -3875,7 +4109,17 @@
         "freeze": "Ja – upp till 3 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under omrörning"
       },
-      "rescue": "Känns alkoholsmaken skarp? Låt såsen sjuda 2–3 minuter längre utan lock så att resten av spriten kokar bort och endast den runda ektonen blir kvar."
+      "rescue": "Känns alkoholsmaken skarp? Låt såsen sjuda 2–3 minuter längre utan lock så att resten av spriten kokar bort och endast den runda ektonen blir kvar.",
+      "macros": {
+        "kcal": 285,
+        "protein": 2,
+        "carbs": 3,
+        "fat": 29,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "sauce-robert",
@@ -3924,7 +4168,18 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm varsamt på låg värme, koka ej hårt (senapen kan bli besk)"
       },
-      "rescue": "Blev såsen skarp av senapen? Dra från värmen och vispa ner 10 g kallt smör och en pyttenypa socker."
+      "rescue": "Blev såsen skarp av senapen? Dra från värmen och vispa ner 10 g kallt smör och en pyttenypa socker.",
+      "macros": {
+        "kcal": 120,
+        "protein": 1,
+        "carbs": 8,
+        "fat": 9,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk",
+        "Senap"
+      ]
     },
     {
       "id": "sauce-chasseur",
@@ -3976,7 +4231,17 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Sjud upp försiktigt och avsluta med färska örter"
       },
-      "rescue": "Blev såsen för syrlig av tomat och vin? Runda av med 10 g kallt smör och en gnutta socker. För tunn? Koka ner några minuter utan lock före smörmontering."
+      "rescue": "Blev såsen för syrlig av tomat och vin? Runda av med 10 g kallt smör och en gnutta socker. För tunn? Koka ner några minuter utan lock före smörmontering.",
+      "macros": {
+        "kcal": 110,
+        "protein": 2,
+        "carbs": 4,
+        "fat": 8,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "lingonsky",
@@ -4024,7 +4289,18 @@
         "temp": "Sjuda / <65 °C vid montering",
         "tool": "Liten kastrull + finmaskig sil + visp",
         "pair": "Hjort, ren, älg, ankbröst, köttbullar, viltbiff"
-      }
+      },
+      "macros": {
+        "kcal": 140,
+        "protein": 2,
+        "carbs": 8,
+        "fat": 10,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk",
+        "Soja"
+      ]
     },
     {
       "id": "enbarssas",
@@ -4073,7 +4349,18 @@
         "temp": "Sjuda 6–8 min",
         "tool": "Mortel + liten kastrull + sil",
         "pair": "Älgstek, rådjur, hjort, viltfärsbiffar, fläskfilé"
-      }
+      },
+      "macros": {
+        "kcal": 250,
+        "protein": 2,
+        "carbs": 6,
+        "fat": 24,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk",
+        "Soja"
+      ]
     },
     {
       "id": "tryffelsas-sauce-perigueux",
@@ -4120,7 +4407,17 @@
         "freeze": "Ja – upp till 3 mån (doften är dock bäst färsk)",
         "reheat": "Värm varsamt till sjudning, koka ej bort tryffelaromen"
       },
-      "rescue": "Känns tryffelsmaken för tunn? Dra av värmen och runda av med en extra droppe madeira och 10 g kallt smör – värmen lyfter aromen utan att koka bort den."
+      "rescue": "Känns tryffelsmaken för tunn? Dra av värmen och runda av med en extra droppe madeira och 10 g kallt smör – värmen lyfter aromen utan att koka bort den.",
+      "macros": {
+        "kcal": 65,
+        "protein": 1,
+        "carbs": 2,
+        "fat": 4,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "hummersas-sauce-americaine",
@@ -4172,7 +4469,19 @@
         "fridge": "2–3 dagar i kyl (skaldjursbas)",
         "freeze": "Ja – upp till 2 mån (bäst före sista gräddtillsatsen)",
         "reheat": "Värm varsamt på låg värme, koka ej häftigt"
-      }
+      },
+      "macros": {
+        "kcal": 310,
+        "protein": 16,
+        "carbs": 6,
+        "fat": 24,
+        "fiber": 1
+      },
+      "allergens": [
+        "Skaldjur",
+        "Mjölk",
+        "Fisk"
+      ]
     },
     {
       "id": "gastrique",
@@ -4216,7 +4525,15 @@
         "fridge": "3–4 veckor i kyl i sluten burk",
         "freeze": "Nej – behövs ej (hög socker- och syrahalt)",
         "reheat": "Värm varsamt med en skvätt vatten eller fond om den tjocknat"
-      }
+      },
+      "macros": {
+        "kcal": 55,
+        "protein": 0,
+        "carbs": 13,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": []
     },
     {
       "id": "svampsas",
@@ -4264,7 +4581,17 @@
         "freeze": "Ja – upp till 2 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under omrörning"
       },
-      "rescue": "Blev såsen platt trots mycket svamp? En halv tesked japansk soja och några droppar sherryvinäger eller citron lyfter fram svampsmaken direkt."
+      "rescue": "Blev såsen platt trots mycket svamp? En halv tesked japansk soja och några droppar sherryvinäger eller citron lyfter fram svampsmaken direkt.",
+      "macros": {
+        "kcal": 275,
+        "protein": 4,
+        "carbs": 5,
+        "fat": 26,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "murkelsas",
@@ -4311,7 +4638,17 @@
         "freeze": "Ja – upp till 2 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme, koka ej häftigt"
       },
-      "rescue": "Känns såsen lite grusig? Sila genom en finmaskig sil klädd med kaffefilter eller hushållspapper och värm försiktigt upp igen."
+      "rescue": "Känns såsen lite grusig? Sila genom en finmaskig sil klädd med kaffefilter eller hushållspapper och värm försiktigt upp igen.",
+      "macros": {
+        "kcal": 305,
+        "protein": 2,
+        "carbs": 3,
+        "fat": 31,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "gorgonzolasas",
@@ -4356,7 +4693,17 @@
         "fridge": "3–4 dagar i kyl",
         "freeze": "Nej – ostsås blir grynig och spricker",
         "reheat": "Värm sakta på låg värme med en skvätt grädde eller mjölk, koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 310,
+        "protein": 8,
+        "carbs": 3,
+        "fat": 30,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "sauce-mornay",
@@ -4402,7 +4749,19 @@
         "fridge": "3–4 dagar i kyl",
         "freeze": "Nej – ostsås blir grynig",
         "reheat": "Värm varsamt på låg värme med en skvätt mjölk, koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 280,
+        "protein": 14,
+        "carbs": 11,
+        "fat": 20,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten",
+        "Senap"
+      ]
     },
     {
       "id": "cheddarsas",
@@ -4450,7 +4809,18 @@
         "fridge": "4 dagar i kyl",
         "freeze": "Nej – ostsås blir grynig",
         "reheat": "Värm sakta på låg värme med en skvätt mjölk under vispning, koka ej"
-      }
+      },
+      "macros": {
+        "kcal": 300,
+        "protein": 15,
+        "carbs": 4,
+        "fat": 25,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Senap"
+      ]
     },
     {
       "id": "vitvinssas",
@@ -4498,7 +4868,18 @@
         "freeze": "Nej – spricker lätt",
         "reheat": "Värm varsamt på låg värme, koka ej"
       },
-      "rescue": "Blev såsen för syrlig av vinet? Runda av med 10 g extra kallt smör eller 2 msk vispgrädde. Sprack den? Mixa slät med 1 msk kall grädde."
+      "rescue": "Blev såsen för syrlig av vinet? Runda av med 10 g extra kallt smör eller 2 msk vispgrädde. Sprack den? Mixa slät med 1 msk kall grädde.",
+      "macros": {
+        "kcal": 275,
+        "protein": 2,
+        "carbs": 4,
+        "fat": 28,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Fisk"
+      ]
     },
     {
       "id": "dill-citronsas",
@@ -4544,7 +4925,17 @@
         "freeze": "Nej – spricker och tappar frisk dillsmak",
         "reheat": "Värm varsamt på låg värme, koka ej (tillsätt gärna lite färsk dill)"
       },
-      "rescue": "Blev citronsyran för skarp? Balansera med 2 msk extra crème fraîche eller grädde och en pyttenypa strösocker."
+      "rescue": "Blev citronsyran för skarp? Balansera med 2 msk extra crème fraîche eller grädde och en pyttenypa strösocker.",
+      "macros": {
+        "kcal": 175,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 17,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "senapssas",
@@ -4592,7 +4983,18 @@
         "freeze": "Nej – spricker",
         "reheat": "Varm senapssås värms på låg värme utan att koka; hovmästarsås serveras kall"
       },
-      "rescue": "Blev såsen för skarp av senapen? Vispa ner 2 msk extra grädde och en liten nypa socker eller honung utan att koka."
+      "rescue": "Blev såsen för skarp av senapen? Vispa ner 2 msk extra grädde och en liten nypa socker eller honung utan att koka.",
+      "macros": {
+        "kcal": 250,
+        "protein": 2,
+        "carbs": 4,
+        "fat": 25,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Senap"
+      ]
     },
     {
       "id": "sauce-supreme",
@@ -4641,7 +5043,18 @@
         "freeze": "Nja – gräddbas kan skikta sig (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under vispning, koka ej"
       },
-      "rescue": "Blev såsen för tjock? Späd med 2–3 msk varm kycklingfond eller grädde. Känns den för blek i smaken? Ett par droppar citronsaft och en nypa vitpeppar väcker hela såsen."
+      "rescue": "Blev såsen för tjock? Späd med 2–3 msk varm kycklingfond eller grädde. Känns den för blek i smaken? Ett par droppar citronsaft och en nypa vitpeppar väcker hela såsen.",
+      "macros": {
+        "kcal": 300,
+        "protein": 2,
+        "carbs": 5,
+        "fat": 31,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "sauce-soubise",
@@ -4689,7 +5102,17 @@
         "freeze": "Ja – upp till 2 mån (vispa eller mixa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under omrörning"
       },
-      "rescue": "Blev lökpurén grynig? Kör den slät med stavmixer och passera genom en finmaskig sil med en skvätt varm grädde."
+      "rescue": "Blev lökpurén grynig? Kör den slät med stavmixer och passera genom en finmaskig sil med en skvätt varm grädde.",
+      "macros": {
+        "kcal": 130,
+        "protein": 1,
+        "carbs": 4,
+        "fat": 12,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "pepparrotssas",
@@ -4739,7 +5162,18 @@
         "freeze": "Nej – spricker och tappar pepparrotssmak",
         "reheat": "Värm varsamt utan att koka – riv gärna i lite ny pepparrot"
       },
-      "rescue": "Tappade såsen sting för att den kokade efter att pepparroten gick i? Dra av plattan och riv ner färsk pepparrot precis före servering."
+      "rescue": "Tappade såsen sting för att den kokade efter att pepparroten gick i? Dra av plattan och riv ner färsk pepparrot precis före servering.",
+      "macros": {
+        "kcal": 175,
+        "protein": 2,
+        "carbs": 5,
+        "fat": 16,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "dillsas-till-kott",
@@ -4790,7 +5224,18 @@
         "freeze": "Nej – ägg/grädde kan spricka och dillen tappar fräschör",
         "reheat": "Värm varsamt på låg värme, koka ej"
       },
-      "rescue": "Blev såsen för sur av ättikan? Runda av med 0,5 tsk extra strösocker och 2 msk grädde. För söt? Droppa i lite mer ättika och en nypa salt."
+      "rescue": "Blev såsen för sur av ättikan? Runda av med 0,5 tsk extra strösocker och 2 msk grädde. För söt? Droppa i lite mer ättika och en nypa salt.",
+      "macros": {
+        "kcal": 220,
+        "protein": 4,
+        "carbs": 8,
+        "fat": 19,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "aggsas",
@@ -4837,7 +5282,19 @@
           "Dra kastrullen från värmen och vispa ner 10 g kallt smör för extra glans. Krydda med salt, vitpeppar och en nypa muskot.",
           "Vänd försiktigt ner de grovhackade äggen och persiljan precis före servering så äggbitarna håller formen."
         ]
-      }
+      },
+      "macros": {
+        "kcal": 170,
+        "protein": 5,
+        "carbs": 11,
+        "fat": 12,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Mjölk",
+        "Gluten"
+      ]
     },
     {
       "id": "majonnas",
@@ -4882,7 +5339,18 @@
         "fridge": "5–7 dagar i kyl i ren burk",
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
-      }
+      },
+      "macros": {
+        "kcal": 480,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 54,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Senap"
+      ]
     },
     {
       "id": "aioli",
@@ -4928,7 +5396,18 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Skar sig aiolin? Lägg 1 tsk ljummet vatten (eller 1 ny äggula + 0,5 tsk dijon) i en ren skål och droppa långsamt ner den skurna aiolin under konstant vispning."
+      "rescue": "Skar sig aiolin? Lägg 1 tsk ljummet vatten (eller 1 ny äggula + 0,5 tsk dijon) i en ren skål och droppa långsamt ner den skurna aiolin under konstant vispning.",
+      "macros": {
+        "kcal": 485,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 54,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Senap"
+      ]
     },
     {
       "id": "toum",
@@ -4974,7 +5453,15 @@
         "fridge": "2–3 veckor i kyl i tät burk",
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
-      }
+      },
+      "macros": {
+        "kcal": 310,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 34,
+        "fiber": 0
+      },
+      "allergens": []
     },
     {
       "id": "vitlokssas",
@@ -5020,7 +5507,18 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev vitlökssmaken för stark? Blanda ner 2–3 msk extra yoghurt eller gräddfil och en skvätt citron. Blev den för lös? Rör i 1 msk majonnäs."
+      "rescue": "Blev vitlökssmaken för stark? Blanda ner 2–3 msk extra yoghurt eller gräddfil och en skvätt citron. Blev den för lös? Rör i 1 msk majonnäs.",
+      "macros": {
+        "kcal": 150,
+        "protein": 1,
+        "carbs": 2,
+        "fat": 15,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg"
+      ]
     },
     {
       "id": "vit-kebabsas",
@@ -5066,7 +5564,18 @@
         "temp": "Kall",
         "tool": "Skål + sked",
         "pair": "Kebab, gyros, falafel, kycklingrulle, pommes frites"
-      }
+      },
+      "macros": {
+        "kcal": 145,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 14,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg"
+      ]
     },
     {
       "id": "remoulad",
@@ -5114,7 +5623,19 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev remouladen för rinnig? Vänd ner 1–2 msk extra majonnäs och se till att gurka/kapris är ordentligt avrunna nästa gång. För söt? Lyft med lite pressad citron."
+      "rescue": "Blev remouladen för rinnig? Vänd ner 1–2 msk extra majonnäs och se till att gurka/kapris är ordentligt avrunna nästa gång. För söt? Lyft med lite pressad citron.",
+      "macros": {
+        "kcal": 265,
+        "protein": 1,
+        "carbs": 2,
+        "fat": 28,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Mjölk",
+        "Senap"
+      ]
     },
     {
       "id": "tartarsas",
@@ -5162,7 +5683,18 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Känns tartarsåsen för mäktig? Pigga upp med 1 tsk extra citronsaft, lite finhackad kapris och färsk persilja."
+      "rescue": "Känns tartarsåsen för mäktig? Pigga upp med 1 tsk extra citronsaft, lite finhackad kapris och färsk persilja.",
+      "macros": {
+        "kcal": 230,
+        "protein": 1,
+        "carbs": 2,
+        "fat": 25,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Mjölk"
+      ]
     },
     {
       "id": "rhode-island",
@@ -5208,7 +5740,19 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev såsen för söt av chilisåsen? Strama upp med 1 tsk citronsaft, ett par droppar worcestershiresås och en extra nypa cayennepeppar."
+      "rescue": "Blev såsen för söt av chilisåsen? Strama upp med 1 tsk citronsaft, ett par droppar worcestershiresås och en extra nypa cayennepeppar.",
+      "macros": {
+        "kcal": 280,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 28,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Mjölk",
+        "Fisk"
+      ]
     },
     {
       "id": "sauce-gribiche",
@@ -5256,7 +5800,18 @@
         "fridge": "2–3 dagar i kyl",
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall eller rumstempererad"
-      }
+      },
+      "macros": {
+        "kcal": 310,
+        "protein": 0,
+        "carbs": 2,
+        "fat": 34,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Senap"
+      ]
     },
     {
       "id": "sauce-ravigote",
@@ -5304,7 +5859,17 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall eller rumstempererad"
       },
-      "rescue": "Känns vinägretten för skarp? Runda av med 1 msk extra mild olivolja och lite mer finhackade mjuka örter."
+      "rescue": "Känns vinägretten för skarp? Runda av med 1 msk extra mild olivolja och lite mer finhackade mjuka örter.",
+      "macros": {
+        "kcal": 200,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 21,
+        "fiber": 1
+      },
+      "allergens": [
+        "Senap"
+      ]
     },
     {
       "id": "skagenrora",
@@ -5355,7 +5920,19 @@
         "freeze": "Nej – spricker och räkorna blir sega",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev röran för blöt av räkorna? Lägg i en sil en minut eller vänd ner 1–2 msk extra fast majonnäs och lite mer dill. Krama alltid räkorna torra i hushållspapper före blandning."
+      "rescue": "Blev röran för blöt av räkorna? Lägg i en sil en minut eller vänd ner 1–2 msk extra fast majonnäs och lite mer dill. Krama alltid räkorna torra i hushållspapper före blandning.",
+      "macros": {
+        "kcal": 270,
+        "protein": 13,
+        "carbs": 2,
+        "fat": 23,
+        "fiber": 0
+      },
+      "allergens": [
+        "Skaldjur",
+        "Ägg",
+        "Mjölk"
+      ]
     },
     {
       "id": "kall-romsas",
@@ -5400,7 +5977,19 @@
         "freeze": "Nej – spricker och rommen tappar spänst",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev såsen för tunn av rommen? Rör ner 2 msk fast crème fraîche (34 %) och vänd om försiktigt så romkornen inte spricker."
+      "rescue": "Blev såsen för tunn av rommen? Rör ner 2 msk fast crème fraîche (34 %) och vänd om försiktigt så romkornen inte spricker.",
+      "macros": {
+        "kcal": 225,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 23,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg",
+        "Fisk"
+      ]
     },
     {
       "id": "hovmastarsas",
@@ -5446,7 +6035,17 @@
         "temp": "Kall / rumsvarm",
         "tool": "Liten bunke + ballongvisp",
         "pair": "Gravad lax, kallrökt lax, inkokt lax, ägghalvor"
-      }
+      },
+      "macros": {
+        "kcal": 350,
+        "protein": 1,
+        "carbs": 9,
+        "fat": 35,
+        "fiber": 1
+      },
+      "allergens": [
+        "Senap"
+      ]
     },
     {
       "id": "kall-dillsas",
@@ -5492,7 +6091,19 @@
         "temp": "Kall",
         "tool": "Skål + sked + fint rivjärn",
         "pair": "Gravad lax, varmrökt lax, stekt fisk, fiskbiffar, färskpotatis"
-      }
+      },
+      "macros": {
+        "kcal": 190,
+        "protein": 2,
+        "carbs": 4,
+        "fat": 18,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk",
+        "Ägg",
+        "Senap"
+      ]
     },
     {
       "id": "caesardressing",
@@ -5540,7 +6151,20 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev dressingen för tjock? Vispa ner 1–2 tsk kallt vatten i taget. För salt av sardell och parmesan? Balansera med 1 tsk citronsaft och 1 msk neutral olja."
+      "rescue": "Blev dressingen för tjock? Vispa ner 1–2 tsk kallt vatten i taget. För salt av sardell och parmesan? Balansera med 1 tsk citronsaft och 1 msk neutral olja.",
+      "macros": {
+        "kcal": 420,
+        "protein": 1,
+        "carbs": 1,
+        "fat": 46,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Fisk",
+        "Senap",
+        "Mjölk"
+      ]
     },
     {
       "id": "blue-cheese-dressing",
@@ -5587,7 +6211,19 @@
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev mögelostsmaken för intensiv? Mjuka upp med 2 msk extra crème fraîche eller gräddfil och några droppar citron."
+      "rescue": "Blev mögelostsmaken för intensiv? Mjuka upp med 2 msk extra crème fraîche eller gräddfil och några droppar citron.",
+      "macros": {
+        "kcal": 355,
+        "protein": 6,
+        "carbs": 3,
+        "fat": 35,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Mjölk",
+        "Fisk"
+      ]
     },
     {
       "id": "fransk-vinagrett",
@@ -5631,7 +6267,17 @@
         "freeze": "Nej – behövs ej",
         "reheat": "Serveras rumstempererad (olivoljan stelnar i kyl)"
       },
-      "rescue": "Skär sig vinägretten i botten på skålen? Vispa i ytterligare 0,5 tsk dijonsenap och skaka/vispa kraftigt – dijonsenapen binder ihop olja och vinäger direkt."
+      "rescue": "Skär sig vinägretten i botten på skålen? Vispa i ytterligare 0,5 tsk dijonsenap och skaka/vispa kraftigt – dijonsenapen binder ihop olja och vinäger direkt.",
+      "macros": {
+        "kcal": 95,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 10,
+        "fiber": 0
+      },
+      "allergens": [
+        "Senap"
+      ]
     },
     {
       "id": "sauce-vierge",
@@ -5678,7 +6324,15 @@
         "freeze": "Nej – tomater och örter blir mosiga",
         "reheat": "Ljumma ytterst varsamt till 40–45 °C, koka ej"
       },
-      "rescue": "Smakar oljan för tam? Värm den varsamt till ljummen (ca 45 °C) i 1 minut så korianderfrö, vitlök och örter släpper sina aromer, och justera med mer citron."
+      "rescue": "Smakar oljan för tam? Värm den varsamt till ljummen (ca 45 °C) i 1 minut så korianderfrö, vitlök och örter släpper sina aromer, och justera med mer citron.",
+      "macros": {
+        "kcal": 215,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 23,
+        "fiber": 1
+      },
+      "allergens": []
     },
     {
       "id": "pesto-genovese",
@@ -5727,7 +6381,17 @@
         "fridge": "5–7 dagar i kyl med olivolja på ytan",
         "freeze": "Ja – upp till 3 mån (gärna utan ost, rör i vid servering)",
         "reheat": "Serveras rumstempererad – värm ej direkt i kastrull"
-      }
+      },
+      "macros": {
+        "kcal": 265,
+        "protein": 2,
+        "carbs": 2,
+        "fat": 28,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "salsa-verde",
@@ -5774,7 +6438,18 @@
         "freeze": "Ja – upp till 3 mån (i iskubsform)",
         "reheat": "Serveras rumstempererad"
       },
-      "rescue": "Känns den för salt av kapris och sardeller? Balansera med mer finhackad persilja, 1 msk olivolja och 0,5 tsk citronsaft."
+      "rescue": "Känns den för salt av kapris och sardeller? Balansera med mer finhackad persilja, 1 msk olivolja och 0,5 tsk citronsaft.",
+      "macros": {
+        "kcal": 250,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 28,
+        "fiber": 0
+      },
+      "allergens": [
+        "Fisk",
+        "Senap"
+      ]
     },
     {
       "id": "gremolata",
@@ -5819,7 +6494,15 @@
         "freeze": "Nej – tappar fräschör",
         "reheat": "Serveras rumstempererad som toppning"
       },
-      "rescue": "Blev gremolatan besk av för djupt rivet citronskal? Blanda ner extra finhackad persilja och 1 msk mild olivolja för att runda av beskan."
+      "rescue": "Blev gremolatan besk av för djupt rivet citronskal? Blanda ner extra finhackad persilja och 1 msk mild olivolja för att runda av beskan.",
+      "macros": {
+        "kcal": 10,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": []
     },
     {
       "id": "chimichurri",
@@ -5865,7 +6548,15 @@
         "freeze": "Ja – upp till 3 mån (i iskubsform)",
         "reheat": "Serveras rumstempererad"
       },
-      "rescue": "Blev den för syrlig? Späd med 1–2 msk mild olivolja. Blev den för tjock? Tillsätt 1 msk olivolja och 1 tsk varmt vatten."
+      "rescue": "Blev den för syrlig? Späd med 1–2 msk mild olivolja. Blev den för tjock? Tillsätt 1 msk olivolja och 1 tsk varmt vatten.",
+      "macros": {
+        "kcal": 205,
+        "protein": 0,
+        "carbs": 1,
+        "fat": 23,
+        "fiber": 0
+      },
+      "allergens": []
     },
     {
       "id": "romesco",
@@ -5917,7 +6608,18 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Serveras rumstempererad eller lätt ljummen"
       },
-      "rescue": "Blev romescon för tjock? Mixa i 1–2 msk varmt vatten eller olivolja. För syrlig? Runda av med lite extra rostade mandlar eller olivolja."
+      "rescue": "Blev romescon för tjock? Mixa i 1–2 msk varmt vatten eller olivolja. För syrlig? Runda av med lite extra rostade mandlar eller olivolja.",
+      "macros": {
+        "kcal": 375,
+        "protein": 3,
+        "carbs": 9,
+        "fat": 36,
+        "fiber": 2
+      },
+      "allergens": [
+        "Nötter",
+        "Gluten"
+      ]
     },
     {
       "id": "tzatziki",
@@ -5963,7 +6665,17 @@
         "freeze": "Nej – yoghurten skär sig",
         "reheat": "Serveras kall"
       },
-      "rescue": "Blev tzatzikin vattnig? Lägg den i ett kaffefilter i en sil över en skål i kylen i 20 minuter så rinner överskottsvätskan av och röran blir fast och krämig igen."
+      "rescue": "Blev tzatzikin vattnig? Lägg den i ett kaffefilter i en sil över en skål i kylen i 20 minuter så rinner överskottsvätskan av och röran blir fast och krämig igen.",
+      "macros": {
+        "kcal": 115,
+        "protein": 3,
+        "carbs": 4,
+        "fat": 10,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "tahinisas",
@@ -6010,7 +6722,17 @@
         "fridge": "5–7 dagar i kyl (späd med lite vatten om den tjocknar)",
         "freeze": "Nej – spricker lätt",
         "reheat": "Serveras kall eller rumstempererad"
-      }
+      },
+      "macros": {
+        "kcal": 185,
+        "protein": 5,
+        "carbs": 4,
+        "fat": 17,
+        "fiber": 1
+      },
+      "allergens": [
+        "Sesamfrön"
+      ]
     },
     {
       "id": "muhammara",
@@ -6062,7 +6784,18 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Serveras rumstempererad"
       },
-      "rescue": "Blev röran för lös? Rör ner 1 msk extra ströbröd eller finhackade valnötter och låt svälla 5 minuter. För stark? Mildra med 1 tsk granatäppelsirap och lite olivolja."
+      "rescue": "Blev röran för lös? Rör ner 1 msk extra ströbröd eller finhackade valnötter och låt svälla 5 minuter. För stark? Mildra med 1 tsk granatäppelsirap och lite olivolja.",
+      "macros": {
+        "kcal": 305,
+        "protein": 5,
+        "carbs": 21,
+        "fat": 23,
+        "fiber": 3
+      },
+      "allergens": [
+        "Nötter",
+        "Gluten"
+      ]
     },
     {
       "id": "raita-myntayoghurt",
@@ -6112,7 +6845,17 @@
           "Vänd ner gurka, finhackad mynta, koriander, nästan all mortlad spiskummin, limesaft, salt och socker.",
           "Smaka av balansen mellan syra, sälta och frisk mynta. Låt gärna vila 10–15 minuter i kylen och toppa med sista nypan rostad spiskummin och ev. chiliflakes vid servering."
         ]
-      }
+      },
+      "macros": {
+        "kcal": 100,
+        "protein": 3,
+        "carbs": 5,
+        "fat": 8,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "guacamole",
@@ -6158,7 +6901,15 @@
         "temp": "Rumsvarm / sval",
         "tool": "Skål + gaffel + vass kniv",
         "pair": "Tacos, grillad fisk, kyckling, nachos, bowls"
-      }
+      },
+      "macros": {
+        "kcal": 130,
+        "protein": 2,
+        "carbs": 5,
+        "fat": 11,
+        "fiber": 6
+      },
+      "allergens": []
     },
     {
       "id": "pico-de-gallo",
@@ -6202,7 +6953,15 @@
         "temp": "Sval / rumsvarm",
         "tool": "Vass kockkniv + skål",
         "pair": "Tacos, grillad fisk, biff, kyckling, bowls"
-      }
+      },
+      "macros": {
+        "kcal": 40,
+        "protein": 2,
+        "carbs": 8,
+        "fat": 0,
+        "fiber": 2
+      },
+      "allergens": []
     },
     {
       "id": "ponzu",
@@ -6246,7 +7005,17 @@
         "freeze": "Nej – behövs ej",
         "reheat": "Serveras kall eller rumstempererad"
       },
-      "rescue": "Känns ponzun för salt? Späd med 1 msk kallt vatten eller dashi och 1 tsk extra färskpressad citron/lime."
+      "rescue": "Känns ponzun för salt? Späd med 1 msk kallt vatten eller dashi och 1 tsk extra färskpressad citron/lime.",
+      "macros": {
+        "kcal": 25,
+        "protein": 1,
+        "carbs": 5,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": [
+        "Soja"
+      ]
     },
     {
       "id": "teriyaki-och-tare",
@@ -6291,7 +7060,17 @@
         "freeze": "Ja – upp till 6 mån",
         "reheat": "Värm varsamt på låg värme, späd ev. med lite vatten"
       },
-      "rescue": "Tjocknade glazen till seg kola när den svalnade? Värm upp försiktigt med 1–2 msk vatten under omrörning tills den blir blank och rinnande igen."
+      "rescue": "Tjocknade glazen till seg kola när den svalnade? Värm upp försiktigt med 1–2 msk vatten under omrörning tills den blir blank och rinnande igen.",
+      "macros": {
+        "kcal": 75,
+        "protein": 1,
+        "carbs": 13,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": [
+        "Soja"
+      ]
     },
     {
       "id": "miso-glaze",
@@ -6336,7 +7115,17 @@
         "temp": "Sjuda 2 min / karamellisera 225 °C",
         "tool": "Liten kastrull + pensel",
         "pair": "Lax, aubergine, spetskål, kycklinglår, fläsksida"
-      }
+      },
+      "macros": {
+        "kcal": 85,
+        "protein": 2,
+        "carbs": 13,
+        "fat": 2,
+        "fiber": 1
+      },
+      "allergens": [
+        "Soja"
+      ]
     },
     {
       "id": "nuoc-cham",
@@ -6381,7 +7170,17 @@
         "freeze": "Nej – behövs ej",
         "reheat": "Serveras kall eller rumstempererad"
       },
-      "rescue": "Känns fisksåsen för skarp? Balansera med 1 msk extra vatten, 0,5 tsk socker och en extra kläm färsk lime."
+      "rescue": "Känns fisksåsen för skarp? Balansera med 1 msk extra vatten, 0,5 tsk socker och en extra kläm färsk lime.",
+      "macros": {
+        "kcal": 30,
+        "protein": 0,
+        "carbs": 7,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": [
+        "Fisk"
+      ]
     },
     {
       "id": "jordnotssas-satay",
@@ -6429,7 +7228,18 @@
         "fridge": "5–7 dagar i kyl",
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm varsamt med en skvätt vatten eller kokosmjölk"
-      }
+      },
+      "macros": {
+        "kcal": 220,
+        "protein": 8,
+        "carbs": 7,
+        "fat": 18,
+        "fiber": 2
+      },
+      "allergens": [
+        "Jordnötter",
+        "Soja"
+      ]
     },
     {
       "id": "gochujang-glaze",
@@ -6476,7 +7286,19 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm försiktigt på låg värme eller pensla kall"
       },
-      "rescue": "Blev glazen för stark? Runda av med 1 tsk extra honung, 1 msk vatten och 0,5 tsk sesamolja."
+      "rescue": "Blev glazen för stark? Runda av med 1 tsk extra honung, 1 msk vatten och 0,5 tsk sesamolja.",
+      "macros": {
+        "kcal": 60,
+        "protein": 1,
+        "carbs": 9,
+        "fat": 2,
+        "fiber": 1
+      },
+      "allergens": [
+        "Gluten",
+        "Soja",
+        "Sesamfrön"
+      ]
     },
     {
       "id": "yuzu-kosho-emulsion",
@@ -6522,7 +7344,17 @@
         "fridge": "3–4 dagar i kyl",
         "freeze": "Nej – spricker",
         "reheat": "Serveras kall eller rumstempererad"
-      }
+      },
+      "macros": {
+        "kcal": 345,
+        "protein": 1,
+        "carbs": 0,
+        "fat": 38,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg"
+      ]
     },
     {
       "id": "sotsur-sas",
@@ -6569,7 +7401,17 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm på medelvärme under omrörning"
       },
-      "rescue": "Blev såsen för tjock av maizenan? Vispa ner 1–2 msk varmt vatten. För syrlig? Runda av med 1 tsk extra socker eller ananasjuice."
+      "rescue": "Blev såsen för tjock av maizenan? Vispa ner 1–2 msk varmt vatten. För syrlig? Runda av med 1 tsk extra socker eller ananasjuice.",
+      "macros": {
+        "kcal": 60,
+        "protein": 0,
+        "carbs": 14,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": [
+        "Soja"
+      ]
     },
     {
       "id": "chili-crisp-rayu",
@@ -6619,7 +7461,18 @@
         "fridge": "2–3 månader i kyl i ren, tät burk",
         "freeze": "Nej – behövs ej",
         "reheat": "Serveras rumstempererad (rör om från botten)"
-      }
+      },
+      "macros": {
+        "kcal": 220,
+        "protein": 1,
+        "carbs": 2,
+        "fat": 24,
+        "fiber": 0
+      },
+      "allergens": [
+        "Sesamfrön",
+        "Soja"
+      ]
     },
     {
       "id": "curry-mangosas",
@@ -6670,7 +7523,17 @@
         "freeze": "Ja – upp till 2 mån (vispa slät vid uppvärmning)",
         "reheat": "Värm varsamt på låg värme under omrörning"
       },
-      "rescue": "Blev curryn för stark eller skarp? Runda av med 2–3 msk extra grädde eller crème fraîche och 1 tsk extra mango chutney."
+      "rescue": "Blev curryn för stark eller skarp? Runda av med 2–3 msk extra grädde eller crème fraîche och 1 tsk extra mango chutney.",
+      "macros": {
+        "kcal": 190,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 16,
+        "fiber": 1
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "harissa",
@@ -6720,7 +7583,15 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Serveras rumstempererad eller rörs ner i varm mat"
       },
-      "rescue": "Blev harissan för brännande? Mixa ner en halv rostad röd paprika eller 1–2 msk mild olivolja."
+      "rescue": "Blev harissan för brännande? Mixa ner en halv rostad röd paprika eller 1–2 msk mild olivolja.",
+      "macros": {
+        "kcal": 105,
+        "protein": 0,
+        "carbs": 3,
+        "fat": 10,
+        "fiber": 1
+      },
+      "allergens": []
     },
     {
       "id": "mole-kryddsas",
@@ -6774,7 +7645,17 @@
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm varsamt på låg värme under omrörning, späd ev. med buljong"
       },
-      "rescue": "Blev såsen för tjock eller lite bitter av chokladen? Späd med 0,5 dl varm buljong och runda av med 0,5 tsk honung och en nypa salt."
+      "rescue": "Blev såsen för tjock eller lite bitter av chokladen? Späd med 0,5 dl varm buljong och runda av med 0,5 tsk honung och en nypa salt.",
+      "macros": {
+        "kcal": 165,
+        "protein": 4,
+        "carbs": 11,
+        "fat": 11,
+        "fiber": 2
+      },
+      "allergens": [
+        "Nötter"
+      ]
     },
     {
       "id": "rod-kebabsas",
@@ -6819,7 +7700,15 @@
         "temp": "Kall / rumsvarm",
         "tool": "Skål + sked",
         "pair": "Kebab, falafel, grillad kyckling, wraps, tacos"
-      }
+      },
+      "macros": {
+        "kcal": 20,
+        "protein": 1,
+        "carbs": 3,
+        "fat": 0,
+        "fiber": 1
+      },
+      "allergens": []
     },
     {
       "id": "bbq-sas-glaze",
@@ -6873,7 +7762,18 @@
         "freeze": "Ja – upp till 6 mån",
         "reheat": "Värm på låg värme eller använd rumstempererad"
       },
-      "rescue": "Blev BBQ-såsen för tjock? Späd med 1–2 msk äppeljuice eller vatten. För söt? Balansera med 1 tsk äppelcidervinäger och en nypa cayennepeppar."
+      "rescue": "Blev BBQ-såsen för tjock? Späd med 1–2 msk äppeljuice eller vatten. För söt? Balansera med 1 tsk äppelcidervinäger och en nypa cayennepeppar.",
+      "macros": {
+        "kcal": 160,
+        "protein": 1,
+        "carbs": 29,
+        "fat": 4,
+        "fiber": 1
+      },
+      "allergens": [
+        "Fisk",
+        "Senap"
+      ]
     },
     {
       "id": "balsamicoglaze",
@@ -6916,7 +7816,15 @@
           "Gör tallrikstestet: droppa 0,5 tsk på en kall tallrik och vänta 20 sekunder. När den rinner trögt som tunn lönnsirap är den klar – den tjocknar ytterligare när den svalnar helt.",
           "Ta av från värmen, fiska upp eventuell örtkvist och låt svalna i kastrullen innan du häller över i en liten ren glasburk eller klämflaska."
         ]
-      }
+      },
+      "macros": {
+        "kcal": 35,
+        "protein": 0,
+        "carbs": 8,
+        "fat": 0,
+        "fiber": 0
+      },
+      "allergens": []
     },
     {
       "id": "creme-anglaise",
@@ -6961,7 +7869,18 @@
         "fridge": "3–4 dagar i kyl",
         "freeze": "Nej – spricker (men perfekt som glassmet)",
         "reheat": "Serveras kall, eller värm ytterst varsamt till max 70 °C"
-      }
+      },
+      "macros": {
+        "kcal": 350,
+        "protein": 6,
+        "carbs": 20,
+        "fat": 27,
+        "fiber": 0
+      },
+      "allergens": [
+        "Ägg",
+        "Mjölk"
+      ]
     },
     {
       "id": "salt-kolasas",
@@ -7005,7 +7924,17 @@
         "fridge": "2–3 veckor i kyl i ren burk",
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm varsamt i vattenbad eller på låg värme"
-      }
+      },
+      "macros": {
+        "kcal": 380,
+        "protein": 1,
+        "carbs": 41,
+        "fat": 24,
+        "fiber": 0
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "chokladganache-chokladsas",
@@ -7049,7 +7978,17 @@
         "fridge": "1–2 veckor i kyl",
         "freeze": "Ja – upp till 3 mån",
         "reheat": "Värm varsamt i vattenbad eller på lägsta värme"
-      }
+      },
+      "macros": {
+        "kcal": 405,
+        "protein": 4,
+        "carbs": 16,
+        "fat": 35,
+        "fiber": 3
+      },
+      "allergens": [
+        "Mjölk"
+      ]
     },
     {
       "id": "barcoulis",
@@ -7092,7 +8031,15 @@
         "freeze": "Ja – upp till 6 mån",
         "reheat": "Serveras kall eller lätt ljummen"
       },
-      "rescue": "Blev coulisen för syrlig? Rör ner 1–2 tsk florsocker tills bärsmaken sjunger. För tjock? Späd med 1 msk kallt vatten eller apelsinjuice."
+      "rescue": "Blev coulisen för syrlig? Rör ner 1–2 tsk florsocker tills bärsmaken sjunger. För tjock? Späd med 1 msk kallt vatten eller apelsinjuice.",
+      "macros": {
+        "kcal": 85,
+        "protein": 1,
+        "carbs": 18,
+        "fat": 0,
+        "fiber": 3
+      },
+      "allergens": []
     }
   ],
   "meta": {

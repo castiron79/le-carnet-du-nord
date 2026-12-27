@@ -109,17 +109,19 @@ const STYLES: ("Alla" | SoupEntry["style"])[] = ["Alla", "Krämig", "Klar", "Mat
 
 function SoupDetailBody({
   entry,
+  defaultServings,
   checked,
   onToggleCheck,
   onOpenHandbook,
 }: {
   entry: SoupEntry;
+  defaultServings?: number;
   checked: Record<string, boolean>;
   onToggleCheck: (key: string) => void;
   onOpenHandbook: (section: HandbookSection, id: string) => void;
 }) {
   const baseServings = parseBaseServings(entry.recipe.yield);
-  const [servings, setServings] = useState(baseServings);
+  const [servings, setServings] = useState(defaultServings || baseServings);
   const [doneSteps, setDoneSteps] = useState<Record<number, boolean>>({});
   const timerStore = useTimers();
   const activeMins = parseActiveMinutes(entry.recipe.time);
@@ -311,10 +313,12 @@ function SoupDetailBody({
 
 export default function SoupsView({
   entryId,
+  defaultServings = 2,
   onSelectEntry,
   onOpenHandbook,
 }: {
   entryId: string | null;
+  defaultServings?: number;
   onSelectEntry: (id: string | null) => void;
   onOpenHandbook: (section: HandbookSection, id: string) => void;
 }) {
@@ -323,6 +327,17 @@ export default function SoupsView({
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Alla");
   const [styleFilter, setStyleFilter] = useState<"Alla" | SoupEntry["style"]>("Alla");
+  const [viewMode, setViewMode] = useState<"list" | "grid" | "wide">(() => {
+    if (typeof window === "undefined") return "grid";
+    try {
+      const saved = localStorage.getItem("carnet-soups-view");
+      return saved === "list" || saved === "wide" ? saved : "grid";
+    } catch { return "grid"; }
+  });
+  const changeViewMode = (mode: "list" | "grid" | "wide") => {
+    setViewMode(mode);
+    try { localStorage.setItem("carnet-soups-view", mode); } catch { void 0; }
+  };
   const [checked, setChecked] = useState<Record<string, boolean>>({});
   const [pins, setPins] = useState<Record<string, boolean>>(() => {
     if (typeof window === "undefined") return {};
@@ -460,8 +475,9 @@ export default function SoupsView({
             </div>
             <div className="paper hbPaper">
               <SoupDetailBody
-                key={selected.id}
+                key={`${selected.id}-${defaultServings}`}
                 entry={selected}
+                defaultServings={defaultServings}
                 checked={checked}
                 onToggleCheck={(k) => setChecked((c) => ({ ...c, [k]: !c[k] }))}
                 onOpenHandbook={onOpenHandbook}
@@ -474,51 +490,86 @@ export default function SoupsView({
               <div><p className="kicker">KARTOTEK</p><h2>{meta.listTitle}</h2></div>
               <p>{filtered.length} {filtered.length === 1 ? "soppa" : "soppor"}</p>
             </div>
+            <div className="archiveViewToggle" role="group" aria-label="Visa sopporna som">
+              <button type="button" aria-pressed={viewMode === "list"} onClick={() => changeViewMode("list")}>☰ Lista</button>
+              <button type="button" aria-pressed={viewMode === "grid"} onClick={() => changeViewMode("grid")}>▦ Kort</button>
+              <button type="button" aria-pressed={viewMode === "wide"} onClick={() => changeViewMode("wide")}>▭ Breda kort</button>
+            </div>
             {filtered.length === 0 ? (
               <div className="noResults"><b>Inga soppor matchade din sökning</b><span>Prova ett annat ord eller rensa filtren.</span></div>
+            ) : viewMode === "list" ? (
+              <>
+                <div className="archiveLabels" aria-hidden="true"><span>Soppa</span><span className="archiveIngredientsLabel">Viktigaste ingredienser</span><span>Tid · kcal</span></div>
+                <div className="archiveList">
+                  {filtered.map((item, index) => (
+                    <div key={item.id} className="archiveRow">
+                      <button type="button" className="archiveOpen" onClick={() => openEntry(item.id)} aria-label={`Öppna ${item.title}`} />
+                      <span className="archiveNumber">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="archiveThumb">
+                        {item.image ? (
+                          /* eslint-disable-next-line @next/next/no-img-element */
+                          <img src={withAppVersion(item.image)} alt="" loading="lazy" />
+                        ) : (
+                          <span>♛</span>
+                        )}
+                      </span>
+                      <span className="archiveName">
+                        <b>{item.title}<em className="baseBadge">{item.style}</em></b>
+                        <small>{item.frenchTitle}</small>
+                      </span>
+                      <span className="archiveIngredients">{item.recipe.ingredients.slice(0, 3).join(" · ")}</span>
+                      <span className="archiveTime">◷ {item.recipe.time.split(" (")[0]} · {item.macros.kcal} kcal</span>
+                      <button
+                        type="button"
+                        className={`favoriteButton archiveFavorite${pins[item.id] ? " active" : ""}`}
+                        aria-pressed={Boolean(pins[item.id])}
+                        aria-label={pins[item.id] ? "Avpinna favorit" : "Pinna favorit"}
+                        onClick={() => togglePin(item.id)}
+                      >
+                        <span aria-hidden="true">{pins[item.id] ? "♥" : "♡"}</span>
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              </>
             ) : (
-              <div className="soupGrid">
+              <div className={viewMode === "wide" ? "archiveCardGrid wideCards" : "archiveCardGrid"}>
                 {filtered.map((item) => (
-                  <div
-                    key={item.id}
-                    className="paper soupCard"
-                    onClick={() => openEntry(item.id)}
-                    role="button"
-                    tabIndex={0}
-                    onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openEntry(item.id); } }}
-                  >
-                    <div className="soupCardMedia">
+                  <article className={viewMode === "wide" ? "archiveCard wideCard" : "archiveCard"} key={item.id}>
+                    <button type="button" className="cardOpen" onClick={() => openEntry(item.id)} aria-label={`Öppna ${item.title}`} />
+                    <div className="cardImage">
                       {item.image ? (
                         /* eslint-disable-next-line @next/next/no-img-element */
-                        <img src={withAppVersion(item.image)} alt={item.imageAlt || item.title} loading="lazy" decoding="async" />
+                        <img src={withAppVersion(item.image)} alt="" loading="lazy" decoding="async" />
                       ) : (
-                        <div className="soupPlaceholder" aria-hidden="true">
+                        <div className="cardPlate" aria-hidden="true">
                           <span className="soupCrown">♛</span>
+                          <small>{item.category}</small>
                           <b>{item.frenchTitle}</b>
                         </div>
                       )}
-                      <span className="soupStyleBadge">{item.style}</span>
+                      <span className="cardStylePill">{item.style}</span>
+                    </div>
+                    <div className="cardCopy">
+                      <h3>{item.title}</h3>
+                      <p className="cardFrench">{item.frenchTitle}</p>
+                      <p className="cardDescription">{item.intro}</p>
+                    </div>
+                    <div className="cardMeta">
+                      <span><span aria-hidden="true">◷</span> {item.recipe.time.split(" (")[0]}</span>
+                      <span title="Kalorier per portion">{item.macros.kcal} kcal</span>
+                      {viewMode === "wide" && <span>{item.variants.length} varianter</span>}
                       <button
                         type="button"
-                        className={`soupCardStar${pins[item.id] ? " on" : ""}`}
+                        className={`favoriteButton${pins[item.id] ? " active" : ""}`}
+                        aria-pressed={Boolean(pins[item.id])}
                         aria-label={pins[item.id] ? "Avpinna favorit" : "Pinna favorit"}
-                        onClick={(e) => { e.stopPropagation(); togglePin(item.id); }}
+                        onClick={() => togglePin(item.id)}
                       >
-                        {pins[item.id] ? "★" : "☆"}
+                        <span aria-hidden="true">{pins[item.id] ? "♥" : "♡"}</span>
                       </button>
                     </div>
-                    <div className="soupCardBody">
-                      <span className="kicker">{item.category}</span>
-                      <h3>{item.title}</h3>
-                      <p className="soupCardFrench">{item.frenchTitle}</p>
-                      <p className="soupCardIntro">{item.intro}</p>
-                      <div className="soupCardMeta">
-                        <span>◷ {item.recipe.time.split(" (")[0]}</span>
-                        <span>{item.macros.kcal} kcal</span>
-                        <span>{item.variants.length} varianter</span>
-                      </div>
-                    </div>
-                  </div>
+                  </article>
                 ))}
               </div>
             )}

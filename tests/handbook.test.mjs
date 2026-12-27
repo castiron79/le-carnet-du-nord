@@ -31,6 +31,11 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
         assert.ok(Array.isArray(entry.recipe.ingredients) && entry.recipe.ingredients.length >= 2, `För få ingredienser i ${entry.id}`);
         assert.ok(Array.isArray(entry.recipe.steps) && entry.recipe.steps.length >= 2, `För få steg i ${entry.id}`);
         assert.ok(entry.storage?.fridge && entry.storage?.freeze && entry.storage?.reheat, `Saknar storage i ${entry.id}`);
+        assert.ok(entry.macros && typeof entry.macros.kcal === "number" && entry.macros.kcal >= 10, `Saknar näringsvärde i ${entry.id}`);
+        for (const macroKey of ["protein", "carbs", "fat", "fiber"]) {
+          assert.equal(typeof entry.macros[macroKey], "number", `Saknar makro ${macroKey} i ${entry.id}`);
+        }
+        assert.ok(Array.isArray(entry.allergens), `Saknar allergenlista i ${entry.id}`);
       }
       if (entry.illustrations) {
         assert.ok(Array.isArray(entry.illustrations) && entry.illustrations.length > 0);

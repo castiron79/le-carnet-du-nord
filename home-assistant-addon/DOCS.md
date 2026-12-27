@@ -28,4 +28,5 @@ Om inga högtalare väljs fungerar alla timers ändå fullt ut visuellt på skä
 ## Valfria inställningar
 
 - **Redaktörsläge (`editor_mode`):** Lämna avstängt för vanlig användning. Slå på endast om du själv redigerar receptarkivet och vill visa knappen *Kopiera för uppdatering*.
+- **Standardportioner för såser & soppor (`default_servings`):** Välj `2` *(standard)* eller `4` beroende på hushållets storlek så startar *Les Sauces* och *Les Soupes* direkt på rätt antal portioner. Vanliga recept behåller sin egen portionsbas.
 - **Spotify-knapp i sidfoten (`spotify_entity`, `spotify_target_entity`, `spotify_device_name`):** Dold som standard. Fyll i alla tre fälten om du använder SpotifyPlus och vill kunna spela/pausa en specifik högtalare direkt från sidfoten.

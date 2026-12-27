@@ -39,7 +39,8 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
     assert.ok(s.kicker.startsWith("SOPPA · "), `Soppkicker ska börja med "SOPPA · ": ${s.id}`);
     assert.ok(s.title && s.frenchTitle && s.subtitle && s.intro);
     assert.ok(["Krämig", "Klar", "Matig", "Kall"].includes(s.style), `Ogiltig stil i ${s.id}: ${s.style}`);
-    assert.ok(s.recipe?.yield && s.recipe?.time && s.recipe?.activeTime);
+    assert.equal(s.recipe?.yield, "2 portioner", `Grundreceptet ska vara 2 portioner i ${s.id}`);
+    assert.ok(s.recipe?.time && s.recipe?.activeTime);
     assert.ok(Array.isArray(s.recipe.ingredients) && s.recipe.ingredients.length >= 5);
     assert.ok(Array.isArray(s.recipe.steps) && s.recipe.steps.length >= 4);
     assert.ok(Array.isArray(s.variants) && s.variants.length >= 3, `Minst 3 varianter krävs i ${s.id}`);
@@ -100,16 +101,34 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
   );
 });
 
-test("Les Soupes är kopplad i navigering, vy och Home Assistant-server", async () => {
-  const [page, soupsView, server] = await Promise.all([
+test("Les Soupes, Les Sauces och Alla recept delar enhetliga lägen: Lista, Kort och Breda kort", async () => {
+  const [page, soupsView, handbookView, server, configYaml, svYaml] = await Promise.all([
     read("app/page.tsx"),
     read("app/SoupsView.tsx"),
+    read("app/HandbookView.tsx"),
     read("home-assistant-addon/rootfs/app/server.py"),
+    read("home-assistant-addon/config.yaml"),
+    read("home-assistant-addon/translations/sv.yaml"),
   ]);
   assert.match(page, />Les Soupes<\/button>/);
   assert.match(page, /hash==="#soupes"\|\|hash\.startsWith\("#soupes="\)/);
   assert.match(page, /<SoupsView /);
+  for (const [label, src] of [["Alla recept", page], ["Les Soupes", soupsView], ["Les Sauces", handbookView]]) {
+    assert.match(src, /☰ Lista/, `${label} saknar Lista-knapp`);
+    assert.match(src, /▦ Kort/, `${label} saknar Kort-knapp`);
+    assert.match(src, /▭ Breda kort/, `${label} saknar Breda kort-knapp`);
+    assert.match(src, /archiveCardGrid wideCards/, `${label} saknar breda kort-grid`);
+  }
+  assert.match(soupsView, /useState<"list" \| "grid" \| "wide">\([\s\S]*?return "grid"/);
+  assert.match(handbookView, /useState<"list" \| "grid" \| "wide">\([\s\S]*?return "grid"/);
+  assert.match(configYaml, /default_servings:\s*2/);
+  assert.match(configYaml, /default_servings:\s*list\(2\|4\)\?/);
+  assert.match(svYaml, /default_servings:/);
+  assert.match(page, /defaultServings/);
+  assert.match(soupsView, /defaultServings/);
+  assert.match(handbookView, /defaultServings/);
   assert.match(soupsView, /fetch\(withAppVersion\("soups-data\.json"\),\s*\{\s*cache:\s*"no-store"\s*\}\)/);
   assert.match(soupsView, /RecipeHandbookLinks/);
   assert.match(server, /path\.startswith\("\/soup-images\/"\)/);
+  assert.match(server, /"defaultServings":\s*default_servings\(\)/);
 });

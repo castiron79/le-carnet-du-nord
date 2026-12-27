@@ -1359,36 +1359,39 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 [data-theme="dark"] .audioDeviceRow.active{border-color:var(--gold);background:#202b24}
 @media (max-width:720px){.syncArea{flex-wrap:wrap;justify-content:flex-end}.audioSettingsBtn{padding:6px 8px;font-size:8px}}
 
-/* Les Soupes – kortgalleri, detaljhjälte, varianter & näringsvärde */
+/* Enhetliga Kort / Breda kort + Les Soupes & Les Sauces näringsvärde */
+.cardImage{position:relative}
+.cardPlate{width:100%;height:100%;display:grid;place-content:center;text-align:center;gap:5px;padding:14px;background:radial-gradient(circle at 30% 20%,#f4eee0,#e5dac4);color:var(--forest);box-sizing:border-box}
+.cardPlate .soupCrown{font-size:18px;line-height:1;color:var(--gold)}
+.cardPlate small{font:700 8.5px/1.25 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.cardPlate b{font:italic 400 15px/1.2 Georgia,serif;color:var(--forest);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cardStylePill{position:absolute;left:8px;bottom:8px;background:rgba(18,45,32,.88);color:#faf6eb;padding:3px 8px;border-radius:4px;font:700 8.5px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.archiveCardGrid.wideCards{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.archiveCard.wideCard{height:auto;min-height:430px;padding:9px}
+.archiveCard.wideCard .cardImage{height:auto;flex:0 0 auto;aspect-ratio:3/2}
+.archiveCard.wideCard .cardCopy{padding:13px 10px 0}
+.archiveCard.wideCard .cardCopy h3{font-size:21px;line-height:1.18}
+.archiveCard.wideCard .cardFrench{font-size:13px}
+.archiveCard.wideCard .cardDescription{font-size:13px;line-height:1.45;-webkit-line-clamp:3;margin-top:8px}
+.archiveCard.wideCard .cardMeta{padding:12px 6px 4px 10px;font-size:11.5px;gap:12px}
+.archiveCard.wideCard .cardPlate b{font-size:18px}
 .soupStylePills{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.16)}
 .soupStyleLabel{font:700 9px Arial,sans-serif;letter-spacing:.14em;color:rgba(250,246,235,.78);margin-right:2px}
 .soupStylePills button{cursor:pointer;border:1px solid rgba(255,255,255,.28);background:transparent;color:#faf6eb;padding:5px 10px;font:700 9.5px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:background-color .15s,border-color .15s}
 .soupStylePills button:hover{border-color:#d8ba78;color:#fff}
 .soupStylePills button.active{background:var(--gold);border-color:var(--gold);color:#142318}
-.soupGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.soupCard{padding:0;display:flex;flex-direction:column;text-align:left;cursor:pointer;border-radius:0;overflow:hidden;transition:transform .16s,box-shadow .16s,border-color .16s}
-.soupCard:hover{transform:translateY(-2px);box-shadow:0 12px 26px #1b33221c;border-color:var(--gold)}
-.soupCardMedia{position:relative;aspect-ratio:3/2;overflow:hidden;background:#e9e1d0;border-bottom:1px solid var(--line)}
-.soupCardMedia img,.soupHeroMedia img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
-.soupCard:hover .soupCardMedia img{transform:scale(1.03)}
 .soupPlaceholder{width:100%;height:100%;display:grid;place-content:center;text-align:center;gap:6px;padding:18px;background:radial-gradient(circle at 30% 20%,#f4eee0,#e5dac4);color:var(--forest)}
 .soupPlaceholder .soupCrown{font-size:20px;color:var(--gold)}
 .soupPlaceholder b{font:italic 400 17px/1.2 Georgia,serif;color:var(--forest)}
 .soupPlaceholder small{font:700 9px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .soupStyleBadge{position:absolute;left:10px;bottom:10px;background:rgba(18,45,32,.88);color:#faf6eb;padding:4px 9px;font:700 9px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
-.soupCardStar{position:absolute;top:10px;right:10px;width:32px;height:32px;border:1px solid rgba(255,255,255,.35);background:rgba(18,45,32,.72);color:#faf6eb;font-size:15px;cursor:pointer;display:grid;place-items:center;transition:background-color .15s,color .15s}
-.soupCardStar:hover,.soupCardStar.on{background:var(--gold);border-color:var(--gold);color:#142318}
-.soupCardBody{padding:16px 18px 14px;display:flex;flex-direction:column;flex:1;min-width:0}
-.soupCardBody h3{margin:6px 0 0;font-size:20px;line-height:1.18;font-weight:400;color:var(--forest);text-transform:none}
-.soupCardFrench{margin:4px 0 0;font:italic 13px/1.35 Georgia,serif;color:var(--muted)}
-.soupCardIntro{margin:9px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink);flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.soupCardMeta{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;font:700 9.5px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .soupDetail{max-width:1020px}
 .soupHero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:24px;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
 .soupHeroCopy{min-width:0}
 .soupHeroCopy h2{margin:6px 0 0;font-size:clamp(26px,3.6vw,42px);line-height:1.08;font-weight:400;color:var(--forest);text-transform:none}
 .soupFrench{margin:6px 0 0;font:italic 16px/1.3 Georgia,serif;color:var(--gold)}
 .soupHeroMedia{position:relative;aspect-ratio:3/2;overflow:hidden;border:1px solid var(--line);background:#e9e1d0}
+.soupHeroMedia img{width:100%;height:100%;object-fit:cover;display:block}
 .soupFacts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
 .soupFacts>div{padding:0 10px;border-right:1px solid var(--line);display:grid;gap:4px;min-width:0}
 .soupFacts>div:last-child{border-right:0}
@@ -1404,6 +1407,7 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .soupVariantHow{margin:0;font-size:13.5px;line-height:1.48;color:var(--ink)}
 .soupVariantHow b{color:var(--forest)}
 .soupInfoGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.soupInfoGrid.sauceInfoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .soupInfoCard{padding:15px 16px;border:1px solid var(--line);background:#faf7f0;min-width:0}
 .soupInfoCard h4{margin:0 0 8px;font:700 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .soupMacrosCard small{display:block;margin:-4px 0 10px;font:700 9px Arial,sans-serif;letter-spacing:.12em;color:var(--muted)}
@@ -1415,13 +1419,13 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .soupTipsList{margin:0;padding-left:18px;display:grid;gap:7px;font-size:13.5px;line-height:1.45}
 .soupHandbookWrap{margin-top:18px}
 .soupHandbookWrap .hbLinks{margin:0}
-[data-theme="dark"] .soupCardMedia,[data-theme="dark"] .soupHeroMedia{background:#18201c;border-color:var(--line)}
-[data-theme="dark"] .soupPlaceholder{background:radial-gradient(circle at 30% 20%,#212b25,#151c18);color:var(--ink)}
-[data-theme="dark"] .soupPlaceholder b,[data-theme="dark"] .soupCardBody h3,[data-theme="dark"] .soupHeroCopy h2,[data-theme="dark"] .soupVariants h3,[data-theme="dark"] .soupVariantHead h4,[data-theme="dark"] .soupVariantHow b,[data-theme="dark"] .soupMacroRows b{color:var(--ink)}
+[data-theme="dark"] .soupHeroMedia{background:#18201c;border-color:var(--line)}
+[data-theme="dark"] .soupPlaceholder,[data-theme="dark"] .cardPlate{background:radial-gradient(circle at 30% 20%,#212b25,#151c18);color:var(--ink)}
+[data-theme="dark"] .soupPlaceholder b,[data-theme="dark"] .cardPlate b,[data-theme="dark"] .soupHeroCopy h2,[data-theme="dark"] .soupVariants h3,[data-theme="dark"] .soupVariantHead h4,[data-theme="dark"] .soupVariantHow b,[data-theme="dark"] .soupMacroRows b{color:var(--ink)}
 [data-theme="dark"] .soupVariantCard,[data-theme="dark"] .soupInfoCard{background:#1b211e;border-color:var(--line);color:var(--ink)}
 [data-theme="dark"] .soupVariantTag{background:#2a2519;color:#f1d799;border-color:var(--gold)}
-@media (max-width:1100px){.soupGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.soupVariantGrid,.soupInfoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.soupFacts{grid-template-columns:repeat(3,minmax(0,1fr))}.soupFacts>div:nth-child(3){border-right:0}}
-@media (max-width:720px){.soupGrid,.soupHero,.soupVariantGrid,.soupInfoGrid,.soupFacts{grid-template-columns:minmax(0,1fr)}.soupFacts>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.soupFacts>div:last-child{border-bottom:0}}
+@media (max-width:1100px){.archiveCardGrid.wideCards{grid-template-columns:repeat(2,minmax(0,1fr))}.soupVariantGrid,.soupInfoGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.soupFacts{grid-template-columns:repeat(3,minmax(0,1fr))}.soupFacts>div:nth-child(3){border-right:0}}
+@media (max-width:720px){.archiveCardGrid.wideCards,.soupHero,.soupVariantGrid,.soupInfoGrid,.soupInfoGrid.sauceInfoGrid,.soupFacts{grid-template-columns:minmax(0,1fr)}.archiveCard.wideCard{min-height:0}.soupFacts>div{border-right:0;border-bottom:1px solid var(--line);padding:8px 0}.soupFacts>div:last-child{border-bottom:0}}
 
 @media print {
   html, body, .recipePage, .paper, .facts, .recipeHero, .recipeTitle { background: #fff !important; color: #111 !important; }

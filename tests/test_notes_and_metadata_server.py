@@ -224,7 +224,7 @@ Förvara kallt i 3 dagar.
         port = self.serve()
         headers = {"Content-Type": "application/json", "X-Carnet-Request": "1"}
         status, cfg = self.request(port, "GET", "/api/config")
-        self.assertEqual((status, cfg), (200, {"editorMode": False, "spotifyEnabled": False}))
+        self.assertEqual((status, cfg), (200, {"editorMode": False, "spotifyEnabled": False, "defaultServings": 2}))
 
         # Comment is allowed in standard mode; change is rejected
         status, _ = self.request(port, "POST", "/api/notes", headers, json.dumps({"recipe_id": "tarte-tatin", "kind": "comment", "text": "Gott!"}))
@@ -232,10 +232,10 @@ Förvara kallt i 3 dagar.
         status, _ = self.request(port, "POST", "/api/notes", headers, json.dumps({"recipe_id": "tarte-tatin", "kind": "change", "text": "Mer salt"}))
         self.assertEqual(status, 400)
 
-        # Enabling editor_mode exposes editorMode=True and allows change notes
-        self.app.OPTIONS.write_text(json.dumps({"editor_mode": True}), encoding="utf-8")
+        # Enabling editor_mode and default_servings=4 exposes both in /api/config and allows change notes
+        self.app.OPTIONS.write_text(json.dumps({"editor_mode": True, "default_servings": 4}), encoding="utf-8")
         status, cfg = self.request(port, "GET", "/api/config")
-        self.assertEqual((status, cfg), (200, {"editorMode": True, "spotifyEnabled": False}))
+        self.assertEqual((status, cfg), (200, {"editorMode": True, "spotifyEnabled": False, "defaultServings": 4}))
         status, _ = self.request(port, "POST", "/api/notes", headers, json.dumps({"recipe_id": "tarte-tatin", "kind": "change", "text": "Mer salt"}))
         self.assertEqual(status, 201)
 

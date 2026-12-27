@@ -17,6 +17,9 @@ configuration:
   editor_mode:
     name: Redaktörsläge
     description: Visa verktyg för receptägare, exempelvis knappen "Kopiera för uppdatering". Lämna avstängt för vanlig användning.
+  default_servings:
+    name: Standardportioner (såser & soppor)
+    description: Antal portioner (2 eller 4) som Les Sauces och Les Soupes utgår ifrån när ett recept öppnas. Vanliga recept behåller sin egen portionsbas.
   spotify_entity:
     name: SpotifyPlus-entitet (valfritt)
     description: Valfritt entity_id för din SpotifyPlus-spelare (t.ex. media_player.spotifyplus_anvandare). Lämna tomt för att dölja Spotify-knappen.

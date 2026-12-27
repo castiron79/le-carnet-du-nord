@@ -50,6 +50,11 @@ def is_editor_mode():
     return read_options().get("editor_mode") is True
 
 
+def default_servings():
+    raw = read_options().get("default_servings")
+    return 4 if str(raw).strip() == "4" else 2
+
+
 def spotify_settings():
     opts = read_options()
     entity = str(opts.get("spotify_entity") or "").strip()
@@ -765,7 +770,7 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json({'error': 'Timerdriften är inte startad'}, 503)
             return self.send_json(TIMER_ENGINE.view())
         if path == "/api/config":
-            return self.send_json({"editorMode": is_editor_mode(), "spotifyEnabled": spotify_settings() is not None})
+            return self.send_json({"editorMode": is_editor_mode(), "spotifyEnabled": spotify_settings() is not None, "defaultServings": default_servings()})
         if path == "/api/audio":
             saved = load_audio_settings()
             excluded = excluded_audio_entities()

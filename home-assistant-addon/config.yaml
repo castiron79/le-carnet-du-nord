@@ -1,5 +1,5 @@
 name: "Le Carnet du Nord"
-version: "1.19.0"
+version: "1.19.1"
 slug: "le_carnet_du_nord"
 description: "Privat receptarkiv med kommentarer, betyg och portionsanpassning"
 arch:
@@ -25,6 +25,7 @@ options:
   github_token: ""
   sync_minutes: 15
   editor_mode: false
+  default_servings: 2
   spotify_entity: ""
   spotify_target_entity: ""
   spotify_device_name: ""
@@ -35,6 +36,7 @@ schema:
   github_token: password
   sync_minutes: int(5,1440)
   editor_mode: bool?
+  default_servings: list(2|4)?
   spotify_entity: str?
   spotify_target_entity: str?
   spotify_device_name: str?
