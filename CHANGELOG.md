@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.6 – 2026-12-28
+
+- Les Sauces har fått elva nya bilder med bildbeskrivningar i kategorin Smörsåser & varma emulsioner.
+
 ## 1.19.5 – 2026-12-28
 
 - Borschtsch och misosoppa har fått egna bilder i Les Soupes. Nu har alla 33 soppor en bild.

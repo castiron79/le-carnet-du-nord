@@ -2963,6 +2963,8 @@
     },
     {
       "id": "sauce-choron",
+      "image": "sauce-images/sauce-choron.webp",
+      "imageAlt": "Korallorange Sauce Choron med finhackad dragon och persilja",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · SAUCE CHORON",
       "title": "Sauce Choron",
@@ -3025,6 +3027,8 @@
     },
     {
       "id": "sauce-mousseline",
+      "image": "sauce-images/sauce-mousseline.webp",
+      "imageAlt": "Ljusgul, luftig Sauce Mousseline med mjuka toppar och sparris i bakgrunden",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · SAUCE MOUSSELINE",
       "title": "Sauce Mousseline",
@@ -3082,6 +3086,8 @@
     },
     {
       "id": "beurre-blanc",
+      "image": "sauce-images/beurre-blanc.webp",
+      "imageAlt": "Elfenbensvit Beurre Blanc med finhackad schalottenlök och torsk i bakgrunden",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · ÉMULSION AU BEURRE",
       "title": "Beurre Blanc",
@@ -3138,6 +3144,8 @@
     },
     {
       "id": "beurre-rouge",
+      "image": "sauce-images/beurre-rouge.webp",
+      "imageAlt": "Blank, vinröd Beurre Rouge i en ljus keramikskål",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · BEURRE ROUGE",
       "title": "Beurre Rouge",
@@ -3193,6 +3201,8 @@
     },
     {
       "id": "beurre-noisette",
+      "image": "sauce-images/beurre-noisette.webp",
+      "imageAlt": "Bärnstensfärgat brynt smör med rostade mjölkpartiklar och en tunn skumkant",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · BEURRE NOISETTE",
       "title": "Brynt smör (Beurre Noisette)",
@@ -3259,6 +3269,8 @@
     },
     {
       "id": "beurre-monte",
+      "image": "sauce-images/beurre-monte.webp",
+      "imageAlt": "Ljusgul Beurre Monté med blank, slät yta",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · TEKNIKEMULSION · BEURRE MONTÉ",
       "title": "Beurre Monté",
@@ -3313,6 +3325,8 @@
     },
     {
       "id": "sandefjordsas",
+      "image": "sauce-images/sandefjordsas.webp",
+      "imageAlt": "Sandefjordsås med dill och orange rom i en ljus keramikskål",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · NORDISK KLASSIKER",
       "title": "Sandefjordsås",
@@ -3369,6 +3383,8 @@
     },
     {
       "id": "nage",
+      "image": "sauce-images/nage.webp",
+      "imageAlt": "Gyllene nage med tunna strimlor av fänkål och morot samt färsk dill",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · SKALDJURSBULJONG · À LA NAGE",
       "title": "Nage (À la nage)",
@@ -3433,6 +3449,8 @@
     },
     {
       "id": "kryddsmor-cafe-de-paris",
+      "image": "sauce-images/kryddsmor-cafe-de-paris.webp",
+      "imageAlt": "Tre skivor gyllene Café de Paris-smör med örter och paprika",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · BEURRE COMPOSÉ · CAFÉ DE PARIS",
       "title": "Café de Paris-smör",
@@ -3493,6 +3511,8 @@
     },
     {
       "id": "vitlokssmor",
+      "image": "sauce-images/vitlokssmor.webp",
+      "imageAlt": "Skivat vitlökssmör med hackad persilja och små bitar av vitlök",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · KRYDDSMÖR · BEURRE D’AIL",
       "title": "Vitlökssmör & örtsmör",
@@ -3547,6 +3567,8 @@
     },
     {
       "id": "misosmor",
+      "image": "sauce-images/misosmor.webp",
+      "imageAlt": "Ljust gyllenbeige misosmör med mjuka, blanka toppar",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · UMAMISMÖR · BEURRE AU MISO",
       "title": "Misosmör",
