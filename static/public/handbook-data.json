@@ -5799,6 +5799,8 @@
     },
     {
       "id": "remoulad",
+      "image": "sauce-images/remoulad.webp",
+      "imageAlt": "Gyllengul remouladsås med hackad gurka och persilja i räfflad skål",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · SAUCE RÉMOULADE",
       "title": "Remouladsås",
@@ -5859,6 +5861,8 @@
     },
     {
       "id": "tartarsas",
+      "image": "sauce-images/tartarsas.webp",
+      "imageAlt": "Tartarsås med cornichons, kapris och örter till panerad fisk",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · SAUCE TARTARE",
       "title": "Tartarsås",
@@ -5918,6 +5922,8 @@
     },
     {
       "id": "rhode-island",
+      "image": "sauce-images/rhode-island.webp",
+      "imageAlt": "Rosa Rhode Island-sås med räksallad i bakgrunden",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · RHODE ISLAND / COCKTAILSÅS",
       "title": "Rhode Island-sås",
@@ -5976,6 +5982,8 @@
     },
     {
       "id": "sauce-gribiche",
+      "image": "sauce-images/sauce-gribiche.webp",
+      "imageAlt": "Sauce gribiche med hackat ägg, kapris och färska örter",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · KALL KLASSIKER · SAUCE GRIBICHE",
       "title": "Sauce Gribiche",
@@ -6035,6 +6043,8 @@
     },
     {
       "id": "sauce-ravigote",
+      "image": "sauce-images/sauce-ravigote.webp",
+      "imageAlt": "Sauce ravigote med örter, schalottenlök och kapris",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · ÖRTVINÄGRETT · SAUCE RAVIGOTE",
       "title": "Sauce Ravigote",
@@ -6093,6 +6103,8 @@
     },
     {
       "id": "skagenrora",
+      "image": "sauce-images/skagenrora.webp",
+      "imageAlt": "Skagenröra med räkor, rödlök, dill och citronzest",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · NORDISK IKON · SKAGEN",
       "title": "Skagenröra",
@@ -6156,6 +6168,8 @@
     },
     {
       "id": "kall-romsas",
+      "image": "sauce-images/kall-romsas.webp",
+      "imageAlt": "Kall romsås med röd stenbitsrom, finhackad rödlök och dill",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · SVENSK FISKKLASSIKER",
       "title": "Kall romsås",
@@ -6213,6 +6227,8 @@
     },
     {
       "id": "hovmastarsas",
+      "image": "sauce-images/hovmastarsas.webp",
+      "imageAlt": "Hovmästarsås med senap och dill till gravad lax",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · NORDISK KLASSIKER · GRAVLAXSÅS",
       "title": "Hovmästarsås (Gravlaxsås)",
@@ -6269,6 +6285,8 @@
     },
     {
       "id": "kall-dillsas",
+      "image": "sauce-images/kall-dillsas.webp",
+      "imageAlt": "Kall dillsås med yoghurt, senap och citron till panerad fisk",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · NORDISK KLASSIKER · KALL FISKSÅS",
       "title": "Kall dillsås (med yoghurt, senap & citron)",
@@ -6327,6 +6345,8 @@
     },
     {
       "id": "caesardressing",
+      "image": "sauce-images/caesardressing.webp",
+      "imageAlt": "Caesardressing med finriven parmesan och romansallad i bakgrunden",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · CAESAR DRESSING",
       "title": "Caesardressing",
@@ -6388,6 +6408,8 @@
     },
     {
       "id": "blue-cheese-dressing",
+      "image": "sauce-images/blue-cheese-dressing.webp",
+      "imageAlt": "Blue cheese-dressing med smulad blåmögelost och gräslök",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · BLUE CHEESE DIP",
       "title": "Blue cheese-dressing",
@@ -6447,6 +6469,8 @@
     },
     {
       "id": "fransk-vinagrett",
+      "image": "sauce-images/fransk-vinagrett.webp",
+      "imageAlt": "Gyllene fransk vinägrett med schalottenlök och svartpeppar",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · VINAIGRETTE CLASSIQUE",
       "title": "Klassisk fransk vinägrett",
