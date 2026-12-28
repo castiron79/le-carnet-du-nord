@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.19.4 – 2026-12-28
+
+- **Två nya teknikguider i *Le Savoir-Faire*: *Velveting* samt *Wokning & wok hei*** ([`handbook-data.json`](public/handbook-data.json), [`handbook.test.mjs`](tests/handbook.test.mjs)):
+  - **`velveting-morning`** (*Kökets fysik & Smaksättning*): kinesisk mörningsteknik med pH-kemin bakom bikarbonat vs. äggvita och majsstärkelse, kort förtillagning i vatten/olja (*passing through / guo you*), doseringstabell per 400 g kött, *À la maison* / *Au restaurant* samt räddningstips.
+  - **`wokning-och-wok-hei`** (*Tillagningsmetoder*): värmekontroll, torra råvaror i små omgångar, arbetsordningstabell steg för steg, hur man lyckas på vanlig svensk induktionshäll och kemin bakom *wok hei*.
+  - Kompletterar befintliga **`styckningsguiden-la-boucherie`** med tipset om 15–20 minuters halvfrysning för jämna 3–5 mm skivor tvärs över fibrerna (ingen ny dubblettartikel), samt lägger till automatiska korslänkar för `velveting`, `velvetat`, `wok hei`, `woka`, `wokpanna` och `wok`.
+
 ## 1.19.3 – 2026-12-28
 
 - **6 nya Hero-bilder i *Les Soupes* (nu 31 av 33 soppor med bistrofoto)** ([`soups-data.json`](public/soups-data.json), [`soups.test.mjs`](tests/soups.test.mjs)):

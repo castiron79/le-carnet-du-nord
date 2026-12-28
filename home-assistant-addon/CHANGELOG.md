@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.19.4 – 2026-12-28
+
+- **Två nya teknikguider i *Le Savoir-Faire* (nu 77 guider)**:
+  - **Velveting – kinesisk mörningsteknik**: hur bikarbonat eller äggvita med majsstärkelse (och valfri kort förtillagning i vatten/olja) gör strimlat nötkött, kyckling och fläsk silkeslent och saftigt, komplett med doseringstabell per 400 g.
+  - **Wokning & wok hei**: värmekontroll, torra råvaror i omgångar, steg-för-steg-tabell för arbetsordningen och hur du får till rökig bryning även på vanlig svensk induktionshäll.
+  - **Styckningsguiden** har dessutom kompletterats med tipset om 15–20 minuters halvfrysning för jämna, lövtunna wok- och lövbiffsskivor tvärs över fibrerna, och nya korslänkar har lagts till för `velveting`, `woka` och `wok hei`.
+
 ## 1.19.3 – 2026-12-28
 
 - **6 nya Hero-bilder i *Les Soupes* (nu 31 av 33 klara)**: nya bistrofoton för *Minestrone*, *Röd linssoppa*, *Kycklingsoppa med nudlar*, *Gazpacho*, *Tom Kha Gai* och *Snabb vardagsramen*. Bara *Borschtsch* och *Misosoppa* återstår i *Les Soupes*, och *Les Sauces* är nu tekniskt förberett för kommande Hero-bilder.

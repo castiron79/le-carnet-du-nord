@@ -71,6 +71,72 @@
       ]
     },
     {
+      "id": "wokning-och-wok-hei",
+      "category": "Tillagningsmetoder",
+      "kicker": "METOD · WOK & WOK HEI",
+      "title": "Wokning & wok hei",
+      "subtitle": "Hög värme, torra råvaror i omgångar och hemligheten bakom wokens rökiga arom på vanlig spis",
+      "intro": "Riktig wokning är en koreografi på några få minuter – inte en gryta där allt ångkokar samtidigt. Nyckeln är att hålla pannan så het och torr att fukt förångas omedelbart och råvarorna bryns med krispigt bett, tills du får den rökiga, karamelliserade smakton som kallas wok hei (\"wokens andedräkt\").",
+      "points": [
+        "Komplett mise en place innan spisen tänds: När pannan väl ryker finns inga sekunder att hacka vitlök eller röra ihop sås. Ställ fram skurna råvaror och färdigblandad sås i exakt den ordning de ska i.",
+        "Torra råvaror & små omgångar: Våta grönsaker eller överfull panna sänker temperaturen direkt till 100 °C och maten kokar. Stek protein och grönsaker separat i lagom små satser – högst 300–400 g åt gången på vanlig spis.",
+        "Rätt tillagningsordning: 1) Protein först (lyft ur vid ~80 % färdighet), 2) hårda grönsaker, 3) snabba grönsaker, 4) finhackade aromater (vitlök, ingefära, chili) bara 15–20 sekunder så de inte bränns, 5) tillbaka med proteinet + sås längs pannkanten.",
+        "Wok hei (Maillard + förångad olja & sås): Den rökiga krogaromen uppstår när små droppar olja och socker- eller sojarik sås träffar metall över 220 °C och ögonblickligen karamelliseras och förångas runt råvarorna."
+      ],
+      "tables": [
+        {
+          "title": "Wokens arbetsordning – steg för steg på vanlig spis",
+          "columns": [
+            "Steg",
+            "Råvara",
+            "Tid i het panna",
+            "Vad som händer"
+          ],
+          "rows": [
+            [
+              "1. Protein",
+              "Tunt skivat (gärna velvetat) kött, fågel, tofu eller räkor",
+              "1–2 min i ett lager, lyft sedan ur",
+              "Snabb stekyta utan att proteinet kokar i egen saft; spara på varm tallrik"
+            ],
+            [
+              "2. Hårda grönsaker",
+              "Morotsslantar, broccolibuketter, blomkål, stjälkselleri, kål",
+              "1,5–2,5 min (ev. 1 msk vatten under lock 30 sek för snabb ånga)",
+              "Lätt brynta kanter med krispig kärna – aldrig mjuka och grå"
+            ],
+            [
+              "3. Snabba grönsaker",
+              "Paprika, sockerärtor, pak choi, skivad svamp, böngroddar",
+              "45–60 sek",
+              "Blir precis genomvarma och spänstiga utan att släppa vätska"
+            ],
+            [
+              "4. Aromater",
+              "Finhackad vitlök, riven ingefära, chili, det vita på salladslöken",
+              "15–20 sek i liten oljepöl i mitten",
+              "Blommar ut aromatiskt utan att brännas beskt"
+            ],
+            [
+              "5. Sås & sammanslagning",
+              "Tillbaka med protein + färdigrörd woksås (med 1–2 tsk majsstärkelse)",
+              "30–45 sek under kraftig slungning",
+              "Häll såsen längs den heta kanten så den fräser och glaserar varje bit blankt"
+            ]
+          ]
+        }
+      ],
+      "maison": "På vanlig svensk induktions- eller glaskeramikhäll värms bara botten, så en stor, plattbottnad kolståls- eller gjutjärnspanna slår ofta en tunn rundbottnad wok. Hetta upp pannan torr tills den precis börjar ryka, tillsätt 1–2 msk neutral högvärmeolja (raps- eller jordnötsolja) och låt köttet ligga helt stilla 30–45 sekunder innan du vänder – på hemmaspis ger korta pauser mot metallen mycket bättre bryning än konstant skakande. Häll till sist woksåsen längs den heta kanten så den fräser till rejält innan du slungar allt.",
+      "restaurant": "På asiatisk restaurang används en inbränd, tunn kolstålswok över jetbrännare på 15–30 kW. Kocken styr värmen med fotpedal, skapar tunna oljedimmor som antänds ett ögonblick över kanten när woken kastas (äkta wok hei), förblancherar ofta grönsaker och velvetat kött i olja eller vatten först och färdigställer hela rätten på under 90 sekunder.",
+      "watchout": "Att hälla i för mycket sås på en gång eller att lägga i rå vitlök i början på maxvärme. För mycket vätska gör woken till gryta (1 dl färdig sås räcker gott till 4 portioner), och bränd vitlök på 240 °C gör hela rätten besk på fem sekunder.",
+      "rescue": "Blev woken vattnig med tunn sås i botten? Lyft snabbt ur kött och grönsaker med hålslev, koka ner vätskan i pannan på högsta värme i 30–60 sekunder (red ev. med 0,5 tsk majsstärkelse utrört i 1 msk kallt vatten) och vänd tillbaka allt precis före servering.",
+      "meta": {
+        "temp": "200–250 °C (hög värme, korta steg)",
+        "tool": "Plattbottnad kolstålswok eller stor gjutjärnspanna + stekspade",
+        "pair": "Velvetat kött, krispiga grönsaker, nudlar, stekt ris"
+      }
+    },
+    {
       "id": "langkok-och-grytor",
       "category": "Tillagningsmetoder",
       "kicker": "METOD · BRAISER / RAGOÛT / COLLAGÈNE",
@@ -1136,7 +1202,7 @@
           ]
         }
       ],
-      "maison": "Be charken eller välj detaljer med synlig vit marmorering när du ska steka snabbt – en marmorerad entrecôte eller fläskkarré ger betydligt större felmarginal än mager filé. Till söndagsgrytan slår högrev, lammlägg eller vildsvinsbog alltid dyrare styckningsdetaljer.",
+      "maison": "Be charken eller välj detaljer med synlig vit marmorering när du ska steka snabbt – en marmorerad entrecôte eller fläskkarré ger betydligt större felmarginal än mager filé. Till söndagsgrytan slår högrev, lammlägg eller vildsvinsbog alltid dyrare styckningsdetaljer. Ska du skära rått kött riktigt tunt till wok, lövbiff eller strimlor, lägg biten i frysen 15–20 minuter först tills kanterna känns fasta – då skär du enkelt jämna 3–5 mm skivor tvärs över fibrerna.",
       "restaurant": "Krogar putsar fram jämna block, binder oregelbundna detaljer med bindgarn för jämn tillagning och låter stora stycken vila på galler vid 50–55 °C innan en blixtsnabb slutbryning i skummande smör och färska örter.",
       "watchout": "Blanda inte ihop snabbsteksdetaljer med långkoksdetaljer: mager oxfilé eller älgytterfilé som kokas i tre timmar blir torr och smulig, medan högrev som steks medium rare blir seg som gummi.",
       "rescue": "Blev en snabbstekt biff lite seg? Skiva den lövtunt (2–3 mm) strikt mot fibrerna, ringla över lite varm steksky eller brynt smör och toppa med flingsalt – tunn skivning mot fibrerna räddar tuggkänslan.",
@@ -1414,6 +1480,66 @@
         "temp": "Kylskåp 2–4 °C (30 min – 48 tim)",
         "tool": "Galler på plåt / digital våg",
         "pair": "Torsk, kyckling, anka, entrecôte, fläsk"
+      }
+    },
+    {
+      "id": "velveting-morning",
+      "category": "Kökets fysik & Smaksättning",
+      "kicker": "FYSIK · VELVETING & MÖRNING",
+      "title": "Velveting – kinesisk mörningsteknik",
+      "subtitle": "Hur en gnutta bikarbonat eller äggvita med stärkelse gör magert kött silkeslent och saftigt",
+      "intro": "Har du undrat varför kycklingbröst och strimlad biff på kinesisk restaurang alltid är så märkvärdigt mjuka, saftiga och blanka? Hemligheten heter velveting: en kemisk och fysisk ytbehandling som hindrar muskelfibrerna från att dra ihop sig och pressa ut sin vätska på hög värme.",
+      "points": [
+        "Bikarbonat (alkalisk mörning): Höjer pH på köttets yta så att proteinerna stöter bort varandra istället för att knyta sig stenhårt i värmen. Köttet behåller saftigheten – och det högre pH-värdet snabbar dessutom på Maillard-bryningen.",
+        "Äggvita & majsstärkelse (klassisk hinna): Bildar ett tunt, skyddande gelskikt runt varje skiva som isolerar mot direkt hetta, kapslar in fukt och gör att woksåsen fäster spegelblankt runt köttet.",
+        "Skär tunt tvärs över fibrerna: Kombinera alltid velveting med tunna, jämna skivor (3–5 mm) mot muskelfibrerna (lägg gärna köttet 15–20 minuter i frysen först). Då hinner ytan mörna jämnt på 15–30 minuter.",
+        "Kort förtillagning (passing through / guo you): Genom att först blanchera köttet snabbt i sjudande vatten eller 120–130 °C olja i 30–60 sekunder stabiliseras stärkelsehinnan utan att bränna fast – och köttet släpper minimalt med vätska vid slutwokningen."
+      ],
+      "tables": [
+        {
+          "title": "Två metoder för velveting (per 400 g tunt skivat kött)",
+          "columns": [
+            "Metod",
+            "Dosering per 400 g",
+            "Vilotid",
+            "Passar bäst till"
+          ],
+          "rows": [
+            [
+              "Snabb bikarbonat + stärkelse (vardag)",
+              "0,5 tsk bikarbonat + 1 msk vatten + 1 msk majsstärkelse + 1 msk neutral olja",
+              "15–20 min i rumstemp el. kyl (skölj inte av vid denna låga dos)",
+              "Strimlad biff (fransyska, lövbiff, ytterlår), fläskkotlett, kycklingbröst"
+            ],
+            [
+              "Sköljd bikarbonat (extra mörning)",
+              "1 tsk bikarbonat + 2 msk vatten – skölj noga och torka torrt, vänd sedan i 1 msk majsstärkelse",
+              "20–30 min före sköljning",
+              "Grovfibrig biff (flankstek, innanlår) som ska bli maximalt mör"
+            ],
+            [
+              "Klassisk äggvita & stärkelse (silkeslen yta)",
+              "1 äggvita + 1 msk majsstärkelse + 1 msk shaoxingvin (el. torr sherry) + 0,5 tsk salt + 1 msk olja",
+              "20–30 min i kyl",
+              "Kycklingfilé, räkor, fast vit fisk och ljust fläskkött"
+            ],
+            [
+              "Vatten- eller oljeblanchering (valfri förtillagning)",
+              "Sjudande vatten (ca 85–90 °C) med 1 msk olja, eller oljebad vid 120–130 °C i 30–60 sek",
+              "Låt rinna av 1 min före slutwokning",
+              "När du lagar större satser eller använder äggvitehinnan utan att den ska fastna"
+            ]
+          ]
+        }
+      ],
+      "maison": "Vardagsvägen utan fritering: skiva 400 g nötkött eller kycklingbröst tunt mot fibrerna och blanda med 0,5 tsk bikarbonat, 1 msk vatten, 1 msk majsstärkelse, 1 msk soja eller shaoxingvin och 1 msk neutral olja. Låt stå 15–20 minuter – vid den här låga dosen behöver du inte skölja av köttet. Stek sedan snabbt i omgångar i het panna, lyft upp och vänd ner köttet igen den sista minuten med grönsaker och sås.",
+      "restaurant": "På kinesisk krog möras köttet ofta med exakt vägd bikarbonat eller äggvita, stärkelse och shaoxingvin, och får sedan en snabb förtillagning (guo you – \"passera genom olja\") i en stor wok med 120–130 °C olja i 30–45 sekunder. Köttet lyfts upp med hålslev vid ungefär 80 % färdighet, oljan hälls av, och allt slungas ihop på högsta låga med aromater och sås i sista sekunden – noll klumpning, noll vattensläpp.",
+      "watchout": "Överdosera aldrig bikarbonat och låt det inte ligga i timmar! För mycket bikarbonat (eller för lång tid utan sköljning) ger en metallisk, tvålig bismak och förvandlar köttet till en märkligt svampig, sladdrig textur. Skölj alltid av och klappa torrt om du använt 1 tsk eller mer per 400 g.",
+      "rescue": "Känns köttet lite tvåligt eller väl mjukt efter för mycket bikarbonat? Skölj skivorna noga i kallt vatten, pressa torrt i hushållspapper och balansera rätten med 1–2 tsk risvinäger eller limesaft i woksåsen – syran neutraliserar den alkaliska bismaken direkt.",
+      "meta": {
+        "temp": "15–30 min vila · 120–130 °C (förtillagning) / hög värme",
+        "tool": "Bunke + kolståls- eller gjutjärnspanna (ev. hålslev)",
+        "pair": "Kycklingbröst, flankstek, lövbiff, fläskfilé, räkor"
       }
     },
     {
@@ -8864,6 +8990,42 @@
       "savoir",
       "ostbrickan-le-plateau-de-fromages",
       "Ostbrickan (Le Plateau de Fromages)"
+    ],
+    [
+      "velveting",
+      "savoir",
+      "velveting-morning",
+      "Velveting – kinesisk mörningsteknik"
+    ],
+    [
+      "velvetat",
+      "savoir",
+      "velveting-morning",
+      "Velveting – kinesisk mörningsteknik"
+    ],
+    [
+      "wok hei",
+      "savoir",
+      "wokning-och-wok-hei",
+      "Wokning & wok hei"
+    ],
+    [
+      "woka",
+      "savoir",
+      "wokning-och-wok-hei",
+      "Wokning & wok hei"
+    ],
+    [
+      "wokpanna",
+      "savoir",
+      "wokning-och-wok-hei",
+      "Wokning & wok hei"
+    ],
+    [
+      "wok ",
+      "savoir",
+      "wokning-och-wok-hei",
+      "Wokning & wok hei"
     ]
   ]
 }

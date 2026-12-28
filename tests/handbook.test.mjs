@@ -107,6 +107,8 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
     ["styckningsguiden-la-boucherie", "Råvaruhantering & Bakning", 4],
     ["kryddskapet-och-kryddblandningar", "Kökets fysik & Smaksättning", 2],
     ["ostbrickan-le-plateau-de-fromages", "Smakkompassen & Dryck", 2],
+    ["velveting-morning", "Kökets fysik & Smaksättning", 1],
+    ["wokning-och-wok-hei", "Tillagningsmetoder", 1],
   ]) {
     const g = data.savoir.find((e) => e.id === id);
     assert.ok(g, `Saknar ny guide: ${id}`);
@@ -124,6 +126,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
   }
   const boucherie = data.savoir.find((e) => e.id === "styckningsguiden-la-boucherie");
   assert.ok(boucherie?.illustrations?.some((p) => p.file === "handbook-illustrations/cut-against-grain.webp"), "Styckningsguiden ska ha gravyrillustration för att skära mot fibrerna");
+  assert.match(boucherie?.maison || "", /15–20 minuter/, "Styckningsguiden ska inkludera tipset om kort infrysning före tunnskivning");
 
   const maillard = data.savoir.find((e) => e.id === "maillard-och-vila");
   assert.ok(maillard?.illustrations?.every((p) => !p.file.includes("pan-crowd")), "Maillard & vila ska inte duplicera stekpanns-bilderna");
