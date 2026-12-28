@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.9 – 2026-12-28
+
+- Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från dill- och citronsås till vit kebabsås.
+
 ## 1.19.8 – 2026-12-28
 
 - Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från jägarsås till vitvinssås.

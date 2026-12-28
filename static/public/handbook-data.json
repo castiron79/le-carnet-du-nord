@@ -5079,6 +5079,8 @@
     },
     {
       "id": "dill-citronsas",
+      "image": "sauce-images/dill-citronsas.webp",
+      "imageAlt": "Krämig dill- och citronsås med färsk dill och rivet citronskal",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SAUCE À L'ANETH",
       "title": "Dill- & citronsås",
@@ -5135,6 +5137,8 @@
     },
     {
       "id": "senapssas",
+      "image": "sauce-images/senapssas.webp",
+      "imageAlt": "Varm fransk senapssås med hela senapsfrön och finhackad schalottenlök",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SAUCE MOUTARDE / HOVMÄSTARSÅS",
       "title": "Varm fransk senapssås",
@@ -5194,6 +5198,8 @@
     },
     {
       "id": "sauce-supreme",
+      "image": "sauce-images/sauce-supreme.webp",
+      "imageAlt": "Ljus Sauce Suprême med kyckling och champinjoner i bakgrunden",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · AVLEDNING · SAUCE SUPRÊME",
       "title": "Sauce Suprême",
@@ -5254,6 +5260,8 @@
     },
     {
       "id": "sauce-soubise",
+      "image": "sauce-images/sauce-soubise.webp",
+      "imageAlt": "Slät Sauce Soubise med en halverad gul lök i bakgrunden",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · AVLEDNING · SAUCE SOUBISE",
       "title": "Sauce Soubise",
@@ -5312,6 +5320,8 @@
     },
     {
       "id": "pepparrotssas",
+      "image": "sauce-images/pepparrotssas.webp",
+      "imageAlt": "Krämig pepparrotssås med nyriven pepparrot",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SVENSK HUSMAN · PEPPARROTSSÅS",
       "title": "Pepparrotssås",
@@ -5373,6 +5383,8 @@
     },
     {
       "id": "dillsas-till-kott",
+      "image": "sauce-images/dillsas-till-kott.webp",
+      "imageAlt": "Ljus dillsås med finhackad dill och kokt kalvkött i bakgrunden",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SVENSK HUSMAN · DILLKÖTTSSÅS",
       "title": "Dillsås till kött",
@@ -5435,6 +5447,8 @@
     },
     {
       "id": "aggsas",
+      "image": "sauce-images/aggsas.webp",
+      "imageAlt": "Svensk äggsås med grovhackat kokt ägg och persilja",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SVENSK HUSMAN · ÄGGSÅS",
       "title": "Klassisk svensk äggsås",
@@ -5494,6 +5508,8 @@
     },
     {
       "id": "majonnas",
+      "image": "sauce-images/majonnas.webp",
+      "imageAlt": "Ljusgul hemgjord majonnäs med en mjuk topp i en räfflad skål",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · MAYONNAISE",
       "title": "Majonnäs",
@@ -5550,6 +5566,8 @@
     },
     {
       "id": "aioli",
+      "image": "sauce-images/aioli.webp",
+      "imageAlt": "Gyllene aioli med vitlök, citron och räkor i bakgrunden",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · AÏOLI",
       "title": "Aioli",
@@ -5607,6 +5625,8 @@
     },
     {
       "id": "toum",
+      "image": "sauce-images/toum.webp",
+      "imageAlt": "Luftig vit toum med mjuka toppar i en låg stengodsskål",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · TOUM (LIBANESISK VITLÖKSKRÄM)",
       "title": "Toum",
@@ -5661,6 +5681,8 @@
     },
     {
       "id": "vitlokssas",
+      "image": "sauce-images/vitlokssas.webp",
+      "imageAlt": "Krämig vitlökssås med nymalen svartpeppar",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · VITLÖKSSÅS",
       "title": "Vitlökssås",
@@ -5718,6 +5740,8 @@
     },
     {
       "id": "vit-kebabsas",
+      "image": "sauce-images/vit-kebabsas.webp",
+      "imageAlt": "Vit kebabsås med oregano och kebabkött på pitabröd i bakgrunden",
       "category": "Kalla emulsioner, Majonnäs & Röror",
       "kicker": "SÅS · KALL SÅS · SVENSK KLASSIKER",
       "title": "Vit kebabsås",
