@@ -1,5 +1,12 @@
 # Ändringslogg
 
+## 1.19.3 – 2026-12-28
+
+- **6 nya Hero-bilder i *Les Soupes* (nu 31 av 33 soppor med bistrofoto)** ([`soups-data.json`](public/soups-data.json), [`soups.test.mjs`](tests/soups.test.mjs)):
+  - Lägger till optimerade Hero-bilder (1200×800 WebP) för *Minestrone*, *Röd linssoppa*, *Kycklingsoppa med nudlar*, *Gazpacho*, *Tom Kha Gai* och *Snabb vardagsramen*. Enbart 2 soppor (*Borschtsch* och *Misosoppa*) återstår i *Les Soupes*.
+- **Förberett Hero-bildstöd för *Les Sauces*** ([`HandbookView.tsx`](app/HandbookView.tsx), [`server.py`](home-assistant-addon/rootfs/app/server.py)):
+  - Såser med `image` (`sauce-images/<id>.webp`) visas nu automatiskt med foto i *Lista*, *Kort*, *Breda kort* och detaljvyn, redo inför kommande bildomgångar för *Les Sauces*.
+
 ## 1.19.2 – 2026-12-28
 
 - **13 nya Hero-bilder i *Les Soupes* (nu 25 av 33 soppor med bistrofoto)** ([`soups-data.json`](public/soups-data.json), [`soups.test.mjs`](tests/soups.test.mjs)):

@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.3 – 2026-12-28
+
+- **6 nya Hero-bilder i *Les Soupes* (nu 31 av 33 klara)**: nya bistrofoton för *Minestrone*, *Röd linssoppa*, *Kycklingsoppa med nudlar*, *Gazpacho*, *Tom Kha Gai* och *Snabb vardagsramen*. Bara *Borschtsch* och *Misosoppa* återstår i *Les Soupes*, och *Les Sauces* är nu tekniskt förberett för kommande Hero-bilder.
+
 ## 1.19.2 – 2026-12-28
 
 - **13 nya Hero-bilder i *Les Soupes* (nu 25 av 33 soppor klara)**: nu har alla soppor i *Krämiga grönsakssoppor*, *Svensk husman & matiga klassiker* samt samtliga 7 *Fisk & skaldjur*-soppor sina bistrofoton på plats. Bara de 8 sopporna i *Världens klassiker* återstår innan vi går vidare till foton för *Les Sauces*.

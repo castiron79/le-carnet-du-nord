@@ -2342,7 +2342,7 @@
       "frenchTitle": "Minestrone alla casalinga",
       "subtitle": "Italiensk grönsakssoppa med soffritto, vita bönor, småpasta, tomat och lagrad parmesan",
       "intro": "Minestrone betyder ordagrant ”den stora soppan” – en färgsprakande, matig italiensk klassiker full av säsongens grönsaker, krämiga bönor och småpasta i en smakrik tomatbuljong. Hemligheten i Italien är att låta en hård kant av parmesanost sjuda med i grytan.",
-      "image": "",
+      "image": "soup-images/minestrone.webp",
       "imageAlt": "Skål med färgstark italiensk minestrone med småpasta, vita bönor, morötter, gröna bönor, tomatbuljong, riven parmesan och färsk basilika",
       "style": "Matig",
       "recipe": {
@@ -2439,7 +2439,7 @@
       "frenchTitle": "Velouté de lentilles corail au cumin",
       "subtitle": "Värmande, proteinrik och sammetslen skafferihjälte med spiskummin, tomat och frisk citron",
       "intro": "Röd linssoppa är kanske världens smartaste vardagssoppa: gjord på rena skafferivaror, full av växtprotein och fiber, naturligt krämig utan en droppe grädde och klar på 25 minuter. Rostad spiskummin och generöst med färsk citron gör den beroendeframkallande.",
-      "image": "",
+      "image": "soup-images/rod-linssoppa.webp",
       "imageAlt": "Skål med varm terrakottafärgad röd linssoppa toppad med kryddig paprikaolja, naturell yoghurt, färsk persilja och en citronklyfta",
       "style": "Krämig",
       "recipe": {
@@ -2531,7 +2531,7 @@
       "frenchTitle": "Bouillon de poulet aux nouilles et légumes",
       "subtitle": "Gyllene, tröstande hönsbuljong med saftig kyckling, morot, selleri, äggnudlar och örter",
       "intro": "Världens äldsta och bästa huskur – en klar, skimrande gyllene kycklingsoppa full av mört kycklingkött, söta grönsaker och mjuka nudlar. Hemligheten till riktigt saftig kyckling är att pochera den stilla i den smaksatta buljongen och dra isär den i fina strimlor.",
-      "image": "",
+      "image": "soup-images/kycklingsoppa-nudlar.webp",
       "imageAlt": "Skål med klar gyllene kycklingsoppa med strimlad saftig kyckling, äggnudlar, morotsslantar, blekselleri och färsk persilja och dill",
       "style": "Klar",
       "recipe": {
@@ -2627,7 +2627,7 @@
       "frenchTitle": "Gazpacho andaluz",
       "subtitle": "Iskall, solmogen andalusisk sommarsoppa på färska tomater, gurka, paprika och olivolja",
       "intro": "Äkta andalusisk gazpacho är flytande sommarsol i en skål – iskall, frisk, sammetslen och emulgerad med fin jungfruolivolja och sherryvinäger. Ingen spis behövs: allt mixas rått och får stå kallt så smakerna gifter sig.",
-      "image": "",
+      "image": "soup-images/gazpacho.webp",
       "imageAlt": "Skål med iskall klarröd andalusisk gazpacho toppad med fint tärnad gurka, röd paprika, gyllene krutonger och en ringel extra jungfruolivolja",
       "style": "Kall",
       "recipe": {
@@ -2718,7 +2718,7 @@
       "frenchTitle": "Soupe thaïe au poulet et lait de coco",
       "subtitle": "Doftande thailändsk kokossoppa med kyckling, galangal, citrongräs, lime och svamp",
       "intro": "Tom Kha Gai är en av världens mest balanserade soppor: len, rik kokosmjölk möter aromatiskt citrongräs, galangal (eller ingefära), syrlig färsk lime, umamirik fisksås och ett lagom sting av chili. På bara 25 minuter doftar hela köket Thailand.",
-      "image": "",
+      "image": "soup-images/tom-kha-gai.webp",
       "imageAlt": "Skål med vit krämig thailändsk Tom Kha Gai med kyckling, ostronskivling, skivad röd chili, färsk koriander och droppar röd chiliolja",
       "style": "Krämig",
       "recipe": {
@@ -2812,7 +2812,7 @@
       "frenchTitle": "Ramen maison rapide",
       "subtitle": "Umamirik snabbuljong med soja, miso, ingefära, ramen-nudlar, pak choi och krämigt 6-minutersägg",
       "intro": "En riktig långkokt ramenbuljong tar 12 timmar – men med smarta umamibyggelement som ingefära, vitlök, sesamolja, japansk soja och en sked miso får du en förvånansvärt djup, rykande het vardagsramen på bara 20 minuter.",
-      "image": "",
+      "image": "soup-images/snabb-vardagsramen.webp",
       "imageAlt": "Skål med ångande japansk ramen med krämiga ägghalvor, ramennudlar, grön pak choi, skivad svamp, vårlök, sesamfrön och chiliolja",
       "style": "Klar",
       "recipe": {

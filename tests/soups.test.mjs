@@ -80,7 +80,7 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
   }
 
   assert.equal(seenCats.size, 4, "Les Soupes ska ha 4 sammanhängande kategorier");
-  assert.ok(imageCount >= 25, "Minst 25 Hero-bilder ska finnas i soup-images/");
+  assert.ok(imageCount >= 31, "Minst 31 Hero-bilder ska finnas i soup-images/");
 
   const fishSoups = data.soups.filter((s) => s.category === "Fisk & skaldjur");
   assert.ok(fishSoups.length >= 7, "Fisk & skaldjur ska innehålla minst 7 soppor");
@@ -130,5 +130,6 @@ test("Les Soupes, Les Sauces och Alla recept delar enhetliga lägen: Lista, Kort
   assert.match(soupsView, /fetch\(withAppVersion\("soups-data\.json"\),\s*\{\s*cache:\s*"no-store"\s*\}\)/);
   assert.match(soupsView, /RecipeHandbookLinks/);
   assert.match(server, /path\.startswith\("\/soup-images\/"\)/);
+  assert.match(server, /path\.startswith\("\/sauce-images\/"\)/);
   assert.match(server, /"defaultServings":\s*default_servings\(\)/);
 });

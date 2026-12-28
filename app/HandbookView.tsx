@@ -37,6 +37,8 @@ export type HandbookEntry = {
   rescue?: string;
   macros?: HandbookMacros;
   allergens?: string[];
+  image?: string;
+  imageAlt?: string;
   storage?: { fridge: string; freeze: string; reheat: string };
   recipe?: SauceRecipe;
   illustrations?: { file: string; verdict?: "right" | "wrong"; alt: string; caption: string }[];
@@ -471,12 +473,28 @@ function HandbookEntryBody({
 
   return (
     <>
-      <header className="hbHead">
-        <p className="kicker">{entry.kicker}</p>
-        <h2>{entry.title}</h2>
-        <p className="hbLead">{entry.subtitle}</p>
-        <p className="hbIntro">{entry.intro}</p>
-      </header>
+      {entry.image ? (
+        <header className="soupHero">
+          <div className="soupHeroCopy">
+            <p className="kicker">{entry.kicker}</p>
+            <h2>{entry.title}</h2>
+            <p className="hbLead">{entry.subtitle}</p>
+            <p className="hbIntro">{entry.intro}</p>
+          </div>
+          <div className="soupHeroMedia">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={withAppVersion(entry.image)} alt={entry.imageAlt || entry.title} />
+            {entry.recipe?.method && <span className="soupStyleBadge">{entry.recipe.method}</span>}
+          </div>
+        </header>
+      ) : (
+        <header className="hbHead">
+          <p className="kicker">{entry.kicker}</p>
+          <h2>{entry.title}</h2>
+          <p className="hbLead">{entry.subtitle}</p>
+          <p className="hbIntro">{entry.intro}</p>
+        </header>
+      )}
       <div className="hbFacts">
         <div><span className="kicker">Temperatur / Tid</span><b>{entry.meta.temp}</b></div>
         <div><span className="kicker">Kärl &amp; Redskap</span><b>{entry.meta.tool}</b></div>
@@ -861,7 +879,14 @@ export default function HandbookView({
                   <div key={item.id} className="archiveRow">
                     <button type="button" className="archiveOpen" onClick={() => openEntry(item.id)} aria-label={`Öppna ${item.title}`} />
                     <span className="archiveNumber">{String(index + 1).padStart(2, "0")}</span>
-                    <span className="archiveThumb"><span>♛</span></span>
+                    <span className="archiveThumb">
+                      {item.image ? (
+                        /* eslint-disable-next-line @next/next/no-img-element */
+                        <img src={withAppVersion(item.image)} alt="" loading="lazy" />
+                      ) : (
+                        <span>♛</span>
+                      )}
+                    </span>
                     <span className="archiveName">
                       <b>{item.title}{item.recipe?.method && <em className="baseBadge">{item.recipe.method}</em>}</b>
                       <small>{item.category}</small>
@@ -887,11 +912,16 @@ export default function HandbookView({
                 <article className={sauceView === "wide" ? "archiveCard wideCard" : "archiveCard"} key={item.id}>
                   <button type="button" className="cardOpen" onClick={() => openEntry(item.id)} aria-label={`Öppna ${item.title}`} />
                   <div className="cardImage">
-                    <div className="cardPlate" aria-hidden="true">
-                      <span className="soupCrown">♛</span>
-                      <small>{item.category}</small>
-                      <b>{item.title}</b>
-                    </div>
+                    {item.image ? (
+                      /* eslint-disable-next-line @next/next/no-img-element */
+                      <img src={withAppVersion(item.image)} alt="" loading="lazy" decoding="async" />
+                    ) : (
+                      <div className="cardPlate" aria-hidden="true">
+                        <span className="soupCrown">♛</span>
+                        <small>{item.category}</small>
+                        <b>{item.title}</b>
+                      </div>
+                    )}
                     {item.recipe?.method && <span className="cardStylePill">{item.recipe.method}</span>}
                   </div>
                   <div className="cardCopy">
