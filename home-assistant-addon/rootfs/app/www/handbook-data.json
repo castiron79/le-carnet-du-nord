@@ -2889,6 +2889,8 @@
   "sauces": [
     {
       "id": "bearnaise",
+      "image": "sauce-images/bearnaise.webp",
+      "imageAlt": "Béarnaisesås med färsk dragon till grillad entrecôte och pommes frites",
       "category": "Smörsåser & Varma emulsioner",
       "kicker": "SÅS · SAUCE BÉARNAISE",
       "title": "Sauce Béarnaise",
@@ -7951,6 +7953,8 @@
     },
     {
       "id": "rod-kebabsas",
+      "image": "sauce-images/rod-kebabsas.webp",
+      "imageAlt": "Röd kebabsås med chili och oregano till kebab i pitabröd",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · TOMAT & CHILI · KEBABKLASSIKER",
       "title": "Röd kebabsås",
@@ -8004,6 +8008,8 @@
     },
     {
       "id": "bbq-sas-glaze",
+      "image": "sauce-images/bbq-sas-glaze.webp",
+      "imageAlt": "Blank, mörkröd BBQ-sås till glaserade revbensspjäll",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · RÖK & GLAZE · BARBECUE",
       "title": "BBQ-sås & Glaze",
@@ -8069,6 +8075,8 @@
     },
     {
       "id": "balsamicoglaze",
+      "image": "sauce-images/balsamicoglaze.webp",
+      "imageAlt": "Mörk balsamicoglaze med tomat, mozzarella och basilika i bakgrunden",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · REDUKTION · GLASSA DI BALSAMICO",
       "title": "Hemkokt Balsamicoglaze",
@@ -8120,6 +8128,8 @@
     },
     {
       "id": "creme-anglaise",
+      "image": "sauce-images/creme-anglaise.webp",
+      "imageAlt": "Ljus vaniljsås med vaniljfrön till äppeltarte",
       "category": "Efterrättssåser",
       "kicker": "SÅS · DESSERT · CRÈME ANGLAISE",
       "title": "Crème Anglaise (Äkta vaniljsås)",
@@ -8176,6 +8186,8 @@
     },
     {
       "id": "salt-kolasas",
+      "image": "sauce-images/salt-kolasas.webp",
+      "imageAlt": "Salt kolasås med flingsalt till vaniljglass",
       "category": "Efterrättssåser",
       "kicker": "SÅS · DESSERT · CARAMEL AU BEURRE SALÉ",
       "title": "Salt kolasås (Caramel au beurre salé)",
@@ -8230,6 +8242,8 @@
     },
     {
       "id": "chokladganache-chokladsas",
+      "image": "sauce-images/chokladganache-chokladsas.webp",
+      "imageAlt": "Blank ganache av mörk choklad med petits choux i bakgrunden",
       "category": "Efterrättssåser",
       "kicker": "SÅS · DESSERT · GANACHE AU CHOCOLAT",
       "title": "Chokladganache & chokladsås",
@@ -8284,6 +8298,8 @@
     },
     {
       "id": "barcoulis",
+      "image": "sauce-images/barcoulis.webp",
+      "imageAlt": "Slät halloncoulis till panna cotta med färska hallon",
       "category": "Efterrättssåser",
       "kicker": "SÅS · DESSERT · COULIS DE FRUITS ROUGES",
       "title": "Bärcoulis",

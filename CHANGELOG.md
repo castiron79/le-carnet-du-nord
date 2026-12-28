@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.13 – 2026-12-28
+
+- Les Sauces har fått åtta nya bilder, bland annat till béarnaise och de fyra dessertsåserna. Alla 91 såser har nu en egen bild med svensk bildbeskrivning.
+
 ## 1.19.12 – 2026-12-28
 
 - Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från ponzu till mole-inspirerad kryddsås.
