@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.12 – 2026-12-28
+
+- Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från ponzu till mole-inspirerad kryddsås.
+
 ## 1.19.11 – 2026-12-28
 
 - Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från sauce vierge till pico de gallo.

@@ -7233,6 +7233,8 @@
     },
     {
       "id": "ponzu",
+      "image": "sauce-images/ponzu.webp",
+      "imageAlt": "Ponzu med yuzu och sashimi i bakgrunden",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · JAPANSK CITRUSSOJA",
       "title": "Ponzu",
@@ -7287,6 +7289,8 @@
     },
     {
       "id": "teriyaki-och-tare",
+      "image": "sauce-images/teriyaki-och-tare.webp",
+      "imageAlt": "Blank teriyakisås till glaserade kycklingspett",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · TERIYAKI & YAKITORI TARE",
       "title": "Teriyaki & Tare",
@@ -7342,6 +7346,8 @@
     },
     {
       "id": "miso-glaze",
+      "image": "sauce-images/miso-glaze.webp",
+      "imageAlt": "Miso-glaze med ingefära till karamelliserad aubergine",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · JAPANSK GLAZE · DENGAKU",
       "title": "Miso-glaze",
@@ -7397,6 +7403,8 @@
     },
     {
       "id": "nuoc-cham",
+      "image": "sauce-images/nuoc-cham.webp",
+      "imageAlt": "Nuoc cham med hackad chili och vitlök till sommarrullar",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · VIETNAMESISK DIPP & DRESSING",
       "title": "Nuoc Cham",
@@ -7452,6 +7460,8 @@
     },
     {
       "id": "jordnotssas-satay",
+      "image": "sauce-images/jordnotssas-satay.webp",
+      "imageAlt": "Krämig jordnötssås med krossade jordnötter till satayspett",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · SATAY / GADO-GADO",
       "title": "Jordnötssås (Satay)",
@@ -7511,6 +7521,8 @@
     },
     {
       "id": "gochujang-glaze",
+      "image": "sauce-images/gochujang-glaze.webp",
+      "imageAlt": "Djupröd gochujang-glaze till friterad kyckling",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · KOREANSK CHILIGLAZE",
       "title": "Gochujang-glaze",
@@ -7570,6 +7582,8 @@
     },
     {
       "id": "yuzu-kosho-emulsion",
+      "image": "sauce-images/yuzu-kosho-emulsion.webp",
+      "imageAlt": "Yuzu kosho-emulsion med rivet limeskal till pilgrimsmusslor",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · MICHELIN-FUSION EMULSION",
       "title": "Yuzu kosho-emulsion",
@@ -7626,6 +7640,8 @@
     },
     {
       "id": "sotsur-sas",
+      "image": "sauce-images/sotsur-sas.webp",
+      "imageAlt": "Blank sötsur sås med vårrullar i bakgrunden",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · SWEET & SOUR / TANGCU",
       "title": "Sötsur sås",
@@ -7683,6 +7699,8 @@
     },
     {
       "id": "chili-crisp-rayu",
+      "image": "sauce-images/chili-crisp-rayu.webp",
+      "imageAlt": "Chili crisp med rostad vitlök, schalottenlök och sesamfrön till gyoza",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · CHILI CRISP / RAYU",
       "title": "Chili Crisp & Rayu",
@@ -7744,6 +7762,8 @@
     },
     {
       "id": "curry-mangosas",
+      "image": "sauce-images/curry-mangosas.webp",
+      "imageAlt": "Gyllengul curry- och mangosås till kyckling",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · VARDAGSFAVORIT · CURRY & MANGO",
       "title": "Curry- & Mangosås",
@@ -7805,6 +7825,8 @@
     },
     {
       "id": "harissa",
+      "image": "sauce-images/harissa.webp",
+      "imageAlt": "Harissa med röd chili, kryddor och olivolja",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · NORDAFRIKANSK CHILIPASTA",
       "title": "Harissa",
@@ -7863,6 +7885,8 @@
     },
     {
       "id": "mole-kryddsas",
+      "image": "sauce-images/mole-kryddsas.webp",
+      "imageAlt": "Mörk mole-inspirerad kryddsås med kyckling och majstortillor i bakgrunden",
       "category": "Asiatiskt, Världens såser & Glazer",
       "kicker": "SÅS · MOLE-INSPIRERAD KRYDDSÅS",
       "title": "Mole-inspirerad kryddsås",
