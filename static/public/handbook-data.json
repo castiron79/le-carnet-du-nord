@@ -6525,6 +6525,8 @@
     },
     {
       "id": "sauce-vierge",
+      "image": "sauce-images/sauce-vierge.webp",
+      "imageAlt": "Sauce vierge med tomat, basilika och citron i olivolja",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · NOUVELLE CUISINE · SAUCE VIERGE",
       "title": "Sauce Vierge",
@@ -6580,6 +6582,8 @@
     },
     {
       "id": "pesto-genovese",
+      "image": "sauce-images/pesto-genovese.webp",
+      "imageAlt": "Pesto alla Genovese med basilika, pinjenötter och parmesan",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · ITALIENSK IKON · PESTO ALLA GENOVESE",
       "title": "Pesto alla Genovese",
@@ -6639,6 +6643,8 @@
     },
     {
       "id": "salsa-verde",
+      "image": "sauce-images/salsa-verde.webp",
+      "imageAlt": "Italiensk salsa verde med persilja och kapris till rostbiff",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · SALSA VERDE ITALIANA",
       "title": "Salsa Verde",
@@ -6697,6 +6703,8 @@
     },
     {
       "id": "gremolata",
+      "image": "sauce-images/gremolata.webp",
+      "imageAlt": "Gremolata med finhackad persilja, vitlök och citronskal till osso buco",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · GARNITYR & SÅS · GREMOLATA",
       "title": "Gremolata",
@@ -6750,6 +6758,8 @@
     },
     {
       "id": "chimichurri",
+      "image": "sauce-images/chimichurri.webp",
+      "imageAlt": "Chimichurri med persilja, vitlök och röd chili till grillat kött",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · ARGENTINSK ÖRTSÅS",
       "title": "Chimichurri",
@@ -6804,6 +6814,8 @@
     },
     {
       "id": "romesco",
+      "image": "sauce-images/romesco.webp",
+      "imageAlt": "Romesco med rostad paprika och hackade nötter till grillad lök",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · KATALONIEN · SALSA ROMESCO",
       "title": "Romesco",
@@ -6867,6 +6879,8 @@
     },
     {
       "id": "tzatziki",
+      "image": "sauce-images/tzatziki.webp",
+      "imageAlt": "Tzatziki med grovriven gurka, olivolja och svartpeppar",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · GREKISK KLASSIKER",
       "title": "Tzatziki",
@@ -6923,6 +6937,8 @@
     },
     {
       "id": "tahinisas",
+      "image": "sauce-images/tahinisas.webp",
+      "imageAlt": "Ljus tahinisås med spiskummin till rostad blomkål",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · MELLANÖSTERN · TAHINI / TARATOR",
       "title": "Tahinisås",
@@ -6980,6 +6996,8 @@
     },
     {
       "id": "muhammara",
+      "image": "sauce-images/muhammara.webp",
+      "imageAlt": "Muhammara med rostad paprika, valnötter och olivolja",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · SYRIEN · MUHAMMARA",
       "title": "Muhammara",
@@ -7043,6 +7061,8 @@
     },
     {
       "id": "raita-myntayoghurt",
+      "image": "sauce-images/raita-myntayoghurt.webp",
+      "imageAlt": "Raita med tärnad gurka, mynta och rostad spiskummin",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · INDISK KALL SÅS · RAITA",
       "title": "Raita (Indisk myntayoghurt)",
@@ -7103,6 +7123,8 @@
     },
     {
       "id": "guacamole",
+      "image": "sauce-images/guacamole.webp",
+      "imageAlt": "Grovmosad guacamole med rödlök, chili och koriander",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · MEXIKANSK KLASSIKER · AVOKADO",
       "title": "Guacamole",
@@ -7157,6 +7179,8 @@
     },
     {
       "id": "pico-de-gallo",
+      "image": "sauce-images/pico-de-gallo.webp",
+      "imageAlt": "Pico de gallo med tärnad tomat, lök, jalapeño och koriander",
       "category": "Örtsåser, Medelhav & Salsor",
       "kicker": "SÅS · FÄRSK SALSA · SALSA FRESCA",
       "title": "Pico de Gallo",

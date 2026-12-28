@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.11 – 2026-12-28
+
+- Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från sauce vierge till pico de gallo.
+
 ## 1.19.10 – 2026-12-28
 
 - Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från remouladsås till klassisk fransk vinägrett.
