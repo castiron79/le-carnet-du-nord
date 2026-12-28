@@ -3625,6 +3625,8 @@
     },
     {
       "id": "bechamel",
+      "image": "sauce-images/bechamel.webp",
+      "imageAlt": "Krämig vit béchamelsås med nyriven muskot",
       "category": "Franska grundsåser (Sauces Mères)",
       "kicker": "SÅS · SAUCE MÈRE · BÉCHAMEL",
       "title": "Béchamel",
@@ -3681,6 +3683,8 @@
     },
     {
       "id": "veloute",
+      "image": "sauce-images/veloute.webp",
+      "imageAlt": "Slät, ljust gyllene velouté i en oval såssnipa",
       "category": "Franska grundsåser (Sauces Mères)",
       "kicker": "SÅS · SAUCE MÈRE · VELOUTÉ",
       "title": "Velouté",
@@ -3738,6 +3742,8 @@
     },
     {
       "id": "sauce-tomate",
+      "image": "sauce-images/sauce-tomate.webp",
+      "imageAlt": "Fyllig tomatsås med bitar av tomat och färsk basilika",
       "category": "Franska grundsåser (Sauces Mères)",
       "kicker": "SÅS · SAUCE MÈRE · SAUCE TOMATE",
       "title": "Sauce Tomate & Klassisk tomatsås",
@@ -3798,6 +3804,8 @@
     },
     {
       "id": "espagnole-demi-glace",
+      "image": "sauce-images/espagnole-demi-glace.webp",
+      "imageAlt": "Mörk, blank demi-glace i en ljus såssnipa",
       "category": "Franska grundsåser (Sauces Mères)",
       "kicker": "SÅS · SAUCE MÈRE · ESPAGNOLE & DEMI-GLACE",
       "title": "Espagnole & Demi-glace",
@@ -3864,6 +3872,8 @@
     },
     {
       "id": "hollandaise",
+      "image": "sauce-images/hollandaise.webp",
+      "imageAlt": "Gyllengul hollandaise med citron och sparris i bakgrunden",
       "category": "Franska grundsåser (Sauces Mères)",
       "kicker": "SÅS · SAUCE MÈRE · HOLLANDAISE",
       "title": "Hollandaise",
@@ -3920,6 +3930,8 @@
     },
     {
       "id": "brunsas",
+      "image": "sauce-images/brunsas.webp",
+      "imageAlt": "Len svensk brunsås med köttbullar, potatismos och lingon i bakgrunden",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE BRUNE / GRÄDDSÅS",
       "title": "Klassisk Brunsås & Gräddsås",
@@ -3978,6 +3990,8 @@
     },
     {
       "id": "rodvinssas",
+      "image": "sauce-images/rodvinssas.webp",
+      "imageAlt": "Blank, djupröd rödvinssås i en rund keramikskål med pip",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE AU VIN ROUGE / BORDELAISE",
       "title": "Rödvinssås",
@@ -4039,6 +4053,8 @@
     },
     {
       "id": "portvinssas",
+      "image": "sauce-images/portvinssas.webp",
+      "imageAlt": "Mörk portvinssås i en räfflad såssnipa med viltkött i bakgrunden",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE AU PORTO",
       "title": "Portvinssås",
@@ -4096,6 +4112,8 @@
     },
     {
       "id": "pepparsas",
+      "image": "sauce-images/pepparsas.webp",
+      "imageAlt": "Krämig pepparsås med grovkrossad svartpeppar",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE AU POIVRE",
       "title": "Pepparsås",
@@ -4153,6 +4171,8 @@
     },
     {
       "id": "gronpepparsas",
+      "image": "sauce-images/gronpepparsas.webp",
+      "imageAlt": "Ljus gräddsås med hela gröna pepparkorn och hackad schalottenlök",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE AU POIVRE VERT",
       "title": "Grönpepparsås",
@@ -4213,6 +4233,8 @@
     },
     {
       "id": "cognacsgraddsas",
+      "image": "sauce-images/cognacsgraddsas.webp",
+      "imageAlt": "Gyllene cognacsgräddsås med finhackad schalottenlök",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE CRÈME AU COGNAC",
       "title": "Cognacsgräddsås",
@@ -4271,6 +4293,8 @@
     },
     {
       "id": "sauce-robert",
+      "image": "sauce-images/sauce-robert.webp",
+      "imageAlt": "Brun Sauce Robert med mjukstekt lök och dijonsenap i bakgrunden",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · AVLEDNING · SAUCE ROBERT",
       "title": "Sauce Robert",

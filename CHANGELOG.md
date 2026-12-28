@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.7 – 2026-12-28
+
+- Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från béchamel till Sauce Robert.
+
 ## 1.19.6 – 2026-12-28
 
 - Les Sauces har fått elva nya bilder med bildbeskrivningar i kategorin Smörsåser & varma emulsioner.
