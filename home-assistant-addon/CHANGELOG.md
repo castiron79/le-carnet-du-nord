@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.5 – 2026-12-28
+
+- Borschtsch och misosoppa har fått egna bilder i Les Soupes. Nu har alla 33 soppor en bild.
+
 ## 1.19.4 – 2026-12-28
 
 - **Två nya teknikguider i *Le Savoir-Faire* (nu 77 guider)**:
