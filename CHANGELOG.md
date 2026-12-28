@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.8 – 2026-12-28
+
+- Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från jägarsås till vitvinssås.
+
 ## 1.19.7 – 2026-12-28
 
 - Les Sauces har fått tolv nya bilder med svenska bildbeskrivningar, från béchamel till Sauce Robert.

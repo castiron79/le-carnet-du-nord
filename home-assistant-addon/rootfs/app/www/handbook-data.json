@@ -4355,6 +4355,8 @@
     },
     {
       "id": "sauce-chasseur",
+      "image": "sauce-images/sauce-chasseur.webp",
+      "imageAlt": "Jägarsås med brynta champinjoner, dragon och persilja",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · AVLEDNING · SAUCE CHASSEUR",
       "title": "Sauce Chasseur (Jägarsås)",
@@ -4417,6 +4419,8 @@
     },
     {
       "id": "lingonsky",
+      "image": "sauce-images/lingonsky.webp",
+      "imageAlt": "Rubinröd lingonsky i en räfflad såssnipa med lingon i bakgrunden",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · NORDISK VILTSKY · LINGON",
       "title": "Lingonsky",
@@ -4476,6 +4480,8 @@
     },
     {
       "id": "enbarssas",
+      "image": "sauce-images/enbarssas.webp",
+      "imageAlt": "Gräddig enbärssås med en enkvist och viltkött i bakgrunden",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · NORDISK VILTSÅS · ENBÄR & GRÄDDE",
       "title": "Gräddig enbärssås",
@@ -4536,6 +4542,8 @@
     },
     {
       "id": "tryffelsas-sauce-perigueux",
+      "image": "sauce-images/tryffelsas-sauce-perigueux.webp",
+      "imageAlt": "Mörk Sauce Périgueux med finhackad svart tryffel",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE PÉRIGUEUX",
       "title": "Tryffelsås (Sauce Périgueux)",
@@ -4593,6 +4601,8 @@
     },
     {
       "id": "hummersas-sauce-americaine",
+      "image": "sauce-images/hummersas-sauce-americaine.webp",
+      "imageAlt": "Slät korallfärgad hummersås med hummer och citron i bakgrunden",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SAUCE AMÉRICAINE / BISQUE",
       "title": "Hummersås (Sauce Américaine)",
@@ -4657,6 +4667,8 @@
     },
     {
       "id": "gastrique",
+      "image": "sauce-images/gastrique.webp",
+      "imageAlt": "Klar bärnstensfärgad gastrique i en grund keramikskål",
       "category": "Skysåser, Vin & Peppar",
       "kicker": "SÅS · SMAKGRUND · GASTRIQUE",
       "title": "Gastrique",
@@ -4709,6 +4721,8 @@
     },
     {
       "id": "svampsas",
+      "image": "sauce-images/svampsas.webp",
+      "imageAlt": "Gräddig svampsås med gyllene kantareller, skogssvamp och timjan",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SAUCE AUX CHAMPIGNONS",
       "title": "Svampsås (Kantarell & skogssvamp)",
@@ -4767,6 +4781,8 @@
     },
     {
       "id": "murkelsas",
+      "image": "sauce-images/murkelsas.webp",
+      "imageAlt": "Murkelsås med toppmurklor och schalottenlök",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SAUCE AUX MORILLES",
       "title": "Murkelsås",
@@ -4824,6 +4840,8 @@
     },
     {
       "id": "gorgonzolasas",
+      "image": "sauce-images/gorgonzolasas.webp",
+      "imageAlt": "Ljus gorgonzolasås med svartpeppar och gnocchi i bakgrunden",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SALSA AL GORGONZOLA",
       "title": "Gorgonzolasås",
@@ -4879,6 +4897,8 @@
     },
     {
       "id": "sauce-mornay",
+      "image": "sauce-images/sauce-mornay.webp",
+      "imageAlt": "Krämig Sauce Mornay i en räfflad såssnipa med blomkålsgratäng bakom",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SAUCE MORNAY",
       "title": "Sauce Mornay (Ostsås)",
@@ -4937,6 +4957,8 @@
     },
     {
       "id": "cheddarsas",
+      "image": "sauce-images/cheddarsas.webp",
+      "imageAlt": "Slät gyllene cheddarsås med cheddar och pommes frites i bakgrunden",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · MODERN OSTSÅS · CHEDDARSÅS",
       "title": "Cheddarsås & Modern ostsås",
@@ -4996,6 +5018,8 @@
     },
     {
       "id": "vitvinssas",
+      "image": "sauce-images/vitvinssas.webp",
+      "imageAlt": "Ljus vitvinssås med stekt torsk och citron i bakgrunden",
       "category": "Grädde, Ost & Nordiska klassiker",
       "kicker": "SÅS · SAUCE AU VIN BLANC",
       "title": "Vitvinssås",
