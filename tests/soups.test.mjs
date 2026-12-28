@@ -80,7 +80,7 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
   }
 
   assert.equal(seenCats.size, 4, "Les Soupes ska ha 4 sammanhängande kategorier");
-  assert.ok(imageCount >= 12, "Minst 12 Hero-bilder ska finnas i soup-images/");
+  assert.ok(imageCount >= 25, "Minst 25 Hero-bilder ska finnas i soup-images/");
 
   const fishSoups = data.soups.filter((s) => s.category === "Fisk & skaldjur");
   assert.ok(fishSoups.length >= 7, "Fisk & skaldjur ska innehålla minst 7 soppor");

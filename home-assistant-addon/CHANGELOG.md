@@ -1,5 +1,9 @@
 # Ändringslogg
 
+## 1.19.2 – 2026-12-28
+
+- **13 nya Hero-bilder i *Les Soupes* (nu 25 av 33 soppor klara)**: nu har alla soppor i *Krämiga grönsakssoppor*, *Svensk husman & matiga klassiker* samt samtliga 7 *Fisk & skaldjur*-soppor sina bistrofoton på plats. Bara de 8 sopporna i *Världens klassiker* återstår innan vi går vidare till foton för *Les Sauces*.
+
 ## 1.19.1 – 2026-12-27
 
 - **Enhetliga kort & visningslägen (*Lista*, *Kort*, *Breda kort*) över hela sajten**: *Alla recept*, *Les Soupes* och *Les Sauces* delar nu exakt samma tre visningslägen (`☰ Lista`, `▦ Kort`, `▭ Breda kort`) och samma kortutseende, med vanliga **`▦ Kort`** som standardvy i både *Les Soupes* och *Les Sauces*.

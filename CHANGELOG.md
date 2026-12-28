@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.19.2 – 2026-12-28
+
+- **13 nya Hero-bilder i *Les Soupes* (nu 25 av 33 soppor med bistrofoto)** ([`soups-data.json`](public/soups-data.json), [`soups.test.mjs`](tests/soups.test.mjs)):
+  - Komplett uppsättning Hero-bilder (1200×800 WebP i nordisk-fransk bistrostil) för samtliga kvarvarande soppor i **Svensk husman & matiga klassiker** (*Klassisk köttsoppa*, *Nikkalouktasoppa*, *Köttfärssoppa*, *Gulaschsoppa*, *Spenatsoppa*, *Grönkålssoppa*) samt samtliga 7 soppor i **Fisk & skaldjur** (*Klassisk fisksoppa med saffran & aioli*, *Krämig lax- och torsksoppa*, *Klar torsksoppa*, *Klar laxsoppa*, *Tomatbaserad torsksoppa*, *Kräft- & räkbisque* och *Fisk- & potatischowder*).
+  - Tre av fyra soppkategorier är nu 100 % fotoförsedda; enbart de 8 sopporna i *Världens klassiker* återstår i *Les Soupes* inför nästa bildomgång.
+
 ## 1.19.1 – 2026-12-27
 
 - **Enhetliga kort & visningslägen (*Lista*, *Kort*, *Breda kort*) i *Alla recept*, *Les Soupes* och *Les Sauces*** ([`page.tsx`](app/page.tsx), [`SoupsView.tsx`](app/SoupsView.tsx), [`HandbookView.tsx`](app/HandbookView.tsx), [`recipe-enhancements.css`](app/recipe-enhancements.css), [`soups.test.mjs`](tests/soups.test.mjs)):

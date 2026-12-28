@@ -1111,7 +1111,7 @@
       "frenchTitle": "Pot-au-feu à la suédoise",
       "subtitle": "Klar, kraftig svensk köttbuljong med mör högrev, söt kålrot, morot och purjolök",
       "intro": "En äkta svensk köttsoppa är långkokt, klar, mustig och full av vinterns godaste rotfrukter. Det är i grunden vår egen version av fransk pot-au-feu: köttet sjuder sig mört och ger en gyllene buljong som bär hela måltiden.",
-      "image": "",
+      "image": "soup-images/klassisk-kottsoppa.webp",
       "imageAlt": "Skål med klar gyllene svensk köttsoppa med möra bitar av nötkött, tärnade morötter, kålrot, potatis, purjolök och färsk persilja",
       "style": "Klar",
       "recipe": {
@@ -1204,7 +1204,7 @@
       "frenchTitle": "Soupe Nikkaloukta au chou et bœuf",
       "subtitle": "Vardagsfavorit på nötfärs, strimlad vitkål, purjolök, senap och mustig buljong",
       "intro": "Nikkalouktasoppa är svensk vardagsmat när den är som allra bäst – billig, värmande, redo på 30 minuter och full av söt fräst vitkål, brynt nötfärs och en diskret kick av senap.",
-      "image": "",
+      "image": "soup-images/nikkalouktasoppa.webp",
       "imageAlt": "Skål med mustig svensk nikkalouktasoppa med brynt nötfärs, strimlad vitkål, purjolök och en klick crème fraîche med persilja",
       "style": "Matig",
       "recipe": {
@@ -1298,7 +1298,7 @@
       "frenchTitle": "Soupe paysanne au bœuf et légumes",
       "subtitle": "Mustig, tomatrundad vardagssoppa full av potatis, morot och örtkryddad nötfärs",
       "intro": "Den klassiska svenska köttfärssoppan är en pålitlig vardagshjälte som hela familjen gillar. Tärnad potatis och morot sjuder mjuka i en fyllig tomat- och oxbuljong som håller både värme och mättnad hela kvällen.",
-      "image": "",
+      "image": "soup-images/kottfarssoppa.webp",
       "imageAlt": "Skål med mustig rödbrun köttfärssoppa fylld med nötfärs, tärnad potatis, morötter och hackad färsk persilja",
       "style": "Matig",
       "recipe": {
@@ -1393,7 +1393,7 @@
       "frenchTitle": "Soupe goulasch hongroise",
       "subtitle": "Värmande ungersk klassiker på mör högrev, söt paprika, kummin och potatis",
       "intro": "Äkta ungersk gulaschsoppa (Gulyásleves) är inget annat än ren själavärme i en skål. Generöst med lök, äkta ungerskt edelsüss-paprikapulver och en aning kummin ger en rubinröd, sammetslen buljong runt smörigt mört nötkött.",
-      "image": "",
+      "image": "soup-images/gulaschsoppa.webp",
       "imageAlt": "Skål med djupröd ungersk gulaschsoppa med möra nötköttsbitar, potatis, röd paprika och en klick syrad grädde med persilja",
       "style": "Matig",
       "recipe": {
@@ -1486,7 +1486,7 @@
       "frenchTitle": "Potage aux épinards et œuf mollet",
       "subtitle": "Vardagsklassiker på mörkt grön spenat, mild muskot, len redning och krämiga ägghalvor",
       "intro": "Klassisk svensk spenatsoppa är enkel, billig, näringsrik och klar på 20 minuter. Med en mjuk smör- och mjölredning, en aning riven muskotnöt och perfekta mjukkokta ägghalvor blir det ren nostalgi i modern tappning.",
-      "image": "",
+      "image": "soup-images/spenatsoppa.webp",
       "imageAlt": "Skål med djupgrön sammetslen spenatsoppa toppad med två mjukkokta ägghalvor med gyllene gula, en klick crème fraîche och svartpeppar",
       "style": "Krämig",
       "recipe": {
@@ -1580,7 +1580,7 @@
       "frenchTitle": "Potage au chou frisé",
       "subtitle": "Vinterklassiker med mustig grönkål, potatis, grädde och värmande kryddning",
       "intro": "Grönkålssoppa hör hemma på hela vinterhalvåret – inte bara vid jul. Den krusiga kålen ger en djup, nötig och mustig karaktär som mjukas upp perfekt av lite mjölig potatis och en skvätt grädde.",
-      "image": "",
+      "image": "soup-images/gronkalssoppa.webp",
       "imageAlt": "Skål med mörkgrön sammetslen grönkålssoppa toppad med knapriga ugnsrostade grönkålschips, crème fraîche och mjukkokt ägghalva",
       "style": "Krämig",
       "recipe": {
@@ -1671,7 +1671,7 @@
       "frenchTitle": "Soupe de poisson au safran et aïoli",
       "subtitle": "Gyllene, aromatisk fisksoppa med torsk, lax, fänkål, saffran, vitt vin och krämig aioli",
       "intro": "Den svenska bistroklassikern som känns som helgmiddag men ändå bara tar drygt 30 minuter. Saffran, fänkål, tomatpuré och vitt vin skapar en djupt aromatisk gryta där stora fina bitar av torsk och lax får sjuda sig precis saftiga.",
-      "image": "",
+      "image": "soup-images/klassisk-fisksoppa-saffran.webp",
       "imageAlt": "Skål med gyllene saffransfärgad fisksoppa med stora bitar torsk, lax och skalade räkor, toppad med krämig aioli och färsk dill",
       "style": "Krämig",
       "recipe": {
@@ -1769,7 +1769,7 @@
       "frenchTitle": "Velouté nordique au saumon, cabillaud et aneth",
       "subtitle": "Nordisk drömsoppa med mjuk potatis, purjolök, syrlig crème fraîche och massor av färsk dill",
       "intro": "Det här är den nordiska motsvarigheten till finska Lohikeitto – men med både len lax och mjäll torsk i en silkeslen buljong rundad av crème fraîche, vitt vin och en hel knippe färsk dill. Lika självklar en regnig onsdag som till söndagsmiddagen.",
-      "image": "",
+      "image": "soup-images/kramig-lax-och-torsksoppa.webp",
       "imageAlt": "Skål med vit krämig nordisk fisksoppa med stora bitar rosa lax och vit torsk, potatis, morotsslantar och rikligt med färsk dill",
       "style": "Krämig",
       "recipe": {
@@ -1864,7 +1864,7 @@
       "frenchTitle": "Nage claire de cabillaud aux légumes",
       "subtitle": "Lätt, kristallklar och djupt aromatisk fiskbuljong med mjäll torsk, spröda rotfrukter och örter",
       "intro": "När du vill ha en ren, lätt och uppfriskande fisksoppa utan grädde är en klar fiskbuljong (fransk nage) oslagbar. Vitvin, fänkål, morot, purjolök och färsk dill skapar en skimrande, mineralisk buljong där fin torsk verkligen får spela huvudrollen.",
-      "image": "",
+      "image": "soup-images/klar-fisksoppa-torsk-rotfrukter.webp",
       "imageAlt": "Skål med klar gyllene fisksoppa med stora snövita bitar av torsk, tunna strimlor av morot, fänkål och purjolök samt färsk dill och citron",
       "style": "Klar",
       "recipe": {
@@ -1960,7 +1960,7 @@
       "frenchTitle": "Bouillon de saumon au fenouil et citron",
       "subtitle": "Frisk, skimrande buljong med saftig lax, söt fänkål, spänstiga sockerärter och citron",
       "intro": "Laxens naturliga rikedom kommer fram på ett helt annat, mycket lättare sätt i en klar buljong än i en tung gräddsoppa. Söt strimlad fänkål, små potatistärningar, vitt vin och färsk citron skapar en strålande fräsch soppa som känns som vår och hav.",
-      "image": "",
+      "image": "soup-images/klar-laxsoppa-fankal-citron.webp",
       "imageAlt": "Skål med klar gyllene laxsoppa med rosa laxkuber, tunt skivad fänkål, potatis, gröna sockerärter, färsk dill och tunn citronskiva",
       "style": "Klar",
       "recipe": {
@@ -2053,7 +2053,7 @@
       "frenchTitle": "Soupe provençale de cabillaud à la tomate",
       "subtitle": "Sydfransk, solig och lätt fisksoppa på krossade tomater, torsk, fänkål, vitlök och timjan",
       "intro": "En lättare, medelhavsdoftande kusin till bouillabaisse – full av söta tomater, vitlök, fänkål, vitt vin och färska örter, men klar på under 35 minuter. Perfekt när du vill ha en kraftfull torsksoppa helt utan grädde.",
-      "image": "",
+      "image": "soup-images/tomatbaserad-torsksoppa.webp",
       "imageAlt": "Skål med rustik röd tomatbaserad torsksoppa med stora snövita torskbitar, fänkål, timjan, olivolja och rostat vitlöksbröd vid kanten",
       "style": "Matig",
       "recipe": {
@@ -2148,7 +2148,7 @@
       "frenchTitle": "Bisque d’écrevisses et crevettes",
       "subtitle": "Intensiv, sammetslen skaldjursbisque på rostade skal, tomatpuré, vitt vin, grädde och dill",
       "intro": "En äkta hemgjord skaldjurssoppa slår precis allt – och hemligheten är inte dyrare än skalen som annars åker i komposten. Genom att rosta räk- eller kräftskal hårt med morot, lök och tomatpuré får du en djupt korallröd, magiskt fyllig bisque.",
-      "image": "",
+      "image": "soup-images/kraft-och-raksoppa.webp",
       "imageAlt": "Skål med korallfärgad sammetslen skaldjursbisque toppad med handskalade räkor, kräftstjärtar, crème fraîche-virvel och färsk dill",
       "style": "Krämig",
       "recipe": {
@@ -2245,7 +2245,7 @@
       "frenchTitle": "Chaudrée de poisson aux pommes de terre",
       "subtitle": "Matig, rustik fisksoppa med torsk, lax, tärnad potatis, majs, rökigt fläsk och timjan",
       "intro": "En äkta chowder är tjockare, matigare och mer ombonad än en vanlig fisksoppa – full av mjuk potatis, söt majs, en aning rökigt sidfläsk (eller bacon) och stora saftiga bitar av torsk och lax. En hel middag i en enda rykande skål.",
-      "image": "",
+      "image": "soup-images/fisk-och-potatischowder.webp",
       "imageAlt": "Skål med tjock krämig fisk- och potatischowder med bitar av vit torsk, lax, potatis, sötmajs, knaperstekt bacon och gräslök",
       "style": "Matig",
       "recipe": {
