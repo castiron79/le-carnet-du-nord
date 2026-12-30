@@ -1,5 +1,11 @@
 # Ändringslogg
 
+## 1.19.14 – 2026-12-30
+
+- **Stegtimers i *Les Soupes* och *Les Sauces*** ([`SoupsView.tsx`](app/SoupsView.tsx), [`HandbookView.tsx`](app/HandbookView.tsx), [`server.py`](home-assistant-addon/rootfs/app/server.py), [`soups-data.json`](public/soups-data.json), [`handbook-data.json`](public/handbook-data.json)):
+  - Tagit bort totaltidstimern ovanför ingredienslistan i både *Les Soupes* och *Les Sauces*; totaltiden visas kvar som ren tidsinformation.
+  - Lagt till granskade stegtimers direkt i steglistan för alla steg med uttryckliga tider (126 timers i *Les Soupes* och 205 timers i *Les Sauces*), med samma centrala Green-timerreglage (`StepTimer`) som vanliga recept.
+
 ## 1.19.13 – 2026-12-28
 
 - Les Sauces har fått åtta nya bilder, bland annat till béarnaise och de fyra dessertsåserna. Alla 91 såser har nu en egen bild med svensk bildbeskrivning.

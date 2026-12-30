@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { validateTimers } from "../app/step-timers.mjs";
 
 const root = new URL("../", import.meta.url);
 const read = (path) => readFile(new URL(path, root), "utf8");
@@ -24,6 +25,7 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
   const seenCats = new Set();
   let prevCat = null;
   let imageCount = 0;
+  let timerCount = 0;
 
   for (const s of data.soups) {
     assert.ok(s.id && !ids.has(s.id), `Unikt sopp-ID krävs: ${s.id}`);
@@ -43,6 +45,13 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
     assert.ok(s.recipe?.time && s.recipe?.activeTime);
     assert.ok(Array.isArray(s.recipe.ingredients) && s.recipe.ingredients.length >= 5);
     assert.ok(Array.isArray(s.recipe.steps) && s.recipe.steps.length >= 4);
+    assert.ok(Array.isArray(s.recipe.timers), `Soppa saknar timers-lista i ${s.id}`);
+    assert.deepEqual(
+      validateTimers({ version: 1, timers: s.recipe.timers }, s.recipe.steps.length),
+      [],
+      `Ogiltiga stegtimers i ${s.id}`,
+    );
+    timerCount += s.recipe.timers.length;
     assert.ok(Array.isArray(s.variants) && s.variants.length >= 3, `Minst 3 varianter krävs i ${s.id}`);
     for (const v of s.variants) {
       assert.ok(v.title && v.tag && v.summary && v.how, `Ofullständig variant i ${s.id}`);
@@ -81,6 +90,7 @@ test("Les Soupes-datan är giltig, synkroniserad och följer Le Carnets redaktio
 
   assert.equal(seenCats.size, 4, "Les Soupes ska ha 4 sammanhängande kategorier");
   assert.equal(imageCount, data.soups.length, "Varje soppa ska ha en Hero-bild");
+  assert.ok(timerCount >= 100, "Les Soupes ska ha granskade stegtimers");
 
   const fishSoups = data.soups.filter((s) => s.category === "Fisk & skaldjur");
   assert.ok(fishSoups.length >= 7, "Fisk & skaldjur ska innehålla minst 7 soppor");
@@ -121,6 +131,10 @@ test("Les Soupes, Les Sauces och Alla recept delar enhetliga lägen: Lista, Kort
   }
   assert.match(soupsView, /useState<"list" \| "grid" \| "wide">\([\s\S]*?return "grid"/);
   assert.match(handbookView, /useState<"list" \| "grid" \| "wide">\([\s\S]*?return "grid"/);
+  assert.doesNotMatch(soupsView, /hbTimerBtn|startSoupTimer/, "Les Soupes ska inte ha någon totaltidstimer ovanför ingredienslistan");
+  assert.match(soupsView, /<StepTimer[\s\S]*recipeId=\{`soup-\$\{entry\.id\}`\}/, "Les Soupes ska visa stegtimers i steglistan");
+  assert.doesNotMatch(handbookView, /hbTimerBtn|startSauceTimer/, "Les Sauces ska inte ha någon totaltidstimer ovanför ingredienslistan");
+  assert.match(handbookView, /<StepTimer[\s\S]*recipeId=\{`sauce-\$\{entry\.id\}`\}/, "Les Sauces ska visa stegtimers i steglistan");
   assert.match(configYaml, /default_servings:\s*2/);
   assert.match(configYaml, /default_servings:\s*list\(2\|4\)\?/);
   assert.match(svYaml, /default_servings:/);

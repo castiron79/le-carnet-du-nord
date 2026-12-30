@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { parseActiveMinutes, parseBaseServings, RecipeHandbookLinks, type HandbookSection } from "./HandbookView";
+import { parseBaseServings, RecipeHandbookLinks, type HandbookSection } from "./HandbookView";
 import { scaleIngredientText } from "./portion-scaling.mjs";
 import { matchesSearchQuery } from "./search-utils.mjs";
-import { quickTimerKey, timerAction, useTimers } from "./timer-store";
+import StepTimer from "./StepTimer";
+import type { StepTimerDefinition } from "./step-timers.mjs";
 
 export type SoupVariant = {
   title: string;
@@ -39,6 +40,7 @@ export type SoupEntry = {
     method?: string;
     ingredients: string[];
     steps: string[];
+    timers?: StepTimerDefinition[];
   };
   variants: SoupVariant[];
   macros: SoupMacros;
@@ -123,15 +125,7 @@ function SoupDetailBody({
   const baseServings = parseBaseServings(entry.recipe.yield);
   const [servings, setServings] = useState(defaultServings || baseServings);
   const [doneSteps, setDoneSteps] = useState<Record<number, boolean>>({});
-  const timerStore = useTimers();
-  const activeMins = parseActiveMinutes(entry.recipe.time);
-
-  function startSoupTimer() {
-    if (activeMins <= 0) return;
-    const key = quickTimerKey(entry.title, activeMins);
-    const existing = timerStore.view?.timers.find((t) => t.key === key);
-    void timerAction(key, "start", existing?.revision ?? 0);
-  }
+  const recipeTimers = entry.recipe.timers || [];
 
   const handbookText = `${entry.title} ${entry.intro} ${entry.recipe.ingredients.join(" ")} ${entry.recipe.steps.join(" ")} ${entry.variants.map((v) => `${v.title} ${v.how}`).join(" ")}`;
 
@@ -182,9 +176,6 @@ function SoupDetailBody({
             </div>
             <span>◷ {entry.recipe.time}</span>
             {entry.recipe.method && <span className="hbMethodTag">✦ {entry.recipe.method}</span>}
-            {timerStore.online && activeMins > 0 && (
-              <button type="button" className="hbTimerBtn" onClick={startSoupTimer}>◷ Starta {activeMins} min timer</button>
-            )}
           </div>
         </div>
         {servings !== baseServings && (
@@ -210,9 +201,13 @@ function SoupDetailBody({
           </div>
           <div className="hbRecipeSteps">
             <h4>Gör så här</h4>
+            {recipeTimers.length > 0 && (
+              <p className="visualTimerHint">Timern fortsätter på Green även när skärmen är avstängd.</p>
+            )}
             <ol>
               {entry.recipe.steps.map((step, idx) => {
                 const isDone = Boolean(doneSteps[idx]);
+                const stepTimers = recipeTimers.filter((t) => t.step === idx + 1);
                 return (
                   <li key={idx} className={isDone ? "stepDone" : ""}>
                     <button
@@ -224,7 +219,21 @@ function SoupDetailBody({
                     >
                       <i>{isDone ? "✓" : idx + 1}</i>
                     </button>
-                    <span>{step}</span>
+                    <div className="stepContents">
+                      <span>{step}</span>
+                      {stepTimers.length > 0 && (
+                        <div className="stepControls">
+                          {stepTimers.map((timer) => (
+                            <StepTimer
+                              key={timer.id}
+                              recipeId={`soup-${entry.id}`}
+                              timer={timer}
+                              showLabel={stepTimers.length > 1}
+                            />
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   </li>
                 );
               })}

@@ -44,6 +44,27 @@
           "Häll i krossade tomater, buljong och socker. Koka upp och låt sjuda under lock på låg värme i 15 minuter så att syran rundas av.",
           "Lyft kastrullen av värmen, tillsätt större delen av basilikabladen och vispgrädden och mixa helt slätt med stavmixer.",
           "Smaka av med vinäger, salt och nymalen svartpeppar. Värm försiktigt upp igen utan att koka och toppa med färsk basilika och en ringel god olivolja."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 1,
+            "label": "Svetta gul lök",
+            "seconds": 300,
+            "note": "Kontrollera efter 5 min; receptet anger 5–6 min."
+          },
+          {
+            "id": "fras-tomatpure",
+            "step": 2,
+            "label": "Fräs vitlök och tomatpuré",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 3,
+            "label": "Sjud tomatsoppan",
+            "seconds": 900
+          }
         ]
       },
       "variants": [
@@ -135,6 +156,28 @@
           "Koka upp och sjud på medellåg värme i 15–18 minuter tills potatisen faller isär när du trycker den mot kastrullkanten.",
           "Plocka ur lagerblad och timjankvistar. Mixa soppan slät med stavmixer – kör bara tills den är len så att stärkelsen inte blir klistrig.",
           "Rör ner vispgrädden, värm upp försiktigt och smaka av noga med salt och nymalen vitpeppar. Toppa med rikligt med färsk gräslök."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 1,
+            "label": "Svetta purjolök och lök",
+            "seconds": 480,
+            "note": "Kontrollera efter 8 min; receptet anger 8–10 min."
+          },
+          {
+            "id": "fras-potatis",
+            "step": 2,
+            "label": "Fräs vitlök och potatis",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 3,
+            "label": "Sjud tills potatisen faller isär",
+            "seconds": 900,
+            "note": "Kontrollera efter 15 min; receptet anger 15–18 min."
+          }
         ]
       },
       "variants": [
@@ -226,6 +269,27 @@
           "Lägg i blomkålen, häll på buljong och mjölk, koka upp och sjud under lock i 15 minuter tills blomkålen är helt mjuk.",
           "Mixa soppan helt slät och luftig med stavmixer (kör gärna 1–2 minuter – blomkål tål att mixas länge och blir bara lenare).",
           "Rör ner vispgrädde, riven muskot och citronsaft. Smaka av med salt och vitpeppar. Stek eventuella sparade minibuketter i lite extra smör tills de får gyllene kanter och toppa skålarna."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 2,
+            "label": "Svetta lök och vitlök",
+            "seconds": 300
+          },
+          {
+            "id": "sjud-blomkal",
+            "step": 3,
+            "label": "Sjud blomkålen mjuk",
+            "seconds": 900
+          },
+          {
+            "id": "mixa-soppa",
+            "step": 4,
+            "label": "Mixa soppan helt slät",
+            "seconds": 60,
+            "note": "Kontrollera efter 1 min; receptet anger 1–2 min."
+          }
         ]
       },
       "variants": [
@@ -316,6 +380,27 @@
           "Tillsätt potatistärningar, broccolistam och buljong. Koka upp och sjud i 8 minuter tills potatis och stam börjar mjukna.",
           "Lägg i broccolibuketterna och sjud utan lock i exakt 5–6 minuter tills buketterna precis är mjuka och klargröna.",
           "Ta av från värmen, tillsätt grädde eller crème fraîche och mixa genast slätt med stavmixer. Smaka av med citronsaft, salt och svartpeppar."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 2,
+            "label": "Svetta lök och vitlök",
+            "seconds": 240
+          },
+          {
+            "id": "sjud-potatis-stam",
+            "step": 3,
+            "label": "Sjud potatis och broccolistam",
+            "seconds": 480
+          },
+          {
+            "id": "sjud-buketter",
+            "step": 4,
+            "label": "Sjud broccolibuketterna",
+            "seconds": 300,
+            "note": "Kontrollera efter 5 min; receptet anger 5–6 min."
+          }
         ]
       },
       "variants": [
@@ -406,6 +491,28 @@
           "Häll på buljongen, koka upp och sjud under lock i 15–18 minuter tills morötterna är helt mjuka.",
           "Mixa soppan helt slät och luftig med stavmixer.",
           "Rör ner resten av den rivna ingefäran (ger frisk toppnot), grädde och citronsaft. Smaka av med salt och svartpeppar."
+        ],
+        "timers": [
+          {
+            "id": "fras-lok-ingefara",
+            "step": 1,
+            "label": "Fräs lök, vitlök och ingefära",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          },
+          {
+            "id": "fras-morotter",
+            "step": 2,
+            "label": "Fräs morotsslantarna",
+            "seconds": 180
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 3,
+            "label": "Sjud tills morötterna är mjuka",
+            "seconds": 900,
+            "note": "Kontrollera efter 15 min; receptet anger 15–18 min."
+          }
         ]
       },
       "variants": [
@@ -498,6 +605,20 @@
           "Häll på varm buljong och koka upp. Låt sjuda 5 minuter så smakerna sätter sig.",
           "Tillsätt 10 g smör och vispgrädde och mixa helt slätt och fluffigt med stavmixer.",
           "Smaka av med muskot, äppelcidervinäger eller citronsaft, salt och nymalen svartpeppar. Späd med lite vatten om den är mycket tjock."
+        ],
+        "timers": [
+          {
+            "id": "rosta-pumpa",
+            "step": 1,
+            "label": "Rosta pumpa och lök i ugn",
+            "seconds": 1500
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 3,
+            "label": "Sjud pumpasoppan",
+            "seconds": 300
+          }
         ]
       },
       "variants": [
@@ -589,6 +710,27 @@
           "Lägg i avrunna jordärtskockor och potatis och fräs försiktigt 2 minuter. Slå på det vita vinet och låt koka in till hälften.",
           "Häll på buljongen och sjud under lock i 15–18 minuter tills allt är helt mjukt.",
           "Mixa soppan helt slät med stavmixer, rör ner vispgrädde och smaka av med citronsaft, salt och vitpeppar. Värm varsamt upp före servering."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 2,
+            "label": "Svetta schalottenlök och vitlök",
+            "seconds": 240
+          },
+          {
+            "id": "fras-kockor",
+            "step": 3,
+            "label": "Fräs jordärtskockor och potatis",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 4,
+            "label": "Sjud soppan under lock",
+            "seconds": 900,
+            "note": "Kontrollera efter 15 min; receptet anger 15–18 min."
+          }
         ]
       },
       "variants": [
@@ -679,6 +821,28 @@
           "Häll i de frysta ärterna, låt koka upp igen och sjud utan lock i bara 3–4 minuter så att de precis blir varma och mjuka med full grön färg.",
           "Lyft genast av värmen, tillsätt vispgrädden och mixa helt slätt med stavmixer (passera gärna genom sil om du vill ha helt utan ärtskal).",
           "Smaka av med citronsaft, salt och svartpeppar. Servera genast medan färgen lyser klargrön."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 1,
+            "label": "Svetta schalottenlök och vitlök",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          },
+          {
+            "id": "reducera-vin",
+            "step": 2,
+            "label": "Reducera det vita vinet",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-arter",
+            "step": 3,
+            "label": "Sjud de gröna ärterna",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          }
         ]
       },
       "variants": [
@@ -772,6 +936,40 @@
           "Pudra över vetemjölet och rör om i 1 minut. Häll på vitt vin (eller sherry) och låt koka in nästan helt under omrörning.",
           "Slå på buljongen (och silat svampvatten + finhackad blötlagd karljohan om du använder det) samt soja. Koka upp och sjud på medellåg värme i 12 minuter.",
           "Tillsätt vispgrädden och mixa soppan slät (eller halvgrov om du gillar lite tuggmotstånd). Stek den sparade svampen knaprig i resterande 5 g smör. Smaka av soppan med citronsaft, salt och svartpeppar och toppa med stekt svamp och färsk timjan."
+        ],
+        "timers": [
+          {
+            "id": "torrfras-svamp",
+            "step": 1,
+            "label": "Torrfräs svampen",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          },
+          {
+            "id": "bryn-svamp",
+            "step": 2,
+            "label": "Bryn svampen i smör",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          },
+          {
+            "id": "fras-lok-timjan",
+            "step": 2,
+            "label": "Fräs lök, vitlök och timjan",
+            "seconds": 120
+          },
+          {
+            "id": "fras-mjol",
+            "step": 3,
+            "label": "Fräs vetemjölet",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 4,
+            "label": "Sjud svampsoppan",
+            "seconds": 720
+          }
         ]
       },
       "variants": [
@@ -864,6 +1062,46 @@
           "Smält 15 g smör i en kastrull på medellåg värme. Svetta schalottenlöken mjuk i 3 minuter, pudra över vetemjölet och fräs 1 minut utan färg.",
           "Vispa ner vitt vin och den varma silade sparrisbuljongen lite i taget. Lägg i sparrisbitarna (inte knopparna) och sjud i 8–10 minuter (12–15 min för vit sparris) tills de är helt mjuka.",
           "Mixa soppan helt slät med stavmixer och sila gärna genom grovmaskig sil för helt trådfri textur. Rör ner vispgrädden och lägg i de sparade sparrisknopparna – sjud 3 minuter tills knopparna är spänstiga. Smaka av med citronsaft, salt och vitpeppar."
+        ],
+        "timers": [
+          {
+            "id": "sjud-sparrisbuljong",
+            "step": 2,
+            "label": "Sjud sparrisbuljongen",
+            "seconds": 600
+          },
+          {
+            "id": "svetta-lok",
+            "step": 3,
+            "label": "Svetta schalottenlöken",
+            "seconds": 180
+          },
+          {
+            "id": "fras-mjol",
+            "step": 3,
+            "label": "Fräs vetemjölet utan färg",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-gron-sparris",
+            "step": 4,
+            "label": "Sjud grön sparris",
+            "seconds": 480,
+            "note": "Kontrollera efter 8 min; receptet anger 8–10 min."
+          },
+          {
+            "id": "sjud-vit-sparris",
+            "step": 4,
+            "label": "Sjud vit sparris",
+            "seconds": 720,
+            "note": "Kontrollera efter 12 min; receptet anger 12–15 min."
+          },
+          {
+            "id": "sjud-knoppar",
+            "step": 5,
+            "label": "Sjud sparrisknopparna",
+            "seconds": 180
+          }
         ]
       },
       "variants": [
@@ -957,6 +1195,33 @@
           "Lägg i sötpotatis och större delen av majskornen (spara 0,5 dl), slå på buljongen och koka upp. Sjud under lock i 15 minuter tills sötpotatisen är helt mjuk.",
           "Rosta under tiden de sparade majskornen i en torr het stekpanna i 3–4 minuter tills de får lätt sotade gyllene fläckar.",
           "Mixa soppan slät med stavmixer, rör ner kokosmjölk (eller grädde) och smaka av ordentligt med limesaft, salt och svartpeppar. Toppa med de rostade majskornen."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 1,
+            "label": "Svetta lök och vitlök",
+            "seconds": 240
+          },
+          {
+            "id": "fras-kryddor",
+            "step": 2,
+            "label": "Fräs rökt paprika och spiskummin",
+            "seconds": 30
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 3,
+            "label": "Sjud tills sötpotatisen är mjuk",
+            "seconds": 900
+          },
+          {
+            "id": "rosta-majs",
+            "step": 4,
+            "label": "Rosta majskornen",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          }
         ]
       },
       "variants": [
@@ -1046,6 +1311,22 @@
           "Lägg ner lök, ev. morot, rimmat sidfläsk i hel bit (eller buljong), lagerblad, timjan och mejram. Sänk till låg värme och låt sjuda lugnt under lock på glänt i 1 timme till 1 timme 15 minuter, tills ärterna spruckit och soppan tjocknat fint. Rör då och då mot slutet så inget bränner fast.",
           "Lyft upp sidfläsket och skär i små tärningar (eller skivor att lägga bredvid). Plocka bort lagerbladet (och den hela löken om du inte hackade den).",
           "Justera konsistensen med lite varmt vatten om soppan blivit för tjock, smaka av med salt, peppar och ev. mer mejram och servera rykande het med senap."
+        ],
+        "timers": [
+          {
+            "id": "blotlagg-arter",
+            "step": 1,
+            "label": "Blötlägg gula ärter",
+            "seconds": 28800,
+            "note": "Kontrollera efter 8 timmar; receptet anger 8–12 timmar (över natten)."
+          },
+          {
+            "id": "sjud-artsoppa",
+            "step": 3,
+            "label": "Sjud ärtsoppan",
+            "seconds": 3600,
+            "note": "Kontrollera efter 1 timme; receptet anger 1 timme till 1 timme 15 min."
+          }
         ]
       },
       "variants": [
@@ -1139,6 +1420,32 @@
           "Lägg i morötter, kålrot, rotselleri och potatis. Sjud vidare i 20 minuter tills rotfrukterna och köttet är helt mjuka.",
           "Rör ner skivad purjolök och låt sjuda 5 minuter till så purjolöken blir mjuk men fortfarande grön.",
           "Plocka ur lagerbladen, smaka av buljongen noga med salt och nymalen svartpeppar och strö över rikligt med färsk persilja."
+        ],
+        "timers": [
+          {
+            "id": "skumma-buljong",
+            "step": 1,
+            "label": "Skumma buljongen",
+            "seconds": 300
+          },
+          {
+            "id": "sjud-kott",
+            "step": 2,
+            "label": "Sjud köttet under lock",
+            "seconds": 3600
+          },
+          {
+            "id": "sjud-rotfrukter",
+            "step": 3,
+            "label": "Sjud med rotfrukter och potatis",
+            "seconds": 1200
+          },
+          {
+            "id": "sjud-purjolok",
+            "step": 4,
+            "label": "Sjud purjolöken",
+            "seconds": 300
+          }
         ]
       },
       "variants": [
@@ -1231,6 +1538,35 @@
           "Rör ner tomatpuré och senap och låt fräsa 1 minut.",
           "Häll på oxbuljong, soja och lagerblad. Koka upp och sjud under lock i 12–15 minuter tills vitkålen är mör men fortfarande har lite spänst.",
           "Plocka ur lagerbladet, smaka av med salt, peppar och eventuellt lite mer senap. Servera med en rejäl klick crème fraîche och hackad persilja."
+        ],
+        "timers": [
+          {
+            "id": "bryn-fars",
+            "step": 1,
+            "label": "Bryn färsen gyllenbrun",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          },
+          {
+            "id": "fras-kal",
+            "step": 2,
+            "label": "Fräs vitkål och purjolök",
+            "seconds": 300,
+            "note": "Kontrollera efter 5 min; receptet anger 5–6 min."
+          },
+          {
+            "id": "fras-tomatpure",
+            "step": 3,
+            "label": "Fräs tomatpuré och senap",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 4,
+            "label": "Sjud soppan under lock",
+            "seconds": 720,
+            "note": "Kontrollera efter 12 min; receptet anger 12–15 min."
+          }
         ]
       },
       "variants": [
@@ -1328,6 +1664,27 @@
           "Lägg i potatis, morötter och rotselleri. Slå på krossade tomater och buljong.",
           "Koka upp och sjud under lock på medellåg värme i 18–20 minuter tills potatis och rotfrukter är helt mjuka.",
           "Smaka av med salt, nymalen svartpeppar och gärna en skvätt rödvinsvinäger. Strö över färsk persilja före servering."
+        ],
+        "timers": [
+          {
+            "id": "fras-lok",
+            "step": 2,
+            "label": "Fräs lök och vitlök",
+            "seconds": 180
+          },
+          {
+            "id": "fras-tomatpure",
+            "step": 2,
+            "label": "Fräs tomatpuré och kryddor",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 4,
+            "label": "Sjud tills potatis och rotfrukter är mjuka",
+            "seconds": 1080,
+            "note": "Kontrollera efter 18 min; receptet anger 18–20 min."
+          }
         ]
       },
       "variants": [
@@ -1423,6 +1780,34 @@
           "Dra grytan från plattan (så paprikan inte bränns!), rör ner paprikapulver och cayennepeppar ordentligt i fettet och ställ tillbaka på värmen.",
           "Lägg tillbaka köttet, slå på oxbuljong och lagerblad, koka upp och sjud stilla under lock i 1 timme tills köttet nästan är helt mört.",
           "Lägg i potatis, morot och tärnad röd paprika. Sjud vidare i 20–25 minuter tills köttet faller isär och grönsakerna är mjuka. Smaka av med salt, peppar och ev. 1 tsk rödvinsvinäger."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok",
+            "step": 2,
+            "label": "Svetta löken mjuk och gyllene",
+            "seconds": 480,
+            "note": "Kontrollera efter 8 min; receptet anger 8–10 min."
+          },
+          {
+            "id": "fras-kryddor",
+            "step": 2,
+            "label": "Fräs vitlök, kummin och tomatpuré",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-kott",
+            "step": 4,
+            "label": "Sjud köttet under lock",
+            "seconds": 3600
+          },
+          {
+            "id": "sjud-gronsaker",
+            "step": 5,
+            "label": "Sjud med potatis, morot och paprika",
+            "seconds": 1200,
+            "note": "Kontrollera efter 20 min; receptet anger 20–25 min."
+          }
         ]
       },
       "variants": [
@@ -1513,6 +1898,45 @@
           "Pudra över vetemjölet och vispa ihop till en ljus redning i 1 minut. Vispa ner den varma buljongen lite i taget så inga klumpar bildas och sjud i 5 minuter.",
           "Lägg i spenaten och grädden (eller mjölken). Sjud i 3–4 minuter tills spenaten är genomvarm och mjuk.",
           "Mixa soppan helt slät med stavmixer (eller lämna den lätt grov om du föredrar bladstruktur). Smaka av med muskot, citronsaft, salt och vitpeppar och servera direkt med varma ägghalvor."
+        ],
+        "timers": [
+          {
+            "id": "koka-agg-kramig",
+            "step": 1,
+            "label": "Koka ägg (krämig gula)",
+            "seconds": 420
+          },
+          {
+            "id": "koka-agg-fast",
+            "step": 1,
+            "label": "Koka ägg (fastare gula)",
+            "seconds": 480
+          },
+          {
+            "id": "svetta-lok",
+            "step": 2,
+            "label": "Svetta lök och vitlök",
+            "seconds": 180
+          },
+          {
+            "id": "fras-redning",
+            "step": 3,
+            "label": "Fräs redningen",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-buljong",
+            "step": 3,
+            "label": "Sjud buljongen",
+            "seconds": 300
+          },
+          {
+            "id": "sjud-spenat",
+            "step": 4,
+            "label": "Sjud spenaten och grädden",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          }
         ]
       },
       "variants": [
@@ -1606,6 +2030,33 @@
           "Lägg i potatistärningarna och buljongen, koka upp och sjud i 8 minuter.",
           "Tillsätt grönkålen och sjud under lock i 10–12 minuter tills kålen och potatisen är riktigt mjuka.",
           "Tillsätt vispgrädden och mixa soppan helt slät (eller lätt rustik med små kålbitar kvar). Smaka av med muskot, äppelcidervinäger, salt och nymalen svartpeppar."
+        ],
+        "timers": [
+          {
+            "id": "rosta-gronkalschips",
+            "step": 1,
+            "label": "Rosta grönkålschips (valfritt)",
+            "seconds": 480
+          },
+          {
+            "id": "svetta-lok",
+            "step": 2,
+            "label": "Svetta lök och vitlök",
+            "seconds": 240
+          },
+          {
+            "id": "sjud-potatis",
+            "step": 3,
+            "label": "Sjud potatisen",
+            "seconds": 480
+          },
+          {
+            "id": "sjud-gronkal",
+            "step": 4,
+            "label": "Sjud grönkålen under lock",
+            "seconds": 600,
+            "note": "Kontrollera efter 10 min; receptet anger 10–12 min."
+          }
         ]
       },
       "variants": [
@@ -1702,6 +2153,41 @@
           "Häll i vitt vin och låt koka ner till hälften i 2–3 minuter. Slå på fiskbuljong och vispgrädde, koka upp och sjud på medellåg värme i 10 minuter.",
           "Smaka av basen ordentligt med citronsaft, salt, vitpeppar och en gnutta cayennepeppar – basen ska vara klar innan fisken går i.",
           "Sänk värmen till absolut lägsta (det får inte koka), lägg i torsk- och laxkuberna och låt sjuda lugnt under lock i 4–5 minuter tills fisken precis skivar sig. Toppa med räkor, fänkålsdill och en klick aioli."
+        ],
+        "timers": [
+          {
+            "id": "svetta-gronsaker",
+            "step": 1,
+            "label": "Svetta fänkål, purjolök och morot",
+            "seconds": 360,
+            "note": "Kontrollera efter 6 min; receptet anger 6–7 min."
+          },
+          {
+            "id": "fras-saffran",
+            "step": 2,
+            "label": "Fräs vitlök, tomatpuré och saffran",
+            "seconds": 60
+          },
+          {
+            "id": "reducera-vin",
+            "step": 3,
+            "label": "Reducera det vita vinet",
+            "seconds": 120,
+            "note": "Kontrollera efter 2 min; receptet anger 2–3 min."
+          },
+          {
+            "id": "sjud-bas",
+            "step": 3,
+            "label": "Sjud fiskbuljong och grädde",
+            "seconds": 600
+          },
+          {
+            "id": "sjud-fisk",
+            "step": 5,
+            "label": "Låt fisken dra under lock",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          }
         ]
       },
       "variants": [
@@ -1798,6 +2284,40 @@
           "Vispa ner crème fraîche i den sjudande buljongen (fet crème fraîche tål kokning utan att skära sig) och låt sjuda lugnt 2–3 minuter.",
           "Smaka av buljongen med citronsaft, salt och vitpeppar så att syran och sältan sitter perfekt.",
           "Sänk till lägsta värme, lägg varsamt ner lax- och torskkuberna samt hälften av dillen. Lägg på lock och låt dra i 4–5 minuter tills fisken precis faller i skivor. Toppa med resten av dillen och lite rivet citronskal."
+        ],
+        "timers": [
+          {
+            "id": "svetta-gronsaker",
+            "step": 1,
+            "label": "Svetta purjolök och morötter",
+            "seconds": 300
+          },
+          {
+            "id": "fras-vin",
+            "step": 2,
+            "label": "Låt vinet fräsa in",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-potatis",
+            "step": 2,
+            "label": "Sjud potatis och morötter",
+            "seconds": 720
+          },
+          {
+            "id": "sjud-creme-fraiche",
+            "step": 3,
+            "label": "Sjud med crème fraîche",
+            "seconds": 120,
+            "note": "Kontrollera efter 2 min; receptet anger 2–3 min."
+          },
+          {
+            "id": "dra-fisk",
+            "step": 5,
+            "label": "Låt fisken dra under lock",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          }
         ]
       },
       "variants": [
@@ -1893,6 +2413,34 @@
           "Häll på vitt vin och låt sjuda 2 minuter. Tillsätt potatistärningar, fiskbuljong, lagerblad och vitpepparkorn. Koka upp och sjud stilla i 12 minuter tills potatis och rotfrukter är mjuka men har lätt spänst.",
           "Plocka ur lagerbladet och smaka av den klara buljongen noga med citronsaft, salt och vitpeppar.",
           "Sänk värmen till absolut lägsta, lägg varsamt i torskbitarna och låt dem pochera stilla under lock i 4–5 minuter tills fisken precis faller isär i vita skivor. Toppa med rikligt med dill, persilja och några droppar god olivolja."
+        ],
+        "timers": [
+          {
+            "id": "svetta-gronsaker",
+            "step": 2,
+            "label": "Svetta rotfrukter och lök",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          },
+          {
+            "id": "sjud-vin",
+            "step": 3,
+            "label": "Låt vinet sjuda",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-rotfrukter",
+            "step": 3,
+            "label": "Sjud potatis och rotfrukter",
+            "seconds": 720
+          },
+          {
+            "id": "pochera-torsk",
+            "step": 5,
+            "label": "Pochera torsken under lock",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          }
         ]
       },
       "variants": [
@@ -1988,6 +2536,34 @@
           "Smaka av den klara buljongen med citronsaft, rivet citronskal, salt och svartpeppar.",
           "Sänk värmen till lägsta, lägg varsamt i laxkuberna och de strimlade sockerärterna. Lägg på lock och låt dra i 4–5 minuter tills laxen precis är saftig och skivig (den får gärna ha en lätt mjuk rosa kärna).",
           "Toppa med färsk dill, sparade fänkålsvippor och ett par droppar fruktig olivolja. Servera genast."
+        ],
+        "timers": [
+          {
+            "id": "svetta-fankal",
+            "step": 1,
+            "label": "Svetta fänkål och lök",
+            "seconds": 300
+          },
+          {
+            "id": "koka-in-vin",
+            "step": 2,
+            "label": "Låt vinet koka in",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-potatis",
+            "step": 2,
+            "label": "Sjud potatisen under lock",
+            "seconds": 600,
+            "note": "Kontrollera efter 10 min; receptet anger 10–12 min."
+          },
+          {
+            "id": "dra-lax",
+            "step": 4,
+            "label": "Låt laxen dra under lock",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          }
         ]
       },
       "variants": [
@@ -2083,6 +2659,40 @@
           "Häll i vitt vin och låt koka in i 2 minuter. Tillsätt krossade tomater, fiskbuljong, potatistärningar, timjankvistar och apelsinskal. Koka upp och sjud under lock i 15 minuter tills potatisen är mjuk.",
           "Plocka ur timjankvistar och apelsinskal. Smaka av den rika tomatbuljongen med salt, svartpeppar och ev. en gnutta socker eller pressad citron.",
           "Sänk till lägsta värme, lägg varsamt i torskbitarna och låt sjuda lugnt under lock i 4–5 minuter tills fisken precis faller i skivor. Toppa med hackad persilja eller basilika och en ringel god olivolja."
+        ],
+        "timers": [
+          {
+            "id": "svetta-fankal",
+            "step": 1,
+            "label": "Svetta lök och fänkål",
+            "seconds": 360
+          },
+          {
+            "id": "fras-kryddor",
+            "step": 2,
+            "label": "Fräs vitlök, tomatpuré och kryddor",
+            "seconds": 60,
+            "note": "Kontrollera efter 1 min; receptet anger 1–2 min."
+          },
+          {
+            "id": "koka-in-vin",
+            "step": 3,
+            "label": "Låt vinet koka in",
+            "seconds": 120
+          },
+          {
+            "id": "sjud-soppa",
+            "step": 3,
+            "label": "Sjud soppan under lock",
+            "seconds": 900
+          },
+          {
+            "id": "sjud-torsk",
+            "step": 5,
+            "label": "Låt torsken sjuda under lock",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          }
         ]
       },
       "variants": [
@@ -2178,6 +2788,34 @@
           "Sänk till medelvärme, klicka i 10 g smör och tillsätt morot, lök, fänkål, vitlök och tomatpuré. Fräs 3 minuter. Häll på ev. cognac och vitt vin och låt koka in till hälften.",
           "Häll på fiskbuljong (eller vatten), koka upp och sjud under lock i exakt 20 minuter (koka inte skaldjursskal längre än 25 min, då kan de bli beska). Sila soppan genom en fin sil och pressa ordentligt ur all vätska ur skalen med baksidan av en slev.",
           "Häll tillbaka den silade skaldjursbuljongen i ren kastrull, tillsätt vispgrädden och red lätt med utrörd maizena till sammetslen konsistens. Sjud 3 minuter, smaka av med citronsaft, cayennepeppar och salt. Fördela räkor, kräftstjärtar och dill i varma skålar och slå den heta soppan över."
+        ],
+        "timers": [
+          {
+            "id": "fras-skal",
+            "step": 2,
+            "label": "Fräs skaldjursskalen hårt",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          },
+          {
+            "id": "fras-gronsaker",
+            "step": 3,
+            "label": "Fräs grönsaker och tomatpuré",
+            "seconds": 180
+          },
+          {
+            "id": "sjud-skalbuljong",
+            "step": 4,
+            "label": "Sjud skaldjursbuljongen",
+            "seconds": 1200,
+            "note": "Koka inte skalen längre än 25 min."
+          },
+          {
+            "id": "sjud-bisque",
+            "step": 5,
+            "label": "Sjud soppan efter redning",
+            "seconds": 180
+          }
         ]
       },
       "variants": [
@@ -2274,6 +2912,39 @@
           "Pudra över vetemjölet och rör om i 1 minut. Vispa ner fiskbuljongen lite i taget, lägg i potatistärningar, lagerblad och timjan, koka upp och sjud i 12 minuter tills potatisen är mjuk.",
           "Tillsätt majskorn och grädde (eller grädde + crème fraîche) och låt sjuda 3 minuter. Smaka av ordentligt med citronsaft, salt och svartpeppar.",
           "Plocka ur lagerbladet, sänk till lägsta värme och lägg varsamt ner torsk- och laxbitarna. Låt dra under lock i 4–5 minuter tills fisken precis är klar. Toppa med det sparade knapriga baconet och rikligt med gräslök."
+        ],
+        "timers": [
+          {
+            "id": "svetta-lok-selleri",
+            "step": 2,
+            "label": "Svetta lök och blekselleri",
+            "seconds": 300
+          },
+          {
+            "id": "fras-mjol",
+            "step": 3,
+            "label": "Rör om med vetemjölet",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-potatis",
+            "step": 3,
+            "label": "Sjud tills potatisen är mjuk",
+            "seconds": 720
+          },
+          {
+            "id": "sjud-majs-gradde",
+            "step": 4,
+            "label": "Sjud med majs och grädde",
+            "seconds": 180
+          },
+          {
+            "id": "dra-fisk",
+            "step": 5,
+            "label": "Låt fisken dra under lock",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          }
         ]
       },
       "variants": [
@@ -2372,6 +3043,34 @@
           "Häll i krossade tomater, buljong, lagerblad och ev. en skrubbad parmesankant. Koka upp och sjud under lock i 12 minuter.",
           "Lägg i zucchini (eller gröna bönor), sköljda vita bönor och småpastan. Sjud i 8–10 minuter tills pastan precis är al dente.",
           "Vänd ner spenaten så den precis sjunker ihop, plocka ur lagerblad och parmesankant och smaka av med salt och svartpeppar. Toppa med rikligt med riven parmesan, färsk basilika och en ringel god olivolja."
+        ],
+        "timers": [
+          {
+            "id": "fras-soffritto",
+            "step": 1,
+            "label": "Fräs soffritto mjuk",
+            "seconds": 360,
+            "note": "Kontrollera efter 6 min; receptet anger 6–7 min."
+          },
+          {
+            "id": "fras-tomatpure",
+            "step": 2,
+            "label": "Fräs vitlök, tomatpuré och oregano",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-bas",
+            "step": 3,
+            "label": "Sjud tomatbasen under lock",
+            "seconds": 720
+          },
+          {
+            "id": "sjud-pasta",
+            "step": 4,
+            "label": "Sjud tills pastan är al dente",
+            "seconds": 480,
+            "note": "Kontrollera efter 8 min; receptet anger 8–10 min."
+          }
         ]
       },
       "variants": [
@@ -2468,6 +3167,27 @@
           "Tillsätt vitlök, tomatpuré, spiskummin, paprikapulver, gurkmeja och chiliflakes. Fräs under omrörning i 1 minut tills kryddorna doftar underbart.",
           "Lägg i de sköljda linserna och häll på buljongen. Koka upp och sjud under lock på medellåg värme i 15 minuter tills linserna fallit sönder och soppan tjocknat fint. Rör då och då.",
           "Mixa soppan helt slät eller bara några snabba pulser om du gillar lite rustik struktur. Smaka av rikligt med färskpressad citronsaft, salt och svartpeppar."
+        ],
+        "timers": [
+          {
+            "id": "fras-lok-morot",
+            "step": 2,
+            "label": "Fräs lök och morot",
+            "seconds": 240,
+            "note": "Kontrollera efter 4 min; receptet anger 4–5 min."
+          },
+          {
+            "id": "fras-kryddor",
+            "step": 3,
+            "label": "Fräs vitlök, tomatpuré och kryddor",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-linser",
+            "step": 4,
+            "label": "Sjud linssoppan under lock",
+            "seconds": 900
+          }
         ]
       },
       "variants": [
@@ -2559,6 +3279,35 @@
           "Sänk värmen till låg stilla sjudning och pochera kycklingen under lock i 12–15 minuter tills den är helt genomkokt (72 °C för bröst, ca 80 °C för lårfilé).",
           "Lyft upp kycklingen på en skärbräda och dra isär den i munsbitar med två gafflar (eller skiva fint). Plocka ur lagerblad och timjankvistar.",
           "Lägg nudlarna i den sjudande buljongen och koka dem mjuka enligt förpackningen (ca 3–5 min). Lägg tillbaka kycklingen, rör ner citronsaft, persilja och dill och smaka av med salt och svartpeppar."
+        ],
+        "timers": [
+          {
+            "id": "svetta-gronsaker",
+            "step": 1,
+            "label": "Svetta lök, morötter och selleri",
+            "seconds": 300,
+            "note": "Kontrollera efter 5 min; receptet anger 5–6 min."
+          },
+          {
+            "id": "fras-vitlok",
+            "step": 1,
+            "label": "Fräs vitlöken",
+            "seconds": 60
+          },
+          {
+            "id": "pochera-kyckling",
+            "step": 3,
+            "label": "Pochera kycklingen under lock",
+            "seconds": 720,
+            "note": "Kontrollera efter 12 min; receptet anger 12–15 min."
+          },
+          {
+            "id": "koka-nudlar",
+            "step": 5,
+            "label": "Koka nudlarna i buljongen",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–5 min (enligt förpackning)."
+          }
         ]
       },
       "variants": [
@@ -2653,6 +3402,22 @@
           "Häll ner olivoljan i en tunn stråle medan mixern går på medelhastighet så att oljan emulgerar med tomatsaften och soppan blir len och lätt korallorange.",
           "Passera gärna gazpachon genom en medelfin sil för silkeslen spansk textur (valfritt) och späd med lite iskallt vatten om den är tjock. Smaka av med salt, vinäger och peppar.",
           "Kyl gazpachon i kylskåpet i minst 1 timme (gärna 3 timmar) så den blir iskall. Servera i kalla skålar med fint tärnad gurka, paprika, krutonger och några droppar god olivolja."
+        ],
+        "timers": [
+          {
+            "id": "mixa-gazpacho",
+            "step": 2,
+            "label": "Mixa gazpachon helt slät",
+            "seconds": 60,
+            "note": "Kontrollera efter 1 min; receptet anger 1–2 min."
+          },
+          {
+            "id": "kyl-gazpacho",
+            "step": 5,
+            "label": "Kyl gazpachon i kylskåp",
+            "seconds": 3600,
+            "note": "Minst 1 timme, gärna upp till 3 timmar."
+          }
         ]
       },
       "variants": [
@@ -2747,6 +3512,27 @@
           "Lägg i den tunt skivade kycklingen, svampen och chilin. Sjud lugnt i 5–6 minuter tills kycklingen är genomkokt och mör.",
           "Vänd ner de halverade körsbärstomaterna och sjud 1 minut till.",
           "Ta grytan AV värmen och rör ner färskpressad limesaft. Smaka av balansen mellan syrligt (lime), salt (fisksås), sött (socker) och hett (chili). Toppa med rikligt med koriander och salladslök (ät inte de hårda citrongräs-, galangal- och limebladsbitarna)."
+        ],
+        "timers": [
+          {
+            "id": "sjud-aromater",
+            "step": 1,
+            "label": "Sjud buljong med citrongräs och limeblad",
+            "seconds": 480
+          },
+          {
+            "id": "sjud-kyckling",
+            "step": 3,
+            "label": "Sjud kyckling, svamp och chili",
+            "seconds": 300,
+            "note": "Kontrollera efter 5 min; receptet anger 5–6 min."
+          },
+          {
+            "id": "sjud-tomater",
+            "step": 4,
+            "label": "Sjud med körsbärstomater",
+            "seconds": 60
+          }
         ]
       },
       "variants": [
@@ -2841,6 +3627,46 @@
           "Häll på buljongen, japansk soja och mirin (eller risvinäger). Koka upp och låt sjuda under lock i 8 minuter så buljongen tar åt sig alla aromer.",
           "Koka ramennudlarna separat i osaltat vatten enligt förpackningen (ca 3 min) och låt rinna av. Lägg pak choi i den sjudande ramenbuljongen de sista 2 minuterna så den precis mjuknar.",
           "Ta grytan av värmen, vispa ut misopastan i en liten skopa het buljong och rör ner i grytan (koka ej efteråt) samt resterande sesamolja. Fördela nudlar i 2 varma djupa skålar, ös över buljong, svamp och pak choi och toppa med ägghalvor, grön salladslök, sesamfrön och ev. chiliolja."
+        ],
+        "timers": [
+          {
+            "id": "koka-ramenagg",
+            "step": 1,
+            "label": "Koka ramenäggen",
+            "seconds": 390
+          },
+          {
+            "id": "fras-svamp",
+            "step": 2,
+            "label": "Fräs svampen gyllene",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          },
+          {
+            "id": "fras-aromater",
+            "step": 2,
+            "label": "Fräs vitlök, ingefära och salladslök",
+            "seconds": 60
+          },
+          {
+            "id": "sjud-buljong",
+            "step": 3,
+            "label": "Sjud ramenbuljongen under lock",
+            "seconds": 480
+          },
+          {
+            "id": "koka-ramennudlar",
+            "step": 4,
+            "label": "Koka ramennudlarna",
+            "seconds": 180,
+            "note": "Ca 3 min (följ förpackningen)."
+          },
+          {
+            "id": "sjud-pak-choi",
+            "step": 4,
+            "label": "Lägg i pak choi sista 2 minuterna",
+            "seconds": 120
+          }
         ]
       },
       "variants": [
@@ -2939,6 +3765,33 @@
           "Häll på buljongen och lägg i lagerblad och potatistärningar. Koka upp och sjud på medellåg värme i 15 minuter.",
           "Tillsätt strimlad vitkål och vitlök och sjud vidare i 12–15 minuter tills alla grönsaker är möra men vitkålen fortfarande har lätt spänst.",
           "Plocka ur lagerbladet och smaka av med resterande vinäger, salt och nymalen svartpeppar – balansen ska vara tydligt sötsyrlig. Servera rykande het med en generös klick smetana (eller crème fraîche) och massor av färsk dill."
+        ],
+        "timers": [
+          {
+            "id": "fras-lok-morot",
+            "step": 1,
+            "label": "Fräs lök och morot",
+            "seconds": 300
+          },
+          {
+            "id": "fras-rodbetor",
+            "step": 2,
+            "label": "Fräs rödbetor, tomatpuré och vinäger",
+            "seconds": 240
+          },
+          {
+            "id": "sjud-potatis",
+            "step": 3,
+            "label": "Sjud med potatis",
+            "seconds": 900
+          },
+          {
+            "id": "sjud-vitkal",
+            "step": 4,
+            "label": "Sjud med vitkål och vitlök",
+            "seconds": 720,
+            "note": "Kontrollera efter 12 min; receptet anger 12–15 min."
+          }
         ]
       },
       "variants": [
@@ -3026,6 +3879,28 @@
           "Lägg försiktigt i tofutärningarna och den avrunna wakamen och låt bli genomvarmt i 1–2 minuter på låg värme.",
           "Stäng AV värmen under kastrullen. Lägg misopastan i en liten fin sil som hålls nere i buljongen och rör ut den med en sked eller visp tills den löst sig helt utan klumpar.",
           "Häll genast upp i förvärmda skålar och toppa med rikligt med tunt skivad salladslök."
+        ],
+        "timers": [
+          {
+            "id": "blotlagg-wakame",
+            "step": 1,
+            "label": "Blötlägg wakame",
+            "seconds": 300
+          },
+          {
+            "id": "sjud-svamp",
+            "step": 2,
+            "label": "Sjud svamp i dashi (valfritt)",
+            "seconds": 180,
+            "note": "Kontrollera efter 3 min; receptet anger 3–4 min."
+          },
+          {
+            "id": "varm-tofu",
+            "step": 3,
+            "label": "Värm tofu och wakame",
+            "seconds": 60,
+            "note": "Kontrollera efter 1 min; receptet anger 1–2 min."
+          }
         ]
       },
       "variants": [

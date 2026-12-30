@@ -47,6 +47,49 @@ class CentralTimerServerTests(unittest.TestCase):
         self.assertEqual(status,503)
         self.assertFalse(json.loads(body)['timers']['ok'])
 
+    def test_soup_and_sauce_step_timers_resolve_via_api(self):
+        (self.app.ROOT / "soups-data.json").write_text(json.dumps({
+            "soups": [{
+                "id": "klassisk-tomatsoppa",
+                "title": "Klassisk tomatsoppa",
+                "recipe": {
+                    "steps": ["Steg 1", "Steg 2"],
+                    "timers": [{"id": "svetta-lok", "step": 1, "label": "Svetta gul lök", "seconds": 300}],
+                },
+            }],
+        }), encoding="utf-8")
+        (self.app.ROOT / "handbook-data.json").write_text(json.dumps({
+            "savoir": [],
+            "sauces": [{
+                "id": "bearnaise",
+                "title": "Sauce Béarnaise",
+                "recipe": {
+                    "steps": ["Steg 1", "Steg 2"],
+                    "timers": [{"id": "reducera-bas", "step": 2, "label": "Koka reduktionen", "seconds": 180}],
+                },
+            }],
+        }), encoding="utf-8")
+        engine = self.app.TimerEngine(self.app.DB, self.app.timer_definition)
+        self.app.TIMER_ENGINE = engine
+        self.addCleanup(engine.close)
+        port = self.serve("172.30.32.2")
+        headers = {"Content-Type": "application/json", "X-Carnet-Request": "1"}
+
+        soup_req = {"key": "soup-klassisk-tomatsoppa:svetta-lok:300", "action": "start", "revision": 0, "request_id": "soup-timer-req-1"}
+        sauce_req = {"key": "sauce-bearnaise:reducera-bas:180", "action": "start", "revision": 0, "request_id": "sauce-timer-req-1"}
+        missing_req = {"key": "soup-klassisk-tomatsoppa:okand:300", "action": "start", "revision": 0, "request_id": "soup-timer-miss-1"}
+
+        self.assertEqual(self.request(port, "POST", "/api/timers", headers, json.dumps(soup_req))[0], 200)
+        self.assertEqual(self.request(port, "POST", "/api/timers", headers, json.dumps(sauce_req))[0], 200)
+        self.assertEqual(self.request(port, "POST", "/api/timers", headers, json.dumps(missing_req))[0], 404)
+
+        view = json.loads(self.request(port, "GET", "/api/timers")[1])
+        by_key = {item["key"]: item for item in view["timers"]}
+        self.assertEqual(by_key["soup-klassisk-tomatsoppa:svetta-lok:300"]["title"], "Klassisk tomatsoppa")
+        self.assertEqual(by_key["soup-klassisk-tomatsoppa:svetta-lok:300"]["label"], "Svetta gul lök")
+        self.assertEqual(by_key["sauce-bearnaise:reducera-bas:180"]["title"], "Sauce Béarnaise")
+        self.assertEqual(by_key["sauce-bearnaise:reducera-bas:180"]["label"], "Koka reduktionen")
+
 
 class AlarmAssetTests(unittest.TestCase):
     def setUp(self):

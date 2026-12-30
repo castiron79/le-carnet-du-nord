@@ -1,5 +1,10 @@
 # Ändringslogg
 
+## 1.19.14 – 2026-12-30
+
+- Tagit bort totaltidstimern ovanför ingredienslistan i både *Les Soupes* och *Les Sauces* så att tiden där bara visar receptets totaltid.
+- Lagt till granskade stegtimers direkt i steglistan i *Les Soupes* (126 timers) och *Les Sauces* (205 timers) för steg som anger tider, kopplade till den centrala timerdriften på Green.
+
 ## 1.19.13 – 2026-12-28
 
 - Les Sauces har fått åtta nya bilder, bland annat till béarnaise och de fyra dessertsåserna. Alla 91 såser har nu en egen bild med svensk bildbeskrivning.

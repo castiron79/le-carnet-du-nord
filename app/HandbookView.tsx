@@ -3,7 +3,8 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { scaleIngredientText } from "./portion-scaling.mjs";
 import { matchesCrossLinkKeyword, matchesSearchQuery } from "./search-utils.mjs";
-import { quickTimerKey, timerAction, useTimers } from "./timer-store";
+import StepTimer from "./StepTimer";
+import type { StepTimerDefinition } from "./step-timers.mjs";
 
 export type HandbookSection = "savoir" | "sauces";
 
@@ -13,6 +14,7 @@ export type SauceRecipe = {
   method?: string;
   ingredients: string[];
   steps: string[];
+  timers?: StepTimerDefinition[];
 };
 
 export type HandbookMacros = {
@@ -461,15 +463,7 @@ function HandbookEntryBody({
 }) {
   const baseServings = parseBaseServings(entry.recipe?.yield);
   const [servings, setServings] = useState(defaultServings || baseServings);
-  const timerStore = useTimers();
-  const activeMins = entry.recipe ? parseActiveMinutes(entry.recipe.time) : 0;
-
-  function startSauceTimer() {
-    if (!entry.recipe || activeMins <= 0) return;
-    const key = quickTimerKey(entry.title, activeMins);
-    const existing = timerStore.view?.timers.find((t) => t.key === key);
-    void timerAction(key, "start", existing?.revision ?? 0);
-  }
+  const recipeTimers = entry.recipe?.timers || [];
 
   return (
     <>
@@ -547,9 +541,6 @@ function HandbookEntryBody({
               </div>
               <span>◷ {entry.recipe.time}</span>
               {entry.recipe.method && <span className="hbMethodTag">✦ {entry.recipe.method}</span>}
-              {timerStore.online && activeMins > 0 && (
-                <button type="button" className="hbTimerBtn" onClick={startSauceTimer}>◷ Starta {activeMins} min timer</button>
-              )}
             </div>
           </div>
           {servings !== baseServings && (
@@ -575,10 +566,33 @@ function HandbookEntryBody({
             </div>
             <div className="hbRecipeSteps">
               <h4>Gör så här</h4>
+              {recipeTimers.length > 0 && (
+                <p className="visualTimerHint">Timern fortsätter på Green även när skärmen är avstängd.</p>
+              )}
               <ol>
-                {entry.recipe.steps.map((step, idx) => (
-                  <li key={idx}><i>{idx + 1}</i><span>{step}</span></li>
-                ))}
+                {entry.recipe.steps.map((step, idx) => {
+                  const stepTimers = recipeTimers.filter((t) => t.step === idx + 1);
+                  return (
+                    <li key={idx}>
+                      <i>{idx + 1}</i>
+                      <div className="stepContents">
+                        <span>{step}</span>
+                        {stepTimers.length > 0 && (
+                          <div className="stepControls">
+                            {stepTimers.map((timer) => (
+                              <StepTimer
+                                key={timer.id}
+                                recipeId={`sauce-${entry.id}`}
+                                timer={timer}
+                                showLabel={stepTimers.length > 1}
+                              />
+                            ))}
+                          </div>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
               </ol>
             </div>
           </div>

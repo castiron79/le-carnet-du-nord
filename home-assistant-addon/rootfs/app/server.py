@@ -470,6 +470,61 @@ def recipe_folders(root):
 QUICK_TIMER = re.compile(r"^quick:([a-z0-9åäöé][a-z0-9åäöé-]{0,60}):([0-9]{2,5})$")
 
 
+def iter_static_timers(key_prefix):
+    if key_prefix == "soup-":
+        sources = ((ROOT / "soups-data.json", ("soups",), "soup-"),)
+    elif key_prefix == "sauce-":
+        sources = ((ROOT / "handbook-data.json", ("sauces", "savoir"), "sauce-"),)
+    else:
+        return
+    for path, sections, prefix in sources:
+        if not path.is_file():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, ValueError, json.JSONDecodeError):
+            continue
+        if not isinstance(data, dict):
+            continue
+        for section in sections:
+            entries = data.get(section)
+            if not isinstance(entries, list):
+                continue
+            for entry in entries:
+                if not isinstance(entry, dict):
+                    continue
+                entry_id, title, recipe = entry.get("id"), entry.get("title"), entry.get("recipe")
+                if not isinstance(entry_id, str) or not isinstance(title, str) or not isinstance(recipe, dict):
+                    continue
+                steps, timers = recipe.get("steps"), recipe.get("timers")
+                if not isinstance(steps, list) or not isinstance(timers, list):
+                    continue
+                recipe_id = f"{prefix}{entry_id}"
+                for timer in timers:
+                    if not isinstance(timer, dict):
+                        continue
+                    timer_id, step, seconds, label = timer.get("id"), timer.get("step"), timer.get("seconds"), timer.get("label")
+                    if (
+                        isinstance(timer_id, str)
+                        and re.fullmatch(r"[a-z][a-z0-9-]{0,63}", timer_id)
+                        and type(step) is int
+                        and 1 <= step <= len(steps)
+                        and type(seconds) is int
+                        and 10 <= seconds <= 86400
+                        and isinstance(label, str)
+                        and label.strip()
+                        and len(label) <= 100
+                    ):
+                        yield {
+                            "recipe_id": recipe_id,
+                            "timer_id": timer_id,
+                            "initial": seconds,
+                            "title": title,
+                            "label": label,
+                            "step": step,
+                        }
+
+
 def timer_definition(key):
     quick = QUICK_TIMER.fullmatch(key) if isinstance(key, str) else None
     if quick:
@@ -480,6 +535,12 @@ def timer_definition(key):
             return {"recipe_id": "quick", "timer_id": slug, "initial": seconds,
                     "title": "Snabbtimer", "label": label, "step": 0}
         return None
+    if isinstance(key, str):
+        for prefix in ("soup-", "sauce-"):
+            if key.startswith(prefix):
+                for definition in iter_static_timers(prefix):
+                    if TimerEngine.key(definition["recipe_id"], definition["timer_id"], definition["initial"]) == key:
+                        return definition
     for recipe in load_recipes():
         for step in recipe['steps']:
             for timer in step.get('timers', []):

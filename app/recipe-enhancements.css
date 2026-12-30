@@ -972,8 +972,10 @@ html[data-theme="dark"] .noteItem { border-color: var(--line); }
 .hbRecipeIng li{padding:5px 0;border-bottom:1px dashed #d8cfbd;font-size:14px}
 .hbRecipeIng li.checked .ingredientButton{opacity:.42;text-decoration:line-through}
 .hbRecipeSteps ol{margin:0;padding:0;list-style:none;display:grid;gap:12px}
-.hbRecipeSteps li{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:15px;line-height:1.5}
+.hbRecipeSteps li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;font-size:15px;line-height:1.5}
 .hbRecipeSteps i{width:22px;height:22px;border-radius:50%;background:var(--forest);color:#fff;display:grid;place-items:center;font:700 11px Arial,sans-serif;font-style:normal;margin-top:2px}
+.hbRecipeSteps .visualTimerHint{margin:0 0 12px}
+.hbRecipeSteps .stepControls{margin-top:8px}
 .hbPoints li{list-style:disc}
 .hbGallery,.hbCompare{grid-template-columns:repeat(2,minmax(0,1fr))}
 .hbGallery.single{grid-template-columns:minmax(0,560px);justify-content:center}

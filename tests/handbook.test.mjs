@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { validateTimers } from "../app/step-timers.mjs";
 
 const root = new URL("../", import.meta.url);
 const read = (path) => readFile(new URL(path, root), "utf8");
@@ -17,6 +18,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
   assert.ok(Array.isArray(data.sauces) && data.sauces.length >= 90, "Les Sauces ska ha minst 90 såser och guider");
 
   const idsBySection = { savoir: new Set(), sauces: new Set() };
+  let sauceTimerCount = 0;
   for (const section of ["savoir", "sauces"]) {
     const ids = idsBySection[section];
     for (const entry of data[section]) {
@@ -30,6 +32,13 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
         assert.ok(entry.recipe && entry.recipe.yield && entry.recipe.time, `Saknar recept i ${entry.id}`);
         assert.ok(Array.isArray(entry.recipe.ingredients) && entry.recipe.ingredients.length >= 2, `För få ingredienser i ${entry.id}`);
         assert.ok(Array.isArray(entry.recipe.steps) && entry.recipe.steps.length >= 2, `För få steg i ${entry.id}`);
+        assert.ok(Array.isArray(entry.recipe.timers), `Saknar timers-lista i ${entry.id}`);
+        assert.deepEqual(
+          validateTimers({ version: 1, timers: entry.recipe.timers }, entry.recipe.steps.length),
+          [],
+          `Ogiltiga stegtimers i ${entry.id}`,
+        );
+        sauceTimerCount += entry.recipe.timers.length;
         assert.ok(entry.storage?.fridge && entry.storage?.freeze && entry.storage?.reheat, `Saknar storage i ${entry.id}`);
         assert.ok(entry.macros && typeof entry.macros.kcal === "number" && entry.macros.kcal >= 10, `Saknar näringsvärde i ${entry.id}`);
         for (const macroKey of ["protein", "carbs", "fat", "fiber"]) {
@@ -54,6 +63,7 @@ test("handboksdatan är giltig, synkroniserad och innehåller både Le Savoir-Fa
       }
     }
   }
+  assert.ok(sauceTimerCount >= 180, "Les Sauces ska ha granskade stegtimers");
 
   const poach = data.savoir.find((e) => e.id === "pochera-sjuda-koka");
   assert.ok(poach && !poach.points.join(" ").toLowerCase().includes("ättika"), "Generell pochering får inte ange äggspecifik ättika som universell regel");
